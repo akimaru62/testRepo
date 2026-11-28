@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:33:15.766305+00:00",
+  "generated_at": "2026-11-28T23:47:47.500405+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -4890,6 +4890,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -4988,6 +4992,22 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-11-28T23:00:00+00:00"
+    },
+    {
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "link": "https://github.com/Zabaca/peat",
+      "summary": "Article URL: https://github.com/Zabaca/peat\nComments URL: https://news.ycombinator.com/item?id=50682897\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-28T22:39:20+00:00"
+    },
+    {
+      "title": "Leaked Rosstat data reveals 500k Russian war dead",
+      "link": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+      "summary": "Article URL: https://en.zona.media/article/2026/11/23/rosstat_leaked\nComments URL: https://news.ycombinator.com/item?id=50682862\nPoints: 18\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-28T22:36:06+00:00"
     },
     {
       "title": "｢高齢化した恋リア｣が次々ヒットの異例…NetflixやPrime Videoがリードする､｢日本の地上波｣が見落とした市場 | ライフ | 東洋経済オンライン",
