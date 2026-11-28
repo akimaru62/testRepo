@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:47:24.188923+00:00",
+  "generated_at": "2026-11-28T23:04:43.449566+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -4878,6 +4878,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -4896,6 +4900,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-11-28T22:17:30.352056+00:00"
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872\nComments URL: https://news.ycombinator.com/item?id=50682659\nPoints: 15\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-28T22:12:15+00:00"
     },
     {
       "title": "｢お母さんの夢は何？｣に答えられず…｢女の子に学問はいらない｣と高1で進学を諦めた女性が46歳で大学に合格するまで | キャリア・教育 | 東洋経済オンライン",
@@ -5112,6 +5124,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-28T18:57:47+00:00"
+    },
+    {
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "link": "https://pippin.chat",
+      "summary": "Hi guys,Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet.It's free, no account is needed and it's end-to-end encrypted.Let me know if you have any issues or questions.Thanks,\nChris\n\nComments URL: https://news.ycombinator.com/item?id=50680411\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-28T18:17:58+00:00"
     },
     {
       "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
