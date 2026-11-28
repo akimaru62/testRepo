@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:17:35.532431+00:00",
+  "generated_at": "2026-11-28T22:33:09.636698+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -4870,6 +4870,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5098,6 +5102,14 @@
       "published": "2026-11-28T17:53:53+00:00"
     },
     {
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive\nComments URL: https://news.ycombinator.com/item?id=50680175\nPoints: 114\n# Comments: 48",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-28T17:53:53+00:00"
+    },
+    {
       "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
       "link": "https://cs.stanford.edu/~knuth/moratorium.html",
       "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html\nComments URL: https://news.ycombinator.com/item?id=50680168\nPoints: 13\n# Comments: 1",
@@ -5205,6 +5217,14 @@
       "title": "Silently degrading the model's capabilities IS sabotage",
       "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
       "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063\nComments URL: https://news.ycombinator.com/item?id=50678901\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-28T15:55:54+00:00"
+    },
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063\nComments URL: https://news.ycombinator.com/item?id=50678901\nPoints: 472\n# Comments: 176",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-28T15:55:54+00:00"
