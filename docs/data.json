@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:05:21.251226+00:00",
+  "generated_at": "2026-11-29T22:17:49.841276+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5258,9 +5258,65 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "関電の原発立地寄付制度、多額が滞留　識者「電力消費者に説明を」",
+      "link": "https://www.asahi.com/articles/ASVCX2GPPVCXPLFA001M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-11-29T22:17:37.318821+00:00"
+    },
+    {
+      "title": "リピーターも出る｢1本5万円レンコン｣の正体…\"哲学者のブランド批判\"を逆手に取った農家の《常識破りの戦略》 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965482?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "レンコンが｢1本5万円｣――そんな破格の高値に､なぜリピーターまで現れるのか？　野口農園の野口憲一氏は､味だけにとどまらない｢農家のソフト｣の価値を可視化し､唯一無二のレンコンブランドを築きました。…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-11-29T22:15:00+00:00"
+    },
+    {
+      "title": "Far right wins chance to join Spanish government as Sánchez concedes defeat",
+      "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+      "summary": "Conservative People’s Party and populist Vox on course to secure parliamentary majority in election that ends eight years of Socialist rule",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-29T22:14:59+00:00"
+    },
+    {
+      "title": "認知症の父と骨折した母《ダブル介護》で｢毎月30万円の取り崩し｣に…悠々自適の老後が一変､59歳夫が陥った\"落とし穴\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965817?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "56歳の出向で､年収は1000万円超から200万円台に――。どん底から老後資金を立て直したFPの水上克朗氏。ある日､水上氏のもとに｢親のダブル介護｣という過酷な現実に追い詰められた59歳の男性が相談…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-11-29T22:00:00+00:00"
+    },
+    {
+      "title": "【試し読み】ラーメン店の本棚に｢少女漫画｣が全巻並ぶ\"切なすぎる\"理由　漫画｢特別じゃない日　時をむすぶ本｣3話 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/964739?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "書店と本がつなげる、小さな町の幸せな日常。「特別じゃない主人公たちの小さな幸せ」をどこまでも優しく温かな筆致で描く、世界累計40万部突破の連作短編コミックシリーズの最新作『特別じゃない日 時をむすぶ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-11-29T22:00:00+00:00"
+    },
+    {
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3\nComments URL: https://news.ycombinator.com/item?id=50692564\nPoints: 24\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T21:46:02+00:00"
+    },
     {
       "title": "今日､前橋から百貨店が消える…丸井も西武も撤退した県庁所在地で｢10坪の衣料品店｣から始まったスズランが75年続いた訳 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966027?utm_source=rss&utm_medium=http&utm_campaign=link_back",
