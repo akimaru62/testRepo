@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:39:50.263314+00:00",
+  "generated_at": "2026-11-29T06:48:50.757034+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5002,6 +5002,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5028,6 +5032,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-29T05:43:28+00:00"
+    },
+    {
+      "title": "Schneier: Recent outages have economic causes",
+      "link": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+      "summary": "Article URL: https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html\nComments URL: https://news.ycombinator.com/item?id=50685303\nPoints: 13\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T05:35:06+00:00"
     },
     {
       "title": "An Update from Lapham's Quarterly",
