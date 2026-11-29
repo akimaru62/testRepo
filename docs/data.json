@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:47:50.517166+00:00",
+  "generated_at": "2026-11-29T15:04:44.584960+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5134,6 +5134,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5152,6 +5156,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-11-29T14:17:24.760462+00:00"
+    },
+    {
+      "title": "Netflix viewers to pay BBC license fee even if they don't watch BBC",
+      "link": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+      "summary": "Article URL: https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates\nComments URL: https://news.ycombinator.com/item?id=50688088\nPoints: 10\n# Comments: 8",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T14:14:59+00:00"
     },
     {
       "title": "Google account banned due to Gemini usage",
@@ -5200,6 +5212,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-11-29T13:17:17.962038+00:00"
+    },
+    {
+      "title": "Your family should have a shared two-factor authentication code",
+      "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "summary": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/\nComments URL: https://news.ycombinator.com/item?id=50687538\nPoints: 9\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T13:02:00+00:00"
     },
     {
       "title": "Europe needs to learn to choose greed over fear",
