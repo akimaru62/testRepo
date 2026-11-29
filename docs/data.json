@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:47:34.670040+00:00",
+  "generated_at": "2026-11-29T06:08:20.819154+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -4990,9 +4990,77 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf\nComments URL: https://news.ycombinator.com/item?id=50685334\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T05:43:28+00:00"
+    },
+    {
+      "title": "An Update from Lapham's Quarterly",
+      "link": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+      "summary": "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next\nComments URL: https://news.ycombinator.com/item?id=50685172\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T05:08:56+00:00"
+    },
+    {
+      "title": "AI disruption prompts US law firms to delay private equity deals",
+      "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+      "summary": "Investors seek assurance that firms will adapt to the technology with new billing practices",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-29T05:01:08+00:00"
+    },
+    {
+      "title": "EU weighs rollover of pandemic-era debt to secure budget deal",
+      "link": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a?syn-25a6b1a6=1",
+      "summary": "Brussels looks at delaying repayments of debt taken on as part of the EU’s landmark Covid-19 recovery fund",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-29T05:00:18+00:00"
+    },
+    {
+      "title": "Back when Big Tech was good",
+      "link": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
+      "summary": "Adriano Olivetti saw a ‘technological republic’ as a means of social emancipation — not a tool to mine and monetise data",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-29T05:00:11+00:00"
+    },
+    {
+      "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+      "link": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+      "summary": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-29T05:00:11+00:00"
+    },
+    {
+      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+      "summary": "Kavukcuoglu  tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-29T05:00:11+00:00"
+    },
+    {
+      "title": "Eli Lilly spends obesity windfall on $34bn dealmaking spree",
+      "link": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
+      "summary": "US drugmaker acquires a diverse array of assets as it seeks to secure its future beyond weight-loss treatments",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-29T05:00:11+00:00"
+    },
     {
       "title": "TOTO 半導体ビジネスで急成長",
       "link": "https://news.yahoo.co.jp/pickup/6604401?source=rss",
@@ -5002,12 +5070,36 @@
       "published": "2026-11-29T04:59:58+00:00"
     },
     {
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "link": "https://github.com/petabyt/clanker-rkqemu",
+      "summary": "Article URL: https://github.com/petabyt/clanker-rkqemu\nComments URL: https://news.ycombinator.com/item?id=50685105\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T04:52:21+00:00"
+    },
+    {
       "title": "五輪女王、対応力さすが　村瀬心椛、新ルールで圧勝―Ｗ杯スノーボード",
       "link": "https://www.jiji.com/jc/article?k=2026112900174&g=spo&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-11-29T04:20:25.906146+00:00"
+    },
+    {
+      "title": "Show HN: Interactive model benchmarks from routing real development work",
+      "link": "https://oreshkin-model-atlas.cybertest.workers.dev/",
+      "summary": "I bought Devin last month mainly to use the free model.I built a usage-router skill that sends work to the cheapest suitable model so I could take full advantage of free tiers. SWE-2.1 is free, so it gets a large share of the routed work. This is a benchmark of some of the actual tasks I’ve been running through it and other models.I’m impressed with SWE-2.1 so far.\n\nComments URL: https://news.ycombinator.com/item?id=50684905\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T04:07:39+00:00"
+    },
+    {
+      "title": "Learning Smalltalk with AI after reading a 1981 paper",
+      "link": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+      "summary": "Article URL: https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html\nComments URL: https://news.ycombinator.com/item?id=50684898\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T04:05:39+00:00"
     },
     {
       "title": "Hacker Laws",
