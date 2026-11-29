@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:33:21.407810+00:00",
+  "generated_at": "2026-11-29T16:47:39.736104+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5162,9 +5162,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "link": "https://bbenchoff.com/pages/Salesforce.html",
+      "summary": "Article URL: https://bbenchoff.com/pages/Salesforce.html\nComments URL: https://news.ycombinator.com/item?id=50689469\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T16:32:52+00:00"
+    },
     {
       "title": "秋篠宮さま、６１歳に　改正皇室典範「一つ一つ丁寧に」",
       "link": "https://www.jiji.com/jc/article?k=2026113000003&g=soc&m=rss",
@@ -5188,6 +5200,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-11-29T15:52:17+00:00"
+    },
+    {
+      "title": "A portable SCTP userland stack",
+      "link": "https://github.com/sctplab/usrsctp",
+      "summary": "Article URL: https://github.com/sctplab/usrsctp\nComments URL: https://news.ycombinator.com/item?id=50689083\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T15:51:41+00:00"
     },
     {
       "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
