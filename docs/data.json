@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:17:42.007406+00:00",
+  "generated_at": "2026-11-29T19:33:12.700778+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5210,9 +5210,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "A curated selection of Arc-inspired browsers",
+      "link": "https://arclikes.com",
+      "summary": "Article URL: https://arclikes.com\nComments URL: https://news.ycombinator.com/item?id=50690694\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T18:35:45+00:00"
+    },
+    {
+      "title": "Show HN: Flat fee inference limited by speed, not tokens",
+      "link": "https://wideband.dev/app?promo=HACKERNEWS",
+      "summary": "I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an 'intelligence from a tap'-solution.But for that to happen you can't be reselling Claude tokens as you'll just be crushed by heavy users. Thus you have to own the full-stack which in itself places some limitations. Pretty sure there has been countless threads about open models so let's not get too deep into that, but they're here and they are replacing some work from frontier models.I'm still in 0 to 1 which leads to some trade-offs:1. The aim is not to replace frontier subscriptions\nWhile there is an ambitious 'stars align' way to match the api math on cheaper plans, the packaging is just way too good to beat them in any serious capacity, thus I'm giving the one thing they don't: API access.2. The model runs on Azure now, similarly susceptible to the heavy user problems. Due to the aforementioned heavy user issue I'm not pretending this is the final state but rather an acceptable compromise.3. One model for now Deepseek V4.1 Flash 1017, in my view from 0 to 1 it's incredibly important I don't stray to many directions and break up the usage to a handful of models making the first in-house inference cashflow negative.Let me know what you think, is the trade-off worth it: Sign up for a free day and try it: https://wideband.dev/app?promo=HACKERNEWS, no card required.And as is table stakes nowadays: No training on prompts or completions, and no keeping them after the response is sent. The model is also not quantized and never will be.\n\nComments URL: https://news.ycombinator.com/item?id=50690687\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T18:35:17+00:00"
+    },
     {
       "title": "Why I can't sell you a €1 email inbox",
       "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
@@ -5222,12 +5246,36 @@
       "published": "2026-11-29T18:35:02+00:00"
     },
     {
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china\nComments URL: https://news.ycombinator.com/item?id=50690625\nPoints: 12\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T18:28:11+00:00"
+    },
+    {
       "title": "Ｇ大阪が逆転勝ち　Ｊリーグ・川崎１―２Ｇ大阪",
       "link": "https://www.jiji.com/jc/article?k=2026112900243&g=spo&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-11-29T18:19:34.577049+00:00"
+    },
+    {
+      "title": "Have You Tried Using Your Agent?",
+      "link": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
+      "summary": "Article URL: https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/\nComments URL: https://news.ycombinator.com/item?id=50690417\nPoints: 5\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T18:04:50+00:00"
+    },
+    {
+      "title": "Underrated reasons to be thankful VI",
+      "link": "https://dynomight.net/thanks-6/",
+      "summary": "Article URL: https://dynomight.net/thanks-6/\nComments URL: https://news.ycombinator.com/item?id=50690404\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T18:03:47+00:00"
     },
     {
       "title": "Microplastics in Household Dust",
