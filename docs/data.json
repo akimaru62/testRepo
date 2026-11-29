@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:25:49.873244+00:00",
+  "generated_at": "2026-11-29T06:39:50.263314+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -4918,6 +4918,10 @@
     {
       "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
       "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     },
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
@@ -310679,6 +310683,14 @@
       "source": "ロイター",
       "category": "報道機関",
       "published": "2020-11-06T12:47:55+00:00"
+    },
+    {
+      "title": "LLOy.L - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmczhPNjZyLVNrZGhrT1hzd3czdW5xR05uUldJbDMybGJpNmFYcS03VjA5LWc3QWxTemlvM1ZpWFhCdXJub2haRk1TcWFDV05L?oc=5",
+      "summary": "LLOy.L&nbsp;&nbsp;Reuters",
+      "source": "ロイター",
+      "category": "報道機関",
+      "published": "2020-09-06T18:51:20+00:00"
     },
     {
       "title": "apln.jk - | Stock Price & Latest News | Reuters - Reuters",
