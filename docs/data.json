@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:33:19.838409+00:00",
+  "generated_at": "2026-11-29T23:47:40.671737+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5286,6 +5286,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5296,6 +5300,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-11-29T23:33:14.283842+00:00"
+    },
+    {
+      "title": "｢参考書が難しい！｣と思った人ほど\"効果大\"　東大生の約7割が実践する｢やらなきゃ損｣な【クロス読み】とは？ | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965738?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "参考書の解説だけでは納得できない――そんな経験はありませんか？　東大生の多くも同じ悩みに直面し､複数の資料を比べて理解を深めていることがわかりました。本当に｢頭がいい人｣はどんな勉強法を実践している…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-11-29T23:30:00+00:00"
     },
     {
       "title": "Spain’s far right wins chance to join government as PM Sánchez defeated",
@@ -5367,6 +5379,14 @@
       "summary": "",
       "source": "財務省",
       "category": "公的機関",
+      "published": "2026-11-29T23:00:00+00:00"
+    },
+    {
+      "title": "「もう逃げられない」と国税庁OB　AIで「税務調査」の“打率“アップ、“ごまかし“利かない中、企業は何を見直すべき？",
+      "link": "https://www.itmedia.co.jp/business/articles/2611/30/news024.html",
+      "summary": "AI活用により税務調査先の選定の精度が高まる中、そもそも調査対象に「選ばれない会社」になるにはどうすればいいのか。国税庁OBの袖山喜久造氏は、税務リスクを抑えつつ、経理DXを一歩進めるためのポイントをどのように捉えているのか。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
       "published": "2026-11-29T23:00:00+00:00"
     },
     {
