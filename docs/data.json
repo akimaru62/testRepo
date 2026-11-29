@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:47:33.342885+00:00",
+  "generated_at": "2026-11-29T10:05:20.223283+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -4918,6 +4918,10 @@
     {
       "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
       "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     },
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
@@ -10184,6 +10188,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-11-26T18:30:00+00:00"
+    },
+    {
+      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "link": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+      "summary": "Article URL: https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18\nComments URL: https://news.ycombinator.com/item?id=50658063\nPoints: 108\n# Comments: 30",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-26T18:25:21+00:00"
     },
     {
       "title": "SAP explores at least 10,000 job cuts",
