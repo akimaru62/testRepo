@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:33:07.730553+00:00",
+  "generated_at": "2026-11-29T11:47:28.988597+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5082,6 +5082,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5132,6 +5136,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-11-29T10:47:19.419173+00:00"
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890\nComments URL: https://news.ycombinator.com/item?id=50686688\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T10:46:31+00:00"
     },
     {
       "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
