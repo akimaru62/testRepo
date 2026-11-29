@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:05:24.766005+00:00",
+  "generated_at": "2026-11-29T14:17:28.913340+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5122,9 +5122,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "寺地、圧巻のＫＯ劇　完勝で節目飾る―ボクシング世界戦",
+      "link": "https://www.jiji.com/jc/article?k=2026112900371&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-29T14:17:24.760500+00:00"
+    },
+    {
+      "title": "高市首相会見分析記事の公開停止　「政治資金支払いを確認」―朝日新聞",
+      "link": "https://www.jiji.com/jc/article?k=2026112900372&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-29T14:17:24.760462+00:00"
+    },
+    {
+      "title": "Google account banned due to Gemini usage",
+      "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581\nComments URL: https://news.ycombinator.com/item?id=50687973\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T14:01:07+00:00"
+    },
     {
       "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
       "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
@@ -5132,6 +5160,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-11-29T14:00:00+00:00"
+    },
+    {
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "link": "https://pequalnp.com/pnp",
+      "summary": "Article URL: https://pequalnp.com/pnp\nComments URL: https://news.ycombinator.com/item?id=50687817\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T13:43:04+00:00"
     },
     {
       "title": "サポーター１人を入場禁止　Ｊ１鹿島",
