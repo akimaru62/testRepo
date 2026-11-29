@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:47:22.520031+00:00",
+  "generated_at": "2026-11-29T08:06:13.671782+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5022,6 +5022,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5117,6 +5121,14 @@
       "title": "EU weighs rollover of pandemic-era debt to secure budget deal",
       "link": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a?syn-25a6b1a6=1",
       "summary": "Brussels looks at delaying repayments of debt taken on as part of the EU’s landmark Covid-19 recovery fund",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-29T05:00:18+00:00"
+    },
+    {
+      "title": "Spain’s far right edges towards power as voters go to the polls",
+      "link": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
+      "summary": "Vox party likely to emerge as the junior partner in a People’s Party-led government",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-11-29T05:00:18+00:00"
@@ -7458,6 +7470,22 @@
       "published": "2026-11-27T18:02:45+00:00"
     },
     {
+      "title": "無登録で暗号資産交換業を行う者の名称等について更新しました。",
+      "link": "https://www.fsa.go.jp/ordinary/chuui/angoushisan_mutouroku.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-11-27T18:00:00+00:00"
+    },
+    {
+      "title": "無登録で暗号資産交換業を行う者（BeyonBank）に対する警告書の発出について公表しました。",
+      "link": "https://www.fsa.go.jp/policy/virtual_currency02/beyonbank_keikokushiryo.pdf",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-11-27T18:00:00+00:00"
+    },
+    {
       "title": "Show HN: DragDropMath – Learn math by feel",
       "link": "https://dragdropmath.com/",
       "summary": "Hi HN!I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their own 'physics', which makes the wrong moves impossible and the right ones obvious.So I created DragDropMath, where you can learn how to simplify mathematical expressions and how to solve equations by dragging symbols around, and only correct moves are allowed, so you get to feel what's right without experiencing (and so learning) wrong moves.I always wanted to make this, but life got in the way. Then a few weeks ago I saw declarative dragging (https://declarative-dragging.github.io/) on the front page of HN and the spark came back!It took quite a few rounds to get the feel right, but I think it's close to what happens in my mind when I mentally manipulate these expressions.A few more points:\n- There are no ads, no trackers, no accounts (it's a static website and progress is saved in the browser cache).\n- Teachers can create their own problem sets, encoded in the link.\n- I plan to add more chapters (trigonometry, complex numbers, some calculus) but I first need to figure out the 'right' mode of interaction.\n- I just started working on the experience from mobile, so there may still be some rough edges thereI'm curious to know what you think, if you have suggestions for content, if you spot anything that I should fix, if you have feature requests! Thank you in advance\n\nComments URL: https://news.ycombinator.com/item?id=50669673\nPoints: 14\n# Comments: 1",
@@ -7522,6 +7550,22 @@
       "published": "2026-11-27T17:01:51+00:00"
     },
     {
+      "title": "「金融庁関係国家戦略特別区域法第二十六条に規定する政令等規制事業に係る内閣府令の特例に関する措置を定める内閣府令の一部を改正する内閣府令（案）」に対するパブリックコメントの実施について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/shouken/20261127/20261127.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-11-27T17:00:00+00:00"
+    },
+    {
+      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第４回）の開催について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/singi/20261204.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-11-27T17:00:00+00:00"
+    },
+    {
       "title": "Mélenchon takes aim at Germany in Berlin campaign stop",
       "link": "https://www.ft.com/content/6689598a-47f2-41b3-92d7-e5c234914c5b?syn-25a6b1a6=1",
       "summary": "Far-left presidential candidate has increased his attacks on France’s neighbour and closest ally",
@@ -7536,6 +7580,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-27T16:43:06+00:00"
+    },
+    {
+      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年11月24日）について掲載しました。",
+      "link": "https://www.fsa.go.jp/common/conference/minister/2026b/20261124-1.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-11-27T16:28:00+00:00"
     },
     {
       "title": "Wave of cyber incidents rattles western economies",
@@ -7792,6 +7844,30 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-27T14:02:52+00:00"
+    },
+    {
+      "title": "国際関係,証券監督者国際機構（IOSCO）による最終報告書「量子コンピューティングが金融市場に与える影響」について公表しました。",
+      "link": "https://www.fsa.go.jp/inter/ios/20261127/20261127-1.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-11-27T14:00:00+00:00"
+    },
+    {
+      "title": "国際関係,証券監督者国際機構（IOSCO）による最終報告書「金融資産のトークン化：2026年モニタリングレポート」について公表しました。",
+      "link": "https://www.fsa.go.jp/inter/ios/20261127/20261127-2.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-11-27T14:00:00+00:00"
+    },
+    {
+      "title": "国際関係,証券監督者国際機構（IOSCO）による最終報告書「『資産運用におけるサステナビリティに関連した実務、方針、手続及び開示に関する提言』の実施に係るテーマ別レビュー」について公表しました。",
+      "link": "https://www.fsa.go.jp/inter/ios/20261127/20261127-3.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-11-27T14:00:00+00:00"
     },
     {
       "title": "Jason Arday's research cleared in investigation",
@@ -8232,6 +8308,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-11-27T10:30:00+00:00"
+    },
+    {
+      "title": "国際関係,監査監督機関国際フォーラムによる「監査業界への新形態の投資に関するレポート」について公表しました。",
+      "link": "https://www.fsa.go.jp/ifiar/20261127.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-11-27T10:25:00+00:00"
     },
     {
       "title": "トクリュウ首謀者摘発へ東京地検に専門班　最高検「厳罰化」方針",
@@ -9992,6 +10076,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-26T18:35:37+00:00"
+    },
+    {
+      "title": "「デジタル・分散型金融への対応のあり方等に関する研究会」（第３回）議事次第について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/digital_2026/shiryo/20261126.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-11-26T18:30:00+00:00"
     },
     {
       "title": "SAP explores at least 10,000 job cuts",
