@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:33:06.078954+00:00",
+  "generated_at": "2026-11-29T13:47:22.809429+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5114,6 +5114,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6396,6 +6400,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-28T14:52:45+00:00"
+    },
+    {
+      "title": "An exhaustive review of design tool hover areas",
+      "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "summary": "Article URL: https://tldraw.dev/blog/a-review-of-design-tool-hover-areas\nComments URL: https://news.ycombinator.com/item?id=50678242\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-28T14:49:00+00:00"
     },
     {
       "title": "AI Isn't That Dangerous",
