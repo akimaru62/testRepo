@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:17:23.487891+00:00",
+  "generated_at": "2026-11-29T13:33:06.078954+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5110,6 +5110,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5144,6 +5148,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-11-29T13:00:00+00:00"
+    },
+    {
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "link": "https://github.com/abedegno/borland-reborn",
+      "summary": "Article URL: https://github.com/abedegno/borland-reborn\nComments URL: https://news.ycombinator.com/item?id=50687448\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T12:51:39+00:00"
     },
     {
       "title": "増田陸、判定で堤聖也下す　寺地拳四朗はＫＯ防衛―ボクシング",
@@ -5208,6 +5220,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-11-29T12:01:40+00:00"
+    },
+    {
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "link": "https://danilafe.com/blog/verifiable_language/",
+      "summary": "Article URL: https://danilafe.com/blog/verifiable_language/\nComments URL: https://news.ycombinator.com/item?id=50687017\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T11:37:24+00:00"
     },
     {
       "title": "マイク・ラブさん死去、８５歳　米「ビーチ・ボーイズ」創設メンバー",
