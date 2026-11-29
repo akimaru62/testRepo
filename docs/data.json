@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:34:06.167562+00:00",
+  "generated_at": "2026-11-29T03:47:25.967695+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -4954,6 +4954,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5116,6 +5120,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-11-29T01:13:16+00:00"
+    },
+    {
+      "title": "Cryptography Incident Review Group",
+      "link": "https://cirg.org/",
+      "summary": "Article URL: https://cirg.org/\nComments URL: https://news.ycombinator.com/item?id=50683945\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T01:10:45+00:00"
     },
     {
       "title": "秀長は\"正室だけを愛した\"と思いきや…ひとりだけいた《側室の存在》と2人の間の娘のその後 | キャリア・教育 | 東洋経済オンライン",
