@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:32:53.937811+00:00",
+  "generated_at": "2026-11-29T08:47:29.412942+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5034,6 +5034,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9876,6 +9880,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-26T21:16:41+00:00"
+    },
+    {
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "link": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "summary": "Article URL: https://spectrum.ieee.org/hair-dye-eeg-electroencephalography\nComments URL: https://news.ycombinator.com/item?id=50659844\nPoints: 53\n# Comments: 13",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-26T21:08:12+00:00"
     },
     {
       "title": "The greatest architect you've never heard of is in Pakistan",
