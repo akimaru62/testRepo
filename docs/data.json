@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:17:35.290954+00:00",
+  "generated_at": "2026-11-29T16:33:21.407810+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5158,6 +5158,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5170,12 +5174,28 @@
       "published": "2026-11-29T16:17:29.874647+00:00"
     },
     {
+      "title": "Millions of Children Are Losing Food Stamps",
+      "link": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
+      "summary": "Article URL: https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html\nComments URL: https://news.ycombinator.com/item?id=50689285\nPoints: 10\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T16:13:56+00:00"
+    },
+    {
       "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
       "link": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
       "summary": "Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-11-29T15:52:17+00:00"
+    },
+    {
+      "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+      "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "summary": "Article URL: https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias\nComments URL: https://news.ycombinator.com/item?id=50688934\nPoints: 20\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T15:38:02+00:00"
     },
     {
       "title": "A Clear Case of Treason",
