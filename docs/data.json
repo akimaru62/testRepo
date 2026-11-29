@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:33:14.239364+00:00",
+  "generated_at": "2026-11-29T07:47:22.520031+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5018,6 +5018,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5052,6 +5056,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-11-29T07:00:00+00:00"
+    },
+    {
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "link": "https://arxiv.org/abs/2609.37693",
+      "summary": "Article URL: https://arxiv.org/abs/2609.37693\nComments URL: https://news.ycombinator.com/item?id=50685643\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T06:58:25+00:00"
     },
     {
       "title": "沖縄で震度３",
