@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:47:28.988597+00:00",
+  "generated_at": "2026-11-29T12:06:55.744677+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5086,6 +5086,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5160,6 +5164,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-11-29T10:30:00+00:00"
+    },
+    {
+      "title": "Domes",
+      "link": "https://www.shelterpub.com/domes",
+      "summary": "Article URL: https://www.shelterpub.com/domes\nComments URL: https://news.ycombinator.com/item?id=50686603\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T10:27:46+00:00"
     },
     {
       "title": "名古屋押し切る　Ｊリーグ・名古屋１―０福岡",
