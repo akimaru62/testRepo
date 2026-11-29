@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:08:20.819154+00:00",
+  "generated_at": "2026-11-29T06:25:49.873244+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -4994,9 +4994,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "沖縄で震度３",
+      "link": "https://www.jiji.com/jc/article?k=2026112900193&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-29T06:25:45.112735+00:00"
+    },
+    {
+      "title": "細野勇策、初の年間王者　河本力が通算３勝目―男子ゴルフ",
+      "link": "https://www.jiji.com/jc/article?k=2026112900187&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-29T06:25:45.112697+00:00"
+    },
     {
       "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
       "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
