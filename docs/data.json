@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:17:49.841276+00:00",
+  "generated_at": "2026-11-29T22:33:14.879138+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5266,6 +5266,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5308,6 +5312,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-11-29T22:00:00+00:00"
+    },
+    {
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "link": "https://vedder.io/misc/end_of_robot_learning.html",
+      "summary": "Article URL: https://vedder.io/misc/end_of_robot_learning.html\nComments URL: https://news.ycombinator.com/item?id=50692592\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T21:48:10+00:00"
     },
     {
       "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
