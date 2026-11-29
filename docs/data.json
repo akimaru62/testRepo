@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:04:44.584960+00:00",
+  "generated_at": "2026-11-29T15:17:29.153661+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5138,9 +5138,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Switzerland votes to ease strict arms export laws",
+      "link": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
+      "summary": "More than 54% vote to relax rules on where weapons can be sold and how buyers can use them",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-29T14:57:07+00:00"
+    },
+    {
+      "title": "No breakthrough in Israel unity government talks",
+      "link": "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
+      "summary": "Benjamin Netanyahu and Gadi Eisenkot reach no agreement at meeting on Sunday as rival parties battle to cobble together a parliamentary majority",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-29T14:54:05+00:00"
+    },
     {
       "title": "寺地、圧巻のＫＯ劇　完勝で節目飾る―ボクシング世界戦",
       "link": "https://www.jiji.com/jc/article?k=2026112900371&g=spo&m=rss",
@@ -5164,6 +5184,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-29T14:14:59+00:00"
+    },
+    {
+      "title": "Show HN: A free online PDF editor that runs in the browser",
+      "link": "https://pdfbop.com/",
+      "summary": "Article URL: https://pdfbop.com/\nComments URL: https://news.ycombinator.com/item?id=50688015\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T14:06:26+00:00"
     },
     {
       "title": "Google account banned due to Gemini usage",
