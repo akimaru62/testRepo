@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:45:44.640235+00:00",
+  "generated_at": "2026-11-29T01:05:26.815880+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -4902,9 +4902,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x74d3c5013e00>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "秀長は\"正室だけを愛した\"と思いきや…ひとりだけいた《側室の存在》と2人の間の娘のその後 | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965453?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "連載｢秀吉を天下人にした男､豊臣秀長の実像｣の第50回は､秀長の正室と側室､そして後継者の秀保について真山知幸氏が解説します。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-11-29T01:00:00+00:00"
+    },
+    {
+      "title": "セブン カンボジアから来月撤退",
+      "link": "https://news.yahoo.co.jp/pickup/6604373?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-11-29T00:56:17+00:00"
+    },
     {
       "title": "外出に部屋着やパジャマ 各社狙い",
       "link": "https://news.yahoo.co.jp/pickup/6604372?source=rss",
