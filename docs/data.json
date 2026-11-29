@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:47:25.967695+00:00",
+  "generated_at": "2026-11-29T04:06:18.007463+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -4958,6 +4958,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5112,6 +5116,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-11-29T01:16:40+00:00"
+    },
+    {
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/\nComments URL: https://news.ycombinator.com/item?id=50683972\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T01:14:32+00:00"
     },
     {
       "title": "「スマホ依存」解消グッズが人気",
