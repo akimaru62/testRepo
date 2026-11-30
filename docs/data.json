@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T05:34:18.980403+00:00",
+  "generated_at": "2026-11-30T05:48:07.127756+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5374,9 +5374,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "財布出さず、顔認証で買い物　東武百貨店で開始「経済圏」取り込みも",
+      "link": "https://www.asahi.com/articles/ASVCW2S28VCWULFA01HM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-11-30T05:47:54.186226+00:00"
+    },
     {
       "title": "携帯４４０台に詐欺メッセージか　偽基地局運用、専用アプリも―通信妨害容疑で男再逮捕・警視庁",
       "link": "https://www.jiji.com/jc/article?k=2026113000495&g=soc&m=rss",
