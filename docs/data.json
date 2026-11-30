@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:18:33.730609+00:00",
+  "generated_at": "2026-11-30T15:33:21.856178+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5538,6 +5538,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5564,6 +5568,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-11-30T15:30:00+00:00"
+    },
+    {
+      "title": "Cyber attack on UK pensions department was ‘AI-enabled’, says Burnham",
+      "link": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
+      "summary": "Prime minister warns development of the technology without human controls poses ‘potentially significant consequences for harm’",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-30T15:21:01+00:00"
     },
     {
       "title": "伊藤龍之介は最優秀新人ならず　ラグビー年間表彰",
