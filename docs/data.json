@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:06:09.913419+00:00",
+  "generated_at": "2026-11-30T14:20:19.623522+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5518,6 +5518,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5544,6 +5548,46 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-11-30T15:30:00+00:00"
+    },
+    {
+      "title": "１人は不明の女子高生　もう１人は１０～２０代女性か―宮城２遺体・神奈川県警",
+      "link": "https://www.jiji.com/jc/article?k=2026113000350&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T14:20:14.519567+00:00"
+    },
+    {
+      "title": "神奈川県警は、宮城県で見つかった２遺体のうち１人は行方不明の横浜市の女子高校生と発表した",
+      "link": "https://www.jiji.com/jc/article?k=2026113001099&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T14:20:14.519551+00:00"
+    },
+    {
+      "title": "捜査関係者によると、ＪＲ馬喰町（ばくろちょう）駅のホームから女性が転落し、電車にひかれ死亡した。警視庁は突き落としたとみられる男を殺人未遂容疑で現行犯逮捕した",
+      "link": "https://www.jiji.com/jc/article?k=2026113001072&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T14:20:14.519518+00:00"
+    },
+    {
+      "title": "U.S. Natural Gas Futures Extend Losses on Weather Outlook",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-losses-on-weather-outlook-1788d1f7?mod=rss_markets_main",
+      "summary": "U.S. natural gas futures fell, with a mild December weather outlook weighing on expectations for heating demand.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T14:18:00+00:00"
+    },
+    {
+      "title": "Treasury Yields Rise Ahead of Labor Data",
+      "link": "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main",
+      "summary": "Treasury yields ticked higher across the curve as markets priced in an interest rate increase by the Federal Reserve in two weeks.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T14:17:00+00:00"
     },
     {
       "title": "This biotech’s stock rocketed 68% after lung-cancer drug outperforms Merck’s Keytruda",
