@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:25:57.422769+00:00",
+  "generated_at": "2026-11-30T08:37:16.269162+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5418,6 +5418,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5460,6 +5464,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-11-30T10:00:00+00:00"
+    },
+    {
+      "title": "European Stocks Open Higher as Risk Appetite Returns, AI Shares Rebound",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-5-led-by-chip-stocks-27f714ce?mod=rss_markets_main",
+      "summary": "European stock indexes opened in the green as investors continued to move back into risk after volatile trade last week.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T08:33:00+00:00"
+    },
+    {
+      "title": "Euro Falls as Dollar Rises, S&P Cuts France Outlook, Spain Shifts Right",
+      "link": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
+      "summary": "The euro fell as the dollar strengthened. Investors were reacting to S&amp;P revising its outlook on France to negative and a victory for right-wing parties in Spain’s general election.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T08:30:00+00:00"
     },
     {
       "title": "新たな「ワンピース」像を設置へ　「創造的復興を進める」―熊本知事",
@@ -6339,6 +6359,14 @@
       "summary": "40代後半､｢今の働き方で本当にいいのか｣｢自分らしく生きたい｣と悩む人は少なくありません。女性初のポーラ社長･及川美紀さんが､失敗や不安をどう経験値に変えて歩んできたのか､そのリアルなメッセージに…",
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
+      "published": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "title": "AI Stocks Look Cheap, but Skeptics Say It’s a Mirage",
+      "link": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0?mod=rss_markets_main",
+      "summary": "Many investors distrust earnings forecasts suggesting that stocks are cheap.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
       "published": "2026-11-30T00:00:00+00:00"
     },
     {
