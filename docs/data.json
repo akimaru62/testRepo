@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:46:30.018622+00:00",
+  "generated_at": "2026-11-30T01:06:02.183070+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5298,9 +5298,61 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "スペイン総選挙、右派が過半数制す　来年１月にも政権交代へ",
+      "link": "https://www.jiji.com/jc/article?k=2026113000169&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T01:05:56.136203+00:00"
+    },
+    {
+      "title": "【挨拶】植田総裁「最近の金融経済情勢と金融政策運営」（名古屋）",
+      "link": "http://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
+      "summary": "",
+      "source": "日本銀行",
+      "category": "公的機関",
+      "published": "2026-11-30T01:05:00+00:00"
+    },
+    {
+      "title": "苦境のフォルクスワーゲンに｢王道｣あり――1LターボのコンパクトSUV｢T-CROSS｣が今､逆に新鮮な理由 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965548?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "経営改革や電動化の計画変更に揺れるフォルクスワーゲン。しかし､同社のコンパクトSUV｢T-Cross｣は､変わっていない。堅実なクルマづくりの伝統と最新技術が融合した注目のモデルだ。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-11-30T01:00:00+00:00"
+    },
+    {
+      "title": "国債の償還予定額（令和8年12月分）",
+      "link": "https://www.mof.go.jp/insideLink/20261119115918.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-11-30T01:00:00+00:00"
+    },
+    {
+      "title": "U.S. Dollar Seen Supported Unless Jobs Data Cools",
+      "link": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
+      "summary": "A stronger payroll figure in Friday’s November jobs report would raise the risk of more aggressive tightening and support the dollar, OCBC said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T00:59:00+00:00"
+    },
+    {
+      "title": "Spain’s far right wins chance to join government as Sánchez concedes defeat",
+      "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+      "summary": "Conservative People’s Party and populist Vox secure parliamentary majority in election that ends eight years of Socialist rule",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-30T00:47:39+00:00"
+    },
     {
       "title": "スペイン総選挙、右派２党で過半数　極右政権入り協議へ",
       "link": "https://www.jiji.com/jc/article?k=2026113000169&g=int&m=rss",
@@ -5364,6 +5416,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
+      "link": "https://ache.one/notes/the-us-lock-of-the-web",
+      "summary": "Article URL: https://ache.one/notes/the-us-lock-of-the-web\nComments URL: https://news.ycombinator.com/item?id=50693812\nPoints: 11\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T23:54:57+00:00"
     },
     {
       "title": "ファミマの海苔弁当がヒット なぜ",
