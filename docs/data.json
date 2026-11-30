@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:07:47.291685+00:00",
+  "generated_at": "2026-11-30T09:24:37.141844+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5430,6 +5430,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x77cb0d5782f0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5472,6 +5480,54 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-11-30T10:00:00+00:00"
+    },
+    {
+      "title": "ミャンマー国軍の空爆で市民６５人死亡　民主派「国際司法に挑戦」と批判",
+      "link": "https://www.jiji.com/jc/article?k=2026113000807&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T09:24:31.929059+00:00"
+    },
+    {
+      "title": "新教科書、議論取りまとめ　紙中心のデジタル併用型に―近く指針策定へ・文科省",
+      "link": "https://www.jiji.com/jc/article?k=2026113000777&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T09:24:31.929044+00:00"
+    },
+    {
+      "title": "２５年パーティーに３省関係者　関文科相、参院特別委に報告",
+      "link": "https://www.jiji.com/jc/article?k=2026113000796&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T09:24:31.929002+00:00"
+    },
+    {
+      "title": "ガソリン補助金縮小　石油連盟会長が理解「どこかで収束しなければ」",
+      "link": "https://www.asahi.com/articles/ASVCZ2R0ZVCZULFA01LM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-11-30T09:24:31.535291+00:00"
+    },
+    {
+      "title": "プルデンシャル系3社、業務改善計画書を提出　社長ら報酬減額の処分",
+      "link": "https://www.asahi.com/articles/ASVCZ30SFVCZULFA00WM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-11-30T09:24:31.535248+00:00"
+    },
+    {
+      "title": "Euro Stays Subdued Following Spain’s Election",
+      "link": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
+      "summary": "The euro fell vs the dollar. The euro remained under pressure after Spain’s conservative Popular Party won the most seats in parliamentary elections on Sunday.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T09:19:00+00:00"
     },
     {
       "title": "IIJメールシステムに不正アクセス　パスワードなど30万件漏洩か",
@@ -5525,6 +5581,14 @@
       "title": "US stocks set to rise at open as tech rebound continues",
       "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
       "summary": "Bruising November draws to a close with conviction in AI trade under strain",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-30T08:41:24+00:00"
+    },
+    {
+      "title": "US tech stocks set to rise at end of bruising month",
+      "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+      "summary": "November has been marked by volatile trading as conviction in AI trade comes under strain",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-11-30T08:41:24+00:00"
