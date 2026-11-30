@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:35:58.824263+00:00",
+  "generated_at": "2026-11-30T02:47:27.613341+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5326,9 +5326,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "金正恩氏、近く訪中　習近平氏が招請、国賓訪問―中朝メディア",
+      "link": "https://www.jiji.com/jc/article?k=2026113000322&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T02:47:22.935129+00:00"
+    },
+    {
+      "title": "Asian Stocks Rise as Chips Fuel Tech Rally",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99?mod=rss_markets_main",
+      "summary": "Asian equities started the week higher, tracking U.S. gains as the tech-stock rebound continued to gather steam.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T02:42:00+00:00"
+    },
     {
       "title": "正恩氏近く訪中　習氏が招請、国賓訪問―中朝メディア",
       "link": "https://www.jiji.com/jc/article?k=2026113000322&g=int&m=rss",
@@ -5336,6 +5356,30 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-11-30T02:35:54.340660+00:00"
+    },
+    {
+      "title": "【独自】信組の中央機関｢全信組連｣が500億円増資へ､自己資本を上回る巨額含み損などが原因 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966285?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "信用組合の系統中央金融機関である全国信用協同組合連合会（全信組連）が､2027年1月に500億円規模の増資を実施することがわかりました。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-11-30T02:33:00+00:00"
+    },
+    {
+      "title": "【独自】信組の中央機関｢全信組連｣が500億円増資へ､自己資本を上回る巨額含み損､大規模な預金減にも直面､理事長を直撃 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966286?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "信用組合の系統中央金融機関である全国信用協同組合連合会（全信組連）が、2027年1月に500億円規模の増資を実施することがわかった。今年春から会員の信組に出資を要請しており、すでに目標額の調達にメド…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-11-30T02:30:00+00:00"
+    },
+    {
+      "title": "高市総理だけじゃない…APEC首脳会議で中国が見せた\"もう1つの冷遇\" フィリピンとの微妙な関係 | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966023?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "11月のAPEC首脳会議で日中関係に大きなサプライズはなかった一方､中国のフィリピンへの冷遇ぶりが目立ちました。ただ､中国はフィリピンを\"冷遇しきれない\"複雑な事情も抱えています。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-11-30T02:30:00+00:00"
     },
     {
       "title": "【速報】金正恩氏が近く訪中　習近平氏が招請、国賓訪問―中朝メディア",
@@ -5402,6 +5446,14 @@
       "published": "2026-11-30T02:00:00+00:00"
     },
     {
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "link": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "summary": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech\nComments URL: https://news.ycombinator.com/item?id=50694650\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T01:40:11+00:00"
+    },
+    {
       "title": "2年利付国債（第491回）の入札発行（令和8年11月30日入札）",
       "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261130.htm",
       "summary": "",
@@ -5464,6 +5516,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-11-30T01:15:00+00:00"
+    },
+    {
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "link": "https://arxiv.org/abs/2611.33896",
+      "summary": "Article URL: https://arxiv.org/abs/2611.33896\nComments URL: https://news.ycombinator.com/item?id=50694426\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T01:08:47+00:00"
     },
     {
       "title": "スペイン総選挙、右派が過半数制す　来年１月にも政権交代へ",
