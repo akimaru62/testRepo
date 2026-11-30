@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:33:13.831968+00:00",
+  "generated_at": "2026-11-30T19:47:20.710942+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5606,9 +5606,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Gold Futures Fall for Third Straight Month in November",
+      "link": "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?mod=rss_markets_main",
+      "summary": "Gold futures gave back early gains and settled 0.1% lower at $3,637.70 troy ounce. “The $3,700-per-ounce level has emerged as a significant psychological and technical barrier for buyers,” XS.com said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T19:33:00+00:00"
+    },
+    {
+      "title": "列車で探訪､最北端の｢レトロ自販機｣はどこにある　昭和の面影残す｢うどん･そば｣に｢ハンバーガー｣ | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965586?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "鉄道やバスを駆使し､日本各地のレトロ自販機を巡る旅。その道中で出会った最北端のうどん･そば､ハンバーガー自販機には､地元の人々の情熱と工夫､そして昭和の面影が息づいていました。失われゆく\"昭和\"の味…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-11-30T19:30:00+00:00"
+    },
+    {
+      "title": "Netflix hires ex-Warner Bros executives to lead new film production unit",
+      "link": "https://www.ft.com/content/9b7e22a0-abbe-4929-ac11-dd3e754b7021?syn-25a6b1a6=1",
+      "summary": "Pam Abdy and Mike De Luca to join streaming group as it seeks to boost revenue growth and recapture viewer attention",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-30T19:28:24+00:00"
+    },
     {
       "title": "Treasury, Eurozone Bond Yields Rise",
       "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-as-risk-sentiment-improves-oil-gains-c8506af2?mod=rss_markets_main",
@@ -5760,6 +5788,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-30T18:11:45+00:00"
+    },
+    {
+      "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+      "link": "https://github.com/maam00/fujikit",
+      "summary": "Article URL: https://github.com/maam00/fujikit\nComments URL: https://news.ycombinator.com/item?id=50703504\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T18:08:05+00:00"
     },
     {
       "title": "This chip stock is Morgan Stanley’s new top pick — after Nvidia got the boot",
