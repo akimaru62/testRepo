@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:47:43.656159+00:00",
+  "generated_at": "2026-11-30T17:05:24.932332+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5562,6 +5562,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5582,12 +5586,36 @@
       "published": "2026-11-30T17:00:00+00:00"
     },
     {
+      "title": "These were the worst-performing stocks during a November marked by market mood swings",
+      "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+      "summary": "The month also had its share of winners among the S&amp;P 500, led by AppLovin’s 81% gain.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-11-30T17:00:00+00:00"
+    },
+    {
       "title": "This is how the AI boom could end badly",
       "link": "https://www.marketwatch.com/story/this-is-how-the-ai-boom-could-end-badly-03e932dd?mod=mw_rss_topstories",
       "summary": "As investors become risk averse and seek to recoup losses, higher funding costs affect economic activity, reducing demand and expanding into a credit contraction.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-11-30T16:44:00+00:00"
+    },
+    {
+      "title": "Americans Don't Like Being Told What to Think",
+      "link": "https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what",
+      "summary": "Article URL: https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what\nComments URL: https://news.ycombinator.com/item?id=50701963\nPoints: 17\n# Comments: 18",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T16:30:39+00:00"
+    },
+    {
+      "title": "My husband maintains his dad’s house while his sister lives there rent-free. Can we evict her when their father dies?",
+      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-11-30T16:30:00+00:00"
     },
     {
       "title": "歩行ロボの輸出管理強化　犬型の軍事転用警戒、人型のＡＩ技術も―中国",
@@ -5628,6 +5656,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-11-30T15:59:44+00:00"
+    },
+    {
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "summary": "Article URL: https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud\nComments URL: https://news.ycombinator.com/item?id=50701430\nPoints: 15\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T15:52:05+00:00"
     },
     {
       "title": "Chip stocks could be ‘stuck in limbo for a while.’ Here’s why.",
@@ -5780,6 +5816,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-11-30T14:49:00+00:00"
+    },
+    {
+      "title": "Topography of Tharsis Region on Mars",
+      "link": "https://www.esa.int/da/media/topography-of-tharsis-region-on-mars",
+      "summary": "Article URL: https://www.esa.int/da/media/topography-of-tharsis-region-on-mars\nComments URL: https://news.ycombinator.com/item?id=50700451\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T14:41:23+00:00"
     },
     {
       "title": "Oil Futures Rise As OPEC+ Puts Off 2027 Output Decisions",
