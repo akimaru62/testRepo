@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:23:32.053743+00:00",
+  "generated_at": "2026-11-30T03:37:19.697961+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5338,9 +5338,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "2年利付国債（第491回）の入札結果（令和8年11月30日入札）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-11-30T03:35:00+00:00"
+    },
+    {
+      "title": "Singapore Dollar Weakens Vs. Greenback; U.S. Data in Focus",
+      "link": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
+      "summary": "The Singapore dollar weakened versus its U.S. counterpart. Markets are focused on what resilient U.S. activity could imply for the Federal Reserve’s tightening path beyond December, MUFG Bank said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T03:32:00+00:00"
+    },
     {
       "title": "届いたラストプレー　フランス、劇的に頂点―ラグビー国際大会",
       "link": "https://www.jiji.com/jc/article?k=2026113000396&g=spo&m=rss",
@@ -5378,6 +5398,14 @@
       "link": "https://toyokeizai.net/articles/-/965366?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "年齢を重ねるごとに｢もう若くない｣と感じてしまう瞬間は誰にでも訪れます。しかし本当に｢できないこと｣ばかりが増えているのでしょうか。同じ年齢でも､心のあり方や日々の過ごし方で人生の質は大きく変わりま…",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-11-30T03:00:00+00:00"
+    },
+    {
+      "title": "キオクシアはなぜ、NVIDIAと手を組んだ？　そこまでして解決したい「AIシステムの課題」とは",
+      "link": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html",
+      "summary": "キオクシアは11月26日、NVIDIAと手を組んで「AIシステムが抱える課題」の解決に取り組むと発表した。キオクシアの高性能SSDをどう生かそうとしているのか。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-11-30T03:00:00+00:00"
     },
@@ -5710,6 +5738,14 @@
       "published": "2026-11-30T00:14:51.550737+00:00"
     },
     {
+      "title": "Rumours about AI lab cracking RSA-2048",
+      "link": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
+      "summary": "Article URL: https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/\nComments URL: https://news.ycombinator.com/item?id=50693910\nPoints: 8\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T00:04:36+00:00"
+    },
+    {
       "title": "昭和HD 会社更生手続き開始決定",
       "link": "https://news.yahoo.co.jp/pickup/6604503?source=rss",
       "summary": "",
@@ -5748,6 +5784,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-11-29T23:46:42+00:00"
+    },
+    {
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "link": "https://health.clevelandclinic.org/ozempic-babies",
+      "summary": "Article URL: https://health.clevelandclinic.org/ozempic-babies\nComments URL: https://news.ycombinator.com/item?id=50693701\nPoints: 13\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T23:42:42+00:00"
     },
     {
       "title": "Claude and I Found a Dwarf Planet Candidate",
