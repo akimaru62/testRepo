@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:04:50.485507+00:00",
+  "generated_at": "2026-11-30T19:17:38.077637+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5598,9 +5598,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "This biotech’s stock rocketed 86% after lung-cancer drug outperforms Merck’s Keytruda",
+      "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+      "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-11-30T19:05:00+00:00"
+    },
     {
       "title": "Comex Gold Ends the Month 6.38% Lower at $3637.70",
       "link": "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?mod=rss_markets_main",
@@ -5685,6 +5697,14 @@
       "title": "DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy",
       "link": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
       "summary": "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/\nComments URL: https://news.ycombinator.com/item?id=50703563\nPoints: 13\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T18:11:45+00:00"
+    },
+    {
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "link": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "summary": "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/\nComments URL: https://news.ycombinator.com/item?id=50703563\nPoints: 28\n# Comments: 2",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-30T18:11:45+00:00"
@@ -5808,6 +5828,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-11-30T17:00:00+00:00"
+    },
+    {
+      "title": "A Visual Guide to Agent Harnesses",
+      "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "summary": "Article URL: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses\nComments URL: https://news.ycombinator.com/item?id=50702171\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T16:45:17+00:00"
     },
     {
       "title": "This is how the AI boom could end badly",
@@ -6285,6 +6313,14 @@
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
       "link": "https://weights-as-code.pages.dev/",
       "summary": "Article URL: https://weights-as-code.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50699217\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T13:00:19+00:00"
+    },
+    {
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "link": "https://weights-as-code.pages.dev/",
+      "summary": "Article URL: https://weights-as-code.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50699217\nPoints: 398\n# Comments: 136",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-30T13:00:19+00:00"
