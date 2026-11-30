@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:20:11.078413+00:00",
+  "generated_at": "2026-11-30T10:33:08.572869+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5454,6 +5454,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5578,12 +5582,28 @@
       "published": "2026-11-30T10:02:00+00:00"
     },
     {
+      "title": "Stock Market Today: Tech Stocks Set to Keep Regaining Ground",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026?mod=rss_markets_main",
+      "summary": "Talk of multibillion-dollar market stabilization boosts South Korean stocks",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T10:01:18+00:00"
+    },
+    {
       "title": "Steven Spielberg sells palatial L.A. ranch for $22.3 million—that’s $8 million below asking price",
       "link": "https://www.marketwatch.com/story/steven-spielberg-sells-palatial-l-a-ranch-for-22-3-millionthats-8-million-below-asking-price-0fdef9ef?mod=mw_rss_topstories",
       "summary": "Filmmaker Steven Spielberg has sold the sprawling Los Angeles ranch where he housed his horses for $22.3 million—just two months after listing the palatial estate.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-11-30T10:01:00+00:00"
+    },
+    {
+      "title": "Europe can beat US and China in industrial AI race, says EU envoy",
+      "link": "https://www.ft.com/content/102b6f9e-6351-4b8d-9931-8ba61f9dcdc8?syn-25a6b1a6=1",
+      "summary": "Siemens chair Jim Snabe points to continent’s manufacturing expertise as an advantage for practical application of AI",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-30T10:00:03+00:00"
     },
     {
       "title": "その他,審判手続のデジタル化について公表しました。",
@@ -5607,6 +5627,14 @@
       "summary": "Major U.S. stock indexes were on course to open in the green, as Friday’s rebound in the AI trade continued into the new week.",
       "source": "WSJ マーケット",
       "category": "海外金融",
+      "published": "2026-11-30T10:00:00+00:00"
+    },
+    {
+      "title": "【資産10億円】投資で勝つには？億り人の思考法／投資手法を学ぶおすすめの本／投資で勝てるメンタルの持ち方とは【達人に密着！本の選び方】 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966370?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "資産10億円の投資の達人・上岡正明氏は本をどのように選んでいるのか。本から投資を学んできたという上岡さんの本選びに密着しました。本は、ビジネスパーソンにとって最強ともいえる“知識の宝庫”。しかし、あ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
       "published": "2026-11-30T10:00:00+00:00"
     },
     {
