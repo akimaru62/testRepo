@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:47:29.047279+00:00",
+  "generated_at": "2026-11-30T10:06:18.069242+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5446,6 +5446,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5482,11 +5486,51 @@
       "published": "2026-11-30T13:30:00+00:00"
     },
     {
+      "title": "ANAの信用など活用、合理的　完全子会社化へ　エア・ドゥ社長",
+      "link": "https://www.asahi.com/articles/ASVCZ2W70VCZIIPE00GM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-11-30T10:06:13.253162+00:00"
+    },
+    {
+      "title": "Miley Cyrus got married in Frank Sinatra’s former Palm Springs home, and it’s a vacation rental",
+      "link": "https://www.marketwatch.com/story/miley-cyrus-got-married-in-frank-sinatras-former-palm-springs-home-and-its-a-vacation-rental-6874b413?mod=mw_rss_topstories",
+      "summary": "After a stunning wedding ceremony in Palm Springs, Calif., Miley Cyrus and Maxx Morando are part of the history of an iconic midcentury modern estate that formerly belonged to Frank Sinatra.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-11-30T10:02:00+00:00"
+    },
+    {
+      "title": "Steven Spielberg sells palatial L.A. ranch for $22.3 million—that’s $8 million below asking price",
+      "link": "https://www.marketwatch.com/story/steven-spielberg-sells-palatial-l-a-ranch-for-22-3-millionthats-8-million-below-asking-price-0fdef9ef?mod=mw_rss_topstories",
+      "summary": "Filmmaker Steven Spielberg has sold the sprawling Los Angeles ranch where he housed his horses for $22.3 million—just two months after listing the palatial estate.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-11-30T10:01:00+00:00"
+    },
+    {
       "title": "その他,審判手続のデジタル化について公表しました。",
       "link": "https://www.fsa.go.jp/policy/kachoukin/05/2026/20261130-01.html",
       "summary": "",
       "source": "金融庁",
       "category": "公的機関",
+      "published": "2026-11-30T10:00:00+00:00"
+    },
+    {
+      "title": "外国為替平衡操作の実施状況(令和8年10月29日～令和8年11月26日)",
+      "link": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261130.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-11-30T10:00:00+00:00"
+    },
+    {
+      "title": "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
+      "summary": "Major U.S. stock indexes were on course to open in the green, as Friday’s rebound in the AI trade continued into the new week.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
       "published": "2026-11-30T10:00:00+00:00"
     },
     {
@@ -5520,6 +5564,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-11-30T09:36:14.427326+00:00"
+    },
+    {
+      "title": "Pakistan sends first troops to Saudi Arabia under defence pact",
+      "link": "https://www.ft.com/content/71c53886-fd98-4818-9fea-ca4e912d42ba?syn-25a6b1a6=1",
+      "summary": "Deployment comes as Yemen-based Houthi militants step up missile and drone attacks",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-30T09:30:31+00:00"
     },
     {
       "title": "Gold Headed for Monthly Decline on Dollar, Rate Bets",
@@ -5664,6 +5716,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-11-30T08:33:00+00:00"
+    },
+    {
+      "title": "Markets threaten to force hand of policymakers and companies",
+      "link": "https://www.ft.com/content/52b0e15e-e3ea-4dec-af53-b3cc84230340?syn-25a6b1a6=1",
+      "summary": "The just ‘hold it together’ approach risks a disorderly reset in 2027",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-30T08:30:03+00:00"
     },
     {
       "title": "Euro Falls as Dollar Rises, S&P Cuts France Outlook, Spain Shifts Right",
