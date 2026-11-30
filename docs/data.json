@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:47:32.770103+00:00",
+  "generated_at": "2026-11-30T12:08:01.668656+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5478,6 +5478,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5512,6 +5516,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-11-30T13:30:00+00:00"
+    },
+    {
+      "title": "ハウス食品G、ココイチをKKRに売却へ　買収総額は1600億円",
+      "link": "https://www.asahi.com/articles/ASVCZ3SYBVCZPLFA00KM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-11-30T12:07:56.940473+00:00"
+    },
+    {
+      "title": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.",
+      "link": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
+      "summary": "A team at the investment bank recommends increasing exposure to quality cyclical stocks and selectively buying beneficiaries of artificial-intelligence capital expenditure.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-11-30T11:51:00+00:00"
     },
     {
       "title": "裁量制の労働時間、非適用の人より1日約30分長く　満足度は高め",
