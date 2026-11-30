@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:06:18.069242+00:00",
+  "generated_at": "2026-11-30T10:20:11.078413+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5450,6 +5450,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5484,6 +5488,78 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-11-30T13:30:00+00:00"
+    },
+    {
+      "title": "皇室の活動量に配慮　秋篠宮さま発言に官房長官",
+      "link": "https://www.jiji.com/jc/article?k=2026113000864&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T10:20:07.968115+00:00"
+    },
+    {
+      "title": "ＰＬ学園、２８年度の募集停止　全校で、「ＫＫコンビ」ら輩出",
+      "link": "https://www.jiji.com/jc/article?k=2026113000872&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T10:20:07.968105+00:00"
+    },
+    {
+      "title": "防衛費総額６７兆円要求　自民議連、３文書改定で",
+      "link": "https://www.jiji.com/jc/article?k=2026113000871&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T10:20:07.968093+00:00"
+    },
+    {
+      "title": "衆院定数削減法案が衆院特別委員会で可決された",
+      "link": "https://www.jiji.com/jc/article?k=2026113000868&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T10:20:07.968084+00:00"
+    },
+    {
+      "title": "与党、定数削減を可決　衆院特別委、採決で合意",
+      "link": "https://www.jiji.com/jc/article?k=2026113000856&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T10:20:07.968060+00:00"
+    },
+    {
+      "title": "JR西社長「並行在来線となる線区はない」　北陸新幹線の延伸区間",
+      "link": "https://www.asahi.com/articles/ASVCZ34VMVCZULFA026M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-11-30T10:20:07.749600+00:00"
+    },
+    {
+      "title": "フクダ電子、調査費用を元会長に請求　経費の不適切利用をめぐり",
+      "link": "https://www.asahi.com/articles/ASVCZ3C32VCZULFA02JM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-11-30T10:20:07.749569+00:00"
+    },
+    {
+      "title": "Euro Could Stay Under Pressure After Spanish Elections",
+      "link": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
+      "summary": "The euro fell to a one week low against the dollar. ING said the euro could stay weak after Spain’s elections, adding it expected to see policies shift toward tax relief, employer incentives and greater labor market flexibility.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T10:18:00+00:00"
+    },
+    {
+      "title": "My husband, 60, maintains his dad’s house. His sister lives there for free. Can we evict her when their father dies?",
+      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-11-30T10:15:00+00:00"
     },
     {
       "title": "ANAの信用など活用、合理的　完全子会社化へ　エア・ドゥ社長",
@@ -5572,6 +5648,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-11-30T09:30:31+00:00"
+    },
+    {
+      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "link": "https://news.ycombinator.com/item?id=50697631",
+      "summary": "I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"might involve dealing with or transacting with digital assets\" because I'm \"located in the Russian Federation or the Republic of Belarus\".Both points are wrong:- My app shows public exchange rates (including USDT) for exchange points in Argentina. It does not hold, trade, exchange or advise on any digital assets.- I'm an Argentine citizen with residence in Argentina. My account was originally registered years ago with Russian documents, which I believe is what an automated screening flagged.The same day I sent everything Apple asked for: written confirmation, Argentine ID, tax registration, citizenship certificate.Since then:- 0 decisions, 0 explanations, 0 named contacts- a formal notice under the Developer Program License Agreement, by email and registered mail: no reply after the 14-day deadline- several support cases: only auto-replies- phone support is now \"unavailable\" for my account, even during business hours- a GDPR / data access request: only an auto-reply so farI'm not asking for special treatment. I'm asking Apple to look at the documents it requested and make a decision. Instead, a developer's livelihood can be switched off by an automated flag, with no human, no timeline and no way to appeal.I'm honestly very disappointed. I've built for Apple platforms for years, and I didn't expect a company that talks so much about developers to leave one in limbo for more than two months.If anyone at Apple sees this: Team ID 5XJCC23FML. I'm ready to re-verify my identity today.Has anyone gone through something similar and actually got it resolved?\n\nComments URL: https://news.ycombinator.com/item?id=50697631\nPoints: 47\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T09:28:41+00:00"
     },
     {
       "title": "Gold Headed for Monthly Decline on Dollar, Rate Bets",
