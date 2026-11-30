@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:33:33.414358+00:00",
+  "generated_at": "2026-11-30T16:47:43.656159+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5558,6 +5558,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5578,6 +5582,14 @@
       "published": "2026-11-30T17:00:00+00:00"
     },
     {
+      "title": "This is how the AI boom could end badly",
+      "link": "https://www.marketwatch.com/story/this-is-how-the-ai-boom-could-end-badly-03e932dd?mod=mw_rss_topstories",
+      "summary": "As investors become risk averse and seek to recoup losses, higher funding costs affect economic activity, reducing demand and expanding into a credit contraction.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-11-30T16:44:00+00:00"
+    },
+    {
       "title": "歩行ロボの輸出管理強化　犬型の軍事転用警戒、人型のＡＩ技術も―中国",
       "link": "https://www.jiji.com/jc/article?k=2026113001121&g=int&m=rss",
       "summary": "",
@@ -5592,6 +5604,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-11-30T16:19:53.928841+00:00"
+    },
+    {
+      "title": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
+      "link": "https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill",
+      "summary": "Article URL: https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill\nComments URL: https://news.ycombinator.com/item?id=50701732\nPoints: 12\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T16:15:09+00:00"
     },
     {
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
@@ -5728,6 +5748,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-30T14:53:22+00:00"
+    },
+    {
+      "title": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
+      "link": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
+      "summary": "Cryptocurrency issued by World Liberty Financial has plunged 69% over past week as venture sold other tokens to pay down debt",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-30T14:53:05+00:00"
     },
     {
       "title": "U.S. Stocks Rise as Tech Stocks Keep Regaining Ground",
