@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:33:13.051458+00:00",
+  "generated_at": "2026-11-30T14:47:50.320650+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5526,6 +5526,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5552,6 +5556,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-11-30T15:30:00+00:00"
+    },
+    {
+      "title": "Oil Futures Rise As OPEC+ Puts Off 2027 Output Decisions",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300?mod=rss_markets_main",
+      "summary": "Oil futures rose as the market digested the OPEC+ decision to continue discussing 2027 output policy through March, with a decision on production targets planned for early June.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T14:41:00+00:00"
+    },
+    {
+      "title": "US tech stocks rise at end of bruising month",
+      "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+      "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-30T14:32:46+00:00"
     },
     {
       "title": "１人は不明の女子高生　もう１人は１０～２０代女性か―宮城２遺体・神奈川県警",
@@ -5592,6 +5612,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-11-30T14:17:00+00:00"
+    },
+    {
+      "title": "Spain’s coalition talks to hinge on far-right immigration demands",
+      "link": "https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1",
+      "summary": "Conservative People’s Party has taken more cautious approach to the mass deportations its populist partner Vox has campaigned on",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-30T14:10:57+00:00"
     },
     {
       "title": "Anthropic delays next model launch to improve safety and security",
@@ -6069,6 +6097,14 @@
       "title": "Stock Market Today: Tech Stocks Set to Keep Regaining Ground",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026?mod=rss_markets_main",
       "summary": "Talk of multibillion-dollar market stabilization boosts South Korean stocks",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T10:01:18+00:00"
+    },
+    {
+      "title": "Stock Market Today: Tech Stocks Keep Regaining Ground",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026?mod=rss_markets_main",
+      "summary": "Nasdaq jumps at open after last week's rally",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-11-30T10:01:18+00:00"
