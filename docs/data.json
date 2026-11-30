@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:33:21.253632+00:00",
+  "generated_at": "2026-11-30T11:47:32.770103+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5474,6 +5474,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5508,6 +5512,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-11-30T13:30:00+00:00"
+    },
+    {
+      "title": "裁量制の労働時間、非適用の人より1日約30分長く　満足度は高め",
+      "link": "https://www.asahi.com/articles/ASVCZ1TVSVCZULFA00QM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-11-30T11:47:25.999764+00:00"
+    },
+    {
+      "title": "住宅ローン変動金利0.25%幅引き上げ　三菱UFJ銀、三井住友銀",
+      "link": "https://www.asahi.com/articles/ASVCZ3HFGVCZULFA00NM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-11-30T11:47:25.999713+00:00"
     },
     {
       "title": "灯油代軽減に15億円　北海道が補正予算案　LPガスや電気代も支援",
@@ -6297,6 +6317,14 @@
       "title": "China widens lead in clinical trials as west falls behind",
       "link": "https://www.ft.com/content/4e240bc0-92bb-4b6e-9a02-ea1fe54801ab?syn-25a6b1a6=1",
       "summary": "European drugmakers warn that the continent risks losing out on medical innovation",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-30T05:00:17+00:00"
+    },
+    {
+      "title": "Warsh needs to end the ‘Fed put’",
+      "link": "https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1",
+      "summary": "And end the Fed’s habit of favouring Wall Street over Main Street",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-11-30T05:00:17+00:00"
