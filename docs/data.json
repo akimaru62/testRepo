@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:47:46.101715+00:00",
+  "generated_at": "2026-11-30T18:06:43.321032+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5578,9 +5578,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Compare AI models side by side in a spreadsheet format",
+      "link": "https://gentable.ai/",
+      "summary": "Article URL: https://gentable.ai/\nComments URL: https://news.ycombinator.com/item?id=50703208\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T17:47:14+00:00"
+    },
     {
       "title": "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?",
       "link": "https://www.marketwatch.com/story/im-73-and-have-88-000-in-required-minimum-distributions-coming-next-year-how-can-i-keep-my-taxes-low-10a2bf0a?mod=mw_rss_topstories",
@@ -5588,6 +5600,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-11-30T17:40:00+00:00"
+    },
+    {
+      "title": "Artex, go hack yourself: How we got RCE in ARTEX",
+      "link": "https://baldur.dk/blog/artex-go-hack-yourself/",
+      "summary": "Article URL: https://baldur.dk/blog/artex-go-hack-yourself/\nComments URL: https://news.ycombinator.com/item?id=50702913\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T17:30:06+00:00"
     },
     {
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
@@ -5881,6 +5901,14 @@
       "title": "Anthropic delays next model launch to improve safety",
       "link": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
       "summary": "Chief executive Dario Amodei says work will be pushed back ‘at least’ six weeks",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-30T15:02:53+00:00"
+    },
+    {
+      "title": "Anthropic delays next model to improve safety",
+      "link": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
+      "summary": "Chief executive Dario Amodei says work will be pushed back ‘at least’ six weeks amid growing concerns over AI risks",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-11-30T15:02:53+00:00"
@@ -7980,6 +8008,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-11-29T21:45:00+00:00"
+    },
+    {
+      "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+      "link": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=rss_markets_main",
+      "summary": "The deal, which would be the biggest ever, could come before the end of the year.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-29T21:38:00+00:00"
     },
     {
       "title": "Far right poised to join Spanish government as Sánchez faces defeat",
