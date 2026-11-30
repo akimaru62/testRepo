@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:33:24.475181+00:00",
+  "generated_at": "2026-11-30T23:47:55.638144+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5670,6 +5670,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5680,6 +5684,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-11-30T23:33:19.924266+00:00"
+    },
+    {
+      "title": "国公立志望減でも｢なぜ東大志望は増加｣？テレビの東大ブームだけでは語れない､小1から塾の都内中高一貫×地方格差の現実 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965987?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "近年､東大をはじめとする超難関国公立大学への志望者が増加する一方､受験生全体は減少傾向にあります。都内の中高一貫校や学力二極化の現状､そして地域や環境による選択の差。なぜ今､東大の名を志望欄に記す生…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-11-30T23:30:00+00:00"
     },
     {
       "title": "NVIDIA AI半導体の輸出管理を強化",
@@ -5776,6 +5788,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-30T22:55:32+00:00"
+    },
+    {
+      "title": "Opus 5.5 is the most condescending model",
+      "link": "https://micjm.com/blog/opus-5.5-most-condescending/",
+      "summary": "Article URL: https://micjm.com/blog/opus-5.5-most-condescending/\nComments URL: https://news.ycombinator.com/item?id=50707829\nPoints: 10\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T22:54:47+00:00"
     },
     {
       "title": "クールジャパン機構、名ばかり「官民」の無責任　積極財政にも課題",
