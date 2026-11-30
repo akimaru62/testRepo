@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:05:41.938597+00:00",
+  "generated_at": "2026-11-30T11:18:32.040777+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5466,6 +5466,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5500,6 +5504,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-11-30T13:30:00+00:00"
+    },
+    {
+      "title": "エストニア、１２月１日からロシア国境６か月閉鎖へ 破壊工作未遂受け",
+      "link": "https://www.jiji.com/jc/article?k=20261130049642a&g=afp&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T11:18:27.414503+00:00"
+    },
+    {
+      "title": "渡辺被告「ショックだった」　狛江強盗致死、被害者に謝罪も―ルフィ事件・東京地裁",
+      "link": "https://www.jiji.com/jc/article?k=2026113000860&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T11:18:27.414467+00:00"
     },
     {
       "title": "定数削減、１日衆院通過　特別委で可決、公民参み共反対",
