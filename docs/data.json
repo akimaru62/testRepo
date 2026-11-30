@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:48:06.374325+00:00",
+  "generated_at": "2026-11-30T13:06:06.461169+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5494,6 +5494,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5530,12 +5538,36 @@
       "published": "2026-11-30T13:30:00+00:00"
     },
     {
+      "title": "ハウス食品 710億円で壱番屋譲渡",
+      "link": "https://news.yahoo.co.jp/pickup/6604608?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-11-30T12:59:28+00:00"
+    },
+    {
+      "title": "住宅ローン変動金利 2行引き上げ",
+      "link": "https://news.yahoo.co.jp/pickup/6604604?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-11-30T12:50:23+00:00"
+    },
+    {
       "title": "The White-Collar Worker Pipeline Is Being Choked Off in the Immigration Crackdown",
       "link": "https://www.wsj.com/risk-compliance-journal/the-white-collar-worker-pipeline-is-being-choked-off-in-the-immigration-crackdown-ee8781d6?mod=rss_markets_main",
       "summary": "Plus: SpaceX and Tesla close in on merger and importers prepare for new requirements coming next year.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-11-30T12:45:00+00:00"
+    },
+    {
+      "title": "Europe’s far right will not revive fascism",
+      "link": "https://www.ft.com/content/63e1380c-dff6-48ce-aa35-b8495ac3a59f?syn-25a6b1a6=1",
+      "summary": "Vox, the AfD and the RN won’t take the continent back to the 1930s — but they pose other economic and social dangers",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-30T12:30:23+00:00"
     },
     {
       "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
@@ -5570,6 +5602,22 @@
       "published": "2026-11-30T12:25:07.626279+00:00"
     },
     {
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "link": "https://github.com/QuixiAI/nvdriver",
+      "summary": "Article URL: https://github.com/QuixiAI/nvdriver\nComments URL: https://news.ycombinator.com/item?id=50698903\nPoints: 15\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T12:24:47+00:00"
+    },
+    {
+      "title": "Roc version 0.1.0, eight years in the making",
+      "link": "https://rtfeldman.com/roc-0.1.0",
+      "summary": "Article URL: https://rtfeldman.com/roc-0.1.0\nComments URL: https://news.ycombinator.com/item?id=50698834\nPoints: 22\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T12:15:41+00:00"
+    },
+    {
       "title": "Dollar Rises as Tech Stocks Recover, Markets Bet on December Fed Rate Rise",
       "link": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
       "summary": "The dollar rose as tech stocks recovered and the markets bet on a December Fed rate rise.",
@@ -5600,6 +5648,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-11-30T12:07:56.940473+00:00"
+    },
+    {
+      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+      "link": "https://github.com/0xSufi/fieldforge",
+      "summary": "Article URL: https://github.com/0xSufi/fieldforge\nComments URL: https://news.ycombinator.com/item?id=50698780\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T12:05:44+00:00"
     },
     {
       "title": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.",
