@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:35:49.900356+00:00",
+  "generated_at": "2026-11-30T18:47:37.428475+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5590,6 +5590,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5616,6 +5620,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-11-30T18:22:58.252487+00:00"
+    },
+    {
+      "title": "Now It Can Be Told",
+      "link": "https://scottaaronson.blog/?p=10405",
+      "summary": "Article URL: https://scottaaronson.blog/?p=10405\nComments URL: https://news.ycombinator.com/item?id=50703719\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T18:22:27+00:00"
     },
     {
       "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China",
@@ -6258,12 +6270,28 @@
       "published": "2026-11-30T12:56:40+00:00"
     },
     {
+      "title": "AI is now smarter than me",
+      "link": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html\nComments URL: https://news.ycombinator.com/item?id=50699176\nPoints: 85\n# Comments: 62",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T12:56:40+00:00"
+    },
+    {
       "title": "住宅ローン変動金利 2行引き上げ",
       "link": "https://news.yahoo.co.jp/pickup/6604604?source=rss",
       "summary": "",
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-11-30T12:50:23+00:00"
+    },
+    {
+      "title": "Show HN: Web app to practice piano from a MIDI file",
+      "link": "https://piano.alexitc.com",
+      "summary": "I'm learning piano and have tried a few apps where you connect a digital piano to the computer so your keys are detected. It's fun, but most have subscriptions and a limited song list. I'd wanted to build one for a long time and never had the time, so I built this one with AI help and I'm happy with how it turned out.Drop in a MIDI file and it shows falling notes over an 88-key piano. In wait mode the song holds each chord until you play it, and an easy mode only needs one note of a chord. You can loop over a section too.The feature I use most is controlling the app from the piano itself. Pressing the three lowest white keys together restarts the loop, so I don't have to reach for the computer keyboard. I plan to add more shortcuts.I also have a few experiments: a sight-reading trainer with endless random notes, and a song library that reads a local folder of MIDI files and cover images.The main limitation is that Web MIDI needs Chrome. The UI also has too many controls.Links:- 90s Demo video: https://youtu.be/PszlmVDgZvo- Source: https://github.com/AlexITC/piano-practice-appFeedback welcome.\n\nComments URL: https://news.ycombinator.com/item?id=50699112\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T12:49:23+00:00"
     },
     {
       "title": "Letter to a Junior Technical Writer",
