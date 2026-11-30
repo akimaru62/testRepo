@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:47:49.905666+00:00",
+  "generated_at": "2026-11-30T11:05:41.938597+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5462,6 +5462,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5496,6 +5500,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-11-30T13:30:00+00:00"
+    },
+    {
+      "title": "定数削減、１日衆院通過　特別委で可決、公民参み共反対",
+      "link": "https://www.jiji.com/jc/article?k=2026113000856&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T11:05:36.036805+00:00"
+    },
+    {
+      "title": "大阪「ヒガシ」再開発、事業者ようやく決定　新アリーナ建設へ",
+      "link": "https://www.asahi.com/articles/ASVCZ31Y0VCZPLFA00DM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-11-30T11:05:35.749213+00:00"
+    },
+    {
+      "title": "Xi Jinping’s Tightening Grip Immobilizes China’s Government",
+      "link": "https://www.wsj.com/articles/xi-jinpings-tightening-grip-immobilizes-chinas-government-207d68fa?mod=rss_markets_main",
+      "summary": "Plus, conservatives win in Spain’s elections, and we look at the board ties complicating a potential SpaceX-Tesla merger.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T10:54:00+00:00"
     },
     {
       "title": "関文科相、２５年も政府職員ら招く　パーティー問題、野党は予算委要求",
