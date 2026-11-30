@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:06:02.183070+00:00",
+  "generated_at": "2026-11-30T01:19:57.135492+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5302,9 +5302,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "トランプ米大統領、スペイン選挙結果「良い知らせ」",
+      "link": "https://www.jiji.com/jc/article?k=2026113000233&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T01:19:52.171936+00:00"
+    },
+    {
+      "title": "ＯＰＥＣプラス、２７年産油方針の決定を延期　協議難航か",
+      "link": "https://www.jiji.com/jc/article?k=2026113000199&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T01:19:52.171919+00:00"
+    },
+    {
+      "title": "イスラエル、大連立協議決裂か　アイゼンコット氏がネタニヤフ氏要求を拒否",
+      "link": "https://www.jiji.com/jc/article?k=2026113000215&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T01:19:52.171877+00:00"
+    },
+    {
+      "title": "Gold’s Rebound Likely to Remain Uneven",
+      "link": "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?mod=rss_markets_main",
+      "summary": "Gold’s rebound could remain uneven as high inflation-adjusted U.S. yields and a firm dollar limit gains, OCBC said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T01:15:00+00:00"
+    },
     {
       "title": "スペイン総選挙、右派が過半数制す　来年１月にも政権交代へ",
       "link": "https://www.jiji.com/jc/article?k=2026113000169&g=int&m=rss",
@@ -5349,6 +5385,14 @@
       "title": "Spain’s far right wins chance to join government as Sánchez concedes defeat",
       "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
       "summary": "Conservative People’s Party and populist Vox secure parliamentary majority in election that ends eight years of Socialist rule",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-11-30T00:47:39+00:00"
+    },
+    {
+      "title": "Spain’s far right wins chance to govern as Sánchez defeated",
+      "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+      "summary": "Populist Vox and conservative People’s Party secure parliamentary majority in election that ends eight years of Socialist rule",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-11-30T00:47:39+00:00"
@@ -5437,6 +5481,14 @@
       "title": "Claude and I Found a Dwarf Planet Candidate",
       "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "summary": "Article URL: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate\nComments URL: https://news.ycombinator.com/item?id=50693649\nPoints: 12\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-29T23:39:37+00:00"
+    },
+    {
+      "title": "Claude and I found a dwarf planet candidate",
+      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "summary": "https://www.scientificamerican.com/article/amateur-astronome...\n\nComments URL: https://news.ycombinator.com/item?id=50693649\nPoints: 66\n# Comments: 40",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-29T23:39:37+00:00"
