@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:05:48.201631+00:00",
+  "generated_at": "2026-11-30T16:19:58.807146+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5550,6 +5550,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5568,6 +5572,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-11-30T17:00:00+00:00"
+    },
+    {
+      "title": "歩行ロボの輸出管理強化　犬型の軍事転用警戒、人型のＡＩ技術も―中国",
+      "link": "https://www.jiji.com/jc/article?k=2026113001121&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T16:19:53.928871+00:00"
+    },
+    {
+      "title": "愛子さま、２５歳に　被災地に思い寄せ",
+      "link": "https://www.jiji.com/jc/article?k=2026120100003&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T16:19:53.928841+00:00"
     },
     {
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
@@ -5592,6 +5612,22 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-11-30T15:39:00+00:00"
+    },
+    {
+      "title": "Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M",
+      "link": "https://twitter.com/refsrc/status/2127426272737612080",
+      "summary": "Article URL: https://twitter.com/refsrc/status/2127426272737612080\nComments URL: https://news.ycombinator.com/item?id=50701168\nPoints: 8\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T15:36:53+00:00"
+    },
+    {
+      "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "link": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+      "summary": "Article URL: https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html\nComments URL: https://news.ycombinator.com/item?id=50701050\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T15:30:16+00:00"
     },
     {
       "title": "株式会社プレナスに対する行政処分について公表しました。",
