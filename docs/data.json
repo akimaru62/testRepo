@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:19:49.393030+00:00",
+  "generated_at": "2026-11-30T22:33:28.588668+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5650,9 +5650,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
+      "link": "https://www.wsj.com/tech/ai/anthropic-research-suggests-quantum-proof-encryption-standards-are-less-robust-than-hoped-98dd3fd4?mod=rss_markets_main",
+      "summary": "Plus, Israel agreed to allow Trump’s international force to enter Gaza, and Robinhood plans to allow weekend training starting in January.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T22:32:00+00:00"
+    },
+    {
+      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+      "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+      "summary": "December is typically a good month for stocks, but the S&amp;P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-11-30T22:29:00+00:00"
+    },
+    {
+      "title": "WSJ Dollar Index Rises 2.01% This Month to 99.03",
+      "link": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
+      "summary": "The WSJ Dollar Index rose 0.2%, up for three consecutive trading days.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T22:28:00+00:00"
+    },
     {
       "title": "ＡＩ半導体の輸出管理強化　クラウド事業者に追跡ツール義務化―米エヌビディア",
       "link": "https://www.jiji.com/jc/article?k=2026120100116&g=int&m=rss",
