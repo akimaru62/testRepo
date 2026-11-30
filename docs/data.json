@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:33:08.572869+00:00",
+  "generated_at": "2026-11-30T10:47:49.905666+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5458,6 +5458,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5492,6 +5496,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-11-30T13:30:00+00:00"
+    },
+    {
+      "title": "関文科相、２５年も政府職員ら招く　パーティー問題、野党は予算委要求",
+      "link": "https://www.jiji.com/jc/article?k=2026113000796&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-11-30T10:47:45.151526+00:00"
+    },
+    {
+      "title": "Private Equity Ate Up the Accounting Industry. Now It’s Circling Big Law.",
+      "link": "https://www.wsj.com/finance/investing/private-equity-ate-up-the-accounting-industry-now-its-circling-big-law-80d75361?mod=rss_markets_main",
+      "summary": "Legal firms remain one of the last untapped white-collar areas for PE takeovers.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T10:30:00+00:00"
+    },
+    {
+      "title": "The Dot-Com Crash Was Good for Housing Stocks. Investors Are Betting on a Repeat.",
+      "link": "https://www.wsj.com/finance/stocks/the-dot-com-crash-was-good-for-housing-stocks-investors-are-betting-on-a-repeat-015cb2bf?mod=rss_markets_main",
+      "summary": "Shares in home builders are rallying as a rush into bonds puts downward pressure on mortgage rates.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-11-30T10:30:00+00:00"
     },
     {
       "title": "皇室の活動量に配慮　秋篠宮さま発言に官房長官",
