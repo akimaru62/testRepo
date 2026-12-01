@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:47:12.493501+00:00",
+  "generated_at": "2026-12-01T19:05:26.996360+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5946,6 +5946,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5990,6 +5994,14 @@
       "published": "2026-12-01T17:56:29+00:00"
     },
     {
+      "title": "Michael Caine has died",
+      "link": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+      "summary": "http://archive.is/bTKjQ\n\nComments URL: https://news.ycombinator.com/item?id=50718464\nPoints: 219\n# Comments: 57",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T17:56:29+00:00"
+    },
+    {
       "title": "Nasdaq Climbs as Markets Continue to Stabilize",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
       "summary": "U.S. stocks were ticking higher, with chip and crypto-linked stocks leading gains.",
@@ -6028,6 +6040,14 @@
       "source": "AWS ブログ (AWS)",
       "category": "テクノロジー",
       "published": "2026-12-01T17:52:24+00:00"
+    },
+    {
+      "title": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
+      "link": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1",
+      "summary": "GPT-6 Astra and GPT-6.2 Astra passed the hardest security challenge to date, highlighting the speed of progress",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-01T17:35:29+00:00"
     },
     {
       "title": "中朝友好を確認、対米も協議か　金正恩氏と習主席が首脳会談―厳重警備下で初の国賓訪問",
