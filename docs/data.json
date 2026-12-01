@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:25:38.273741+00:00",
+  "generated_at": "2026-12-01T05:41:00.188575+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5746,6 +5746,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6369,6 +6373,14 @@
       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
       "link": "https://cirg.org/statements/1/?dedupe",
       "summary": "Article URL: https://cirg.org/statements/1/?dedupe\nComments URL: https://news.ycombinator.com/item?id=50707834\nPoints: 10\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T22:55:32+00:00"
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "link": "https://cirg.org/statements/1/",
+      "summary": "Article URL: https://cirg.org/statements/1/\nComments URL: https://news.ycombinator.com/item?id=50707834\nPoints: 446\n# Comments: 267",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-30T22:55:32+00:00"
