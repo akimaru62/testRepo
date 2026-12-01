@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:21:01.503745+00:00",
+  "generated_at": "2026-12-01T19:36:14.413359+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5954,9 +5954,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "California accuses Berkshire truck stop unit of inflating petrol prices",
+      "link": "https://www.ft.com/content/20b1cb0f-9ddf-42fe-9157-350d51481574?syn-25a6b1a6=1",
+      "summary": "State sues Pilot Travel Centers for what it claims were its actions in artificially driving up petrol prices in 2023",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-01T19:28:34+00:00"
+    },
     {
       "title": "防衛力変革へ「必要な予算達成」　自民大綱案、規模は示さず",
       "link": "https://www.jiji.com/jc/article?k=2026120101019&g=pol&m=rss",
@@ -5974,6 +5986,14 @@
       "published": "2026-12-01T19:20:56.427044+00:00"
     },
     {
+      "title": "Nasdaq Rises as Markets Continue to Stabilize",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
+      "summary": "U.S. stocks climbed, with chip and crypto-linked stocks leading gains.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T19:20:00+00:00"
+    },
+    {
       "title": "Gold Settles Lower As Yields, U.S. Dollar Rise",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
       "summary": "Gold futures gave up early gains and settled lower as higher real interest rates, hawkish Fed repricing and dollar strength weigh.",
@@ -5988,6 +6008,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-01T19:11:32+00:00"
+    },
+    {
+      "title": "ATProto's private data protocol is now in beta",
+      "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "summary": "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live\nComments URL: https://news.ycombinator.com/item?id=50719485\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T19:07:37+00:00"
     },
     {
       "title": "Comex Gold Settles 1.03% Lower at $3600.40",
@@ -6073,6 +6101,14 @@
       "title": "Introducing Amazon Ergo, a frontier open weights model",
       "link": "https://www.aboutamazon.com/amazon-ergo",
       "summary": "Article URL: https://www.aboutamazon.com/amazon-ergo\nComments URL: https://news.ycombinator.com/item?id=50718402\nPoints: 71\n# Comments: 12",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T17:52:30+00:00"
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "link": "https://www.aboutamazon.com/amazon-ergo",
+      "summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-...https://huggingface.co/Amazon-FMR/Ergo, https://huggingface.co/collections/Amazon-FMR/amazon-ergo\n\nComments URL: https://news.ycombinator.com/item?id=50718402\nPoints: 91\n# Comments: 72",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-01T17:52:30+00:00"
