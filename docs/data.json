@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:07:09.269507+00:00",
+  "generated_at": "2026-12-01T11:23:35.314154+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5826,9 +5826,81 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "奈良市課長を収賄容疑で逮捕　工事受注に便宜で２０万円―県警",
+      "link": "https://www.jiji.com/jc/article?k=2026120100944&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T11:23:19.495680+00:00"
+    },
+    {
+      "title": "２２歳女性殺害疑い、男を逮捕　元交際相手、容疑認める―千葉県警",
+      "link": "https://www.jiji.com/jc/article?k=2026120100684&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T11:23:19.495659+00:00"
+    },
+    {
+      "title": "第３子１０００万円、高市首相慎重　人口戦略策定「年内困難」",
+      "link": "https://www.jiji.com/jc/article?k=2026120100940&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T11:23:19.495610+00:00"
+    },
+    {
+      "title": "One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
+      "link": "https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories",
+      "summary": "Saxo Bank included JD Vance becoming president, Nvidia plunging 65% and a major economy shifting toward banning human drivers as predictions for next year.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-01T11:11:00+00:00"
+    },
+    {
+      "title": "Prada Group changes its name to 1913",
+      "link": "https://www.ft.com/content/af8b2803-bfaf-45e4-90ba-2f45fe721c4f?syn-25a6b1a6=1",
+      "summary": "New corporate name refers to  year the Italian luxury brand was founded",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-01T11:07:35+00:00"
+    },
+    {
+      "title": "Chips Now Matter More Than Oil",
+      "link": "https://www.wsj.com/arts-culture/books/chips-now-matter-more-than-oil-6bb27415?mod=rss_markets_main",
+      "summary": "",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T11:06:00+00:00"
+    },
+    {
+      "title": "US population set to fall after Trump’s immigration crackdown",
+      "link": "https://www.ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea?syn-25a6b1a6=1",
+      "summary": "The number of people in the country has declined only once before since census records began in 1790",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-01T11:00:01+00:00"
+    },
+    {
+      "title": "Trump’s big healthcare cuts begin to bite",
+      "link": "https://www.ft.com/content/27984602-8372-400f-a71f-cd9023f26aa8",
+      "summary": "Democrats say reversing Medicaid reforms will be a top priority after midterm elections rout",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-01T11:00:01+00:00"
+    },
     {
       "title": "How Marco Rubio Lit the Match on the Nvidia Scandal—and Avoided the Worst",
       "link": "https://www.wsj.com/articles/how-marco-rubio-lit-the-match-on-the-nvidia-scandaland-avoided-the-worst-b86beb42?mod=rss_markets_main",
@@ -6158,6 +6230,14 @@
       "published": "2026-12-01T08:46:18+00:00"
     },
     {
+      "title": "Stock Market Today: Stock Futures Advance as Markets Continue to Stabilize",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
+      "summary": "Nvidia CEO Jensen Huang to give lawmakers closed-door briefing",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T08:46:18+00:00"
+    },
+    {
       "title": "Gilt Yields Climb Due to Expectations of BOE Interest Rate Rises",
       "link": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
       "summary": "Gilts climbed as investors expected the Bank of England to raise interest rates in December and in 2027 due to elevated energy inflation risk.",
@@ -6308,6 +6388,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-01T07:11:00+00:00"
+    },
+    {
+      "title": "RIP, Kovacs",
+      "link": "https://aphyr.com/posts/432-rip-kovacs",
+      "summary": "Article URL: https://aphyr.com/posts/432-rip-kovacs\nComments URL: https://news.ycombinator.com/item?id=50711706\nPoints: 10\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T07:10:21+00:00"
     },
     {
       "title": "The mysterious downfall of Shanghai’s party boss",
