@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:32:22.243149+00:00",
+  "generated_at": "2026-12-01T12:56:30.812209+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5850,9 +5850,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
+      "link": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
+      "summary": "If Nvidia doesn’t submit its 10-Q filing by Dec. 4, that could further fuel uncertainty, experts say",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-01T12:45:00+00:00"
+    },
     {
       "title": "Oil Rises After Steep November Decline, With Focus on Supply and OPEC",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e?mod=rss_markets_main",
@@ -5868,6 +5880,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-01T12:15:00+00:00"
+    },
+    {
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "summary": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html\nComments URL: https://news.ycombinator.com/item?id=50713966\nPoints: 17\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T12:13:00+00:00"
     },
     {
       "title": "野党党首が米大統領と電話会談　イラン情勢など協議―イスラエル",
@@ -6119,6 +6139,14 @@
     },
     {
       "title": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-01T10:15:00+00:00"
+    },
+    {
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
       "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
       "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
       "source": "MarketWatch",
