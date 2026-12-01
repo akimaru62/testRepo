@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:24:05.467321+00:00",
+  "generated_at": "2026-12-01T15:37:57.099924+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5894,6 +5894,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5928,6 +5932,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-01T15:24:00.539983+00:00"
+    },
+    {
+      "title": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
+      "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+      "summary": "Shares of the chip maker remain well below their IPO price.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-01T15:24:00+00:00"
     },
     {
       "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
