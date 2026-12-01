@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:07:59.201735+00:00",
+  "generated_at": "2026-12-01T09:26:30.568126+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5790,9 +5790,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "金正恩氏が北京到着　習主席と会談―中国が米朝仲介も",
+      "link": "https://www.jiji.com/jc/article?k=2026120100671&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T09:26:25.567864+00:00"
+    },
+    {
+      "title": "外務省「島嶼政策室」新設　太平洋島国と連携強化",
+      "link": "https://www.jiji.com/jc/article?k=2026120100797&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T09:26:25.567848+00:00"
+    },
+    {
+      "title": "日産元役員の有罪確定へ　ゴーン元会長報酬隠し―起訴内容の大半無罪・最高裁",
+      "link": "https://www.jiji.com/jc/article?k=2026120100809&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T09:26:25.567822+00:00"
+    },
+    {
+      "title": "バス・タクシーのカスハラ、乗車拒否が可能に　国交省が約款を改正",
+      "link": "https://www.asahi.com/articles/ASVD12WD2VD1ULFA003M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-01T09:26:25.426137+00:00"
+    },
+    {
+      "title": "ネスレ日本、麦芽飲料「ミロ」を25%値上げ　来年3月から",
+      "link": "https://www.asahi.com/articles/ASVD130ZLVD1PLFA009M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-01T09:26:25.426107+00:00"
+    },
     {
       "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月1日(火曜日))",
       "link": "https://www.mof.go.jp/public_relations/conference/my20261201.html",
@@ -5832,6 +5876,22 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-01T08:53:00+00:00"
+    },
+    {
+      "title": "Hetzner Inference API",
+      "link": "https://www.hetzner.com/ai/inference-api/",
+      "summary": "Article URL: https://www.hetzner.com/ai/inference-api/\nComments URL: https://news.ycombinator.com/item?id=50712416\nPoints: 16\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T08:51:47+00:00"
+    },
+    {
+      "title": "Bob's Company",
+      "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "summary": "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/\nComments URL: https://news.ycombinator.com/item?id=50712373\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T08:46:34+00:00"
     },
     {
       "title": "Stock Market Today: Stock Futures Edge Up",
