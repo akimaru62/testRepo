@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:48:37.235991+00:00",
+  "generated_at": "2026-12-01T20:07:26.351821+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5962,9 +5962,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "It’s Prime Time for Charity Scams. Here’s How to Spot Them.",
+      "link": "https://www.wsj.com/personal-finance/charity-scams-holidays-1fb1905f?mod=rss_markets_main",
+      "summary": "Technology has made it easy for swindlers to prey on Americans’ largess, but there are still signs to look out for.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T20:00:00+00:00"
+    },
+    {
+      "title": "BlackRock revives positive outlook on US stocks following tech sell-off",
+      "link": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
+      "summary": "World’s biggest investment group downgraded its view in October but now thinks broader adoption of AI has boosted appeal",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-01T19:50:34+00:00"
+    },
     {
       "title": "California accuses Berkshire truck stop unit of inflating petrol prices",
       "link": "https://www.ft.com/content/20b1cb0f-9ddf-42fe-9157-350d51481574?syn-25a6b1a6=1",
@@ -6020,6 +6040,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-01T19:07:37+00:00"
+    },
+    {
+      "title": "US borrowing costs rise to highest level in two weeks",
+      "link": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1",
+      "summary": "Data release sends price of two-year Treasury note lower as its yield jumps 0.11 percentage points",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-01T18:41:37+00:00"
     },
     {
       "title": "Comex Gold Settles 1.03% Lower at $3600.40",
@@ -6190,6 +6218,14 @@
       "published": "2026-12-01T16:55:20+00:00"
     },
     {
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "link": "https://astral.sh/blog/ty-1.0",
+      "summary": "Article URL: https://astral.sh/blog/ty-1.0\nComments URL: https://news.ycombinator.com/item?id=50717444\nPoints: 200\n# Comments: 44",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T16:55:20+00:00"
+    },
+    {
       "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
       "link": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
       "summary": "These 15 stocks trade at less than half the S&amp;P 500’s forward price-to-sales valuation, and analysts are unanimously bullish.",
@@ -6305,6 +6341,14 @@
       "title": "Anthropic suspended us in the most critical time of the year",
       "link": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
       "summary": "Article URL: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/\nComments URL: https://news.ycombinator.com/item?id=50716345\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T15:41:50+00:00"
+    },
+    {
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "link": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "summary": "Article URL: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/\nComments URL: https://news.ycombinator.com/item?id=50716345\nPoints: 354\n# Comments: 264",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-01T15:41:50+00:00"
@@ -7281,6 +7325,14 @@
       "title": "C++ Needs to Catch Up",
       "link": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
       "summary": "Article URL: https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast\nComments URL: https://news.ycombinator.com/item?id=50712143\nPoints: 169\n# Comments: 170",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T08:18:00+00:00"
+    },
+    {
+      "title": "C++ needs to catch up",
+      "link": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "summary": "Article URL: https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast\nComments URL: https://news.ycombinator.com/item?id=50712143\nPoints: 249\n# Comments: 254",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-01T08:18:00+00:00"
