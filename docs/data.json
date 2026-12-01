@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:40:22.590176+00:00",
+  "generated_at": "2026-12-01T07:04:01.447598+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5762,9 +5762,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "定数削減法案が衆院通過　与党・国民賛成、会期延長含み",
+      "link": "https://www.jiji.com/jc/article?k=2026120100570&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T07:03:57.507382+00:00"
+    },
+    {
+      "title": "「ホームドアない駅選んだ」　逮捕の男、無言でいきなり両肩押す―ＪＲ馬喰町駅突き落とし・警視庁",
+      "link": "https://www.jiji.com/jc/article?k=2026120100103&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T07:03:57.507310+00:00"
+    },
+    {
+      "title": "債券市場サーベイ（2026年11月調査）",
+      "link": "http://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf",
+      "summary": "",
+      "source": "日本銀行",
+      "category": "公的機関",
+      "published": "2026-12-01T07:00:00+00:00"
+    },
+    {
+      "title": "U.S. 10-Year Treasury Yield Could Rise to 5.10% by End-First Quarter 2027",
+      "link": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
+      "summary": "Treasury yields closed higher and have room to move higher in early 2027, J.P. Morgan said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T06:36:00+00:00"
+    },
     {
       "title": "令和8年度　10月末租税及び印紙収入、収入額調",
       "link": "https://www.mof.go.jp/tax_policy/reference/taxes_and_stamp_revenues/202610.pdf",
@@ -6012,6 +6048,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-01T03:00:00+00:00"
+    },
+    {
+      "title": "Cause of FAA systems failure that grounded flights nationwide identified",
+      "link": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "summary": "Article URL: https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html\nComments URL: https://news.ycombinator.com/item?id=50710127\nPoints: 19\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T02:45:29+00:00"
     },
     {
       "title": "餃子 2つの「王将」で異なる利益",
