@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:09:56.794856+00:00",
+  "generated_at": "2026-12-01T02:31:33.542272+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5694,9 +5694,89 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f420e954590>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ドジャース、右腕ホームズ獲得　ＭＬＢ",
+      "link": "https://www.jiji.com/jc/article?k=2026120100281&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T02:31:28.681518+00:00"
+    },
+    {
+      "title": "性犯罪歴確認、システムつくり直し　現職教員は１年延期―日本版ＤＢＳ",
+      "link": "https://www.jiji.com/jc/article?k=2026120100328&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T02:31:28.681505+00:00"
+    },
+    {
+      "title": "７～９月期の法人企業統計の設備投資は５．４％増加した",
+      "link": "https://www.jiji.com/jc/article?k=2026120100236&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T02:31:28.681492+00:00"
+    },
+    {
+      "title": "ＡＩ開発減速へ原則案を提言　次期モデルの訓練延期―アンソロピックＣＥＯ",
+      "link": "https://www.jiji.com/jc/article?k=2026120100282&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T02:31:28.681479+00:00"
+    },
+    {
+      "title": "新潟、埼玉で鳥インフル　計８万７５００羽処分",
+      "link": "https://www.jiji.com/jc/article?k=2026120100280&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T02:31:28.681440+00:00"
+    },
+    {
+      "title": "Southeast Asian Stocks’ Focus Shifting to Borrowing Costs",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-1-led-by-tech-stocks-e4e46cac?mod=rss_markets_main",
+      "summary": "Rising interest rates, rather than oil, are now weighing on Southeast Asian stocks, according to Citi.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T02:21:00+00:00"
+    },
+    {
+      "title": "Asian Currencies Broadly Weaker Ahead of U.S. Data",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
+      "summary": "Asian currencies were broadly weaker against the dollar in early trade, ahead of the U.S. labor and manufacturing data due later Tuesday.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T02:16:00+00:00"
+    },
+    {
+      "title": "Asian Stocks Mixed as Call for AI Development Slowdown Cools Tech Rally",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-call-for-ai-development-slowdown-cools-tech-rally-ae693806?mod=rss_markets_main",
+      "summary": "Continued optimism in the AI trade was tempered by a call from Anthropic’s chief executive to limit the pace of AI model development.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T02:10:00+00:00"
+    },
+    {
+      "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+      "link": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+      "summary": "AI start-up’s announcement sparks security concerns from global cryptographers",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-01T02:05:39+00:00"
+    },
     {
       "title": "安い｢こま切れ肉｣格上げの裏ワザ､3cm角昆布1枚でうま味8倍…人気料理研究家が教える｢失敗しない豚汁｣Q&A | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966013?utm_source=rss&utm_medium=http&utm_campaign=link_back",
