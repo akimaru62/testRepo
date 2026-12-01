@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:12:26.141814+00:00",
+  "generated_at": "2026-12-01T06:40:22.590176+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5758,9 +5758,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "令和8年度　10月末租税及び印紙収入、収入額調",
+      "link": "https://www.mof.go.jp/tax_policy/reference/taxes_and_stamp_revenues/202610.pdf",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-01T06:30:00+00:00"
+    },
+    {
+      "title": "Modest Long Duration in U.S. Treasurys Favored",
+      "link": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
+      "summary": "Payden & Rygel favored a modest long duration position, concentrated in intermediate maturities, U.S. rates strategist Eric Stratmoen said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T06:22:00+00:00"
+    },
     {
       "title": "定数削減法案が衆院通過",
       "link": "https://www.jiji.com/jc/article?k=2026120100570&g=pol&m=rss",
