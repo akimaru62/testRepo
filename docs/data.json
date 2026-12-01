@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:24:21.209393+00:00",
+  "generated_at": "2026-12-01T10:38:34.067805+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5810,9 +5810,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Eurozone Bond Yields, Euro Show Subdued Reaction to Inflation Data",
+      "link": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
+      "summary": "Eurozone government bond yields and the euro-dollar exchange rate remained higher, showing little reaction after eurozone inflation data came in lower than expected.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T10:33:00+00:00"
+    },
+    {
+      "title": "The Bond Market Is Flashing a New Warning on AI",
+      "link": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?mod=rss_markets_main",
+      "summary": "Seemingly calm credit markets are concealing underlying troubles.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T10:30:00+00:00"
+    },
+    {
+      "title": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
+      "link": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b?mod=rss_markets_main",
+      "summary": "The acquisition allows the French company to expand its water-technology business in Asia.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T10:25:00+00:00"
+    },
     {
       "title": "サイバー防御、月内にも有識者会議　監視対象拡大へ法改正検討―政府",
       "link": "https://www.jiji.com/jc/article?k=2026120100873&g=pol&m=rss",
