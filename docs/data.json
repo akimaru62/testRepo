@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:49:08.636626+00:00",
+  "generated_at": "2026-12-01T18:08:20.614674+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5934,9 +5934,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Canada’s Big Banks Set to Round Out Strong Year",
+      "link": "https://www.wsj.com/economy/central-banking/canadas-big-banks-set-to-round-out-strong-year-31f7a704?mod=rss_markets_main",
+      "summary": "Canada’s biggest banks are set to cap a strong financial year with another solid quarter, though the outlooks for the coming year may decide whether the run-up in share prices still has legs.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T18:01:00+00:00"
+    },
+    {
+      "title": "Nasdaq Climbs as Markets Continue to Stabilize",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
+      "summary": "U.S. stocks were ticking higher, with chip and crypto-linked stocks leading gains.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T17:56:00+00:00"
+    },
+    {
+      "title": "Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
+      "link": "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312?mod=mw_rss_topstories",
+      "summary": "There is increasing optimism on Wall Street about the prospects of the AI lab.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-01T17:54:00+00:00"
+    },
+    {
+      "title": "AWS builds for more ambitious agents",
+      "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "summary": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
+      "source": "AWS ブログ (AWS)",
+      "category": "テクノロジー",
+      "published": "2026-12-01T17:52:24+00:00"
+    },
     {
       "title": "中朝友好を確認、対米も協議か　金正恩氏と習主席が首脳会談―厳重警備下で初の国賓訪問",
       "link": "https://www.jiji.com/jc/article?k=2026120100671&g=int&m=rss",
@@ -5954,12 +5990,28 @@
       "published": "2026-12-01T17:23:00+00:00"
     },
     {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/\nComments URL: https://news.ycombinator.com/item?id=50717614\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T17:06:27+00:00"
+    },
+    {
       "title": "Gold Down on Stronger Dollar, Rate-Hike Bets",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
       "summary": "Gold prices remained pressured by a stronger U.S. dollar and growing expectations of further rate hikes by the Federal Reserve.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-01T17:06:00+00:00"
+    },
+    {
+      "title": "Ty 1.0: an extremely fast Python type checker and language server",
+      "link": "https://astral.sh/blog/ty-1.0",
+      "summary": "Article URL: https://astral.sh/blog/ty-1.0\nComments URL: https://news.ycombinator.com/item?id=50717444\nPoints: 15\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T16:55:20+00:00"
     },
     {
       "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
