@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:31:19.715115+00:00",
+  "generated_at": "2026-12-01T01:54:38.011741+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5686,9 +5686,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Gold Slips on Stronger Dollar, Hawkish Fed Expectations",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
+      "summary": "Gold declined in Asian trade. An upward trend in the dollar and growing expectations that the Fed will maintain a tighter monetary-policy stance could be pressuring the precious metal, XS.com said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T01:34:00+00:00"
+    },
     {
       "title": "ＵＡＥのヌセイベ氏が浮上　国連事務総長選、第１０回投票",
       "link": "https://www.jiji.com/jc/article?k=2026120100234&g=int&m=rss",
@@ -5784,6 +5796,14 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-01T00:30:00+00:00"
+    },
+    {
+      "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
+      "link": "https://retrocomputing.stackexchange.com/questions/15611",
+      "summary": "Article URL: https://retrocomputing.stackexchange.com/questions/15611\nComments URL: https://news.ycombinator.com/item?id=50708988\nPoints: 8\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T00:27:51+00:00"
     },
     {
       "title": "GPT-6 Astra sabotages AI safety efforts",
