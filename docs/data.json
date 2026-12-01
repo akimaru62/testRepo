@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:49:13.297637+00:00",
+  "generated_at": "2026-12-01T04:07:59.400678+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5722,9 +5722,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "日銀当座預金増減要因と金融調節（11月実績）",
+      "link": "http://www.boj.or.jp/statistics/boj/fm/juqf/juqf11.xlsx",
+      "summary": "",
+      "source": "日本銀行",
+      "category": "公的機関",
+      "published": "2026-12-01T04:00:00+00:00"
+    },
     {
       "title": "実物大ガンダム像「頭」が大阪・梅田に登場、万博後初　体は保管中",
       "link": "https://www.asahi.com/articles/ASVD10V0RVD1PLFA001M.html?ref=rss",
@@ -5764,6 +5776,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-01T03:28:15.886624+00:00"
+    },
+    {
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "link": "https://blog.cloudflare.com/open-clairic/",
+      "summary": "Article URL: https://blog.cloudflare.com/open-clairic/\nComments URL: https://news.ycombinator.com/item?id=50710269\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T03:08:58+00:00"
     },
     {
       "title": "《関羽･張飛･劉備が猫に》最強の武将･呂布の武器は猫じゃらし､悪の限りは｢レモン攻撃｣…漫画｢ねこねこ三国志｣第2話 | ライフ | 東洋経済オンライン",
@@ -6756,6 +6776,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-11-30T19:40:15+00:00"
+    },
+    {
+      "title": "History of John Backus's functional programming project",
+      "link": "https://softwarepreservation.computerhistory.org/FP/",
+      "summary": "Article URL: https://softwarepreservation.computerhistory.org/FP/\nComments URL: https://news.ycombinator.com/item?id=50704975\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-11-30T19:39:10+00:00"
     },
     {
       "title": "Quantum Quasi-polynomial algorithms for lattice problems",
