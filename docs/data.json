@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:33:58.469434+00:00",
+  "generated_at": "2026-12-01T23:47:51.090492+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6030,9 +6030,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「投資の神様」ウォーレン・バフェット氏死去、96歳　米著名投資家",
+      "link": "https://www.asahi.com/articles/ASVD17SBVVD1UHBI02GM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-01T23:47:45.870850+00:00"
+    },
+    {
+      "title": "上司｢もうこの仕事やらなくていいよ｣は本当に\"戦力外通告\"か　AIで5通りに読み解いたら｢意外な解釈｣が見えてきた | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965325?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "上司や同僚のそっけない一言を､つい悪い意味に受け取って落ち込んでしまう――。その原因はあなたの性格ではなく､思いつく解釈の選択肢が少ないことにあるのかもしれません。AIを使って｢かもしれない｣を広げ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-01T23:30:00+00:00"
+    },
     {
       "title": "「投資の神様」バフェット氏死去",
       "link": "https://news.yahoo.co.jp/pickup/6604747?source=rss",
@@ -6136,6 +6156,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-01T23:09:16+00:00"
+    },
+    {
+      "title": "Warren Buffett has died",
+      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "summary": "https://berkshirehathaway.com/dec0126.pdfhttps://www.nbcnews.com/business/business-news/warren-buffet...\n\nComments URL: https://news.ycombinator.com/item?id=50722317\nPoints: 164\n# Comments: 63",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T23:04:12+00:00"
     },
     {
       "title": "独自調査！国内保険業界の最新採用トレンド　優秀層の獲得に向け､採用数も初任給も拡充へ | ビジネス | 東洋経済オンライン",
@@ -8349,6 +8377,14 @@
       "title": "World’s biggest miners suffer $500bn hit as AI boom fades",
       "link": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194?syn-25a6b1a6=1",
       "summary": "MSCI metals and mining index has fallen by more than a quarter since peaking in August",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-01T05:00:28+00:00"
+    },
+    {
+      "title": "How a ‘super violent’ cartel took over Mexico’s ‘Hamptons’",
+      "link": "https://www.ft.com/content/602a0f7c-630e-4421-82a4-d066e7722c7e?syn-25a6b1a6=1",
+      "summary": "The getaway for Mexico City’s powerful elites is controlled by an offshoot of a criminal group that preached ‘divine justice’",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-01T05:00:28+00:00"
