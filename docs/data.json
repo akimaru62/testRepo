@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:23:58.511368+00:00",
+  "generated_at": "2026-12-01T22:35:46.204873+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6006,9 +6006,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x781e074c4c20>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Opinion | Trump-Lutnick Enterprises Inc.",
+      "link": "https://www.wsj.com/opinion/donald-trump-nvidia-equity-stakes-47f54e75?mod=rss_markets_main",
+      "summary": "The government’s stakes in private companies are risky taxpayer business.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T22:27:00+00:00"
+    },
     {
       "title": "カナダ政府にサイバー攻撃　一部データ流出、ＡＩ悪用懸念",
       "link": "https://www.jiji.com/jc/article?k=2026120200150&g=int&m=rss",
@@ -6034,6 +6050,22 @@
       "published": "2026-12-01T22:23:44.400835+00:00"
     },
     {
+      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+      "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+      "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-01T22:22:00+00:00"
+    },
+    {
+      "title": "WSJ Dollar Index Rises 0.26% to 99.29",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
+      "summary": "The WSJ Dollar Index rose 0.3%, up for four consecutive trading days.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T22:21:00+00:00"
+    },
+    {
       "title": "馬喰町駅ホームで１５分間、突き落とす人物色か　逮捕の男、防犯カメラに姿―警視庁",
       "link": "https://www.jiji.com/jc/article?k=2026120200126&g=soc&m=rss",
       "summary": "",
@@ -6046,6 +6078,30 @@
       "link": "https://toyokeizai.net/articles/-/965884?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "数ある病気の中で最も痛い病気は何でしょうか？ 開業医の松永正訓さんが､急性膵炎､群発頭痛や｢石｣など痛くてつらい病気の特徴を､自身の体験を交えて紹介します。",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-01T22:00:00+00:00"
+    },
+    {
+      "title": "「DX人材を採用」「リスキリング強化」……それは戦略ではない！　経営と人事は、なぜこれほどすれ違うのか",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/02/news016.html",
+      "summary": "人的資本経営が注目される一方、多くの企業で「人材戦略」が単なる施策リストにとどまっている。架空メーカーの物語を通じ、経営戦略を人と組織の意思決定へ落とし込む手法を解説する。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-01T22:00:00+00:00"
+    },
+    {
+      "title": "AIがコードを書く時代に、なぜエンジニアを増やす？　Agodaが「下請け開発」を拒絶する理由",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/02/news033.html",
+      "summary": "使うコードの大半をAIが生成し、社員の85％超が毎週AI基盤を使うオンライン旅行大手Agoda。業務効率化が進む一方、同社はエンジニアを増員し、バンコクの約4000人規模の拠点を中心に開発の完全内製化を貫く。外部ベンダーに頼る「下請け開発」を、なぜ拒絶するのか。120種類のAIエージェントが連携する次世代の旅行体験とともに、ダミアン・フィルシュCCOに組織戦略を聞いた。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-01T22:00:00+00:00"
+    },
+    {
+      "title": "預金1000万円で「振込15回無料・還元1.5%」　SMBC「Trunk」は法人口座争奪戦を制するか？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/02/news010.html",
+      "summary": "振込手数料が1件100円で横並びとなった法人口座競争で、SMBCグループは預金残高に応じて特典が増す「Trunkリワード」を2027年1月に始める。預金1000万円で振込15回無料、還元1.5%となる設計の狙いとはーー。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-01T22:00:00+00:00"
     },
