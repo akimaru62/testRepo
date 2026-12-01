@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:07:20.869954+00:00",
+  "generated_at": "2026-12-01T22:23:58.511368+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5998,9 +5998,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "カナダ政府にサイバー攻撃　一部データ流出、ＡＩ悪用懸念",
+      "link": "https://www.jiji.com/jc/article?k=2026120200150&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T22:23:44.640328+00:00"
+    },
+    {
+      "title": "「魅力」「効果に疑問」　自民「第3子に1千万円」提言、どう思う?",
+      "link": "https://www.asahi.com/articles/ASVD12QG1VD1UTIL00TM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-01T22:23:44.400863+00:00"
+    },
+    {
+      "title": "日本メーカーが頼り出した鴻海EV　「黒衣」に開き始めた固い門戸",
+      "link": "https://www.asahi.com/articles/ASVCV34K9VCVULFA02QM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-01T22:23:44.400835+00:00"
+    },
     {
       "title": "馬喰町駅ホームで１５分間、突き落とす人物色か　逮捕の男、防犯カメラに姿―警視庁",
       "link": "https://www.jiji.com/jc/article?k=2026120200126&g=soc&m=rss",
@@ -6112,6 +6144,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-01T21:22:00+00:00"
+    },
+    {
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "link": "https://caveman.so/news/introducing-caveling-2-mini",
+      "summary": "Article URL: https://caveman.so/news/introducing-caveling-2-mini\nComments URL: https://news.ycombinator.com/item?id=50721160\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T21:20:01+00:00"
     },
     {
       "title": "U.S. Stocks Rise on Continued AI Strength",
