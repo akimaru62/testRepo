@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:28:21.608831+00:00",
+  "generated_at": "2026-12-01T03:49:13.297637+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5714,9 +5714,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "実物大ガンダム像「頭」が大阪・梅田に登場、万博後初　体は保管中",
+      "link": "https://www.asahi.com/articles/ASVD10V0RVD1PLFA001M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-01T03:49:02.558136+00:00"
+    },
+    {
+      "title": "AWS builds new paths from idea to app for developers",
+      "link": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "summary": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.",
+      "source": "AWS ブログ (AWS)",
+      "category": "テクノロジー",
+      "published": "2026-12-01T03:30:48+00:00"
+    },
     {
       "title": "拳銃窃盗容疑で巡査部長逮捕　自宅へ持ち出し―千葉県警",
       "link": "https://www.jiji.com/jc/article?k=2026120100354&g=soc&m=rss",
@@ -5796,6 +5820,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-01T02:31:28.681440+00:00"
+    },
+    {
+      "title": "From one Claude Code session to a team of agents",
+      "link": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "summary": "Article URL: https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html\nComments URL: https://news.ycombinator.com/item?id=50710011\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T02:30:07+00:00"
     },
     {
       "title": "Southeast Asian Stocks’ Focus Shifting to Borrowing Costs",
