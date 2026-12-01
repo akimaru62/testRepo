@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:37:24.424357+00:00",
+  "generated_at": "2026-12-01T17:49:08.636626+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5930,6 +5930,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5972,6 +5976,14 @@
       "source": "AWS ブログ (AWS)",
       "category": "テクノロジー",
       "published": "2026-12-01T16:32:44+00:00"
+    },
+    {
+      "title": "Claude's 5-minute timer is 23% of your coding bill",
+      "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache\nComments URL: https://news.ycombinator.com/item?id=50717029\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T16:27:59+00:00"
     },
     {
       "title": "Democrats re-elect Chuck Schumer as US Senate leader",
