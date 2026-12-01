@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:30:31.220788+00:00",
+  "generated_at": "2026-12-01T07:52:22.271486+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5770,9 +5770,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Eurozone Govt Bond Yields Edge Lower Ahead of Inflation Data",
+      "link": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
+      "summary": "Eurozone 10-year government bond yields edged lower with the focus on the flash estimate November eurozone inflation data to be released by Eurostat at 1000 GMT.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T07:49:00+00:00"
+    },
+    {
+      "title": "Dollar Steady After Sharp Rally on AI Rebound",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
+      "summary": "The dollar was stable after rising to a 20-month high against a basket of currencies on Monday, driven by a rebound in AI stocks.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T07:35:00+00:00"
+    },
+    {
+      "title": "食品スーパー苦境 25年度3割赤字",
+      "link": "https://news.yahoo.co.jp/pickup/6604687?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-01T07:34:55+00:00"
+    },
     {
       "title": "【独自】返礼品に航空券、鉄道乗車券可　「ふるさと住民」負担を軽減―政府・与党調整",
       "link": "https://www.jiji.com/jc/article?k=2026120100626&g=pol&m=rss",
@@ -5860,6 +5888,14 @@
       "source": "日本銀行",
       "category": "公的機関",
       "published": "2026-12-01T07:00:00+00:00"
+    },
+    {
+      "title": "Pegasus spyware maker registers as a Canadian lobby",
+      "link": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
+      "summary": "Article URL: https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html\nComments URL: https://news.ycombinator.com/item?id=50711540\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T06:46:14+00:00"
     },
     {
       "title": "U.S. 10-Year Treasury Yield Could Rise to 5.10% by End-First Quarter 2027",
