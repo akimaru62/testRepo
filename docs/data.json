@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:07:53.196833+00:00",
+  "generated_at": "2026-12-01T16:26:37.361293+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5906,9 +5906,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "イスラエルが「戦争犯罪」　レバノン攻撃で国連報告書",
+      "link": "https://www.jiji.com/jc/article?k=2026120101155&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T16:26:31.871169+00:00"
+    },
+    {
+      "title": "新年一般参賀の要領発表　宮内庁",
+      "link": "https://www.jiji.com/jc/article?k=2026120200003&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T16:26:31.871144+00:00"
+    },
+    {
+      "title": "スパイ疑惑、情報流出否定へ　米議会証言でエヌビディアＣＥＯ―報道",
+      "link": "https://www.jiji.com/jc/article?k=2026120101186&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T16:26:31.871113+00:00"
+    },
+    {
+      "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
+      "link": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
+      "summary": "IRMAA sneaks up on a lot of people when notices come around the holidays.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-01T16:13:00+00:00"
+    },
+    {
+      "title": "U.S. Natural Gas Futures Rebound With Help From Weather",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e?mod=rss_markets_main",
+      "summary": "U.S. natural gas futures were higher as near-term weather forecasts added some cold.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T16:08:00+00:00"
+    },
     {
       "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
       "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
@@ -5916,6 +5960,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-01T16:03:00+00:00"
+    },
+    {
+      "title": "Why is pop culture dying?",
+      "link": "https://worksinprogress.co/issue/why-is-pop-culture-dying/",
+      "summary": "Article URL: https://worksinprogress.co/issue/why-is-pop-culture-dying/\nComments URL: https://news.ycombinator.com/item?id=50716586\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T16:00:01+00:00"
     },
     {
       "title": "The Forgotten Prehistory of Private Funds",
@@ -6068,6 +6120,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-01T14:25:00+00:00"
+    },
+    {
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "link": "https://gomodel.enterpilot.io/",
+      "summary": "In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod.  I'm grateful for the warm and enthusiastic reactions.Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute.Wait - what is AI gateway ?\nIt's software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with guardrails. Also, with an AI gateway you can talk to all providers / models with one dialect - OpenAI-compatible API or Anthropic-compatible API.What did we ship since April ?\nMCP proxy, guardrails, plugin system, messages/Anthropic-compatible api, rate limits, LiteLLM migration command, 25+ new providers, early enterprise version, and more.This year:\n- LiteLLM was compromised two times\n- PortkeyAI stopped maintaining the open-source project after being acquired by Palo Alto Networks\n- TensorZero stopped operating and return the money to investorsI believe that there is still a huge need for a fast, reliable, AI gateway on the market. Also, I believe that GoModel is the fastest AI gateway on the market with a reasonable set of features as of today. I run an open-source self-reproducible benchmark. Some people ask about it during my first Show HN post (link below).In comparison to LiteLLM:- 17x smaller docker image (23 MB vs 396 MB)- 26x lower p50 latency (gateway overhead)- consumes 23x less memoryThere is still long way ahead, today I'd like to ask - what's stopping you from giving a chance to it in prod? I'd appreciate any feedbackLinks:GitHub: https://github.com/ENTERPILOT/GoModel/April thread: https://news.ycombinator.com/item?id=47849097Benchmark: https://github.com/ENTERPILOT/ai-gateway-reproducible-benchm...\n\nComments URL: https://news.ycombinator.com/item?id=50715415\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T14:24:52+00:00"
     },
     {
       "title": "ベビーシッター利用、１０万円減税　２８年から５年、仕事と両立支援―政府・与党",
