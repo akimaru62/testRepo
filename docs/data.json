@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:39:44.276674+00:00",
+  "generated_at": "2026-12-01T16:49:49.588473+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5914,9 +5914,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
+      "link": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
+      "summary": "These 15 stocks trade at less than half the S&amp;P 500’s forward price-to-sales valuation, and analysts are unanimously bullish.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-01T16:39:00+00:00"
+    },
     {
       "title": "AWS is making a higher standard of security possible",
       "link": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
@@ -6004,6 +6016,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-01T15:39:27+00:00"
+    },
+    {
+      "title": "Cryptopocalypse",
+      "link": "https://www.argmin.net/p/cryptopocalypse",
+      "summary": "Article URL: https://www.argmin.net/p/cryptopocalypse\nComments URL: https://news.ycombinator.com/item?id=50716305\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T15:37:49+00:00"
     },
     {
       "title": "佐藤輝明、カブスが「必要としてくれた」　外野守備にも自信―ＭＬＢ",
