@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:41:27.112473+00:00",
+  "generated_at": "2026-12-01T09:52:12.926826+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5798,9 +5798,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "日産元役員の有罪確定へ　ゴーン元会長報酬隠し―「司法取引」争点、大半無罪・最高裁",
+      "link": "https://www.jiji.com/jc/article?k=2026120100809&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T09:52:07.630029+00:00"
+    },
     {
       "title": "アンソロピック、次期AI開発を延期　安全優先、上場後も姿勢強調",
       "link": "https://www.asahi.com/articles/ASVD12VZ5VD1UHBI02NM.html?ref=rss",
@@ -5874,6 +5886,14 @@
       "published": "2026-12-01T09:02:00+00:00"
     },
     {
+      "title": "It seems a Gemini ban might not be limited to just Gemini",
+      "link": "https://flaviocopes.com/google-ai-account-bans/",
+      "summary": "Article URL: https://flaviocopes.com/google-ai-account-bans/\nComments URL: https://news.ycombinator.com/item?id=50712458\nPoints: 9\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T08:57:09+00:00"
+    },
+    {
       "title": "コメ値下がり でもモチ値上げなぜ",
       "link": "https://news.yahoo.co.jp/pickup/6604693?source=rss",
       "summary": "",
@@ -5909,6 +5929,14 @@
       "title": "Stock Market Today: Stock Futures Edge Up",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
       "summary": "AI recovery looks set to continue",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T08:46:18+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stock Futures Edge Up as Markets Continue to Stabilize",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
+      "summary": "Treasury yields rise ahead of this month's Fed meeting",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-01T08:46:18+00:00"
