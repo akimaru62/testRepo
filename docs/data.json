@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:36:50.732209+00:00",
+  "generated_at": "2026-12-01T11:48:22.104546+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5838,9 +5838,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Sterling Rises After Final U.K. Manufacturing PMI for November Improves",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
+      "summary": "Sterling strengthened after the final S&amp;P Global U.K. manufacturing purchasing manager index increased in November.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T11:46:00+00:00"
+    },
+    {
+      "title": "Stock-market rebounds are a trap, says strategist who warns the bull run has already peaked",
+      "link": "https://www.marketwatch.com/story/stock-market-rebounds-are-a-trap-says-strategist-who-warns-the-bull-run-has-already-peaked-d9c36335?mod=mw_rss_topstories",
+      "summary": "BCA’s Arthur Budaghyan has been bearish for a while, but now sees a rising number of risks such as potential overinvestment in AI capex that’s starting to show up in credit markets.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-01T11:39:00+00:00"
+    },
+    {
+      "title": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
+      "link": "https://www.wsj.com/finance/stocks/the-fed-could-spoil-a-surprisingly-decent-year-for-stocks-5e7c9143?mod=rss_markets_main",
+      "summary": "Plus, happy birthday AI mania",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T11:34:00+00:00"
+    },
     {
       "title": "Investors Seek Shelter in Housing Stocks",
       "link": "https://www.wsj.com/finance/investing/investors-seek-shelter-in-housing-stocks-1766382e?mod=rss_markets_main",
