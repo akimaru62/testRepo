@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:20:59.377171+00:00",
+  "generated_at": "2026-12-01T23:33:58.469434+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6026,9 +6026,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「投資の神様」バフェット氏死去",
+      "link": "https://news.yahoo.co.jp/pickup/6604747?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-01T23:25:42+00:00"
+    },
     {
       "title": "マイケル・ケインさん死去　英俳優、９３歳",
       "link": "https://www.jiji.com/jc/article?k=2026120200173&g=int&m=rss",
@@ -6078,12 +6090,28 @@
       "published": "2026-12-01T23:20:54.746173+00:00"
     },
     {
+      "title": "Warren Buffett dies at 96",
+      "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+      "summary": "Death of former Berkshire Hathaway chief and legendary investor marks end of an era for the conglomerate",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-01T23:20:23+00:00"
+    },
+    {
       "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
       "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
       "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-01T23:16:00+00:00"
+    },
+    {
+      "title": "US approves sweeping overhaul of energy infrastructure development",
+      "link": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
+      "summary": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-01T23:15:17+00:00"
     },
     {
       "title": "《馬喰町駅突き落とし事件》容疑者は本当に｢誰でもよかった｣わけではない　犯罪の\"わかりやすい説明\"に飛びつく危うさ | ライフ | 東洋経済オンライン",
@@ -6100,6 +6128,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-01T23:15:00+00:00"
+    },
+    {
+      "title": "Warren Buffett has Died",
+      "link": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "summary": "Article URL: https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676\nComments URL: https://news.ycombinator.com/item?id=50722372\nPoints: 120\n# Comments: 11",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T23:09:16+00:00"
     },
     {
       "title": "独自調査！国内保険業界の最新採用トレンド　優秀層の獲得に向け､採用数も初任給も拡充へ | ビジネス | 東洋経済オンライン",
@@ -6222,6 +6258,14 @@
       "published": "2026-12-01T22:21:00+00:00"
     },
     {
+      "title": "The Moat Is Sinking",
+      "link": "https://sharamp.com/personal/moat/",
+      "summary": "Article URL: https://sharamp.com/personal/moat/\nComments URL: https://news.ycombinator.com/item?id=50721809\nPoints: 7\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T22:15:36+00:00"
+    },
+    {
       "title": "馬喰町駅ホームで１５分間、突き落とす人物色か　逮捕の男、防犯カメラに姿―警視庁",
       "link": "https://www.jiji.com/jc/article?k=2026120200126&g=soc&m=rss",
       "summary": "",
@@ -6276,6 +6320,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-01T21:47:59.489677+00:00"
+    },
+    {
+      "title": "Writing a primitive Forth in JavaScript (2024)",
+      "link": "https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/",
+      "summary": "Article URL: https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/\nComments URL: https://news.ycombinator.com/item?id=50721507\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T21:47:38+00:00"
     },
     {
       "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
@@ -6748,6 +6800,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-01T18:22:00+00:00"
+    },
+    {
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "summary": "https://x.com/drmichaellevin/status/2097681695856058801https://www.mdpi.com/2409-9287/11/5/161\n\nComments URL: https://news.ycombinator.com/item?id=50718594\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T18:05:55+00:00"
     },
     {
       "title": "The ‘intelligence explosion’ must be contained",
