@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:05:26.996360+00:00",
+  "generated_at": "2026-12-01T19:21:01.503745+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5950,9 +5950,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "防衛力変革へ「必要な予算達成」　自民大綱案、規模は示さず",
+      "link": "https://www.jiji.com/jc/article?k=2026120101019&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T19:20:56.427080+00:00"
+    },
+    {
+      "title": "東京写真記者協会の各賞決定",
+      "link": "https://www.jiji.com/jc/article?k=2026120200079&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T19:20:56.427044+00:00"
+    },
+    {
+      "title": "Gold Settles Lower As Yields, U.S. Dollar Rise",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
+      "summary": "Gold futures gave up early gains and settled lower as higher real interest rates, hawkish Fed repricing and dollar strength weigh.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T19:13:00+00:00"
+    },
+    {
+      "title": "Schumer promises ‘economic populism’ agenda as next US Senate leader",
+      "link": "https://www.ft.com/content/d39bc5b5-da8e-4fad-9876-1d940b36f434?syn-25a6b1a6=1",
+      "summary": "New York senator wins re-election after seeing off challenge from party’s progressive wing",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-01T19:11:32+00:00"
+    },
     {
       "title": "Comex Gold Settles 1.03% Lower at $3600.40",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
@@ -6034,12 +6070,28 @@
       "published": "2026-12-01T17:52:57+00:00"
     },
     {
+      "title": "Introducing Amazon Ergo, a frontier open weights model",
+      "link": "https://www.aboutamazon.com/amazon-ergo",
+      "summary": "Article URL: https://www.aboutamazon.com/amazon-ergo\nComments URL: https://news.ycombinator.com/item?id=50718402\nPoints: 71\n# Comments: 12",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T17:52:30+00:00"
+    },
+    {
       "title": "AWS builds for more ambitious agents",
       "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
       "summary": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
       "source": "AWS ブログ (AWS)",
       "category": "テクノロジー",
       "published": "2026-12-01T17:52:24+00:00"
+    },
+    {
+      "title": "Nuclear threats are not deterring anyone anymore",
+      "link": "https://www.ft.com/content/65e7794b-f659-4455-92f2-cbb53e5982dd",
+      "summary": "Ukraine has shown that Putin’s brandishing of his atomic arsenal will not stop conventional attacks on Russian territory",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-01T17:37:50+00:00"
     },
     {
       "title": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
