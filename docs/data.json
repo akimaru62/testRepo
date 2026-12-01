@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:07:17.430638+00:00",
+  "generated_at": "2026-12-01T17:23:22.811347+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5922,9 +5922,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "中朝友好を確認、対米も協議か　金正恩氏と習主席が首脳会談―厳重警備下で初の国賓訪問",
+      "link": "https://www.jiji.com/jc/article?k=2026120100671&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T17:23:16.323821+00:00"
+    },
+    {
+      "title": "Gold Down on Stronger Dollar, Rate-Hike Bets",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
+      "summary": "Gold prices remained pressured by a stronger U.S. dollar and growing expectations of further rate hikes by the Federal Reserve.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T17:06:00+00:00"
+    },
     {
       "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
       "link": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
@@ -6022,7 +6042,23 @@
       "published": "2026-12-01T15:45:00+00:00"
     },
     {
+      "title": "Anthropic suspended us in the most critical time of the year",
+      "link": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "summary": "Article URL: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/\nComments URL: https://news.ycombinator.com/item?id=50716345\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T15:41:50+00:00"
+    },
+    {
       "title": "The three key questions facing Jensen Huang on Capitol Hill",
+      "link": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1",
+      "summary": "Nvidia chief to be grilled on his extramarital relationship with alleged Chinese spy",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-01T15:39:27+00:00"
+    },
+    {
+      "title": "The three crucial questions facing Jensen Huang on Capitol Hill",
       "link": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1",
       "summary": "Nvidia chief to be grilled on his extramarital relationship with alleged Chinese spy",
       "source": "Financial Times",
