@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:36:14.413359+00:00",
+  "generated_at": "2026-12-01T19:48:37.235991+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5958,6 +5958,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6205,6 +6209,14 @@
       "title": "Claude's 5-minute timer is 23% of your coding bill",
       "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
       "summary": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache\nComments URL: https://news.ycombinator.com/item?id=50717029\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T16:27:59+00:00"
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache\nComments URL: https://news.ycombinator.com/item?id=50717029\nPoints: 217\n# Comments: 94",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-01T16:27:59+00:00"
