@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:28:27.252290+00:00",
+  "generated_at": "2026-12-01T18:47:12.493501+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5942,9 +5942,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Comex Gold Settles 1.03% Lower at $3600.40",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
+      "summary": "Gold settled 1% lower and silver fell 0.3%, with both metals down for a second-consecutive session.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T18:40:00+00:00"
+    },
     {
       "title": "「司法取引」８年で８件　トクリュウに活用方針、課題も―日産元会長報酬隠し事件",
       "link": "https://www.jiji.com/jc/article?k=2026120100909&g=soc&m=rss",
@@ -5984,6 +5996,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-01T17:56:00+00:00"
+    },
+    {
+      "title": "Amazon Ergo",
+      "link": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+      "summary": "Article URL: https://huggingface.co/collections/Amazon-FMR/amazon-ergo\nComments URL: https://news.ycombinator.com/item?id=50718454\nPoints: 38\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T17:55:56+00:00"
     },
     {
       "title": "Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
