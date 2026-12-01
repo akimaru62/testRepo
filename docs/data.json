@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:23:22.811347+00:00",
+  "generated_at": "2026-12-01T17:37:24.424357+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5926,6 +5926,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -5936,6 +5940,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-01T17:23:16.323821+00:00"
+    },
+    {
+      "title": "Oil Prices Soar Amid Persistent Middle East Attacks",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e?mod=rss_markets_main",
+      "summary": "Oil prices jumped, extending earlier gains as mounting attacks on shipping in the Persian Gulf overshadowed expectations of a surplus.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T17:23:00+00:00"
     },
     {
       "title": "Gold Down on Stronger Dollar, Rate-Hike Bets",
