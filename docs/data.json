@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:06:57.310202+00:00",
+  "generated_at": "2026-12-01T21:23:18.724671+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5982,9 +5982,85 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "首相動静（１２月１日）",
+      "link": "https://www.jiji.com/jc/article?k=2026120100202&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T21:23:13.776619+00:00"
+    },
+    {
+      "title": "ホームで１５分間物色か　逮捕の男、防犯カメラに姿―ＪＲ駅突き落とし・警視庁",
+      "link": "https://www.jiji.com/jc/article?k=2026120200126&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T21:23:13.776611+00:00"
+    },
+    {
+      "title": "米フォード、独で車両生産終了へ　２８年６月、ＥＶ販売不振",
+      "link": "https://www.jiji.com/jc/article?k=2026120200134&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T21:23:13.776599+00:00"
+    },
+    {
+      "title": "【独自】「翌日以降まで自宅に」　逮捕の男、女子生徒連れ帰宅後―宮城２遺体・神奈川県警",
+      "link": "https://www.jiji.com/jc/article?k=2026120200123&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-01T21:23:13.776565+00:00"
+    },
+    {
+      "title": "U.S. Stocks Rise on Continued AI Strength",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-on-continued-ai-strength-3035cd33?mod=rss_markets_main",
+      "summary": "U.S. stocks rose as traders continued a rotation back into artificial-intelligence bets, even as a resurgence in oil prices and Treasury yields kept a lid on gains.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T21:20:00+00:00"
+    },
+    {
+      "title": "高市首相の｢ビジュアル支出576万円｣に批判殺到…選挙の追い風にもなった《見た目戦略》が､急に叩かれ始めたワケ | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966435?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "高市首相の｢見た目｣に多額の政治資金が使われていた事実が波紋を広げています。見た目を整えること自体は評価される一方､その費用や舞台裏が明るみに出ると､なぜ世論の評価が一変するのでしょうか？",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-01T21:15:00+00:00"
+    },
+    {
+      "title": "A permitting-reform bill for energy projects is poised to become law — and generate higher costs for AI data centers",
+      "link": "https://www.marketwatch.com/story/a-permitting-reform-bill-for-energy-projects-is-poised-to-become-law-and-generate-higher-costs-for-ai-data-centers-f290246e?mod=mw_rss_topstories",
+      "summary": "Here’s why the closely watched legislation matters to investors.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-01T21:13:00+00:00"
+    },
+    {
+      "title": "Oil Futures Gain as Market Adds Back Middle East Risk Premium",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e?mod=rss_markets_main",
+      "summary": "Oil posted solid gains as continuing attacks in the Middle East prompted the market to return some of the risk premium subtracted by expectations of a global supply surplus.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T21:10:00+00:00"
+    },
+    {
+      "title": "U.S. Natural Gas Futures Gain on Colder Weather Forecasts",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e?mod=rss_markets_main",
+      "summary": "U.S. natural gas futures settled higher as mild near-term weather forecasts turned a little colder, raising expected heating demand.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-01T21:07:00+00:00"
+    },
     {
       "title": "住宅ローン返せず自宅の競売が増加「地獄の制度」と同じ失敗の恐れも",
       "link": "https://www.asahi.com/articles/ASVD10GKVVD1ULFA025M.html?ref=rss",
@@ -6008,6 +6084,46 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-01T21:06:51.780059+00:00"
+    },
+    {
+      "title": "世間はスルーした｢NGINXの脆弱性｣が実はやばい…これだけでキケン度がわかるニュース見出しの《赤信号ワード4つ》 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966427?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "首相が警告したPHPに続き､｢NGINX｣の欠陥に政府が緊急警告。世間の反応は静かでしたが､用語が難しいからといってスルーするのは禁物です。危険度は見出しでわかります。その4つのワードと､対策の立て…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-01T21:05:00+00:00"
+    },
+    {
+      "title": "〈世界の成長センター〉ASEANの2027年4.8%成長を制約する｢4つの摩擦｣とは？ 変化に追いつかぬインフラと制度 | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966392?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "2027年も成長が期待されるASEAN。しかし､その道のりは地政学リスクやAI投資､若者の雇用､気候変動､そして金融デジタル化という\"摩擦\"に満ちています。これら成長のカギを握る課題にどう挑むべきか…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-01T21:00:00+00:00"
+    },
+    {
+      "title": "ファナック創業家､安川電機も大注目する鴻海｢フィジカルAI｣のすごみ･･･踊るロボではなく工場で働く現実目線の戦い方 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966378?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "AIサーバーとEV（電気自動車）が主役のはずの会場に、名だたる日本企業の顔ぶれがひときわ目立つ一角があった。10月末、台北市で開かれた鴻海（ホンハイ）精密工業の技術展示会「フォックスコン・テクノロジ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-01T21:00:00+00:00"
+    },
+    {
+      "title": "｢チェーンで一番マズい｣と物議→リュウジ検証でさらに議論…家系チェーン｢壱角家｣でグルメライターが見た\"まさかの光景\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966261?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "SNSで｢マズい｣と物議を醸す家系ラーメンチェーン｢壱角家｣。実際に店舗を訪れた筆者が､巷の批判や味の実態､コスパや業績悪化の背景までを本音でレポートします。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-01T21:00:00+00:00"
+    },
+    {
+      "title": "生命保険トップに聞く　住友生命 高田幸徳社長｢バイタリティが主力商品に 『拡･保険』が成長コンセプト｣ | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966172?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "保険業界が歴史的な転換期を迎える中､法改正やAI､インフレなど大きな変化にどう対応するのか。営業や商品戦略の見直し､健康や地域社会との連携､そして非保険領域への挑戦まで､住友生命の新たな取り組みに迫…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-01T21:00:00+00:00"
     },
     {
       "title": "ヨーロッパで動き始めた税･国債に頼らない防衛ラベル債や個人向け防衛ファンドなどが今後の防衛費を賄う｢第3の道｣に | 政治・経済・投資 | 東洋経済オンライン",
