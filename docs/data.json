@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:31:33.542272+00:00",
+  "generated_at": "2026-12-01T02:53:34.790581+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -5702,9 +5702,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "餃子 2つの「王将」で異なる利益",
+      "link": "https://news.yahoo.co.jp/pickup/6604658?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-01T02:37:57+00:00"
+    },
     {
       "title": "ドジャース、右腕ホームズ獲得　ＭＬＢ",
       "link": "https://www.jiji.com/jc/article?k=2026120100281&g=spo&m=rss",
@@ -5794,6 +5806,14 @@
       "published": "2026-12-01T02:00:00+00:00"
     },
     {
+      "title": "Post-quantum cryptography is still safe",
+      "link": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "summary": "Article URL: https://blog.cloudflare.com/pq-is-still-safe/\nComments URL: https://news.ycombinator.com/item?id=50709585\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T01:34:31+00:00"
+    },
+    {
       "title": "Gold Slips on Stronger Dollar, Hawkish Fed Expectations",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
       "summary": "Gold declined in Asian trade. An upward trend in the dollar and growing expectations that the Fed will maintain a tighter monetary-policy stance could be pressuring the precious metal, XS.com said.",
@@ -5872,6 +5892,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-01T00:51:07+00:00"
+    },
+    {
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "link": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "summary": "Article URL: https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia\nComments URL: https://news.ycombinator.com/item?id=50709211\nPoints: 16\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T00:50:51+00:00"
     },
     {
       "title": "大宮マルイ閉店へ 44年の歴史に幕",
