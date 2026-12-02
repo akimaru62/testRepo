@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:08:09.170830+00:00",
+  "generated_at": "2026-12-02T03:27:37.433114+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6070,6 +6070,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6080,6 +6084,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T10:00:00+00:00"
+    },
+    {
+      "title": "米下院外交委員長はフアン氏がスパイ疑惑に関し「知らない」「覚えていない」と繰り返したと明らかにした",
+      "link": "https://www.jiji.com/jc/article?k=2026120200434&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T03:27:33.616542+00:00"
+    },
+    {
+      "title": "米大リーグ、ロックアウト突入　ＭＬＢトップ「交渉加速のため」",
+      "link": "https://www.jiji.com/jc/article?k=2026120200246&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T03:27:33.616529+00:00"
+    },
+    {
+      "title": "ＡＩ端末を発売　米で４万８０００円―メタ",
+      "link": "https://www.jiji.com/jc/article?k=2026120200365&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T03:27:33.616487+00:00"
     },
     {
       "title": "｢視聴率を下げる気か！｣と責められたTVer､｢鬼門｣と呼ばれたベネッセのUdemy…逆風を越えた2人の【謙虚で真摯な】巻き込み術 | キャリア・教育 | 東洋経済オンライン",
@@ -6144,6 +6172,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-02T02:31:24.484191+00:00"
+    },
+    {
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "link": "https://github.com/Vinay-Umrethe/heretic",
+      "summary": "Article URL: https://github.com/Vinay-Umrethe/heretic\nComments URL: https://news.ycombinator.com/item?id=50724245\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T02:30:49+00:00"
     },
     {
       "title": "Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett",
