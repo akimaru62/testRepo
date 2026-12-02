@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:41:29.686540+00:00",
+  "generated_at": "2026-12-02T09:52:22.104383+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6162,6 +6162,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6204,6 +6208,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T10:00:00+00:00"
+    },
+    {
+      "title": "「株主時代」築いた資本主義の巨人　取材した記者が見たバフェット氏",
+      "link": "https://www.asahi.com/articles/ASVD22VK7VD2ULFA012M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-02T09:52:18.484331+00:00"
+    },
+    {
+      "title": "Nasdaq Futures Weaken as Investors Parse Nvidia CEO’s Testimony",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?mod=rss_markets_main",
+      "summary": "Chip stocks had powered the Nasdaq higher in the previous session, but futures weakened as Huang’s testimony a day earlier undermined the artificial-intelligence trade’s cautious rebound.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T09:50:00+00:00"
+    },
+    {
+      "title": "円下落 一時1ドル161円台前半に",
+      "link": "https://news.yahoo.co.jp/pickup/6604825?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-02T09:46:27+00:00"
+    },
+    {
+      "title": "Italian Regulator Approves Intesa’s Takeover of Monte dei Paschi With Conditions",
+      "link": "https://www.wsj.com/business/deals/italian-regulator-approves-intesas-takeover-of-monte-dei-paschi-with-conditions-63d4edb4?mod=rss_markets_main",
+      "summary": "The regulator imposed conditions after finding that the deal could significantly impede competition in some local markets.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T09:45:00+00:00"
     },
     {
       "title": "渡辺被告に死刑求刑　強盗致死罪で異例―「ルフィ」事件リーダー格・東京地裁",
@@ -7199,6 +7235,14 @@
     },
     {
       "title": "Warren Buffett, investor and philanthropist, 1930-2026",
+      "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
+      "summary": "Singular force in the US economy and markets became a hero to followers around the world",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T00:13:22+00:00"
+    },
+    {
+      "title": "How the ‘Oracle of Omaha’ became the world’s greatest investor",
       "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
       "summary": "Singular force in the US economy and markets became a hero to followers around the world",
       "source": "Financial Times",
