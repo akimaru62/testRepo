@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:21:46.079921+00:00",
+  "generated_at": "2026-12-02T19:36:25.379515+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6310,6 +6310,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6354,12 +6358,36 @@
       "published": "2026-12-02T19:02:00+00:00"
     },
     {
+      "title": "Truss: A programming language optimized for agent-written software",
+      "link": "https://github.com/finiteloop/truss",
+      "summary": "Article URL: https://github.com/finiteloop/truss\nComments URL: https://news.ycombinator.com/item?id=50733838\nPoints: 11\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T18:51:35+00:00"
+    },
+    {
+      "title": "NPM crossed 1T monthly downloads in September",
+      "link": "https://jonchurch.com/npm-global-trend/",
+      "summary": "Article URL: https://jonchurch.com/npm-global-trend/\nComments URL: https://news.ycombinator.com/item?id=50733695\nPoints: 8\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T18:45:29+00:00"
+    },
+    {
       "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
       "link": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
       "summary": "A Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-02T18:44:00+00:00"
+    },
+    {
+      "title": "Zig gets improved float parser/formatter",
+      "link": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793\nComments URL: https://news.ycombinator.com/item?id=50733624\nPoints: 19\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T18:42:21+00:00"
     },
     {
       "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
@@ -6378,12 +6406,36 @@
       "published": "2026-12-02T18:33:00+00:00"
     },
     {
+      "title": "How do you build securely when AI is writing more of the code?",
+      "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.\nThe post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "category": "開発者向け",
+      "published": "2026-12-02T18:30:34+00:00"
+    },
+    {
       "title": "Transportation stocks are having a banner year. These 11 stocks get high marks from analysts.",
       "link": "https://www.marketwatch.com/story/11-highly-rated-stocks-in-a-red-hot-sector-that-often-gets-overlooked-2a2a4290?mod=mw_rss_topstories",
       "summary": "Investors are moving toward a group of slower-growing companies whose profit margins are expected to improve greatly over the next two years amid signs the economy is strengthening.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-02T18:24:00+00:00"
+    },
+    {
+      "title": "OverTheWire War Games",
+      "link": "https://overthewire.org/wargames/",
+      "summary": "Article URL: https://overthewire.org/wargames/\nComments URL: https://news.ycombinator.com/item?id=50733228\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T18:23:48+00:00"
+    },
+    {
+      "title": "AI Adoption Is an Org Design Problem",
+      "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem\nComments URL: https://news.ycombinator.com/item?id=50733215\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T18:22:32+00:00"
     },
     {
       "title": "Kagi Us-East4 Outage",
@@ -6402,6 +6454,14 @@
       "published": "2026-12-02T18:16:11+00:00"
     },
     {
+      "title": "Meta Announces IRL App",
+      "link": "https://irl.meta.com/",
+      "summary": "Article URL: https://irl.meta.com/\nComments URL: https://news.ycombinator.com/item?id=50732953\nPoints: 10\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T18:07:08+00:00"
+    },
+    {
       "title": "The end of freelance web development",
       "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
       "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me\nComments URL: https://news.ycombinator.com/item?id=50732864\nPoints: 7\n# Comments: 0",
@@ -6416,6 +6476,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-02T17:54:06+00:00"
+    },
+    {
+      "title": "How I Made a RISC-V CPU in Minecraft",
+      "link": "https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/",
+      "summary": "Article URL: https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/\nComments URL: https://news.ycombinator.com/item?id=50732698\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T17:49:36+00:00"
     },
     {
       "title": "Fortnite is now available on Linux through Proton",
@@ -6448,6 +6516,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-02T17:24:35+00:00"
+    },
+    {
+      "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
+      "link": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
+      "summary": "Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T17:24:23+00:00"
     },
     {
       "title": "Aftermath of Jensen Huang Testimony Stalls Tech-Stock Rebound",
