@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:51:30.741515+00:00",
+  "generated_at": "2026-12-02T06:11:27.253061+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6114,6 +6114,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6124,6 +6128,46 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T10:00:00+00:00"
+    },
+    {
+      "title": "ジョン・ウェイン空港、改称へ　過去の差別発言影響か―米加州オレンジ郡",
+      "link": "https://www.jiji.com/jc/article?k=2026120200649&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T06:11:23.054979+00:00"
+    },
+    {
+      "title": "「ルフィ」事件の渡辺被告に死刑求刑　リーダー格、強盗致死罪―東京地裁",
+      "link": "https://www.jiji.com/jc/article?k=2026120200645&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T06:11:23.054926+00:00"
+    },
+    {
+      "title": "しまむらが新ロゴ「S」モチーフ",
+      "link": "https://news.yahoo.co.jp/pickup/6604789?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-02T06:09:38+00:00"
+    },
+    {
+      "title": "財政資金対民間収支（令和8年12月見込）",
+      "link": "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202612a.pdf",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-02T06:00:00+00:00"
+    },
+    {
+      "title": "財政資金対民間収支（令和8年11月中実績）の概要",
+      "link": "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202611gaiyo.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-02T06:00:00+00:00"
     },
     {
       "title": "「脱ホルムズ」へ原油調達を多角化　追加コストに交付金、関連法成立",
