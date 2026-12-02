@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:30:01.342273+00:00",
+  "generated_at": "2026-12-02T18:49:19.016982+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6298,9 +6298,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
+      "link": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+      "summary": "A Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-02T18:44:00+00:00"
+    },
+    {
+      "title": "U.K.-Based Crypto Market Maker Wins New York License in 24/7 Trading Push",
+      "link": "https://www.wsj.com/business/u-k-based-crypto-market-maker-wins-new-york-license-in-24-7-trading-push-8109305e?mod=rss_markets_main",
+      "summary": "B2C2 has secured a license to operate in New York, as it looks to take on its U.S. rivals to become a liquidity-provider of choice in the new world of round-the-clock trading.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T18:33:00+00:00"
+    },
     {
       "title": "Transportation stocks are having a banner year. These 11 stocks get high marks from analysts.",
       "link": "https://www.marketwatch.com/story/11-highly-rated-stocks-in-a-red-hot-sector-that-often-gets-overlooked-2a2a4290?mod=mw_rss_topstories",
@@ -6316,6 +6336,22 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-02T18:17:12+00:00"
+    },
+    {
+      "title": "Laravel Go",
+      "link": "https://github.com/laravel/go",
+      "summary": "Article URL: https://github.com/laravel/go\nComments URL: https://news.ycombinator.com/item?id=50733083\nPoints: 32\n# Comments: 19",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T18:16:11+00:00"
+    },
+    {
+      "title": "The end of freelance web development",
+      "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me\nComments URL: https://news.ycombinator.com/item?id=50732864\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T18:00:41+00:00"
     },
     {
       "title": "Subminute CI",
@@ -6478,6 +6514,14 @@
       "published": "2026-12-02T16:23:29+00:00"
     },
     {
+      "title": "SubQSavant: 4M Context Window LLM",
+      "link": "https://subq.ai/",
+      "summary": "Article URL: https://subq.ai/\nComments URL: https://news.ycombinator.com/item?id=50731233\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T16:21:27+00:00"
+    },
+    {
       "title": "Finding faster quantum algorithms with agents and formal verification",
       "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "summary": "Article URL: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/\nComments URL: https://news.ycombinator.com/item?id=50731215\nPoints: 5\n# Comments: 0",
@@ -6510,6 +6554,14 @@
       "published": "2026-12-02T16:04:33+00:00"
     },
     {
+      "title": "AI 'prepping' for the medium term",
+      "link": "https://anil.recoil.org/notes/ai-prepping",
+      "summary": "Article URL: https://anil.recoil.org/notes/ai-prepping\nComments URL: https://news.ycombinator.com/item?id=50730923\nPoints: 102\n# Comments: 102",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T16:04:33+00:00"
+    },
+    {
       "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
       "link": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
       "summary": "“Buying a home is a key event for many couples as they consider engagement,” Signet’s CEO says.",
@@ -6529,6 +6581,14 @@
       "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
       "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\nComments URL: https://news.ycombinator.com/item?id=50730738\nPoints: 89\n# Comments: 33",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T15:52:27+00:00"
+    },
+    {
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\nComments URL: https://news.ycombinator.com/item?id=50730738\nPoints: 715\n# Comments: 483",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-02T15:52:27+00:00"
@@ -6708,6 +6768,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-02T13:52:00+00:00"
+    },
+    {
+      "title": "Friends don't let friends build search on object stores",
+      "link": "https://www.unum.cloud/blog/usearch-v3-for-cpus-gpus-ssds",
+      "summary": "Article URL: https://www.unum.cloud/blog/usearch-v3-for-cpus-gpus-ssds\nComments URL: https://news.ycombinator.com/item?id=50728913\nPoints: 5\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T13:41:42+00:00"
     },
     {
       "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
