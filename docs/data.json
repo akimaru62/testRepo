@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:22:31.246999+00:00",
+  "generated_at": "2026-12-02T15:37:25.447584+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6250,6 +6250,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6278,6 +6282,14 @@
       "published": "2026-12-02T17:00:00+00:00"
     },
     {
+      "title": "Is it rude to ask people to give me cash — and only cash — this Christmas?",
+      "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
+      "summary": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-02T15:30:00+00:00"
+    },
+    {
       "title": "エヌビディアＣＥＯ、半導体の中国流出認める 米民主党議員が声明",
       "link": "https://www.jiji.com/jc/article?k=20261202049654a&g=afp&m=rss",
       "summary": "",
@@ -6300,6 +6312,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-02T15:22:26.566785+00:00"
+    },
+    {
+      "title": "Berkshire Hathaway’s stock falls — why Buffett thought it would rise after his passing",
+      "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+      "summary": "Buffett said once he thought the stock would rise after he passed, because investors would start speculating about a potential breakup of the company.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-02T15:22:00+00:00"
     },
     {
       "title": "The Lessons Jamie Dimon and Other Business Titans Took From Warren Buffett",
