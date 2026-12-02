@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:48:15.523216+00:00",
+  "generated_at": "2026-12-02T23:07:08.833294+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6378,9 +6378,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://cloud.google.com/blog/rss",
+      "error": "503 Server Error: Service Unavailable for url: https://cloud.google.com/blog/rss"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米フォード SUV70万台をリコール",
+      "link": "https://news.yahoo.co.jp/pickup/6604862?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-02T23:02:51+00:00"
+    },
+    {
+      "title": "｢上から見られている気が…｣妻を亡くした彼の部屋でバックハグ､好きなのに拒んだ40歳女性の今《大人のリアル婚活》 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966209?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "結婚相手に離婚歴がある､妻を亡くしている……。40代以降の婚活では珍しいことではありません。相手が重ねてきた過去と､どう折り合いをつけるのか。迷いを抱えて仲人のもとを訪れた2人の女性が出した答えとは…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-02T23:00:00+00:00"
+    },
+    {
+      "title": "脅威ハンティングとは何か､企業に求められる｢自ら脅威を探し出す｣サイバーセキュリティ対策 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966341?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "企業を狙うサイバー攻撃は年々巧妙化し､従来のセキュリティ対策だけでは脅威を完全に防ぎきれない。そこで注目されているの｢脅威ハンティング｣。見えない脅威をどう発見し､組織のセキュリティ力を高めていくべ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-02T22:45:00+00:00"
+    },
     {
       "title": "専属契約巡りウーバー聴取 公取委",
       "link": "https://news.yahoo.co.jp/pickup/6604861?source=rss",
@@ -6409,6 +6441,14 @@
       "title": "吸い込まれそうな｢青い井戸｣に澄みわたる水面…\"ドブ川\"も復活した静岡･三島の水辺が大バズ､人が押し寄せる《納得のワケ》 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966290?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "静岡県清水町の青い井戸｢ブルーホール｣をはじめ､富士山の恵みが湧き出る柿田川周辺を巡る旅。驚くほど澄みわたる水､神秘的なスポット､地元の名物料理との出会いが､心も身体も癒やすひとときに…。清流の美し…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-02T22:30:00+00:00"
+    },
+    {
+      "title": "｢生首｣が浮かんでいると見えた夜…静岡･三島のドブ川を｢名水百選｣に変えた県庁職員､1万2000人で企業に迫った\"水を返せ\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966291?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "かつて悪臭を放ち､ゴミに埋もれていた静岡県三島市の源兵衛川。現在の清らかな姿へ再生させた立役者､渡辺豊博さんの30年以上にわたる執念と行動を取材しました。美しい水辺は､いかにして生まれ変わったのでし…",
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-02T22:30:00+00:00"
