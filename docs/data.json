@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:29:30.442337+00:00",
+  "generated_at": "2026-12-02T08:46:51.985276+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6146,6 +6146,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6188,6 +6192,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T10:00:00+00:00"
+    },
+    {
+      "title": "円相場下落、一時1ドル160円台後半に　約4カ月ぶりの円安水準",
+      "link": "https://www.asahi.com/articles/ASVD22R6YVD2ULFA00KM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-02T08:46:47.744964+00:00"
+    },
+    {
+      "title": "ローソンで出来たてラーメン 実証",
+      "link": "https://news.yahoo.co.jp/pickup/6604804?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-02T08:31:04+00:00"
     },
     {
       "title": "カナダ首相「恥ずべき決定」　飛び込みＷ杯の開催地変更に",
@@ -6267,6 +6287,14 @@
       "summary": "",
       "source": "日本銀行",
       "category": "公的機関",
+      "published": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "title": "パナソニックHD絶好調、なぜ？　「家電は苦戦」「半導体は撤退」なのに……42年ぶり「過去最高益」予想のウラ側",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/02/news020.html",
+      "summary": "パナソニックHDは、2026年度通期が「過去最高益」になると見込む。実現すれば42年ぶりの最高益更新となる。しかし半導体からは撤退しており、創業時からの顔である家電も苦戦中だ。同社は何で稼いでいるのか。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
       "published": "2026-12-02T08:00:00+00:00"
     },
     {
