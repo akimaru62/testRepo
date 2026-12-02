@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:26:44.012519+00:00",
+  "generated_at": "2026-12-02T16:41:45.409036+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6266,6 +6266,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6294,6 +6298,22 @@
       "published": "2026-12-02T17:00:00+00:00"
     },
     {
+      "title": "AWS helps agents do more with your data",
+      "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "summary": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.",
+      "source": "AWS ブログ (AWS)",
+      "category": "テクノロジー",
+      "published": "2026-12-02T16:31:02+00:00"
+    },
+    {
+      "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+      "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+      "summary": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-02T16:31:00+00:00"
+    },
+    {
       "title": "そあいさん「若い人に夢を」　ノーベル賞授賞式へ出発―羽田空港",
       "link": "https://www.jiji.com/jc/article?k=2026120201110&g=soc&m=rss",
       "summary": "",
@@ -6308,6 +6328,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-02T16:26:39.313003+00:00"
+    },
+    {
+      "title": "Huang urges faster AI development in first public appearance since Nvidia crisis",
+      "link": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb",
+      "summary": "Chief executive appeared to make light of brief exile from chipmaker at Washington conference",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T16:14:02+00:00"
     },
     {
       "title": "U.S. Crude Oil Stockpiles Extend Build to Four Weeks",
@@ -6412,6 +6440,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-02T15:06:00+00:00"
+    },
+    {
+      "title": "Google’s former top scientist raises $1.2bn for AI start-up",
+      "link": "https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235?syn-25a6b1a6=1",
+      "summary": "Investor in Jeffrey Dean’s Discovery Loop predicts it could be ‘the most valuable company in the world’",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T15:01:42+00:00"
     },
     {
       "title": "Tech Rebound Stalls After Jensen Huang’s Testimony",
@@ -6588,6 +6624,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-02T13:00:32+00:00"
+    },
+    {
+      "title": "Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’",
+      "link": "https://www.ft.com/content/0a5bd700-31c4-43a3-9dbb-b2a6ee0dfcfb?syn-25a6b1a6=1",
+      "summary": "US firm expects rising infrastructure spending, combined with higher interest rates, to open up investment opportunities",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T13:00:08+00:00"
     },
     {
       "title": "Domino’s might need more chicken if it wants to win the pizza wars, analyst says",
