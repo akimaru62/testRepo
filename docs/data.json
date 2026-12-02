@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:07:16.045215+00:00",
+  "generated_at": "2026-12-02T22:22:37.542225+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6362,9 +6362,81 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://cloud.google.com/blog/rss",
+      "error": "503 Server Error: Service Unavailable for url: https://cloud.google.com/blog/rss"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "金正恩氏、天津の都市計画視察　北朝鮮",
+      "link": "https://www.jiji.com/jc/article?k=2026120300160&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T22:22:33.186341+00:00"
+    },
+    {
+      "title": "骨格筋組織の収縮力アップ　添加剤開発、ロボット応用に期待―東大院",
+      "link": "https://www.jiji.com/jc/article?k=2026120300136&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T22:22:33.186313+00:00"
+    },
+    {
+      "title": "外為特会の剰余金、消費減税の財源に　「ほくほく」運用でも危うさ",
+      "link": "https://www.asahi.com/articles/ASVD236Q0VD2ULFA00JM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-02T22:22:32.944723+00:00"
+    },
+    {
+      "title": "商品づくりAIが助っ人　江戸小紋の技術継承、コンビニスイーツ発案",
+      "link": "https://www.asahi.com/articles/ASVCN4R16VCNULFA01GM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-02T22:22:32.944711+00:00"
+    },
+    {
+      "title": "充電1回で台湾縦断の鴻海EV　テスラより安い秘訣はスマホに共通点",
+      "link": "https://www.asahi.com/articles/ASVCV3HBKVCVULFA02PM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-02T22:22:32.944677+00:00"
+    },
+    {
+      "title": "Opinion | Warren Buffet Made an Investor of Me",
+      "link": "https://www.wsj.com/opinion/warren-buffet-made-an-investor-of-me-67d2cfde?mod=rss_markets_main",
+      "summary": "He said he would ‘tap dance’ to work, he loved it so much.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T22:16:00+00:00"
+    },
+    {
+      "title": "｢お風呂に入りますよ､熱いですか｣というヘルパーとの会話が《客観的な基準》を疑う\"戦う哲学者\"にとって一番快適な訳 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966336?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "身体の不自由さや孤独､日常生活の変化に直面しながらも､｢客観的な基準｣や｢善悪｣､｢自己｣という概念そのものに深く懐疑の目を向ける中島義道氏。信じてきた価値観が揺らぐ中で､私たちは何を拠り所に生きる…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-02T22:15:00+00:00"
+    },
+    {
+      "title": "Cahill Gordon Is the Latest Storied Law Firm Fighting for Its Future",
+      "link": "https://www.wsj.com/business/cahill-gordon-is-the-latest-storied-law-firm-fighting-for-its-future-accfd933?mod=rss_markets_main",
+      "summary": "The century-old firm is trying to merge with a larger rival, but those efforts have hit roadblocks as industry convulsions continue.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T22:12:00+00:00"
+    },
     {
       "title": "｢ゴルチエのミニスカ｣で就活…ホテルで2〜3回食事しただけで内定した女性が振り返る\"バブル最後の年\"の就職事情 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966052?utm_source=rss&utm_medium=http&utm_campaign=link_back",
