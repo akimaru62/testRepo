@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:01:09.983709+00:00",
+  "generated_at": "2026-12-02T01:30:36.641828+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6042,6 +6042,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7b4b6dc64c20>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6054,12 +6062,100 @@
       "published": "2026-12-02T10:00:00+00:00"
     },
     {
+      "title": "日本が決勝進出　ハンド女子アジア選手権",
+      "link": "https://www.jiji.com/jc/article?k=2026120200253&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T01:30:30.304868+00:00"
+    },
+    {
+      "title": "米大リーグ、ロックアウト突入　労使交渉は不調",
+      "link": "https://www.jiji.com/jc/article?k=2026120200246&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T01:30:30.304859+00:00"
+    },
+    {
+      "title": "米商務長官、議会証言応じず　エヌビディアのスパイ疑惑―上院見通し",
+      "link": "https://www.jiji.com/jc/article?k=2026120200265&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T01:30:30.304846+00:00"
+    },
+    {
+      "title": "ＮＹ円大幅安、１６０円台後半　一時４カ月ぶり安値",
+      "link": "https://www.jiji.com/jc/article?k=2026120200231&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T01:30:30.304805+00:00"
+    },
+    {
+      "title": "著名経営者らバフェット氏を追悼",
+      "link": "https://news.yahoo.co.jp/pickup/6604757?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-02T01:24:11+00:00"
+    },
+    {
+      "title": "Japan May Opt to Save Firepower Despite Yen Slide",
+      "link": "https://www.wsj.com/finance/currencies/japan-may-opt-to-save-firepower-despite-yen-slide-eff1467d?mod=rss_markets_main",
+      "summary": "The dollar’s jump toward 161 yen raises the odds of currency intervention by Japan’s Finance Ministry, Mizuho Securities said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T01:24:00+00:00"
+    },
+    {
+      "title": "国庫短期証券（第1424回）の発行予定額等",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261202.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-02T01:20:00+00:00"
+    },
+    {
+      "title": "FT series: Berkshire after Buffett (published 2024)",
+      "link": "https://www.ft.com/berkshire?syn-25a6b1a6=1?syn-25a6b1a6=1",
+      "summary": "The FT examined the conglomerate’s rich success under its longtime leader and the challenges that face the company’s next generation",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T01:16:14+00:00"
+    },
+    {
+      "title": "米、台湾選挙に祝意 中国に威嚇停止と対話要請 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVEdBczViSG5yUVpsS0ZTSFZZTHZjelpmNk9Va3pDT3IyYWN1emg3T0psNnN6QkhjNGxrZFhCZ1RucDU3cnNxb25USHRaRVl4RXRYbVBhWW85enIzWHRiNXBqR0xpakZCcVN5eDV1TVNhTmEyZ0p4dGppVFZjcEdscExDZw?oc=5",
+      "summary": "米、台湾選挙に祝意 中国に威嚇停止と対話要請&nbsp;&nbsp;Reuters",
+      "source": "ロイター",
+      "category": "報道機関",
+      "published": "2026-12-02T01:15:00+00:00"
+    },
+    {
+      "title": "Why Buffett’s Philosophy Is More Relevant Than Ever",
+      "link": "https://www.wsj.com/finance/investing/why-buffetts-philosophy-is-more-relevant-than-ever-895dba62?mod=rss_markets_main",
+      "summary": "The legend’s deliberate approach seems out of sync with the times, but many investors say it remains a recipe for success.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T01:07:00+00:00"
+    },
+    {
       "title": "ウォーレン・バフェット氏死去　米著名投資家、９６歳",
       "link": "https://www.jiji.com/jc/article?k=2026120200229&g=int&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-02T01:01:03.245547+00:00"
+    },
+    {
+      "title": "Sometimes 8% growth is better than 10%",
+      "link": "https://www.ft.com/content/2513416e-404e-42f3-9ccf-d6c49611fb1e?syn-25a6b1a6=1",
+      "summary": "Vietnam is developing fast, but the quality of growth matters, not just the quantity",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T01:00:09+00:00"
     },
     {
       "title": "営業毎旬報告（11月30日現在）",
