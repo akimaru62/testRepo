@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:30:27.183876+00:00",
+  "generated_at": "2026-12-02T07:53:31.588849+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6134,6 +6134,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6144,6 +6148,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T10:00:00+00:00"
+    },
+    {
+      "title": "関文科相パーティー、今年も役人　「今後一切やめる」",
+      "link": "https://www.jiji.com/jc/article?k=2026120200588&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T07:53:27.552232+00:00"
+    },
+    {
+      "title": "「第3子に1千万円」自民案どう思う？「4人目考えたい」「疑問だ」",
+      "link": "https://www.asahi.com/articles/ASVD12QG1VD1UTIL00TM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-02T07:53:27.304728+00:00"
+    },
+    {
+      "title": "中野サンプラザ再開発、住宅やホテルは「必須」とせず　区が計画素案",
+      "link": "https://www.asahi.com/articles/ASVD226JFVD2OXIE00NM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-02T07:53:27.304689+00:00"
     },
     {
       "title": "ソト、中川ら自由契約に　保留選手名簿から外れる―プロ野球",
@@ -6176,6 +6204,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-02T07:30:22.803817+00:00"
+    },
+    {
+      "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-equity-optimism-fed-rate-hike-outlook-37c8f46b?mod=rss_markets_main",
+      "summary": "Treasurys extended their selloff, pushing yields higher in Asian trade as rallying equities and Federal Reserve rate-hike expectations weighed on bonds.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T07:30:00+00:00"
     },
     {
       "title": "Dollar Strength Expected to Peak in First Quarter 2027",
