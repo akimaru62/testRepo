@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:07:52.454413+00:00",
+  "generated_at": "2026-12-02T18:30:01.342273+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6294,9 +6294,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Transportation stocks are having a banner year. These 11 stocks get high marks from analysts.",
+      "link": "https://www.marketwatch.com/story/11-highly-rated-stocks-in-a-red-hot-sector-that-often-gets-overlooked-2a2a4290?mod=mw_rss_topstories",
+      "summary": "Investors are moving toward a group of slower-growing companies whose profit margins are expected to improve greatly over the next two years amid signs the economy is strengthening.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-02T18:24:00+00:00"
+    },
+    {
+      "title": "Kagi Us-East4 Outage",
+      "link": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+      "summary": "Article URL: https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95\nComments URL: https://news.ycombinator.com/item?id=50733106\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T18:17:12+00:00"
+    },
     {
       "title": "Subminute CI",
       "link": "https://engineering.moab.com/posts/subminute-ci/",
@@ -6304,6 +6324,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-02T17:54:06+00:00"
+    },
+    {
+      "title": "Fortnite is now available on Linux through Proton",
+      "link": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+      "summary": "Article URL: https://twitter.com/FortniteStatus/status/2128130519758234032\nComments URL: https://news.ycombinator.com/item?id=50732593\nPoints: 12\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T17:42:25+00:00"
     },
     {
       "title": "‘Warren Will Call You’: How WSJ Got to Know Buffett Over Decades",
@@ -6367,6 +6395,14 @@
       "summary": "",
       "source": "金融庁",
       "category": "公的機関",
+      "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+      "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+      "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue.\nThe post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
+      "source": "Azure ブログ",
+      "category": "テクノロジー",
       "published": "2026-12-02T17:00:00+00:00"
     },
     {
