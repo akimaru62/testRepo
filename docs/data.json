@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:07:29.357849+00:00",
+  "generated_at": "2026-12-02T16:26:44.012519+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6262,6 +6262,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6290,6 +6294,38 @@
       "published": "2026-12-02T17:00:00+00:00"
     },
     {
+      "title": "そあいさん「若い人に夢を」　ノーベル賞授賞式へ出発―羽田空港",
+      "link": "https://www.jiji.com/jc/article?k=2026120201110&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T16:26:39.313042+00:00"
+    },
+    {
+      "title": "関文科相に辞任要求　維新・馬場氏",
+      "link": "https://www.jiji.com/jc/article?k=2026120201117&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T16:26:39.313003+00:00"
+    },
+    {
+      "title": "U.S. Crude Oil Stockpiles Extend Build to Four Weeks",
+      "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-extend-build-to-four-weeks-ade512cb?mod=rss_markets_main",
+      "summary": "Commercial crude oil stocks excluding the Strategic Petroleum Reserve rose by 3.3 million barrels to 422.2 million barrels in the week ended Nov. 27.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T16:06:00+00:00"
+    },
+    {
+      "title": "AI 'Prepping' for the Medium Term",
+      "link": "https://anil.recoil.org/notes/ai-prepping",
+      "summary": "Article URL: https://anil.recoil.org/notes/ai-prepping\nComments URL: https://news.ycombinator.com/item?id=50730923\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T16:04:33+00:00"
+    },
+    {
       "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
       "link": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
       "summary": "“Buying a home is a key event for many couples as they consider engagement,” Signet’s CEO says.",
@@ -6304,6 +6340,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-02T15:55:00+00:00"
+    },
+    {
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\nComments URL: https://news.ycombinator.com/item?id=50730738\nPoints: 89\n# Comments: 33",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T15:52:27+00:00"
     },
     {
       "title": "Opinion | Warren Buffett Spread the Wealth",
