@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:06:38.104301+00:00",
+  "generated_at": "2026-12-02T15:22:31.246999+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6246,6 +6246,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6274,6 +6278,46 @@
       "published": "2026-12-02T17:00:00+00:00"
     },
     {
+      "title": "エヌビディアＣＥＯ、半導体の中国流出認める 米民主党議員が声明",
+      "link": "https://www.jiji.com/jc/article?k=20261202049654a&g=afp&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T15:22:26.566836+00:00"
+    },
+    {
+      "title": "バフェット氏、長期投資の手法確立　世界から尊敬集める",
+      "link": "https://www.jiji.com/jc/article?k=2026120200669&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T15:22:26.566816+00:00"
+    },
+    {
+      "title": "ウクライナ戦域拡大に警鐘　「想像できないほどの危険」―米国務長官",
+      "link": "https://www.jiji.com/jc/article?k=2026120201126&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T15:22:26.566785+00:00"
+    },
+    {
+      "title": "The Lessons Jamie Dimon and Other Business Titans Took From Warren Buffett",
+      "link": "https://www.wsj.com/finance/the-lessons-jamie-dimon-and-other-business-titans-took-from-warren-buffett-a80a673a?mod=rss_markets_main",
+      "summary": "Luminaries across corporate America and Wall Street put the legendary investor’s advice to work.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T15:13:00+00:00"
+    },
+    {
+      "title": "Berkshire Hathaway’s stock falls — why Buffett thought it would actually rise after his passing",
+      "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+      "summary": "Buffett said once he thought the stock would rise after he passed, because investors would start speculating about a potential breakup of the company.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-02T15:06:00+00:00"
+    },
+    {
       "title": "Tech Rebound Stalls After Jensen Huang’s Testimony",
       "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?mod=rss_markets_main",
       "summary": "Tech stocks opened lower after lawmakers voiced dissatisfaction with Nvidia CEO Jensen Huang’s closed-doors testimony, underscoring the bipartisan political furor over the chip giant’s dealings with China.",
@@ -6288,6 +6332,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-02T14:50:00+00:00"
+    },
+    {
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions\nComments URL: https://news.ycombinator.com/item?id=50729675\nPoints: 19\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T14:48:05+00:00"
     },
     {
       "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
@@ -6386,6 +6438,14 @@
       "published": "2026-12-02T13:15:00+00:00"
     },
     {
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-02T13:15:00+00:00"
+    },
+    {
       "title": "りくりゅう、お祝いは？",
       "link": "https://www.jiji.com/jc/article?k=2026120200910&g=spo&m=rss",
       "summary": "",
@@ -6467,6 +6527,14 @@
     },
     {
       "title": "The Morning Risk Report: Google’s AI School Push Runs Into Growing Backlash",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-googles-ai-school-push-runs-into-growing-backlash-d669ba50?mod=rss_markets_main",
+      "summary": "Plus: Banking watchdogs defend cyber plans and Jensen Huang testifies in Washington.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T12:34:00+00:00"
+    },
+    {
+      "title": "The Morning Risk Report: Google’s AI School Push Faces Backlash",
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-googles-ai-school-push-runs-into-growing-backlash-d669ba50?mod=rss_markets_main",
       "summary": "Plus: Banking watchdogs defend cyber plans and Jensen Huang testifies in Washington.",
       "source": "WSJ マーケット",
