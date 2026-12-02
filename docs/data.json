@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:26:42.908007+00:00",
+  "generated_at": "2026-12-02T04:43:18.217300+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6086,6 +6086,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6096,6 +6100,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T10:00:00+00:00"
+    },
+    {
+      "title": "Yen Crumbles Past 160, Putting Markets on Intervention Watch",
+      "link": "https://www.wsj.com/finance/currencies/yens-weakness-past-160-fuels-intervention-rate-hike-bets-23aaa925?mod=rss_markets_main",
+      "summary": "The Japanese currency weakened to four-month lows against the dollar after strong U.S. data raised expectations for the Federal Reserve to raise interest rates again next week.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T04:33:00+00:00"
     },
     {
       "title": "早大生３人を逮捕　大麻リキッド譲り受け容疑―警視庁",
@@ -6298,6 +6310,14 @@
       "published": "2026-12-02T02:17:14+00:00"
     },
     {
+      "title": "Industry titans from Jamie Dimon to Bill Gates remember Buffett",
+      "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
+      "summary": "America’s most influential business leaders reflect on the investor’s legacy",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T02:17:14+00:00"
+    },
+    {
       "title": "Gold Falls as Market Conditions Challenge its Recovery",
       "link": "https://www.wsj.com/economy/central-banking/gold-falls-as-market-conditions-challenge-its-recovery-b335ccf1?mod=rss_markets_main",
       "summary": "The risks of tighter Fed policy, uncertainty ahead of upcoming U.S. labor market data, and the chance of an escalation in the Middle East conflict challenged the possibility of a sustainable recovery.",
@@ -6333,6 +6353,14 @@
       "title": "Warren Buffett in his own words",
       "link": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1",
       "summary": "The world’s most famous investor distilled his insights into often witty aphorisms on investment, life and politics",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T01:58:41+00:00"
+    },
+    {
+      "title": "Buffett in his own words",
+      "link": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1",
+      "summary": "World’s most famous investor distilled insights into often witty aphorisms on investment, life and politics",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-02T01:58:41+00:00"
