@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:46:51.985276+00:00",
+  "generated_at": "2026-12-02T09:07:37.045154+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6150,6 +6150,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6194,12 +6198,44 @@
       "published": "2026-12-02T10:00:00+00:00"
     },
     {
+      "title": "円相場下落、一時1ドル161円台前半に　約4カ月ぶりの円安水準",
+      "link": "https://www.asahi.com/articles/ASVD22R6YVD2ULFA00KM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-02T09:07:30.025434+00:00"
+    },
+    {
+      "title": "AIデータセンター、電力網に早期接続　発電所エリアに誘導も　政府",
+      "link": "https://www.asahi.com/articles/ASVD22QR0VD2ULFA01LM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-02T09:07:30.025407+00:00"
+    },
+    {
       "title": "円相場下落、一時1ドル160円台後半に　約4カ月ぶりの円安水準",
       "link": "https://www.asahi.com/articles/ASVD22R6YVD2ULFA00KM.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-02T08:46:47.744964+00:00"
+    },
+    {
+      "title": "そうだ 京都、行こう。生まれた訳",
+      "link": "https://news.yahoo.co.jp/pickup/6604807?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-02T08:46:39+00:00"
+    },
+    {
+      "title": "DeepMind's Model for Cancer Therapies",
+      "link": "https://deepmind.google/models/gemma/cellgemma/",
+      "summary": "Article URL: https://deepmind.google/models/gemma/cellgemma/\nComments URL: https://news.ycombinator.com/item?id=50726701\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T08:41:23+00:00"
     },
     {
       "title": "ローソンで出来たてラーメン 実証",
@@ -6386,12 +6422,28 @@
       "published": "2026-12-02T07:27:00+00:00"
     },
     {
+      "title": "Minimal dark mode styles for Hacker News",
+      "link": "https://antonz.org/hn-dark-mode/",
+      "summary": "Article URL: https://antonz.org/hn-dark-mode/\nComments URL: https://news.ycombinator.com/item?id=50726147\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T07:16:12+00:00"
+    },
+    {
       "title": "渡辺被告に死刑求刑　検察「生命軽視甚だしい」―「ルフィ」事件リーダー格・東京地裁",
       "link": "https://www.jiji.com/jc/article?k=2026120200645&g=soc&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-02T07:03:21.172441+00:00"
+    },
+    {
+      "title": "US futures fall after Huang’s testimony in Washington",
+      "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
+      "summary": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T07:00:51+00:00"
     },
     {
       "title": "しまむらがロゴ一新 順次切り替え",
@@ -6501,6 +6553,14 @@
       "title": "Jensen Huang admits Nvidia chips were smuggled into China",
       "link": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
       "summary": "Foreign affairs committee chair said reinstated boss had demonstrated ‘wilful blindness’ in Congressional hearing",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T05:14:33+00:00"
+    },
+    {
+      "title": "Huang admits Nvidia chips were smuggled into China",
+      "link": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
+      "summary": "Heads of House committees accuse tech group’s chief of being naive about US national security concerns",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-02T05:14:33+00:00"
