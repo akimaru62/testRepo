@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:37:21.660334+00:00",
+  "generated_at": "2026-12-02T07:03:25.742439+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6122,6 +6122,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6132,6 +6136,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T10:00:00+00:00"
+    },
+    {
+      "title": "渡辺被告に死刑求刑　検察「生命軽視甚だしい」―「ルフィ」事件リーダー格・東京地裁",
+      "link": "https://www.jiji.com/jc/article?k=2026120200645&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T07:03:21.172441+00:00"
+    },
+    {
+      "title": "しまむらがロゴ一新 順次切り替え",
+      "link": "https://news.yahoo.co.jp/pickup/6604794?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-02T06:46:49+00:00"
+    },
+    {
+      "title": "北朝鮮で物価が60%上昇 韓国銀行",
+      "link": "https://news.yahoo.co.jp/pickup/6604792?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-02T06:42:04+00:00"
     },
     {
       "title": "ジョン・ウェイン空港、改称へ　過去の差別発言影響か―米加州オレンジ郡",
@@ -6481,6 +6509,14 @@
       "title": "Industry titans from Jamie Dimon to Bill Gates remember Buffett",
       "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
       "summary": "America’s most influential business leaders reflect on the investor’s legacy",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T02:17:14+00:00"
+    },
+    {
+      "title": "‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes to Buffett",
+      "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
+      "summary": "America’s most influential business and political leaders reflect on the investor’s legacy",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-02T02:17:14+00:00"
