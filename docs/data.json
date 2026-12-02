@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:07:37.045154+00:00",
+  "generated_at": "2026-12-02T09:26:04.075716+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6154,6 +6154,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6198,6 +6202,54 @@
       "published": "2026-12-02T10:00:00+00:00"
     },
     {
+      "title": "阪神の高橋遥人６倍、１．８億円　「残してくれた」球団に感謝―プロ野球・契約更改",
+      "link": "https://www.jiji.com/jc/article?k=2026120200776&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T09:25:59.677696+00:00"
+    },
+    {
+      "title": "国賓訪中でも金正恩氏は北朝鮮大使館に宿泊？　身体情報の漏えい警戒",
+      "link": "https://www.jiji.com/jc/article?k=2026120200793&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T09:25:59.677679+00:00"
+    },
+    {
+      "title": "ＪＲ駅突き落とし事件で逮捕の男、ホームで女性物色か　「男性なら道連れにされる」と避ける―警視庁",
+      "link": "https://www.jiji.com/jc/article?k=2026120200126&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T09:25:59.677648+00:00"
+    },
+    {
+      "title": "European Gas Falls on Stronger LNG Supplies",
+      "link": "https://www.wsj.com/finance/commodities-futures/european-gas-falls-on-stronger-lng-supplies-5cff8ffc?mod=rss_markets_main",
+      "summary": "European natural-gas prices fell, helped by stronger LNG supplies which eased concerns over potential shortages.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T09:24:00+00:00"
+    },
+    {
+      "title": "Gold Rises But Rate-Hike Expectations Continue to Weigh",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-market-conditions-challenge-its-recovery-b335ccf1?mod=rss_markets_main",
+      "summary": "Gold prices rose but expectations of further interest-rate hikes by the Federal Reserve continued to weigh.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T09:22:00+00:00"
+    },
+    {
+      "title": "「京都行こう」生みの親の原点",
+      "link": "https://news.yahoo.co.jp/pickup/6604818?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-02T09:10:16+00:00"
+    },
+    {
       "title": "円相場下落、一時1ドル161円台前半に　約4カ月ぶりの円安水準",
       "link": "https://www.asahi.com/articles/ASVD22R6YVD2ULFA00KM.html?ref=rss",
       "summary": "",
@@ -6233,6 +6285,14 @@
       "title": "DeepMind's Model for Cancer Therapies",
       "link": "https://deepmind.google/models/gemma/cellgemma/",
       "summary": "Article URL: https://deepmind.google/models/gemma/cellgemma/\nComments URL: https://news.ycombinator.com/item?id=50726701\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T08:41:23+00:00"
+    },
+    {
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "link": "https://deepmind.google/models/gemma/cellgemma/",
+      "summary": "Article URL: https://deepmind.google/models/gemma/cellgemma/\nComments URL: https://news.ycombinator.com/item?id=50726701\nPoints: 48\n# Comments: 7",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-02T08:41:23+00:00"
@@ -6590,6 +6650,14 @@
       "published": "2026-12-02T05:00:12+00:00"
     },
     {
+      "title": "How to stop the scam surge",
+      "link": "https://www.ft.com/content/abe6407a-617b-4e3d-a32b-5d0f31110e30?syn-25a6b1a6=1",
+      "summary": "Challenging fraud demands closer co-operation between banks and social media companies",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T05:00:12+00:00"
+    },
+    {
       "title": "Death of a law firm",
       "link": "https://www.ft.com/content/e907ea7c-d744-428c-a99e-29020f55d819?syn-25a6b1a6=1",
       "summary": "How a Wall Street legal empire imploded",
@@ -6681,6 +6749,14 @@
       "title": "TinyGo 0.45.0 Released",
       "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
       "summary": "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0\nComments URL: https://news.ycombinator.com/item?id=50724771\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T03:49:59+00:00"
+    },
+    {
+      "title": "TinyGo 0.45.0",
+      "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "summary": "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0\nComments URL: https://news.ycombinator.com/item?id=50724771\nPoints: 147\n# Comments: 14",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-02T03:49:59+00:00"
