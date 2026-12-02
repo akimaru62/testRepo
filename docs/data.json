@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:36:25.379515+00:00",
+  "generated_at": "2026-12-02T19:48:10.443534+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6314,9 +6314,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7ebf91a7cec0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Tech Stocks Pare Losses After Huang’s Surprise Appearance",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?mod=rss_markets_main",
+      "summary": "Tech stocks pared losses after Nvidia CEO Jensen Huang made a surprise appearance at the chip maker’s GTC Conference in Washington this morning.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T19:42:00+00:00"
+    },
+    {
+      "title": "神戸高速鉄道､市民もよく知らない｢誕生の謎｣ 高架で国鉄神戸駅に乗り入れる｢幻の計画｣があった | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966343?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "神戸市内を走る阪急電鉄･阪神電気鉄道･神戸電鉄･山陽電気鉄道の4路線をつなぐ｢神戸高速鉄道｣とはいったいどんな鉄道会社なのでしょうか。ひと目でわかる路線図や開業当時の貴重な記録は､本文中の【写真を見…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-02T19:30:00+00:00"
+    },
     {
       "title": "武藤大使、ロシア次官と会談　２国間関係協議、離任あいさつも",
       "link": "https://www.jiji.com/jc/article?k=2026120201095&g=pol&m=rss",
@@ -7030,6 +7054,14 @@
       "published": "2026-12-02T13:00:32+00:00"
     },
     {
+      "title": "Warren Buffett versus the world’s mightiest hedge funds",
+      "link": "https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851",
+      "summary": "RIP the Oracle of Omaha",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T13:00:32+00:00"
+    },
+    {
       "title": "Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’",
       "link": "https://www.ft.com/content/0a5bd700-31c4-43a3-9dbb-b2a6ee0dfcfb?syn-25a6b1a6=1",
       "summary": "US firm expects rising infrastructure spending, combined with higher interest rates, to open up investment opportunities",
@@ -7425,6 +7457,14 @@
       "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026?mod=rss_markets_main",
       "summary": "Nasdaq futures drop 1%",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T10:04:20+00:00"
+    },
+    {
+      "title": "Stock Market Today: Tech Stocks Pare Losses After Huang's Surprise Appearance",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026?mod=rss_markets_main",
+      "summary": "Dow industrials poised for seventh straight gain",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-02T10:04:20+00:00"
