@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:07:57.779375+00:00",
+  "generated_at": "2026-12-02T04:26:42.908007+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6082,6 +6082,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6094,6 +6098,46 @@
       "published": "2026-12-02T10:00:00+00:00"
     },
     {
+      "title": "早大生３人を逮捕　大麻リキッド譲り受け容疑―警視庁",
+      "link": "https://www.jiji.com/jc/article?k=2026120200544&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T04:26:38.795281+00:00"
+    },
+    {
+      "title": "高市首相、芋煮写真を無断投稿　「広報スタッフ」が釈明",
+      "link": "https://www.jiji.com/jc/article?k=2026120200521&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T04:26:38.795236+00:00"
+    },
+    {
+      "title": "Gold Expected to Average $4,600 in 2027, UBS Says",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-market-conditions-challenge-its-recovery-b335ccf1?mod=rss_markets_main",
+      "summary": "Gold’s recent performance calls for a more measured near-term outlook, UBS said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T04:23:00+00:00"
+    },
+    {
+      "title": "Yen’s Weakness Past 160 Fuels Intervention, Rate-Hike Bets",
+      "link": "https://www.wsj.com/finance/currencies/yens-weakness-past-160-fuels-intervention-rate-hike-bets-23aaa925?mod=rss_markets_main",
+      "summary": "Markets are back on yen-intervention alert after the currency weakened to four-month lows against the dollar, approaching levels seen as a line in the sand for Japanese authorities.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T04:11:00+00:00"
+    },
+    {
+      "title": "｢投資の神様｣バフェット氏が死去…転機となった日本商社株投資の裏に2000ページの分厚い英文｢四季報｣ | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966505?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "｢投資の神様｣ウォーレン･バフェット氏が亡くなりました。自身の大きな転機となった日本商社株への投資。その裏には､分厚い英文会社四季報を丹念に読み解く姿がありました。知られざる銘柄発掘の極意と､情報収…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-02T04:00:00+00:00"
+    },
+    {
       "title": "バフェット氏死去 生前巨額の寄付",
       "link": "https://news.yahoo.co.jp/pickup/6604780?source=rss",
       "summary": "",
@@ -6102,12 +6146,28 @@
       "published": "2026-12-02T03:59:17+00:00"
     },
     {
+      "title": "TinyGo 0.45.0 Released",
+      "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "summary": "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0\nComments URL: https://news.ycombinator.com/item?id=50724771\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T03:49:59+00:00"
+    },
+    {
       "title": "米商務長官、議会証言へ　エヌビディアのスパイ疑惑",
       "link": "https://www.jiji.com/jc/article?k=2026120200265&g=int&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-02T03:46:13.162546+00:00"
+    },
+    {
+      "title": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
+      "link": "https://compunity.ai/",
+      "summary": "Hey, you dont like the windows search like i do? Use Compunity. Its small local AI that puts all your files into vectordb and lets you ask in natural language.Where is my file x? \nWhat did x do last summer?\nIs any human reading this or am i lost in the dead internet theory?Cheers, Massi.\n\nComments URL: https://news.ycombinator.com/item?id=50724638\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T03:31:00+00:00"
     },
     {
       "title": "米下院外交委員長はフアン氏がスパイ疑惑に関し「知らない」「覚えていない」と繰り返したと明らかにした",
@@ -6868,6 +6928,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-01T21:47:59.489677+00:00"
+    },
+    {
+      "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+      "link": "https://www.microcontroland.org/en/projet.html",
+      "summary": "Article URL: https://www.microcontroland.org/en/projet.html\nComments URL: https://news.ycombinator.com/item?id=50721509\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-01T21:47:47+00:00"
     },
     {
       "title": "Writing a primitive Forth in JavaScript (2024)",
