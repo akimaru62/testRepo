@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:22:22.922337+00:00",
+  "generated_at": "2026-12-02T17:35:30.249485+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6282,9 +6282,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning",
+      "link": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
+      "summary": "Article URL: https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8\nComments URL: https://news.ycombinator.com/item?id=50732321\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T17:24:35+00:00"
+    },
+    {
+      "title": "Aftermath of Jensen Huang Testimony Stalls Tech-Stock Rebound",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?mod=rss_markets_main",
+      "summary": "Tech stocks fell after lawmakers voiced dissatisfaction with Nvidia CEO Jensen Huang’s closed-doors testimony, underscoring the bipartisan political furor over the chip giant’s dealings with China.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T17:24:00+00:00"
+    },
     {
       "title": "「有機リン酸エステル」を初検出　小惑星「ベンヌ」の砂から―海洋機構など",
       "link": "https://www.jiji.com/jc/article?k=2026120300036&g=soc&m=rss",
@@ -6324,6 +6344,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-02T16:51:00+00:00"
+    },
+    {
+      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "summary": "Article URL: https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings\nComments URL: https://news.ycombinator.com/item?id=50731700\nPoints: 13\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T16:47:26+00:00"
     },
     {
       "title": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts",
@@ -6382,6 +6410,14 @@
       "published": "2026-12-02T16:23:29+00:00"
     },
     {
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "summary": "Article URL: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/\nComments URL: https://news.ycombinator.com/item?id=50731215\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T16:20:23+00:00"
+    },
+    {
       "title": "Huang urges faster AI development in first public appearance since Nvidia crisis",
       "link": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb",
       "summary": "Chief executive appeared to make light of brief exile from chipmaker at Washington conference",
@@ -6428,6 +6464,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-02T15:52:27+00:00"
+    },
+    {
+      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+      "link": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+      "summary": "Article URL: https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/\nComments URL: https://news.ycombinator.com/item?id=50730725\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T15:51:19+00:00"
     },
     {
       "title": "Opinion | Warren Buffett Spread the Wealth",
