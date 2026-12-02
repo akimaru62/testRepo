@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:07:06.357344+00:00",
+  "generated_at": "2026-12-02T05:24:57.649580+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6098,6 +6098,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6108,6 +6112,54 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T10:00:00+00:00"
+    },
+    {
+      "title": "今年のパーティーにも官僚出席　関文科相、参院特別委で説明",
+      "link": "https://www.jiji.com/jc/article?k=2026120200588&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T05:24:52.535738+00:00"
+    },
+    {
+      "title": "「遠隔解析」導入法が成立　トクリュウ端末から秘匿情報入手―被害防止へ新手法・警察庁",
+      "link": "https://www.jiji.com/jc/article?k=2026120200555&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T05:24:52.535709+00:00"
+    },
+    {
+      "title": "Ｊ１町田のコーチ逮捕　路上で女性の胸触ったか―警視庁",
+      "link": "https://www.jiji.com/jc/article?k=2026120200563&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T05:24:52.535670+00:00"
+    },
+    {
+      "title": "Jensen Huang admits Nvidia chips were smuggled into China",
+      "link": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
+      "summary": "Foreign affairs committee chair said reinstated boss had demonstrated ‘wilful blindness’ in Congressional hearing",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T05:14:33+00:00"
+    },
+    {
+      "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
+      "link": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
+      "summary": "US president’s plan for Russian imports to ameliorate surge in inflation falls flat",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T05:01:01+00:00"
+    },
+    {
+      "title": "Palantir chief’s tax residency in Liechtenstein draws scrutiny",
+      "link": "https://www.ft.com/content/8b2ef544-e3b7-439f-b250-07caef6f90c6?syn-25a6b1a6=1",
+      "summary": "Alex Karp benefits from a ‘lump sum’ regime based on living expenses and has secured an exemption from restrictive property laws",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T05:00:21+00:00"
     },
     {
       "title": "Warren Buffett’s Advice for Living a Financially Savvy Life",
@@ -6172,6 +6224,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-02T03:59:17+00:00"
+    },
+    {
+      "title": "Cognitive Surrender – Addyosmani.com",
+      "link": "https://addyosmani.com/blog/cognitive-surrender/",
+      "summary": "Article URL: https://addyosmani.com/blog/cognitive-surrender/\nComments URL: https://news.ycombinator.com/item?id=50724820\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T03:58:22+00:00"
     },
     {
       "title": "TinyGo 0.45.0 Released",
