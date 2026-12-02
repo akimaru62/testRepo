@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:37:25.447584+00:00",
+  "generated_at": "2026-12-02T15:50:02.522067+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6254,6 +6254,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6280,6 +6284,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "title": "Opinion | Warren Buffett Spread the Wealth",
+      "link": "https://www.wsj.com/opinion/warren-buffett-dies-age-96-berkshire-hathaway-1dff9cbf?mod=rss_markets_main",
+      "summary": "One of America’s great investors helped make many others rich.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T15:42:00+00:00"
     },
     {
       "title": "Is it rude to ask people to give me cash — and only cash — this Christmas?",
