@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:47:24.942651+00:00",
+  "generated_at": "2026-12-02T18:07:52.454413+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6290,9 +6290,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Subminute CI",
+      "link": "https://engineering.moab.com/posts/subminute-ci/",
+      "summary": "Article URL: https://engineering.moab.com/posts/subminute-ci/\nComments URL: https://news.ycombinator.com/item?id=50732761\nPoints: 17\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T17:54:06+00:00"
+    },
     {
       "title": "‘Warren Will Call You’: How WSJ Got to Know Buffett Over Decades",
       "link": "https://www.wsj.com/finance/investing/warren-will-call-you-how-wsj-got-to-know-buffett-over-decades-3bb7fde2?mod=rss_markets_main",
@@ -6324,6 +6336,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-02T17:22:18.599302+00:00"
+    },
+    {
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\nComments URL: https://news.ycombinator.com/item?id=50732125\nPoints: 24\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T17:13:01+00:00"
     },
     {
       "title": "NISA口座の利用状況に関する調査結果（令和８年６月末時点）について更新しました。",
