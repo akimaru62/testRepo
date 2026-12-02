@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:49:09.740421+00:00",
+  "generated_at": "2026-12-02T22:07:16.045215+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6354,9 +6354,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://cloud.google.com/blog/rss",
+      "error": "503 Server Error: Service Unavailable for url: https://cloud.google.com/blog/rss"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "｢ゴルチエのミニスカ｣で就活…ホテルで2〜3回食事しただけで内定した女性が振り返る\"バブル最後の年\"の就職事情 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966052?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "ファッションは時代や生き様を映す鏡。90年代初頭､常識を覆すゴルチエのミニスカスーツで就活に挑んだサチヨさんの物語は､自由と個性が交錯したバブル末期の空気を鮮烈に伝えます。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-02T22:00:00+00:00"
+    },
+    {
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "link": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "summary": "Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923\nComments URL: https://news.ycombinator.com/item?id=50736864\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T21:52:43+00:00"
+    },
+    {
+      "title": "高3秋の模試で｢数学4点｣でも東大現役合格､そもそも志望校ですらなかった地方公立高の女子学生が\"逆転\"できた意外な勝因 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966235?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "秋の模試で数学4点。それでも東大合格を果たした金田優美音さんの道のりは､苦手の克服物語ではありませんでした。なぜ彼女は東大を目指す決断をし､不安や孤独とどう向き合ったのでしょう？",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-02T21:45:00+00:00"
+    },
     {
       "title": "U.S. Stocks Mixed as AI Rebound Stalls",
       "link": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f?mod=rss_markets_main",
@@ -6572,6 +6604,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-02T20:33:00+00:00"
+    },
+    {
+      "title": "The Uberization of Software",
+      "link": "https://lsrx.net/blog/the-uberization-of-software",
+      "summary": "Article URL: https://lsrx.net/blog/the-uberization-of-software\nComments URL: https://news.ycombinator.com/item?id=50735630\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T20:32:14+00:00"
     },
     {
       "title": "\"死\"をゴールに置いたら｢下るって最高｣に——老後が怖い人へ､50歳で朝日新聞を辞めた稲垣えみ子さん｢10年目の結論｣ | ライフ | 東洋経済オンライン",
@@ -6825,6 +6865,14 @@
       "title": "AI Adoption Is an Org Design Problem",
       "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
       "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem\nComments URL: https://news.ycombinator.com/item?id=50733215\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T18:22:32+00:00"
+    },
+    {
+      "title": "AI adoption is an org design problem",
+      "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem\nComments URL: https://news.ycombinator.com/item?id=50733215\nPoints: 74\n# Comments: 40",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-02T18:22:32+00:00"
