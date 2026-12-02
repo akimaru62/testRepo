@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:32:26.950163+00:00",
+  "generated_at": "2026-12-02T12:56:24.445392+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6206,6 +6206,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6232,6 +6236,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "title": "背徳グルメ 健康志向でなぜ人気",
+      "link": "https://news.yahoo.co.jp/pickup/6604841?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-02T12:48:58+00:00"
+    },
+    {
+      "title": "The Morning Risk Report: Google’s AI School Push Runs Into Growing Backlash",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-googles-ai-school-push-runs-into-growing-backlash-d669ba50?mod=rss_markets_main",
+      "summary": "Plus: Banking watchdogs defend cyber plans and Jensen Huang testifies in Washington.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T12:34:00+00:00"
     },
     {
       "title": "Ｇ大阪が初黒星　ＡＣＬサッカー",
@@ -6328,6 +6348,22 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-02T12:00:00+00:00"
+    },
+    {
+      "title": "りそながM＆A大手と組んだ真の理由　南社長が「制約が出る」と明かした自組織の限界",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/02/news089.html",
+      "summary": "りそな銀行などの持ち株会社、りそなホールディングス（HD）の南昌宏社長は12月2日までに産経新聞の取材に応じ、顧客企業の事業承継を巡るM＆A（合併・買収）について、仲介から経営統合までの一貫支援体制を強化する考えを示した。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-02T12:00:00+00:00"
+    },
+    {
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/\nComments URL: https://news.ycombinator.com/item?id=50727922\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T11:52:13+00:00"
     },
     {
       "title": "Scotiabank Quarterly Earnings Rise With Fall in Credit-Loss Provision",
