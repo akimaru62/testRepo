@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:37:28.468878+00:00",
+  "generated_at": "2026-12-02T11:49:22.001642+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6194,6 +6194,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6220,6 +6224,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "title": "Why Warren Buffett’s death is a pivotal moment for a stock market caught between ‘gambling’ and artificial intelligence",
+      "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
+      "summary": "Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-02T11:45:00+00:00"
+    },
+    {
+      "title": "U.S. Businesses Warned About Heightened Risks of China Investments",
+      "link": "https://www.wsj.com/finance/investing/u-s-businesses-warned-about-heightened-risks-of-china-investments-c40eb469?mod=rss_markets_main",
+      "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T11:41:00+00:00"
+    },
+    {
+      "title": "Warren Buffett’s Words of Investing Wisdom",
+      "link": "https://www.wsj.com/finance/investing/warren-buffetts-words-of-investing-wisdom-481757ae?mod=rss_markets_main",
+      "summary": "Plus, Nvidia’s Huang sees no evil",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T11:40:00+00:00"
     },
     {
       "title": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
@@ -6260,6 +6288,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-02T11:23:45.526764+00:00"
+    },
+    {
+      "title": "Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill",
+      "link": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1",
+      "summary": "Chip group’s general counsel faces questions over Jensen Huang’s affairs and suspected chip smuggling by Nvidia customers",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T11:17:40+00:00"
     },
     {
       "title": "京都銀で免許証やマイナンバーの画像流出　26人分、不正アクセス",
