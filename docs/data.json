@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:51:41.543688+00:00",
+  "generated_at": "2026-12-02T15:06:38.104301+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6242,6 +6242,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6268,6 +6272,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "title": "Tech Rebound Stalls After Jensen Huang’s Testimony",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?mod=rss_markets_main",
+      "summary": "Tech stocks opened lower after lawmakers voiced dissatisfaction with Nvidia CEO Jensen Huang’s closed-doors testimony, underscoring the bipartisan political furor over the chip giant’s dealings with China.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T14:58:00+00:00"
+    },
+    {
+      "title": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up",
+      "link": "https://www.wsj.com/finance/currencies/japan-may-opt-to-save-firepower-despite-yen-slide-eff1467d?mod=rss_markets_main",
+      "summary": "The dollar rose to its highest level since March 2025 against a basket of currencies, driven by expectations for more rapid Federal Reserve interest-rate hikes.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T14:50:00+00:00"
     },
     {
       "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
