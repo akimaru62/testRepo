@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:07:51.328432+00:00",
+  "generated_at": "2026-12-02T14:25:47.042792+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6230,6 +6230,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6256,6 +6260,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "title": "米キャンプ・シュワブ近くに銃弾か　農園敷地内、８年前も発見―沖縄県警",
+      "link": "https://www.jiji.com/jc/article?k=2026120201088&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T14:25:42.571263+00:00"
     },
     {
       "title": "Social Security’s new name for age 62 comes with a warning —a ‘minimum’ claim could now lock in a 45% cut for life.",
@@ -7317,6 +7329,14 @@
       "title": "How to stop the scam surge",
       "link": "https://www.ft.com/content/abe6407a-617b-4e3d-a32b-5d0f31110e30?syn-25a6b1a6=1",
       "summary": "Challenging fraud demands closer co-operation between banks and social media companies",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T05:00:12+00:00"
+    },
+    {
+      "title": "Qantas turns to weight-saving hollow cutlery on 22-hour Sydney-London flight",
+      "link": "https://www.ft.com/content/7f63f62b-31d9-4dcb-a8f5-f060589c21f5?syn-25a6b1a6=1",
+      "summary": "Innovation is the latest attempt by carriers to save fuel as Iran war drives prices higher",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-02T05:00:12+00:00"
