@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:09:15.672033+00:00",
+  "generated_at": "2026-12-02T08:29:30.442337+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6142,9 +6142,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "NISA口座の利用状況に関する調査結果（令和８年６月末時点）について更新しました。",
+      "link": "https://www.fsa.go.jp/policy/nisa/20261002.html",
+      "summary": "ＮＩＳＡ利用状況調査（令和８年６月末基準）の結果を公表しました。",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "title": "金融審議会「保険制度ワーキング・グループ」（第３回）の開催について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/singi/20261202.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第3回）議事録について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijiroku/20261109.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年11月27日）について掲載しました。",
+      "link": "https://www.fsa.go.jp/common/conference/minister/2026b/20261127-1.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-02T11:00:00+00:00"
+    },
     {
       "title": "あいち銀行に対する信託兼営認可について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/ginkou/202612kenei.html",
@@ -6154,12 +6190,76 @@
       "published": "2026-12-02T10:00:00+00:00"
     },
     {
+      "title": "カナダ首相「恥ずべき決定」　飛び込みＷ杯の開催地変更に",
+      "link": "https://www.jiji.com/jc/article?k=2026120100349&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T08:29:25.956958+00:00"
+    },
+    {
+      "title": "米エヌビディア、宇宙データセンター向けシステム　スペースＸと共同設計",
+      "link": "https://www.jiji.com/jc/article?k=2026120200775&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T08:29:25.956943+00:00"
+    },
+    {
+      "title": "米国の人口、２０２６年に史上初の減少か　移民抑制響く―シンクタンク報告書",
+      "link": "https://www.jiji.com/jc/article?k=2026120200765&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T08:29:25.956909+00:00"
+    },
+    {
+      "title": "消費者心理、判断引き下げ「持ち直しテンポが緩やかに」　内閣府調査",
+      "link": "https://www.asahi.com/articles/ASVD22JGZVD2ULFA011M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-02T08:29:25.684682+00:00"
+    },
+    {
+      "title": "アマゾンのネットスーパー、ライフなどと提携終了　自社サービス拡充",
+      "link": "https://www.asahi.com/articles/ASVD22PHYVD2ULFA006M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-02T08:29:25.684649+00:00"
+    },
+    {
+      "title": "European Stock Indexes Edge Higher at Open",
+      "link": "https://www.wsj.com/finance/stocks/bearish-bets-could-fuel-hang-seng-kospi-rally-b5748b06?mod=rss_markets_main",
+      "summary": "European stock indexes mostly traded higher in cautious opening trade, with energy and aerospace stocks the lead risers.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T08:27:00+00:00"
+    },
+    {
+      "title": "Japanese Yen’s Slide Raises Intervention Risk",
+      "link": "https://www.wsj.com/finance/currencies/japan-may-opt-to-save-firepower-despite-yen-slide-eff1467d?mod=rss_markets_main",
+      "summary": "The Japanese yen fell to a four-month low against the dollar, a level that raised the risk of intervention to shore up the currency, ING said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T08:25:00+00:00"
+    },
+    {
       "title": "関西経済同友会、代表幹事に三井住友銀の道岡氏を内定　27年春就任",
       "link": "https://www.asahi.com/articles/ASVD22FWPVD2PLFA002M.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-02T08:09:10.348388+00:00"
+    },
+    {
+      "title": "フォード 独での乗用車生産終了へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604800?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-02T08:08:10+00:00"
     },
     {
       "title": "日本銀行が受入れている担保の残高（11月末）",
@@ -6392,6 +6492,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-02T05:00:21+00:00"
+    },
+    {
+      "title": "The equity bears have it wrong — a collapse is not on the cards",
+      "link": "https://www.ft.com/content/9bca0c8c-2f1f-4f63-9473-44d0ed1256a5",
+      "summary": "Shares look attractive again after the recent correction, given growth expected next year",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T05:00:12+00:00"
     },
     {
       "title": "Death of a law firm",
