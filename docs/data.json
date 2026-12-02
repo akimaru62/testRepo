@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:24:02.929614+00:00",
+  "generated_at": "2026-12-02T10:38:40.342330+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6174,6 +6174,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6208,6 +6212,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T11:00:00+00:00"
+    },
+    {
+      "title": "Bipartisan Energy Bill Has Many Winners",
+      "link": "https://www.wsj.com/finance/investing/bipartisan-energy-bill-has-many-winners-87268541?mod=rss_markets_main",
+      "summary": "Easier permitting will benefit renewable energy and traditional energy infrastructure alike.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T10:30:00+00:00"
+    },
+    {
+      "title": "How Warren Buffett’s Annual Meeting Turned Into the Woodstock of Capitalism",
+      "link": "https://www.wsj.com/finance/how-warren-buffetts-annual-meeting-turned-into-the-woodstock-of-capitalism-43a3b15c?mod=rss_markets_main",
+      "summary": "Over the decades, the Berkshire Hathaway boss transformed the company’s annual event into a cultural phenomenon that drew superfans, celebrities and Wall Street followers.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T10:30:00+00:00"
     },
     {
       "title": "ゴルフ年間王者の細野勇策、３冠狙う　今季最終戦、日本シリーズが３日開幕",
