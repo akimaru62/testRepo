@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:10:29.599654+00:00",
+  "generated_at": "2026-12-02T12:32:26.950163+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6202,6 +6202,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6228,6 +6232,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "title": "Ｇ大阪が初黒星　ＡＣＬサッカー",
+      "link": "https://www.jiji.com/jc/article?k=2026120200980&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T12:32:21.495815+00:00"
+    },
+    {
+      "title": "情報漏洩の楽天証券で顧客離れ　移管額が6倍弱に増えたライバル社も",
+      "link": "https://www.asahi.com/articles/ASVD2338QVD2ULFA014M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-02T12:32:20.800235+00:00"
+    },
+    {
+      "title": "Even a government watchdog is worried about the private-equity risks to your 401(k)",
+      "link": "https://www.marketwatch.com/story/even-a-government-watchdog-is-worried-about-the-private-equity-risks-to-your-401-k-010808b1?mod=mw_rss_topstories",
+      "summary": "The Government Accountability Office just raised the alarm on these investments",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-02T12:30:00+00:00"
+    },
+    {
+      "title": "Bank of Montreal Boosts Dividend After Rise in Quarterly Profit",
+      "link": "https://www.wsj.com/finance/banking/bank-of-montreal-boosts-dividend-after-rise-in-quarterly-profit-8c881bee?mod=rss_markets_main",
+      "summary": "Bank of Montreal bumped up its dividend for a second time in a year as the Canadian lender maintained a strong balance sheet and logged another quarter of rising earnings and a lower credit-loss provision.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T12:14:00+00:00"
     },
     {
       "title": "防衛増税「最後の最後に」　維新・藤田氏、歳出改革を主張",
@@ -6276,6 +6312,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-02T12:07:53+00:00"
+    },
+    {
+      "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+      "link": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+      "summary": "Article URL: https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244\nComments URL: https://news.ycombinator.com/item?id=50727977\nPoints: 0\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T12:00:58+00:00"
     },
     {
       "title": "To win the pizza wars, Domino’s might need more chicken, analyst says",
