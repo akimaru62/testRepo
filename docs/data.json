@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:52:52.845732+00:00",
+  "generated_at": "2026-12-02T17:06:39.219130+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6274,6 +6274,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6300,6 +6304,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "title": "Kraft Heinz CEO Says Investment, Not Split-Up, Will Spur Growth",
+      "link": "https://www.wsj.com/finance/investing/kraft-heinz-ceo-says-investment-not-split-up-will-spur-growth-6a809e7d?mod=rss_markets_main",
+      "summary": "Chief Executive Steve Cahillane believes the food conglomerate can still return to growth while maintaining its immense scale,.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T16:51:00+00:00"
     },
     {
       "title": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts",
@@ -6535,6 +6547,14 @@
     },
     {
       "title": "There will not be another Warren Buffett",
+      "link": "https://www.ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1",
+      "summary": "The Omaha investor shared his ideas openly, but only he had the skills to grasp a historic opportunity",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T14:38:04+00:00"
+    },
+    {
+      "title": "Warren Buffett’s unrepeatable success",
       "link": "https://www.ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1",
       "summary": "The Omaha investor shared his ideas openly, but only he had the skills to grasp a historic opportunity",
       "source": "Financial Times",
