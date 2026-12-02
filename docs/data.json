@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:46:16.680838+00:00",
+  "generated_at": "2026-12-02T04:07:57.779375+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6078,6 +6078,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6088,6 +6092,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T10:00:00+00:00"
+    },
+    {
+      "title": "バフェット氏死去 生前巨額の寄付",
+      "link": "https://news.yahoo.co.jp/pickup/6604780?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-02T03:59:17+00:00"
     },
     {
       "title": "米商務長官、議会証言へ　エヌビディアのスパイ疑惑",
@@ -6154,6 +6166,14 @@
       "published": "2026-12-02T03:00:00+00:00"
     },
     {
+      "title": "OpenMono: The open-source mono font",
+      "link": "https://openmono.com/",
+      "summary": "Article URL: https://openmono.com/\nComments URL: https://news.ycombinator.com/item?id=50724381\nPoints: 13\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T02:50:06+00:00"
+    },
+    {
       "title": "中国で人気のぽっちゃりヒョウ、高齢で減量中止 健康優先",
       "link": "https://www.jiji.com/jc/article?k=20261201049647a&g=afp&m=rss",
       "summary": "",
@@ -6200,6 +6220,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-02T02:30:49+00:00"
+    },
+    {
+      "title": "Easl – Enhanced Abstraction Shader Language",
+      "link": "https://easl-lang.org/",
+      "summary": "Article URL: https://easl-lang.org/\nComments URL: https://news.ycombinator.com/item?id=50724166\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T02:18:46+00:00"
     },
     {
       "title": "Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett",
@@ -319319,6 +319347,14 @@
       "source": "ロイター",
       "category": "報道機関",
       "published": "2024-03-29T14:06:41+00:00"
+    },
+    {
+      "title": "SKS.CHA - | Stock Price & Latest News - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCZWNkb2F4ZVhRcW82eEZySUhlQ3Juei1iQTJDOVFSNEJSbEg4VU4zbUh0S1VsNFlwbDVoMFVBRG1FLUo1VzJFNEwweWc0TGtIYXVZcnBzVW9NNmhEZEE?oc=5",
+      "summary": "SKS.CHA - | Stock Price & Latest News&nbsp;&nbsp;Reuters",
+      "source": "ロイター",
+      "category": "報道機関",
+      "published": "2024-03-23T04:23:22+00:00"
     },
     {
       "title": "SYNTS.L - Reuters",
