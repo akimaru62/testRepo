@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:48:10.443534+00:00",
+  "generated_at": "2026-12-02T20:07:48.821533+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6322,9 +6322,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
+      "link": "https://www.wsj.com/finance/investing/how-warren-buffett-and-charlie-munger-built-the-greatest-business-partnership-ever-26c911de?mod=rss_markets_main",
+      "summary": "The secret to Berkshire Hathaway’s investing success lay in the creative ways its two leaders managed to work together.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T19:52:00+00:00"
+    },
     {
       "title": "Tech Stocks Pare Losses After Huang’s Surprise Appearance",
       "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?mod=rss_markets_main",
@@ -6564,6 +6576,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-02T17:22:18.599302+00:00"
+    },
+    {
+      "title": "Apple honors Warren Buffett on their homepage",
+      "link": "https://www.apple.com/?date=20261202",
+      "summary": "Article URL: https://www.apple.com/?date=20261202\nComments URL: https://news.ycombinator.com/item?id=50732263\nPoints: 56\n# Comments: 11",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T17:21:17+00:00"
     },
     {
       "title": "Gemini 4 Live and Gemini 4 Live Translate",
