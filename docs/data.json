@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:51:24.837457+00:00",
+  "generated_at": "2026-12-02T02:10:39.152629+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6054,6 +6054,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6064,6 +6068,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T10:00:00+00:00"
+    },
+    {
+      "title": "The Singular Life of Warren Buffett, Told Through the WSJ Archives",
+      "link": "https://www.wsj.com/articles/the-singular-life-of-warren-buffett-told-through-the-wsj-archives-a116d648?mod=rss_markets_main",
+      "summary": "The investor from Omaha became an American business icon. Over 61 years, the Journal chronicled his story every step of the way.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T02:03:00+00:00"
+    },
+    {
+      "title": "Wealth Managers Are Racing to Cash In on the Explosion in AI Fortunes",
+      "link": "https://www.wsj.com/finance/banking/ai-companies-wealth-managers-410cb413?mod=rss_markets_main",
+      "summary": "The AI rich skew younger, making them more likely to be single and without the traditional markers of adulthood.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T02:00:00+00:00"
+    },
+    {
+      "title": "Warren Buffett in his own words",
+      "link": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1",
+      "summary": "The world’s most famous investor distilled his insights into often witty aphorisms on investment, life and politics",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T01:58:41+00:00"
     },
     {
       "title": "Yen Weakens Past Another Key Level as Dollar Strength Persists",
@@ -6139,6 +6167,14 @@
     },
     {
       "title": "FT series: Berkshire after Buffett (published 2024)",
+      "link": "https://www.ft.com/berkshire?syn-25a6b1a6=1?syn-25a6b1a6=1",
+      "summary": "The FT examined the conglomerate’s rich success under its longtime leader and the challenges that face the company’s next generation",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T01:16:14+00:00"
+    },
+    {
+      "title": "FT series: Berkshire after Buffett",
       "link": "https://www.ft.com/berkshire?syn-25a6b1a6=1?syn-25a6b1a6=1",
       "summary": "The FT examined the conglomerate’s rich success under its longtime leader and the challenges that face the company’s next generation",
       "source": "Financial Times",
