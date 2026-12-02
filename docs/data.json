@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:07:29.050983+00:00",
+  "generated_at": "2026-12-02T11:23:49.423826+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6186,6 +6186,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6212,6 +6216,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "title": "【独自】維新が基金・特会見直し案　「国民の投資信託」に転換",
+      "link": "https://www.jiji.com/jc/article?k=2026120200932&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T11:23:45.526828+00:00"
+    },
+    {
+      "title": "金与正氏、外国との会談に初同席　正恩氏の娘の姿はなし―北朝鮮",
+      "link": "https://www.jiji.com/jc/article?k=2026120200845&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T11:23:45.526814+00:00"
+    },
+    {
+      "title": "金正恩氏、北京を出発　報道",
+      "link": "https://www.jiji.com/jc/article?k=2026120200787&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T11:23:45.526798+00:00"
+    },
+    {
+      "title": "加藤諦三さん死去、８８歳　「テレフォン人生相談」パーソナリティー",
+      "link": "https://www.jiji.com/jc/article?k=2026120200966&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T11:23:45.526764+00:00"
     },
     {
       "title": "京都銀で免許証やマイナンバーの画像流出　26人分、不正アクセス",
@@ -6244,6 +6280,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-02T11:05:00+00:00"
+    },
+    {
+      "title": "Buffett proved you don’t need to be a genius to get rich",
+      "link": "https://www.ft.com/content/76bf6c72-af12-4266-b65a-55956c76dc9a?syn-25a6b1a6=1",
+      "summary": "While Silicon Valley promises trillion-dollar moonshots, the Berkshire Hathaway boss taught investors how to accumulate rather than speculate",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T11:02:43+00:00"
     },
     {
       "title": "How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter",
@@ -7183,6 +7227,14 @@
     },
     {
       "title": "‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes to Buffett",
+      "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
+      "summary": "America’s most influential business and political leaders reflect on the investor’s legacy",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T02:17:14+00:00"
+    },
+    {
+      "title": "‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes",
       "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
       "summary": "America’s most influential business and political leaders reflect on the investor’s legacy",
       "source": "Financial Times",
