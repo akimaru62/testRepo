@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:40:56.436688+00:00",
+  "generated_at": "2026-12-02T14:51:41.543688+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6238,6 +6238,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6266,12 +6270,44 @@
       "published": "2026-12-02T17:00:00+00:00"
     },
     {
+      "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+      "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+      "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-02T14:43:00+00:00"
+    },
+    {
+      "title": "Oil Futures Extend Gains on Middle East Tensions",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-ongoing-middle-east-tensions-18e41610?mod=rss_markets_main",
+      "summary": "Oil futures added to the previous session’s gains as traders put some Middle East risk premium back in the price.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T14:41:00+00:00"
+    },
+    {
       "title": "オープンAI、頼まれる前に動くAI「ドッツ」世界に　有料会員向け",
       "link": "https://www.asahi.com/articles/ASVD23PPXVD2UHBI00ZM.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-02T14:40:50.841213+00:00"
+    },
+    {
+      "title": "There will not be another Warren Buffett",
+      "link": "https://www.ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1",
+      "summary": "The Omaha investor shared his ideas openly, but only he had the skills to grasp a historic opportunity",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T14:38:04+00:00"
+    },
+    {
+      "title": "Objections to \"AI\"",
+      "link": "https://eugenrochko.com/robots",
+      "summary": "Article URL: https://eugenrochko.com/robots\nComments URL: https://news.ycombinator.com/item?id=50729515\nPoints: 30\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T14:34:39+00:00"
     },
     {
       "title": "米キャンプ・シュワブ近くに銃弾か　農園敷地内、８年前も発見―沖縄県警",
