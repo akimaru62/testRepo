@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:03:25.742439+00:00",
+  "generated_at": "2026-12-02T07:30:27.183876+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6126,6 +6126,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6136,6 +6144,46 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T10:00:00+00:00"
+    },
+    {
+      "title": "ソト、中川ら自由契約に　保留選手名簿から外れる―プロ野球",
+      "link": "https://www.jiji.com/jc/article?k=2026120200678&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T07:30:22.803881+00:00"
+    },
+    {
+      "title": "中朝首脳夫妻が茶会　報道",
+      "link": "https://www.jiji.com/jc/article?k=2026120200688&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T07:30:22.803864+00:00"
+    },
+    {
+      "title": "死者の遺留金５００万円窃盗容疑　役所で保管中、市職員逮捕―警視庁",
+      "link": "https://www.jiji.com/jc/article?k=2026120200659&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T07:30:22.803851+00:00"
+    },
+    {
+      "title": "捜査機関のデータ抽出は「違法」　スマホ記録の提供命令取り消し―改正刑訴法で初判断・最高裁",
+      "link": "https://www.jiji.com/jc/article?k=2026120200345&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-02T07:30:22.803817+00:00"
+    },
+    {
+      "title": "Dollar Strength Expected to Peak in First Quarter 2027",
+      "link": "https://www.wsj.com/finance/currencies/japan-may-opt-to-save-firepower-despite-yen-slide-eff1467d?mod=rss_markets_main",
+      "summary": "The dollar fell against a basket of currencies. TD Securities said the strength of the greenback is expected to peak in the first quarter of next year.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T07:27:00+00:00"
     },
     {
       "title": "渡辺被告に死刑求刑　検察「生命軽視甚だしい」―「ルフィ」事件リーダー格・東京地裁",
