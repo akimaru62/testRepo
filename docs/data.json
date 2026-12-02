@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:11:27.253061+00:00",
+  "generated_at": "2026-12-02T06:37:21.660334+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6118,6 +6118,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6288,6 +6292,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-02T04:11:00+00:00"
+    },
+    {
+      "title": "Show HN: Open-Source Tour of Python",
+      "link": "https://tourofpython.dev",
+      "summary": "Getting ready for an interview and need to brush up on your python, here is a free alternative to paid python learning platforms\n\nComments URL: https://news.ycombinator.com/item?id=50724857\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T04:05:03+00:00"
     },
     {
       "title": "｢投資の神様｣バフェット氏が死去…転機となった日本商社株投資の裏に2000ページの分厚い英文｢四季報｣ | ビジネス | 東洋経済オンライン",
