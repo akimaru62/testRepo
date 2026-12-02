@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:52:22.104383+00:00",
+  "generated_at": "2026-12-02T10:07:20.650123+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6166,6 +6166,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6202,6 +6206,14 @@
       "published": "2026-12-02T11:00:00+00:00"
     },
     {
+      "title": "Oil Rises on Middle East Attacks; Surplus Expectations May Limit Gains",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-ongoing-middle-east-tensions-18e41610?mod=rss_markets_main",
+      "summary": "Oil prices rose, with Brent crude above $95 a barrel, after settling nearly 5% higher in the previous session",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T10:01:00+00:00"
+    },
+    {
       "title": "あいち銀行に対する信託兼営認可について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/ginkou/202612kenei.html",
       "summary": "",
@@ -6210,12 +6222,52 @@
       "published": "2026-12-02T10:00:00+00:00"
     },
     {
+      "title": "What luxury real estate buyers want most, according to The Agency founder Mauricio Umansky",
+      "link": "https://www.marketwatch.com/story/what-luxury-real-estate-buyers-want-most-according-to-the-agency-founder-mauricio-umansky-bfbc45cf?mod=mw_rss_topstories",
+      "summary": "Luxury real estate broker Mauricio Umansky has a read on what makes a multimillion-dollar home irresistible.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-02T09:58:00+00:00"
+    },
+    {
+      "title": "Euro Could Fall Further Due to Absence of Positive Catalyst",
+      "link": "https://www.wsj.com/finance/currencies/japan-may-opt-to-save-firepower-despite-yen-slide-eff1467d?mod=rss_markets_main",
+      "summary": "The euro rose against the dollar, but Convera said it could extend its decline as it lacks any positive catalysts.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T09:58:00+00:00"
+    },
+    {
+      "title": "Copper Rises as Risk Appetite Improves After November Declines",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-market-conditions-challenge-its-recovery-b335ccf1?mod=rss_markets_main",
+      "summary": "Copper prices rose, supported by improving risk appetite, as technology stocks continued their recovery.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T09:55:00+00:00"
+    },
+    {
+      "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-equity-optimism-fed-rate-hike-outlook-37c8f46b?mod=rss_markets_main",
+      "summary": "Treasurys and eurozone government bonds extended their selloff as rallying equities and expectations for interest-rate hikes pushed yields higher.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T09:54:00+00:00"
+    },
+    {
       "title": "「株主時代」築いた資本主義の巨人　取材した記者が見たバフェット氏",
       "link": "https://www.asahi.com/articles/ASVD22VK7VD2ULFA012M.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-02T09:52:18.484331+00:00"
+    },
+    {
+      "title": "福岡グルメ相次ぎ買収 地元は複雑",
+      "link": "https://news.yahoo.co.jp/pickup/6604824?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-02T09:51:27+00:00"
     },
     {
       "title": "Nasdaq Futures Weaken as Investors Parse Nvidia CEO’s Testimony",
