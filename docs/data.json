@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:30:36.641828+00:00",
+  "generated_at": "2026-12-02T01:51:24.837457+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6050,6 +6050,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6060,6 +6064,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T10:00:00+00:00"
+    },
+    {
+      "title": "Yen Weakens Past Another Key Level as Dollar Strength Persists",
+      "link": "https://www.wsj.com/finance/currencies/japan-may-opt-to-save-firepower-despite-yen-slide-eff1467d?mod=rss_markets_main",
+      "summary": "The yen weakened past the closely watched 160 level to the dollar again as U.S. economic data buoyed the greenback.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T01:41:00+00:00"
     },
     {
       "title": "日本が決勝進出　ハンド女子アジア選手権",
@@ -6116,6 +6128,14 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-02T01:20:00+00:00"
+    },
+    {
+      "title": "Asian stocks pick up as AI demand resumes",
+      "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
+      "summary": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T01:18:39+00:00"
     },
     {
       "title": "FT series: Berkshire after Buffett (published 2024)",
