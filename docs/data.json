@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:53:31.588849+00:00",
+  "generated_at": "2026-12-02T08:09:15.672033+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6138,6 +6138,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6148,6 +6152,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-02T10:00:00+00:00"
+    },
+    {
+      "title": "関西経済同友会、代表幹事に三井住友銀の道岡氏を内定　27年春就任",
+      "link": "https://www.asahi.com/articles/ASVD22FWPVD2PLFA002M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-02T08:09:10.348388+00:00"
+    },
+    {
+      "title": "日本銀行が受入れている担保の残高（11月末）",
+      "link": "http://www.boj.or.jp/statistics/boj/other/col/col2611.xlsx",
+      "summary": "",
+      "source": "日本銀行",
+      "category": "公的機関",
+      "published": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "title": "Dollar Eases From Multi-Month High",
+      "link": "https://www.wsj.com/finance/currencies/japan-may-opt-to-save-firepower-despite-yen-slide-eff1467d?mod=rss_markets_main",
+      "summary": "The dollar eased slightly after reaching a 21-month high overnight following a tech-driven rally in U.S. equities, stronger-than-expected U.S. economic data and higher oil prices.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-02T07:59:00+00:00"
     },
     {
       "title": "関文科相パーティー、今年も役人　「今後一切やめる」",
@@ -6172,6 +6200,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-02T07:53:27.304689+00:00"
+    },
+    {
+      "title": "The six deals that shaped Warren Buffett’s career",
+      "link": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
+      "summary": "How the billionaire’s savvy dealmaking built Berkshire Hathaway into an empire",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T07:33:28+00:00"
     },
     {
       "title": "ソト、中川ら自由契約に　保留選手名簿から外れる―プロ野球",
@@ -6356,6 +6392,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-02T05:00:21+00:00"
+    },
+    {
+      "title": "Death of a law firm",
+      "link": "https://www.ft.com/content/e907ea7c-d744-428c-a99e-29020f55d819?syn-25a6b1a6=1",
+      "summary": "How a Wall Street legal empire imploded",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-02T05:00:03+00:00"
     },
     {
       "title": "Warren Buffett’s Advice for Living a Financially Savvy Life",
