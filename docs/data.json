@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:40:53.067522+00:00",
+  "generated_at": "2026-12-03T14:52:04.960480+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6630,6 +6630,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6648,6 +6652,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
+      "link": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02?mod=rss_markets_main",
+      "summary": "The Alberta electricity producer said access to reliable capital is expected to offer it greater financial flexibility to support investments across Canada and the U.S.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T14:44:00+00:00"
+    },
+    {
+      "title": "Dollar’s Correlation to Risk Appetite Looks Volatile",
+      "link": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
+      "summary": "The DXY dollar index rose and HSBC said the dollar’s relationship with risk appetite has been unreliable lately.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T14:41:00+00:00"
+    },
+    {
+      "title": "変わる郵便局「第4の本来業務」",
+      "link": "https://news.yahoo.co.jp/pickup/6604972?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-03T14:39:36+00:00"
     },
     {
       "title": "栗山英樹さん「皆さんのおかげ」　殿堂入り記念パーティー―プロ野球",
@@ -6712,6 +6740,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-03T13:43:58+00:00"
+    },
+    {
+      "title": "Giant methane cloud spotted in gas supply fueling xAI data center",
+      "link": "https://blog.datadesk.eco/p/xai-data-centre-methane",
+      "summary": "Article URL: https://blog.datadesk.eco/p/xai-data-centre-methane\nComments URL: https://news.ycombinator.com/item?id=50745480\nPoints: 5\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T13:40:07+00:00"
     },
     {
       "title": "French government bonds rally on Lisnard polling surge",
