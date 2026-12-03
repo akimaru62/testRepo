@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:16:24.492241+00:00",
+  "generated_at": "2026-12-03T03:41:50.167568+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6446,9 +6446,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "10年利付国債（第385回）の入札結果（令和8年12月3日入札）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-03T03:35:00+00:00"
+    },
+    {
+      "title": "Vietnam races to secure US trade deal",
+      "link": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4?syn-25a6b1a6=1",
+      "summary": "South-east Asian country faces fresh tariff threats and is a vital production hub for manufacturers moving away from China",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T03:26:18+00:00"
+    },
     {
       "title": "フアン氏証言と矛盾　スパイ疑惑でエヌビディア幹部聴取―米下院",
       "link": "https://www.jiji.com/jc/article?k=2026120300293&g=int&m=rss",
@@ -6480,6 +6500,22 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-03T03:16:19.887658+00:00"
+    },
+    {
+      "title": "Thanks to Warren Buffett, three ‘magic beans’ set me up for financial independence",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T03:16:00+00:00"
+    },
+    {
+      "title": "US lawmaker blasts Nvidia general counsel for ‘alarming cluelessness’",
+      "link": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
+      "summary": "John Moolenaar characterises Tim Teter’s testimony on Capitol Hill as part of ‘a pattern of disregard for national security’",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T03:13:30+00:00"
     },
     {
       "title": "シマノ会長 島野容三さんが死去",
