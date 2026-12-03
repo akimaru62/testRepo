@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:37:57.254906+00:00",
+  "generated_at": "2026-12-03T11:49:12.118396+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6586,6 +6586,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6604,6 +6608,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "A Budget Crisis Looms. Babies to the Rescue?",
+      "link": "https://www.wsj.com/finance/investing/a-budget-crisis-looms-babies-to-the-rescue-dd99c4ef?mod=rss_markets_main",
+      "summary": "Plus, the bitcoin blues are back",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T11:38:00+00:00"
     },
     {
       "title": "ラピダス、主力の高性能半導体の量産開始は28年度以降か　AI向け",
