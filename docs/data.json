@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:51:19.438530+00:00",
+  "generated_at": "2026-12-03T17:07:03.612804+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6670,9 +6670,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "クールジャパンの失敗　廃止に至る「乏しい専門性」「過剰なリスク」",
+      "link": "https://www.asahi.com/articles/ASVD33FVYVD3ULFA02CM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T17:06:58.659040+00:00"
+    },
     {
       "title": "その他,令和８年10月に開催された業界団体との意見交換会において、金融庁が提起した主な論点を公表しました。",
       "link": "https://www.fsa.go.jp/common/ronten/index.html",
@@ -6690,6 +6702,14 @@
       "published": "2026-12-03T17:00:00+00:00"
     },
     {
+      "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
+      "link": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
+      "summary": "The largest part of the U.S. economy grew in November at the fastest pace in nine months due to a flush of new orders, but the high cost of supplies and scattered shortages acted as a brake on growth and hiring.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T16:54:00+00:00"
+    },
+    {
       "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
       "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
       "summary": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
@@ -6704,6 +6724,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-03T16:38:00+00:00"
+    },
+    {
+      "title": "Laravel for COBOL",
+      "link": "https://github.com/pihedy/laravel-cobol",
+      "summary": "Article URL: https://github.com/pihedy/laravel-cobol\nComments URL: https://news.ycombinator.com/item?id=50748433\nPoints: 30\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T16:37:44+00:00"
     },
     {
       "title": "職員配置の緩和特例を拡大　介護職員、過疎地のサービス維持で―厚労省",
@@ -6730,6 +6758,14 @@
       "published": "2026-12-03T16:26:40.502367+00:00"
     },
     {
+      "title": "How Far Behind Are Open-Weight Models?",
+      "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html\nComments URL: https://news.ycombinator.com/item?id=50748168\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T16:22:57+00:00"
+    },
+    {
       "title": "Vatican finds 'exploding' caseload of nuns and friars in religious orders abused",
       "link": "https://apnews.com/article/vatican-abuse-nuns-vulnerability-pope-76ddbc2abb7e96102c1dc03ddc352460",
       "summary": "Article URL: https://apnews.com/article/vatican-abuse-nuns-vulnerability-pope-76ddbc2abb7e96102c1dc03ddc352460\nComments URL: https://news.ycombinator.com/item?id=50748043\nPoints: 14\n# Comments: 0",
@@ -6752,6 +6788,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-03T15:59:52+00:00"
+    },
+    {
+      "title": "Introducing MiniMax M4",
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4\nComments URL: https://news.ycombinator.com/item?id=50747624\nPoints: 27\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T15:52:34+00:00"
     },
     {
       "title": "Adobe nukes lifetime Acrobat Pro 2020 licenses",
