@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:52:49.426823+00:00",
+  "generated_at": "2026-12-03T10:07:09.335145+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6558,6 +6558,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6576,6 +6580,54 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "10年物国債の「表面利率」2.8%に引き下げ　市場金利の低下反映",
+      "link": "https://www.asahi.com/articles/ASVD32TF7VD3ULFA01CM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T10:07:04.190397+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stock Futures Edge Lower as AI Rally Pauses",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+      "summary": "Investors await Nvidia CEO testimony, tomorrow's jobs report for clues on where AI trade goes from here",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T10:03:25+00:00"
+    },
+    {
+      "title": "Bitcoin Sinks to Two-Year Low as Cryptography Fears Grow",
+      "link": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main",
+      "summary": "Bitcoin sank to its lowest price since September 2024 after the U.S. government warned of weaknesses in present-day encryption systems.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T10:03:00+00:00"
+    },
+    {
+      "title": "‘The Hunting Wives’ star Malin Akerman on the private disco in her new Connecticut home",
+      "link": "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f?mod=mw_rss_topstories",
+      "summary": "Malin Akerman has a private disco in her new Connecticut home, complete with a mixing deck and a smoke machine.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T10:01:00+00:00"
+    },
+    {
+      "title": "Stock Futures Mixed as Investors Await Huang Testimony",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
+      "summary": "Tech traders largely sat on their hands ahead of Huang’s hotly anticipated public testimony, as Nasdaq futures traded flat and other major indexes weakened.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T09:59:00+00:00"
+    },
+    {
+      "title": "Treasury, Eurozone Bond Yields Fall; Rally in French Bonds Fades",
+      "link": "https://www.wsj.com/finance/commodities-futures/treasury-eurozone-bond-yields-fall-rally-in-french-bonds-fades-429adfc0?mod=rss_markets_main",
+      "summary": "Treasury yields turned lower, pulling down eurozone government bond yields as investors awaited Friday’s key November jobs report ahead of next week’s Federal Reserve interest-rate decision.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T09:53:00+00:00"
     },
     {
       "title": "トヨタが春闘の労使協議を前倒し開催　危機感を共有、申し入れは2月",
