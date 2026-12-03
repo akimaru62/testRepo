@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:32:40.602144+00:00",
+  "generated_at": "2026-12-03T12:56:53.916660+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6598,6 +6598,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6618,12 +6622,60 @@
       "published": "2026-12-03T17:00:00+00:00"
     },
     {
+      "title": "Royal Bank of Canada Raises Dividend as Profit Rises, Capital Remains Strong",
+      "link": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main",
+      "summary": "Royal Bank of Canada joined several of the country’s other big banks in lifting its dividend payout as capital levels remained strong and earnings continued to climb in the latest quarter.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T12:47:00+00:00"
+    },
+    {
+      "title": "The Morning Risk Report: Congress Wants to Shape Nvidia Narrative With Huang Hearings",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-wants-to-shape-nvidia-narrative-with-huang-hearings-0eea136f?mod=rss_markets_main",
+      "summary": "Plus: Energy bill divides environmental and industry groups, and the Senate committee heaps pressure on UBS over Nazi accounts",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T12:43:00+00:00"
+    },
+    {
+      "title": "Stocks are shrugging off November’s AI scare — but bonds are still stressed out",
+      "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+      "summary": "“Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T12:40:00+00:00"
+    },
+    {
+      "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers",
+      "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+      "summary": "CEO faces questions over alleged affair with suspected Chinese spy in televised Senate testimony",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T12:37:19+00:00"
+    },
+    {
       "title": "Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
       "link": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories",
       "summary": "Jensen Huang’s Capitol Hill testimony could be the main event for Thursday. Earnings are out from big software names and a question on tax-loss harvesting.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-03T12:28:00+00:00"
+    },
+    {
+      "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+      "link": "https://github.com/hyscaler/HyScribe",
+      "summary": "Article URL: https://github.com/hyscaler/HyScribe\nComments URL: https://news.ycombinator.com/item?id=50744619\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T12:28:00+00:00"
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "link": "https://blog.cloudflare.com/project-quantum-leap/",
+      "summary": "Article URL: https://blog.cloudflare.com/project-quantum-leap/\nComments URL: https://news.ycombinator.com/item?id=50744609\nPoints: 73\n# Comments: 56",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T12:26:38+00:00"
     },
     {
       "title": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
@@ -6634,12 +6686,28 @@
       "published": "2026-12-03T12:11:00+00:00"
     },
     {
+      "title": "The AI dilemma: should I speed or should I slow?",
+      "link": "https://www.ft.com/content/5446ea55-b028-4ce4-b1c6-67fc35aa2b1c?syn-25a6b1a6=1",
+      "summary": "Investors and tech companies themselves seem confused about the answer",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T12:10:27+00:00"
+    },
+    {
       "title": "塚原光男さん死去、７８歳　「ムーンサルト」で五輪金メダル―体操",
       "link": "https://www.jiji.com/jc/article?k=2026120304299&g=spo&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-03T12:10:21.515033+00:00"
+    },
+    {
+      "title": "ICE detains Russian state journalist",
+      "link": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1",
+      "summary": "Russian embassy in the US has demanded immediate release of Channel One correspondent",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T12:06:19+00:00"
     },
     {
       "title": "Dollar Likely Nearing Peak But Further Gains Possible",
