@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:23:55.773878+00:00",
+  "generated_at": "2026-12-03T15:39:54.801993+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6642,6 +6642,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6660,6 +6664,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "Precious Metals Pick Up Off of Recent Lows",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c?mod=rss_markets_main",
+      "summary": "Gold and silver futures rose as investors sought to safeguard against risk, with concerns about bitcoin’s safety also driving traffic toward metals.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T15:35:00+00:00"
+    },
+    {
+      "title": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
+      "link": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
+      "summary": "The Nvidia CEO’s public hearing on Thursday attracted high school and college students, stock-market investors, artificial-intelligence researchers and safety activists.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T15:31:00+00:00"
     },
     {
       "title": "ＡＩデータセンター建設、欧州で反発拡大　電力消費や環境負荷に懸念",
@@ -6764,6 +6784,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-03T14:24:58.433863+00:00"
+    },
+    {
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "link": "https://github.com/giovantenne/nixorium",
+      "summary": "Article URL: https://github.com/giovantenne/nixorium\nComments URL: https://news.ycombinator.com/item?id=50746009\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T14:15:12+00:00"
     },
     {
       "title": "Oil Prices Fall 2% on Surplus Prospects, U.S. Crude Inventories Build",
