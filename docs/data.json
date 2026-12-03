@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:05:25.299265+00:00",
+  "generated_at": "2026-12-03T19:20:14.061850+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6706,9 +6706,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "会社役員の遺体遺棄疑い、３０歳男逮捕　約３年前不明に、殺人容疑視野―千葉県警",
+      "link": "https://www.jiji.com/jc/article?k=2026120302607&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T19:20:08.745515+00:00"
+    },
     {
       "title": "How Well Did You Follow the Stock Market This Year? Take Our Quiz",
       "link": "https://www.wsj.com/finance/stocks/stock-market-2026-quiz-f3ac090e?mod=rss_markets_main",
@@ -6716,6 +6728,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-03T19:00:00+00:00"
+    },
+    {
+      "title": "Syrian navy chief and military officers killed in Saudi Arabia",
+      "link": "https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1",
+      "summary": "Incident comes weeks after Damascus began military co-operation with Riyadh as it fights back against Houthi rebels",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T18:57:27+00:00"
     },
     {
       "title": "Bitcoin Drops on NSA Encryption Warning",
