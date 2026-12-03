@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:11:48.736609+00:00",
+  "generated_at": "2026-12-03T06:40:09.286246+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6502,11 +6502,39 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
     {
+      "title": "10年利付国債（第385回）の第II非価格競争入札結果（令和8年12月3日入札）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203a.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-03T06:15:00+00:00"
+    },
+    {
+      "title": "Asia Stocks Get Tech Boost But Gains Look Fragile",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-tech-rally-resumes-9a855d85?mod=rss_markets_main",
+      "summary": "Asian equities markets got a lift from tech stocks, though shaky gains show lingering concerns about the artificial-intelligence trade and the prospect of higher interest rates.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T06:15:00+00:00"
+    },
+    {
       "title": "China plans rules to stop people falling for their robots",
+      "link": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1",
+      "summary": "Beijing wants to limit ‘excessive emotional companionship’ and require consent for ‘intimate’ physical interaction",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T05:46:43+00:00"
+    },
+    {
+      "title": "China plans rules to stop people falling for robots",
       "link": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1",
       "summary": "Beijing wants to limit ‘excessive emotional companionship’ and require consent for ‘intimate’ physical interaction",
       "source": "Financial Times",
@@ -6629,6 +6657,14 @@
       "title": "Jeff Dean's startup raises $1.2B Seed Round",
       "link": "https://www.discoveryloop.com/blog/our-seed-round/",
       "summary": "Article URL: https://www.discoveryloop.com/blog/our-seed-round/\nComments URL: https://news.ycombinator.com/item?id=50740755\nPoints: 30\n# Comments: 13",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T04:29:02+00:00"
+    },
+    {
+      "title": "Jeff Dean's startup raises $1.2B",
+      "link": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "summary": "Article URL: https://www.discoveryloop.com/blog/our-seed-round/\nComments URL: https://news.ycombinator.com/item?id=50740755\nPoints: 37\n# Comments: 19",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-03T04:29:02+00:00"
