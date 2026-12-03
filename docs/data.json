@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:07:30.882128+00:00",
+  "generated_at": "2026-12-03T14:25:02.336819+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6622,6 +6622,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6640,6 +6644,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "栗山英樹さん「皆さんのおかげ」　殿堂入り記念パーティー―プロ野球",
+      "link": "https://www.jiji.com/jc/article?k=2026120306429&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T14:24:58.433894+00:00"
+    },
+    {
+      "title": "ＳＮＳでやりとり、「密室」で何が　女子生徒死亡、解明急ぐ―宮城２遺体発見、４日で１週間",
+      "link": "https://www.jiji.com/jc/article?k=2026120300646&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T14:24:58.433863+00:00"
+    },
+    {
+      "title": "Oil Prices Fall 2% on Surplus Prospects, U.S. Crude Inventories Build",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae?mod=rss_markets_main",
+      "summary": "Oil prices slid more than 2%, extending previous losses as expectations of an oversupplied market and last week’s ​buildup in U.S. crude inventories outweighed concerns about the shipping attacks and Houthi threats in the Middle East.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T14:11:00+00:00"
+    },
+    {
+      "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+      "link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+      "summary": "A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T14:07:00+00:00"
     },
     {
       "title": "This is the most common move investors make when the stock markets swing",
