@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:54:17.810932+00:00",
+  "generated_at": "2026-12-03T05:07:20.958411+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6470,9 +6470,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://cloud.google.com/blog/rss",
+      "error": "503 Server Error: Service Unavailable for url: https://cloud.google.com/blog/rss"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
+      "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
+      "summary": "We were planning to get married next fall, but I just got laid off and lost my health coverage. What are my options?",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T05:01:00+00:00"
+    },
     {
       "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
       "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
@@ -6624,6 +6640,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-03T03:00:00+00:00"
+    },
+    {
+      "title": "Why China rolled out the red carpet for North Korea’s Kim",
+      "link": "https://www.ft.com/content/8cb3bb86-7c5c-4053-924d-5bdacad05031?syn-25a6b1a6=1",
+      "summary": "First official state visit to Beijing comes as Pyongyang has strengthened ties with Moscow",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T02:50:28+00:00"
     },
     {
       "title": "スティグリッツ教授が説く2027年の課題｢テック独占は格差を広げる､AI暴走への規制が急務だ｣ | 政治・経済・投資 | 東洋経済オンライン",
