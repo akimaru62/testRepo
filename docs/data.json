@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:04:55.297540+00:00",
+  "generated_at": "2026-12-03T07:30:37.917630+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6510,9 +6510,61 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "502 Server Error: Bad Gateway for url: https://hnrss.org/frontpage"
+    },
+    {
+      "url": "https://cloud.google.com/blog/rss",
+      "error": "503 Server Error: Service Unavailable for url: https://cloud.google.com/blog/rss"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "取り調べ受けた男性「被害ない」　「検察なめんな」、判決は３月２３日―大阪地裁",
+      "link": "https://www.jiji.com/jc/article?k=2026120300663&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T07:30:32.721725+00:00"
+    },
+    {
+      "title": "広島、楽天の太田光を獲得　球団初のＦＡ補強―プロ野球",
+      "link": "https://www.jiji.com/jc/article?k=2026120300666&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T07:30:32.721717+00:00"
+    },
+    {
+      "title": "７９歳男に無期懲役　柏夫婦殺害、放火―千葉地裁",
+      "link": "https://www.jiji.com/jc/article?k=2026120300675&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T07:30:32.721701+00:00"
+    },
+    {
+      "title": "輸出規制順守が不可欠　エヌビディアＣＥＯ、米上院で主張へ",
+      "link": "https://www.jiji.com/jc/article?k=2026120300505&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T07:30:32.721667+00:00"
+    },
+    {
+      "title": "Dollar Hovers Near 21-Month High on Rate-Hike Prospects",
+      "link": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
+      "summary": "The dollar rose, remaining near the 21-month high reached earlier in Asian trade, due to expectations for more rapid interest-rate hikes by the Federal Reserve.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T07:24:00+00:00"
+    },
     {
       "title": "失効免許流用、新たに１０府県　神奈川県警、ほぼ全署で―組対担当でも発覚・警察庁",
       "link": "https://www.jiji.com/jc/article?k=2026120300358&g=soc&m=rss",
