@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:25:02.336819+00:00",
+  "generated_at": "2026-12-03T14:40:53.067522+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6626,6 +6626,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6700,6 +6704,22 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-03T13:47:00+00:00"
+    },
+    {
+      "title": "What formal verification is in reality",
+      "link": "https://formalverification.fail/",
+      "summary": "Article URL: https://formalverification.fail/\nComments URL: https://news.ycombinator.com/item?id=50745550\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T13:43:58+00:00"
+    },
+    {
+      "title": "French government bonds rally on Lisnard polling surge",
+      "link": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
+      "summary": "Emergence of rightwing presidential hopeful has sparked investor hopes of avoiding Le Pen-Mélenchon run-off and pushes yields to lowest point since September",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T13:39:51+00:00"
     },
     {
       "title": "リニアトンネル掘削完了は25%程度",
