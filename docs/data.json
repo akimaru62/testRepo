@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T23:07:26.747237+00:00",
+  "generated_at": "2026-12-03T23:22:04.167422+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6770,9 +6770,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米朝再会談望むトランプ氏　正恩氏訪中が影響も―譲歩迫られる恐れ",
+      "link": "https://www.jiji.com/jc/article?k=2026120300784&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T23:21:59.569964+00:00"
+    },
+    {
+      "title": "中朝会談、分析急ぐ政府　米朝対話の行方注視",
+      "link": "https://www.jiji.com/jc/article?k=2026120302479&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T23:21:59.569956+00:00"
+    },
+    {
+      "title": "ロシア人記者、米首都で拘束される　外務省が解放要求、「相互主義」対抗も示唆",
+      "link": "https://www.jiji.com/jc/article?k=2026120403624&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T23:21:59.569937+00:00"
+    },
+    {
+      "title": "ＳＮＳ起因、重大事件が急増　１８歳未満の被害、昨年５９８人",
+      "link": "https://www.jiji.com/jc/article?k=2026120300650&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T23:21:59.569905+00:00"
+    },
+    {
+      "title": "Dollar Strongest in 19 Months",
+      "link": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
+      "summary": "The WSJ Dollar Index rose to its highest level since April 2025.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T23:07:00+00:00"
+    },
     {
       "title": "認知症の前段階《認知症グレーゾーン》の母親が｢帰りは何時になるの？｣と娘に何度でも聞いてくる\"切ない胸の内\" | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/965178?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -7052,6 +7096,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-03T21:20:40.136387+00:00"
+    },
+    {
+      "title": "Honeypots that hack the hacking agent back",
+      "link": "https://github.com/NebuSec/ArtexPot",
+      "summary": "Article URL: https://github.com/NebuSec/ArtexPot\nComments URL: https://news.ycombinator.com/item?id=50752625\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T21:20:34+00:00"
     },
     {
       "title": "都心マンション下落で｢含み損｣の恐怖…リーマン直後に\"マイナス500万\"を経験した元フジアナが悔やむ《あのときの判断》 | ライフ | 東洋経済オンライン",
@@ -7713,6 +7765,14 @@
       "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
       "link": "https://github.com/MiniMax-AI/MiniMax-M4",
       "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4\nComments URL: https://news.ycombinator.com/item?id=50747624\nPoints: 325\n# Comments: 108",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T15:52:34+00:00"
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4\nComments URL: https://news.ycombinator.com/item?id=50747624\nPoints: 369\n# Comments: 132",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-03T15:52:34+00:00"
