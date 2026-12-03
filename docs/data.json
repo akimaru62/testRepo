@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:43:52.527432+00:00",
+  "generated_at": "2026-12-03T18:55:36.961140+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6698,9 +6698,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Comex Gold Settles 2.52% Higher at $3743.80",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c?mod=rss_markets_main",
+      "summary": "Gold settled 2.5% higher and silver rose 3.8%, with both metals up for a second-consecutive session.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T18:44:00+00:00"
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "link": "https://tailscale.com/blog/pqc-key-exchange",
+      "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange\nComments URL: https://news.ycombinator.com/item?id=50750276\nPoints: 13\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T18:29:02+00:00"
+    },
     {
       "title": "Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing",
       "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
@@ -6724,6 +6744,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-03T18:01:00+00:00"
+    },
+    {
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "link": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "summary": "Article URL: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html\nComments URL: https://news.ycombinator.com/item?id=50749819\nPoints: 21\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T17:59:50+00:00"
     },
     {
       "title": "Don’t know how to respond to recent stock market swings? Here’s what most investors do.",
@@ -6916,6 +6944,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-03T16:16:08+00:00"
+    },
+    {
+      "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+      "link": "https://github.com/parterburn/even-more-gestures",
+      "summary": "Hey HN...I'm Paul Arterburn and I've been dabbling in software for a few decades now. I built this tool to scratch my own itch: after relying so heavily on BetterTouchTool and spending so much time setting it up, I wanted a way to expand my most used gestures to every app I use (and then easily share my setup as I've found it to be a huge productivity hack over the years).It's intentionally opinionated: twist to change tabs, pinch to close and spread to open tabs, 4-finger swipes for sidebars, 3-finger click to open links in a new tab.I've always built on the web, and Claude has made it way too easy (and fun) to expand that skillset to native apps. I open-sourced this one, because I've always wanted a way to share these added gestures with coworkers who kept asking how I move around my Mac so quick.The download link is at the top of the repo and requires accessibility permissions (it can't be in the app store because it uses the private multitouch framework). Lmk if I missed any obvious presets to include...the full list to scan is here: https://paularterburn.com/even-more-gestures/#apps\n\nComments URL: https://news.ycombinator.com/item?id=50747906\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T16:07:38+00:00"
     },
     {
       "title": "日米財務大臣会談（令和8年12月3日（木））",
