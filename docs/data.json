@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:22:30.937042+00:00",
+  "generated_at": "2026-12-03T20:38:00.262238+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6726,9 +6726,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
+      "link": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
+      "summary": "Tech giants are sounding the alarm on cybersecurity. Here’s what consumers should do — and not do.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T20:32:00+00:00"
+    },
+    {
+      "title": "アメリカでも中南米でもない…西武ライオンズが｢ウガンダ｣｢インド｣に人材を求める切実な事情 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965520?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "昨季は2位躍進を果たした埼玉西武ライオンズ。投手陣の安定だけでなく､近年はウガンダやインドといった未開拓の国々から選手を獲得し､グローバルな育成戦略を推進しています。なぜ西武は野球新興国に目を向ける…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-03T20:30:00+00:00"
+    },
+    {
+      "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
+      "link": "https://github.com/veniallc/cell-llm",
+      "summary": "Article URL: https://github.com/veniallc/cell-llm\nComments URL: https://news.ycombinator.com/item?id=50751895\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T20:25:15+00:00"
+    },
     {
       "title": "北朝鮮、党会議にらみ経済協力強化　都市開発、観光再開に弾み―正恩氏訪中",
       "link": "https://www.jiji.com/jc/article?k=2026120302512&g=int&m=rss",
@@ -6752,6 +6780,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-03T20:22:26.163694+00:00"
+    },
+    {
+      "title": "Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency",
+      "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "summary": "Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901\nComments URL: https://news.ycombinator.com/item?id=50751763\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T20:15:19+00:00"
     },
     {
       "title": "《ホームドア設置が遅すぎる》JR東､西武は｢1回10円の整備代｣を早々に廃止…それでも再度上乗せできる\"不思議な制度\" | ライフ | 東洋経済オンライン",
@@ -7168,6 +7204,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-03T15:52:34+00:00"
+    },
+    {
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "link": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "summary": "Article URL: https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings\nComments URL: https://news.ycombinator.com/item?id=50747426\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T15:40:53+00:00"
     },
     {
       "title": "Adobe nukes lifetime Acrobat Pro 2020 licenses",
