@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:53:45.769202+00:00",
+  "generated_at": "2026-12-03T06:11:48.736609+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6498,6 +6498,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6622,6 +6626,14 @@
       "published": "2026-12-03T04:36:00+00:00"
     },
     {
+      "title": "Jeff Dean's startup raises $1.2B Seed Round",
+      "link": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "summary": "Article URL: https://www.discoveryloop.com/blog/our-seed-round/\nComments URL: https://news.ycombinator.com/item?id=50740755\nPoints: 30\n# Comments: 13",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T04:29:02+00:00"
+    },
+    {
       "title": "米ジョン・ウェイン空港、反対意見押し切り改称決定 故俳優の白人至上主義的発言めぐり",
       "link": "https://www.jiji.com/jc/article?k=20261202049649a&g=afp&m=rss",
       "summary": "",
@@ -6665,6 +6677,14 @@
       "title": "Agent Harnesses Need Their eBPF",
       "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
       "summary": "Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/\nComments URL: https://news.ycombinator.com/item?id=50740535\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T03:55:54+00:00"
+    },
+    {
+      "title": "Agent harnesses need their eBPF",
+      "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "summary": "Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/\nComments URL: https://news.ycombinator.com/item?id=50740535\nPoints: 62\n# Comments: 12",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-03T03:55:54+00:00"
@@ -7964,6 +7984,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-02T17:13:01+00:00"
+    },
+    {
+      "title": "We moved 1.7 TB off pgvector to our own Rust search engine",
+      "link": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
+      "summary": "Article URL: https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector\nComments URL: https://news.ycombinator.com/item?id=50731995\nPoints: 11\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T17:05:49+00:00"
     },
     {
       "title": "NISA口座の利用状況に関する調査結果（令和８年６月末時点）について更新しました。",
