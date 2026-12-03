@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:55:36.961140+00:00",
+  "generated_at": "2026-12-03T19:05:25.299265+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6702,9 +6702,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "How Well Did You Follow the Stock Market This Year? Take Our Quiz",
+      "link": "https://www.wsj.com/finance/stocks/stock-market-2026-quiz-f3ac090e?mod=rss_markets_main",
+      "summary": "Trillion-dollar companies and tech-stock tumult helped define markets so far in 2026. Let’s see how well you’ve kept up.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T19:00:00+00:00"
+    },
+    {
+      "title": "Bitcoin Drops on NSA Encryption Warning",
+      "link": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main",
+      "summary": "Bitcoin fell 12% to its lowest level in over two years after a government agency sounded the alarm on the underlying encryption technology behind the flagship cryptocurrency.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T18:55:00+00:00"
+    },
+    {
+      "title": "How to invest your retirement account like Warren Buffett",
+      "link": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
+      "summary": "These three principles don’t have much to do with stock picking or market timing.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T18:54:00+00:00"
+    },
     {
       "title": "Comex Gold Settles 2.52% Higher at $3743.80",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c?mod=rss_markets_main",
