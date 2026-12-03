@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:38:49.854819+00:00",
+  "generated_at": "2026-12-03T10:50:32.607703+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6570,6 +6570,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6588,6 +6592,46 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "消費減税「財源は赤字国債、市場は見逃さない」　国会で参考人質疑",
+      "link": "https://www.asahi.com/articles/ASVD33CH4VD3ULFA02LM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T10:50:27.427085+00:00"
+    },
+    {
+      "title": "年末年始 国内旅行者6年ぶり減か",
+      "link": "https://news.yahoo.co.jp/pickup/6604954?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-03T10:48:12+00:00"
+    },
+    {
+      "title": "Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage",
+      "link": "https://www.wsj.com/world/trump-administration-calls-for-probe-of-contractor-behind-air-traffic-outage-f0704c25?mod=rss_markets_main",
+      "summary": "Plus, JD Vance embraces economic populism as a solution to the GOP’s political woes, and meet the “super boomers” who are chasing extreme pursuits in retirement.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T10:47:00+00:00"
+    },
+    {
+      "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+      "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+      "summary": "Circle and other US digital asset firms down in pre-market trading",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T10:39:51+00:00"
+    },
+    {
+      "title": "Why Salesforce’s stock is falling hard in the wake of earnings",
+      "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
+      "summary": "Investors are concerned about slowing growth as sales projections for the current quarter come in light.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T10:38:00+00:00"
     },
     {
       "title": "Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.",
@@ -6657,6 +6701,14 @@
       "title": "Stock Market Today: Stock Futures Edge Lower as AI Rally Pauses",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
       "summary": "Investors await Nvidia CEO testimony, tomorrow's jobs report for clues on where AI trade goes from here",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T10:03:25+00:00"
+    },
+    {
+      "title": "Stock Market Today: Crypto Assets Slide as AI Advances Spark Safety Fears",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+      "summary": "Tech rebound pauses as investors await Nvidia CEO's testimony and jobs report",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-03T10:03:25+00:00"
