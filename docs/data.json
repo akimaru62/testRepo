@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:09:33.195924+00:00",
+  "generated_at": "2026-12-03T08:30:25.345464+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6530,6 +6530,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x72d47dc41010>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6548,6 +6556,62 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "ＩＭＦ・世銀首脳招かず　トランプ米政権、Ｇ２０サミットで異例対応―報道",
+      "link": "https://www.jiji.com/jc/article?k=2026120300686&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T08:30:21.385079+00:00"
+    },
+    {
+      "title": "高市首相、漫画・アニメ「海外展開が重要」　自民提言、５年で５０００億円",
+      "link": "https://www.jiji.com/jc/article?k=2026120300736&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T08:30:21.385056+00:00"
+    },
+    {
+      "title": "未使用基金返還で財源捻出を　自維提言、高市首相「方向性同じ」",
+      "link": "https://www.jiji.com/jc/article?k=2026120300766&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T08:30:21.385029+00:00"
+    },
+    {
+      "title": "雇用保険の再就職手当、支給ルール見直しへ　「遅いほど支給増」解消",
+      "link": "https://www.asahi.com/articles/ASVD32FG8VD3ULFA016M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T08:30:21.160163+00:00"
+    },
+    {
+      "title": "三菱自「eK」など22万台リコール",
+      "link": "https://news.yahoo.co.jp/pickup/6604939?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-03T08:28:17+00:00"
+    },
+    {
+      "title": "European Stock Indexes All Higher as AI Stocks Rally",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-3-led-by-ai-related-stocks-7dfcf8fc?mod=rss_markets_main",
+      "summary": "European stock indexes rose at the open, extending a winning run for the continent as tech stocks rallied.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T08:27:00+00:00"
+    },
+    {
+      "title": "Euro Barely Reacts to Reduced French Fiscal Concerns",
+      "link": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
+      "summary": "The euro fell and ING said an improvement in French fiscal risks isn’t reflected in the euro as U.S. factors continue to dominate.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T08:12:00+00:00"
     },
     {
       "title": "ウォーレン･バフェットが生前に｢繰り返し勧めていた投資先｣　現金の10％を短期国債に､残りの90％は… | 政治・経済・投資 | 東洋経済オンライン",
