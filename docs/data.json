@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:39:54.801993+00:00",
+  "generated_at": "2026-12-03T15:50:34.878497+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6646,6 +6646,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8746,6 +8750,14 @@
       "published": "2026-12-02T21:23:37.390182+00:00"
     },
     {
+      "title": "Sift: The Lisp formatter I kept trying to write (+lint and LSP)",
+      "link": "https://jointhefreeworld.org/blog/articles/lisps/sift-the-lisp-formatter-i-kept-trying-to-write/",
+      "summary": "Article URL: https://jointhefreeworld.org/blog/articles/lisps/sift-the-lisp-formatter-i-kept-trying-to-write/\nComments URL: https://news.ycombinator.com/item?id=50736409\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T21:22:18+00:00"
+    },
+    {
       "title": "Nvidia Testimony Continues",
       "link": "https://www.wsj.com/finance/stocks/nvidia-testimony-continues-113ca8d3?mod=rss_markets_main",
       "summary": "Plus, tech stocks fall and Warren Buffett’s death draws tributes",
@@ -9112,6 +9124,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-02T18:35:01+00:00"
+    },
+    {
+      "title": "Taxing Animal Burps",
+      "link": "https://opinion.inquirer.net/178735/taxing-animal-burps",
+      "summary": "Article URL: https://opinion.inquirer.net/178735/taxing-animal-burps\nComments URL: https://news.ycombinator.com/item?id=50733469\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T18:34:58+00:00"
     },
     {
       "title": "U.K.-Based Crypto Market Maker Wins New York License in 24/7 Trading Push",
