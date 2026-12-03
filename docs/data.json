@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:31:50.785010+00:00",
+  "generated_at": "2026-12-03T01:57:38.574563+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6418,9 +6418,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www.asahi.com/rss/asahi/business.rdf",
+      "error": "403 Client Error: Forbidden for url: https://www.asahi.com/rss/asahi/business.rdf"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ガソリン価格 3日から補助金縮小",
+      "link": "https://news.yahoo.co.jp/pickup/6604882?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-03T01:48:38+00:00"
+    },
     {
       "title": "選手会、ロックアウトを批判　「野球とファンを人質に」―米大リーグ",
       "link": "https://www.jiji.com/jc/article?k=2026120300263&g=spo&m=rss",
@@ -6452,6 +6468,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-03T01:31:45.685275+00:00"
+    },
+    {
+      "title": "Gold Stays Under Pressure From Firm Dollar, Higher Oil",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c?mod=rss_markets_main",
+      "summary": "Gold declined in early Asian trade as more signs of U.S. economic strength add to Fed rate-hike bets, dimming the non-yielding metal’s appeal.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T01:31:00+00:00"
     },
     {
       "title": "苦手な人がいるのは､あなたの｢コミュ力不足｣のせいではありません！　\"合わない人\"が勝手に遠ざかっていく意外な方法 | ライフ | 東洋経済オンライン",
