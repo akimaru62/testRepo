@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:07:04.457843+00:00",
+  "generated_at": "2026-12-03T15:23:55.773878+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6638,6 +6638,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6656,6 +6660,62 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "ＡＩデータセンター建設、欧州で反発拡大　電力消費や環境負荷に懸念",
+      "link": "https://www.jiji.com/jc/article?k=20261203049660a&g=afp&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T15:23:50.891568+00:00"
+    },
+    {
+      "title": "町田が逆転勝ち　サッカーＡＣＬ２",
+      "link": "https://www.jiji.com/jc/article?k=2026120305792&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T15:23:50.891543+00:00"
+    },
+    {
+      "title": "日米財務相がオンライン会談、片山氏「一方的な動きには果断な措置」",
+      "link": "https://www.asahi.com/articles/ASVD34WN6VD3ULFA02WM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T15:23:50.685639+00:00"
+    },
+    {
+      "title": "Natural Gas Lower on Mild December Weather Outlook",
+      "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-lower-on-mild-december-weather-outlook-dcd12bc4?mod=rss_markets_main",
+      "summary": "Natural gas futures were down with weather in the upper Midwest and Northeast seen as “very mild,” according to a weather forecast from DTN.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T15:10:00+00:00"
+    },
+    {
+      "title": "Stocks Fall as Bitcoin Tumbles on Fears AI Could Crack Crypto",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
+      "summary": "Stocks were in the red amid a selloff in crypto assets after  warnings about risks to the encryption technology that secures digital currencies.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T15:07:00+00:00"
+    },
+    {
+      "title": "Oil Slips as Risk-Off Mood Grips Markets",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae?mod=rss_markets_main",
+      "summary": "Oil fell as markets as a whole embraced a risk-off approach in trading .",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T15:07:00+00:00"
+    },
+    {
+      "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
+      "link": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
+      "summary": "Article URL: https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a\nComments URL: https://news.ycombinator.com/item?id=50746592\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T14:52:13+00:00"
     },
     {
       "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
@@ -6941,6 +7001,14 @@
       "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers",
       "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
       "summary": "CEO faces questions over alleged affair with suspected Chinese spy in televised Senate testimony",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T12:37:19+00:00"
+    },
+    {
+      "title": "Nvidia’s Jensen Huang grilled by US lawmakers",
+      "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+      "summary": "CEO faces questions over alleged affair with suspected Chinese spy in Senate testimony",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-03T12:37:19+00:00"
