@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:50:32.607703+00:00",
+  "generated_at": "2026-12-03T11:07:26.514607+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6574,6 +6574,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6592,6 +6596,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "クールジャパン、廃止の結論導いた「乏しい専門性」「過剰なリスク」",
+      "link": "https://www.asahi.com/articles/ASVD33FVYVD3ULFA02CM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T11:07:20.722881+00:00"
     },
     {
       "title": "消費減税「財源は赤字国債、市場は見逃さない」　国会で参考人質疑",
@@ -6616,6 +6628,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-03T10:47:00+00:00"
+    },
+    {
+      "title": "Israeli opposition party at odds over plan to oust Netanyahu",
+      "link": "https://www.ft.com/content/621f35b6-3d47-4836-83d7-fb3abf1440d6?syn-25a6b1a6=1",
+      "summary": "Naftali Bennett’s B’Yachad splits over proposed co-operation with Arab lawmakers as Gadi Eisenkot pushes to form new government",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T10:41:47+00:00"
     },
     {
       "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
@@ -6680,6 +6700,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-03T10:24:31.682395+00:00"
+    },
+    {
+      "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+      "link": "https://data.yappman.com/shelf-price-index/",
+      "summary": "Article URL: https://data.yappman.com/shelf-price-index/\nComments URL: https://news.ycombinator.com/item?id=50743564\nPoints: 10\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T10:23:15+00:00"
     },
     {
       "title": "10年物国債の「表面利率」2.8%に引き下げ　市場金利の低下反映",
