@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:07:09.335145+00:00",
+  "generated_at": "2026-12-03T10:24:35.788630+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6562,6 +6562,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6582,12 +6586,52 @@
       "published": "2026-12-03T17:00:00+00:00"
     },
     {
+      "title": "非核三原則巡る表現維持を　公明、安保３文書改定で提言",
+      "link": "https://www.jiji.com/jc/article?k=2026120302222&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T10:24:31.919363+00:00"
+    },
+    {
+      "title": "防衛費「主体的に決定」　木原官房長官、米の期待論評避ける",
+      "link": "https://www.jiji.com/jc/article?k=2026120301568&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T10:24:31.919352+00:00"
+    },
+    {
+      "title": "金正恩氏、訪中日程終える　天津で都市計画視察―北朝鮮",
+      "link": "https://www.jiji.com/jc/article?k=2026120300160&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T10:24:31.919327+00:00"
+    },
+    {
+      "title": "「チープカシオ」若者に人気　カシオが本腰、原宿に初の直営店",
+      "link": "https://www.asahi.com/articles/ASVD3335LVD3ULFA00DM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T10:24:31.682395+00:00"
+    },
+    {
       "title": "10年物国債の「表面利率」2.8%に引き下げ　市場金利の低下反映",
       "link": "https://www.asahi.com/articles/ASVD32TF7VD3ULFA01CM.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-03T10:07:04.190397+00:00"
+    },
+    {
+      "title": "Dollar to Stay Strong Through First Quarter of 2027, Weaken Thereafter",
+      "link": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
+      "summary": "The DXY dollar index stayed elevated after earlier hitting a 21-month high. BNP Paribas said the greenback was expected to maintain its strength through the first quarter of 2027.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T10:05:00+00:00"
     },
     {
       "title": "Stock Market Today: Stock Futures Edge Lower as AI Rally Pauses",
