@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:28:16.847761+00:00",
+  "generated_at": "2026-12-03T13:43:24.988829+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6610,6 +6610,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6630,12 +6634,60 @@
       "published": "2026-12-03T17:00:00+00:00"
     },
     {
+      "title": "リニアトンネル掘削完了は25%程度",
+      "link": "https://news.yahoo.co.jp/pickup/6604967?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-03T13:36:10+00:00"
+    },
+    {
+      "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
+      "link": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
+      "summary": "The trust funds that support Social Security are expected to run out of money within the next six years.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T13:30:00+00:00"
+    },
+    {
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T13:30:00+00:00"
+    },
+    {
+      "title": "Stock Futures Fall as Investors Focus on Huang Testimony, Cryptography Concerns",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
+      "summary": "U.S. stock futures dropped ahead of the appearance of Nvidia’s Jensen Huang before the Senate Banking Committee, while concerns around cryptography prompted a slump in digital assets.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T13:28:00+00:00"
+    },
+    {
       "title": "Core & Main to Acquire Harrington Process Solutions for $2.05 Billion",
       "link": "https://www.wsj.com/business/energy-oil/core-main-to-acquire-harrington-process-solutions-for-2-05-billion-c524f35c?mod=rss_markets_main",
       "summary": "Core & Main said the deal aims to expand its capabilities to cover infrastructure inside of industrial facilities, while giving it more exposure to attractive markets like data centers.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-03T13:24:00+00:00"
+    },
+    {
+      "title": "All Software Sucks",
+      "link": "https://harmful.cat-v.org/software/",
+      "summary": "Article URL: https://harmful.cat-v.org/software/\nComments URL: https://news.ycombinator.com/item?id=50745164\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T13:16:56+00:00"
+    },
+    {
+      "title": "Why is \"Will Jesus Christ return\" a Polymarket bet?",
+      "link": "https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/",
+      "summary": "Article URL: https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/\nComments URL: https://news.ycombinator.com/item?id=50745141\nPoints: 21\n# Comments: 8",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T13:15:34+00:00"
     },
     {
       "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
@@ -6767,6 +6819,14 @@
     },
     {
       "title": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
+      "summary": "Of the major  Wall Street investment banks, Bank of America’s index target for 2027 is the most conservative, while Jefferies and Deutsche Bank are the most bullish.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T12:11:00+00:00"
+    },
+    {
+      "title": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclical stocks are ready to take the lead, says Citigroup",
       "link": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
       "summary": "Of the major  Wall Street investment banks, Bank of America’s index target for 2027 is the most conservative, while Jefferies and Deutsche Bank are the most bullish.",
       "source": "MarketWatch",
