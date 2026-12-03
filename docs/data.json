@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:26:24.566611+00:00",
+  "generated_at": "2026-12-03T18:43:52.527432+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6694,6 +6694,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6704,6 +6708,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-03T18:12:57+00:00"
+    },
+    {
+      "title": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
+      "link": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1",
+      "summary": "Regulators have urged lenders to move faster on encryption technology before it is undermined by rapid advances in AI",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T18:08:36+00:00"
     },
     {
       "title": "Anthropic shares reach a new high as cybersecurity fears spike",
@@ -6752,6 +6764,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-03T17:46:50+00:00"
+    },
+    {
+      "title": "Rex is now publicly available",
+      "link": "https://www.superlogical.com/rex",
+      "summary": "Article URL: https://www.superlogical.com/rex\nComments URL: https://news.ycombinator.com/item?id=50749455\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T17:37:30+00:00"
     },
     {
       "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
