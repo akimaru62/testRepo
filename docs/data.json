@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:42:11.989176+00:00",
+  "generated_at": "2026-12-03T05:53:45.769202+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6490,9 +6490,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://cloud.google.com/blog/rss",
+      "error": "503 Server Error: Service Unavailable for url: https://cloud.google.com/blog/rss"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "China plans rules to stop people falling for their robots",
+      "link": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1",
+      "summary": "Beijing wants to limit ‘excessive emotional companionship’ and require consent for ‘intimate’ physical interaction",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T05:46:43+00:00"
+    },
     {
       "title": "BHP, Lundin Approve $8.7 Billion Copper Project in Argentina",
       "link": "https://www.wsj.com/finance/commodities-futures/bhp-lundin-approve-8-7-billion-copper-project-in-argentina-6ab6c493?mod=rss_markets_main",
@@ -6572,6 +6588,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-03T05:00:14+00:00"
+    },
+    {
+      "title": "America’s super-rich are on the move. Destination: Nashville",
+      "link": "https://www.ft.com/content/e6752f70-5137-4e64-a569-7da7f7c4e947?syn-25a6b1a6=1",
+      "summary": "Low taxes are drawing America’s wealthy south, but the city’s transformation comes at a price",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T05:00:06+00:00"
     },
     {
       "title": "‘Playing catch-up’: The 56 watchdogs writing Wall Street’s new rules",
