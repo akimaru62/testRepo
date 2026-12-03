@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:26:47.262419+00:00",
+  "generated_at": "2026-12-03T16:41:47.589243+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6658,6 +6658,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6676,6 +6684,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
+      "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
+      "summary": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T16:40:00+00:00"
+    },
+    {
+      "title": "Natural Gas Storage Thins by 24 Bcf",
+      "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-lower-on-mild-december-weather-outlook-dcd12bc4?mod=rss_markets_main",
+      "summary": "Natural gas futures were down with a mild December weather outlook. Inventories of natural gas declined as of Nov. 27, according to EIA data.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T16:38:00+00:00"
     },
     {
       "title": "職員配置の緩和特例を拡大　介護職員、過疎地のサービス維持で―厚労省",
@@ -6708,6 +6732,14 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-03T16:00:00+00:00"
+    },
+    {
+      "title": "Mamdani: You can't just park anywhere you want because you want a slice",
+      "link": "https://nyc.streetsblog.org/2026/12/02/wednesdays-headlines-you-cannot-double-park-to-get-pizza-edition",
+      "summary": "Article URL: https://nyc.streetsblog.org/2026/12/02/wednesdays-headlines-you-cannot-double-park-to-get-pizza-edition\nComments URL: https://news.ycombinator.com/item?id=50747759\nPoints: 30\n# Comments: 10",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T15:59:52+00:00"
     },
     {
       "title": "Adobe nukes lifetime Acrobat Pro 2020 licenses",
