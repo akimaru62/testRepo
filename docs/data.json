@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:50:34.878497+00:00",
+  "generated_at": "2026-12-03T16:07:36.715538+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6650,6 +6650,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7022,6 +7026,14 @@
       "published": "2026-12-03T12:40:15+00:00"
     },
     {
+      "title": "I wish we’d stop talking about how we’re going to cure cancer",
+      "link": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "summary": "Article URL: https://www.science.org/content/blog-post/stop-it-just-stop-it\nComments URL: https://news.ycombinator.com/item?id=50744748\nPoints: 902\n# Comments: 449",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T12:40:15+00:00"
+    },
+    {
       "title": "Stocks are shrugging off November’s AI scare — but bonds are still stressed out",
       "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
       "summary": "“Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”",
@@ -7039,6 +7051,14 @@
     },
     {
       "title": "Nvidia’s Jensen Huang grilled by US lawmakers",
+      "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+      "summary": "CEO faces questions over alleged affair with suspected Chinese spy in Senate testimony",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T12:37:19+00:00"
+    },
+    {
+      "title": "Nvidia’s Jensen Huang grilled by US lawmakers in fiery hearing",
       "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
       "summary": "CEO faces questions over alleged affair with suspected Chinese spy in Senate testimony",
       "source": "Financial Times",
