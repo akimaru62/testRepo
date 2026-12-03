@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:10:27.009073+00:00",
+  "generated_at": "2026-12-03T12:32:40.602144+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6594,6 +6594,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6612,6 +6616,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
+      "link": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories",
+      "summary": "Jensen Huang’s Capitol Hill testimony could be the main event for Thursday. Earnings are out from big software names and a question on tax-loss harvesting.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T12:28:00+00:00"
+    },
+    {
+      "title": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
+      "summary": "Of the major  Wall Street investment banks, Bank of America’s index target for 2027 is the most conservative, while Jefferies and Deutsche Bank are the most bullish.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T12:11:00+00:00"
     },
     {
       "title": "塚原光男さん死去、７８歳　「ムーンサルト」で五輪金メダル―体操",
@@ -9908,6 +9928,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-02T09:07:30.025407+00:00"
+    },
+    {
+      "title": "Navigating Stanisław Lem",
+      "link": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
+      "summary": "Article URL: https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/\nComments URL: https://news.ycombinator.com/item?id=50726740\nPoints: 93\n# Comments: 36",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-02T08:49:30+00:00"
     },
     {
       "title": "円相場下落、一時1ドル160円台後半に　約4カ月ぶりの円安水準",
