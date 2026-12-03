@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:07:36.715538+00:00",
+  "generated_at": "2026-12-03T16:26:47.262419+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6654,6 +6654,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6672,6 +6676,46 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "職員配置の緩和特例を拡大　介護職員、過疎地のサービス維持で―厚労省",
+      "link": "https://www.jiji.com/jc/article?k=2026120300808&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T16:26:40.502421+00:00"
+    },
+    {
+      "title": "片山財務相は、日米財務相会談で為替相場の急変に対して「ちゅうちょなく、断固とした措置を取ることを確認した」と表明した",
+      "link": "https://www.jiji.com/jc/article?k=2026120400088&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T16:26:40.502406+00:00"
+    },
+    {
+      "title": "日米財務相は、為替を含む市場動向に高い警戒感を持って連携することで一致した",
+      "link": "https://www.jiji.com/jc/article?k=2026120309925&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T16:26:40.502367+00:00"
+    },
+    {
+      "title": "日米財務大臣会談（令和8年12月3日（木））",
+      "link": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261203171208.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-03T16:00:00+00:00"
+    },
+    {
+      "title": "Adobe nukes lifetime Acrobat Pro 2020 licenses",
+      "link": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+      "summary": "Article URL: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778\nComments URL: https://news.ycombinator.com/item?id=50747415\nPoints: 21\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T15:40:23+00:00"
     },
     {
       "title": "Precious Metals Pick Up Off of Recent Lows",
@@ -7130,6 +7174,14 @@
       "published": "2026-12-03T12:06:19+00:00"
     },
     {
+      "title": "ICE detains Russian state TV journalist",
+      "link": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1",
+      "summary": "Russian embassy in the US has demanded immediate release of Channel One correspondent",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T12:06:19+00:00"
+    },
+    {
       "title": "Dollar Likely Nearing Peak But Further Gains Possible",
       "link": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
       "summary": "The DXY dollar index rose and ING said it the greenback was probably nearing its peak.",
@@ -7389,6 +7441,14 @@
       "title": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
       "summary": "Tech rebound pauses as investors await Nvidia CEO's testimony and jobs report",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T10:03:25+00:00"
+    },
+    {
+      "title": "Stock Market Today: Bitcoin Slides on Worries AI Could Crack Crypto",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+      "summary": "Stocks mostly in the red as rebound stalls; Nvidia shares slip as Jensen Huang testifies",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-03T10:03:25+00:00"
