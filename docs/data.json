@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:07:26.514607+00:00",
+  "generated_at": "2026-12-03T11:23:26.180893+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6578,6 +6578,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6598,12 +6602,68 @@
       "published": "2026-12-03T17:00:00+00:00"
     },
     {
+      "title": "「消費減税より給付を」　参院特別委が参考人質疑",
+      "link": "https://www.jiji.com/jc/article?k=2026120303384&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T11:23:20.708007+00:00"
+    },
+    {
+      "title": "チリの地上絵に侵入、ランナー１４人逮捕　フランス人選手、国外退去に―映像公開で非難",
+      "link": "https://www.jiji.com/jc/article?k=2026120301081&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T11:23:20.707996+00:00"
+    },
+    {
+      "title": "「幼少期に被害」水俣病認めず確定　未認定の７人、上告退ける―最高裁",
+      "link": "https://www.jiji.com/jc/article?k=2026120303157&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T11:23:20.707980+00:00"
+    },
+    {
+      "title": "再生数世界一はバッド・バニーさん　年１９５億回超―音楽配信大手",
+      "link": "https://www.jiji.com/jc/article?k=2026120302907&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T11:23:20.707936+00:00"
+    },
+    {
+      "title": "Greenspan and Buffett Embodied Peak Human",
+      "link": "https://www.wsj.com/finance/investing/greenspan-and-buffett-embodied-peak-human-3e6204c6?mod=rss_markets_main",
+      "summary": "Plus AI’s revenue effects, productivity and interest rates, and an economics retraction.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T11:13:00+00:00"
+    },
+    {
+      "title": "今年の車「エルグランド」に決定",
+      "link": "https://news.yahoo.co.jp/pickup/6604953?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-03T11:09:15+00:00"
+    },
+    {
       "title": "クールジャパン、廃止の結論導いた「乏しい専門性」「過剰なリスク」",
       "link": "https://www.asahi.com/articles/ASVD33FVYVD3ULFA02CM.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-03T11:07:20.722881+00:00"
+    },
+    {
+      "title": "Making up for Elon Musk’s vandalism of foreign aid",
+      "link": "https://www.ft.com/content/9d3218e6-88f4-4cc6-81fa-09f21315d26e?syn-25a6b1a6=1",
+      "summary": "More grants and loans from institutions like the World Bank are probably the best way of increasing development finance",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T11:00:06+00:00"
     },
     {
       "title": "消費減税「財源は赤字国債、市場は見逃さない」　国会で参考人質疑",
