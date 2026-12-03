@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:06:47.020200+00:00",
+  "generated_at": "2026-12-03T20:22:30.937042+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6722,9 +6722,61 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "北朝鮮、党会議にらみ経済協力強化　都市開発、観光再開に弾み―正恩氏訪中",
+      "link": "https://www.jiji.com/jc/article?k=2026120302512&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T20:22:26.444454+00:00"
+    },
+    {
+      "title": "おこめ券採用、わずか35市区町村　食料品高騰対策で　朝日新聞調査",
+      "link": "https://www.asahi.com/articles/ASVD23WHNVD2ULFA01CM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T20:22:26.163729+00:00"
+    },
+    {
+      "title": "「おこめ券」配布に農水幹部が反発　密かに行われていた千円札の実験",
+      "link": "https://www.asahi.com/articles/ASVD243JGVD2ULFA01DM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T20:22:26.163694+00:00"
+    },
+    {
+      "title": "《ホームドア設置が遅すぎる》JR東､西武は｢1回10円の整備代｣を早々に廃止…それでも再度上乗せできる\"不思議な制度\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966625?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "今､再燃している｢ホームドア設置｣問題。｢鉄道駅バリアフリー料金制度｣による運賃への加算料金として､JR東日本や西武鉄道などの利用者は2023年以降｢1乗車10円｣を整備費用として払ってきました。両…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-03T20:15:00+00:00"
+    },
+    {
+      "title": "Crude Oil Settles Lower on Supply View",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae?mod=rss_markets_main",
+      "summary": "Crude oil futures settled down, following data released by the EIA showing a 3.3 million uptick in commercial crude stocks.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T20:11:00+00:00"
+    },
+    {
+      "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+      "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+      "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T20:07:32+00:00"
+    },
     {
       "title": "《Suica新キャラ･毒うさぎ》カード券面に載らない不遇…キャラ交代に透けるJR東日本の\"脱･物理カード\"にかける本気 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966395?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -6756,6 +6808,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-03T19:52:00+00:00"
+    },
+    {
+      "title": "Huang hammered by Senators over AI chip smuggling and national security",
+      "link": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
+      "summary": "Nvidia CEO grilled in fiery hearing over relationship with a woman suspected to be a Chinese spy",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T19:51:59+00:00"
     },
     {
       "title": "ビットコインが一時2年4カ月ぶりの安値に　暗号技術の安全性に懸念",
