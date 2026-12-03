@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:38:00.262238+00:00",
+  "generated_at": "2026-12-03T20:50:22.165723+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6730,9 +6730,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "｢資産を増やしてから買おう｣と思ってたら…資産5000万円の38歳会社員が10年越しに知った\"東京のマンション\"の残酷な現実 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966346?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "東京23区のマンション価格が高騰し､平均的な会社員でも手が届きにくい時代に。金融資産5000万円を築いた共働き世帯Aさんも､理想の住まい購入に二の足を踏んでいます。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-03T20:45:00+00:00"
+    },
+    {
+      "title": "How Warren Buffett’s stock-selection strategy can live forever",
+      "link": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
+      "summary": "Researchers have discovered an investment formula that matches Berkshire Hathaway’s long-term return",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T20:36:00+00:00"
+    },
     {
       "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
       "link": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
@@ -6748,6 +6768,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-03T20:30:00+00:00"
+    },
+    {
+      "title": "Trump nominee to oversee Radio Free Europe omitted from Senate list",
+      "link": "https://www.ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1",
+      "summary": "Sarah Rogers’ meeting with nationalist politicians has caused unease in the region",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T20:28:19+00:00"
     },
     {
       "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
