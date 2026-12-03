@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:25:53.505383+00:00",
+  "generated_at": "2026-12-03T05:42:11.989176+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6486,9 +6486,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "BHP, Lundin Approve $8.7 Billion Copper Project in Argentina",
+      "link": "https://www.wsj.com/finance/commodities-futures/bhp-lundin-approve-8-7-billion-copper-project-in-argentina-6ab6c493?mod=rss_markets_main",
+      "summary": "The companies say the project could become one of the world’s largest sources of the metal, which is used in electric vehicles and data centers.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T05:24:00+00:00"
+    },
     {
       "title": "フアンCEO NVIDIA離れ寂しかった",
       "link": "https://news.yahoo.co.jp/pickup/6604914?source=rss",
@@ -6515,6 +6527,14 @@
     },
     {
       "title": "About 70% of EVs sold in EU would not qualify for ‘Made in Europe’ subsidies, study says",
+      "link": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
+      "summary": "Trade body for European carmakers says companies must be given more time to comply with bloc’s flagship rules",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T05:00:24+00:00"
+    },
+    {
+      "title": "Most EVs sold in EU would not get ‘Made in Europe’ subsidies, study says",
       "link": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
       "summary": "Trade body for European carmakers says companies must be given more time to comply with bloc’s flagship rules",
       "source": "Financial Times",
@@ -6560,6 +6580,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-03T05:00:05+00:00"
+    },
+    {
+      "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+      "link": "https://github.com/dellarb/registreasy",
+      "summary": "I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems.Registreasy sits in the middle. Set two passwords in Docker Compose: one for the account that pushes images and one for the read-only account your other hosts use to pull them. You can also allow pulls without a password if that suits your setup.\n\nComments URL: https://news.ycombinator.com/item?id=50740889\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T04:53:34+00:00"
     },
     {
       "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
