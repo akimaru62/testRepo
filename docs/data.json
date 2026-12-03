@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:49:12.118396+00:00",
+  "generated_at": "2026-12-03T12:10:27.009073+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6590,6 +6590,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6608,6 +6612,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "塚原光男さん死去、７８歳　「ムーンサルト」で五輪金メダル―体操",
+      "link": "https://www.jiji.com/jc/article?k=2026120304299&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T12:10:21.515033+00:00"
+    },
+    {
+      "title": "Dollar Likely Nearing Peak But Further Gains Possible",
+      "link": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
+      "summary": "The DXY dollar index rose and ING said it the greenback was probably nearing its peak.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T11:52:00+00:00"
+    },
+    {
+      "title": "Russia hits Kyiv shopping centre",
+      "link": "https://www.ft.com/content/61b954f1-fa46-4799-b941-664284e127de",
+      "summary": "Daytime strikes increasingly target once-shielded areas of Ukrainian capital",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T11:39:09+00:00"
     },
     {
       "title": "A Budget Crisis Looms. Babies to the Rescue?",
@@ -6720,6 +6748,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-03T10:48:12+00:00"
+    },
+    {
+      "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns of encryption dangers",
+      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+      "summary": "Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T10:48:00+00:00"
     },
     {
       "title": "Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage",
