@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:23:26.180893+00:00",
+  "generated_at": "2026-12-03T11:37:57.254906+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6582,6 +6582,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6600,6 +6604,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "ラピダス、主力の高性能半導体の量産開始は28年度以降か　AI向け",
+      "link": "https://www.asahi.com/articles/ASVD33HW2VD3ULFA019M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T11:37:51.512915+00:00"
+    },
+    {
+      "title": "まねきねこ客数減 ラウワンと明暗",
+      "link": "https://news.yahoo.co.jp/pickup/6604957?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-03T11:30:22+00:00"
+    },
+    {
+      "title": "The Importance of Buffett’s Philosophy",
+      "link": "https://www.wsj.com/finance/investing/the-importance-of-buffetts-philosophy-a41dd44d?mod=rss_markets_main",
+      "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T11:30:00+00:00"
     },
     {
       "title": "「消費減税より給付を」　参院特別委が参考人質疑",
@@ -6795,6 +6823,14 @@
     },
     {
       "title": "Stock Market Today: Crypto Assets Slide as AI Advances Spark Safety Fears",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+      "summary": "Tech rebound pauses as investors await Nvidia CEO's testimony and jobs report",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T10:03:25+00:00"
+    },
+    {
+      "title": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
       "summary": "Tech rebound pauses as investors await Nvidia CEO's testimony and jobs report",
       "source": "WSJ マーケット",
