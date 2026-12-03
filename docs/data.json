@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:43:24.988829+00:00",
+  "generated_at": "2026-12-03T13:52:35.375524+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6614,6 +6614,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6632,6 +6636,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
+      "link": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main",
+      "summary": "Toronto-Dominion Bank joined several of Canada’s other big lenders in lifting its dividend a second time this year after a rise in earnings in the latest quarter despite it setting aside more money for soured loans.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T13:47:00+00:00"
     },
     {
       "title": "リニアトンネル掘削完了は25%程度",
