@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:24:35.788630+00:00",
+  "generated_at": "2026-12-03T10:38:49.854819+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6566,6 +6566,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6584,6 +6588,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.",
+      "link": "https://www.wsj.com/finance/medicare-for-all-is-a-ways-off-health-insurers-have-a-more-immediate-problem-7135b0aa?mod=rss_markets_main",
+      "summary": "The bigger risk for investors is a steady, bipartisan push to squeeze insurers.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T10:30:00+00:00"
+    },
+    {
+      "title": "Investor Caution, U.S. Rate-Rise Bets Drag Bitcoin Lower",
+      "link": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
+      "summary": "Bitcoin fell to its lowest level in more than two years as persistent investor caution over cryptocurrencies and expectations for further U.S. interest-rate rises weighed.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T10:26:00+00:00"
     },
     {
       "title": "非核三原則巡る表現維持を　公明、安保３文書改定で提言",
