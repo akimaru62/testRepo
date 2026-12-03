@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:07:03.612804+00:00",
+  "generated_at": "2026-12-03T17:23:04.957210+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6674,6 +6674,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6700,6 +6704,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "Jensen Huang admits affair with Nvidia employee in fiery Senate hearing",
+      "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+      "summary": "CEO faces questions over alleged affair with suspected Chinese spy in Senate testimony",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T16:59:53+00:00"
     },
     {
       "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
@@ -7220,6 +7232,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-03T12:26:38+00:00"
+    },
+    {
+      "title": "Russia strikes Kyiv shopping centre",
+      "link": "https://www.ft.com/content/61b954f1-fa46-4799-b941-664284e127de",
+      "summary": "Daytime attacks increasingly target once-shielded areas of Ukrainian capital",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T12:13:03+00:00"
     },
     {
       "title": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
