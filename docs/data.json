@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:56:53.916660+00:00",
+  "generated_at": "2026-12-03T13:13:23.109002+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6602,6 +6602,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6622,6 +6626,62 @@
       "published": "2026-12-03T17:00:00+00:00"
     },
     {
+      "title": "ルビオ氏、ウクライナ戦争の波及リスク増大に警鐘",
+      "link": "https://www.jiji.com/jc/article?k=20261203049658a&g=afp&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T13:13:19.322644+00:00"
+    },
+    {
+      "title": "日韓首脳、福井で会談調整　来月上旬に温泉地で",
+      "link": "https://www.jiji.com/jc/article?k=2026120305353&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T13:13:19.322630+00:00"
+    },
+    {
+      "title": "改憲発議「来春めど」不透明　９条巡り与党にずれ",
+      "link": "https://www.jiji.com/jc/article?k=2026120302101&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T13:13:19.322597+00:00"
+    },
+    {
+      "title": "Bitcoin Plunges to Two-Year Low on Mounting Cryptography Security Fears",
+      "link": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main",
+      "summary": "Bitcoin slid as much as 14% to its lowest price in over two years after the U.S. government warned of weaknesses in present-day encryption systems, which sparked fears of a threat to digital currencies.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T13:07:00+00:00"
+    },
+    {
+      "title": "Stocks try to shrug off November’s AI scare — but bonds are still stressed out",
+      "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+      "summary": "“Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T13:04:00+00:00"
+    },
+    {
+      "title": "Will home prices and mortgage rates fall in 2027? This is your new real-estate playbook.",
+      "link": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
+      "summary": "Most experts expect housing-market conditions to improve in 2027, but buyers and sellers will continue to face some familiar pressures.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T13:01:00+00:00"
+    },
+    {
+      "title": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
+      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+      "summary": "Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T12:56:00+00:00"
+    },
+    {
       "title": "Royal Bank of Canada Raises Dividend as Profit Rises, Capital Remains Strong",
       "link": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main",
       "summary": "Royal Bank of Canada joined several of the country’s other big banks in lifting its dividend payout as capital levels remained strong and earnings continued to climb in the latest quarter.",
@@ -6636,6 +6696,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-03T12:43:00+00:00"
+    },
+    {
+      "title": "Stop It. Just Stop It",
+      "link": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "summary": "Article URL: https://www.science.org/content/blog-post/stop-it-just-stop-it\nComments URL: https://news.ycombinator.com/item?id=50744748\nPoints: 33\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T12:40:15+00:00"
     },
     {
       "title": "Stocks are shrugging off November’s AI scare — but bonds are still stressed out",
