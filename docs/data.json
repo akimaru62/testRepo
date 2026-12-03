@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:48:11.761414+00:00",
+  "generated_at": "2026-12-03T20:06:47.020200+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6718,9 +6718,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "《Suica新キャラ･毒うさぎ》カード券面に載らない不遇…キャラ交代に透けるJR東日本の\"脱･物理カード\"にかける本気 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966395?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "SNSで｢毒うさぎ｣と呼ばれ､早くも人気者になったSuicaの新キャラクター。ところがこのうさぎ､カード型Suicaには姿を現さず､モバイルSuica限定の存在です。25年続いたペンギンからの交代劇…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-03T20:00:00+00:00"
+    },
+    {
+      "title": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
+      "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
+      "summary": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T19:57:00+00:00"
+    },
+    {
+      "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
+      "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+      "summary": "Roughly $4 out of every $10 in the S&amp;P 500 is riding directly on the AI buildout, according to one estimate",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T19:57:00+00:00"
+    },
+    {
+      "title": "Treasury Yields Stabilize at High Levels",
+      "link": "https://www.wsj.com/finance/commodities-futures/treasury-eurozone-bond-yields-fall-rally-in-french-bonds-fades-429adfc0?mod=rss_markets_main",
+      "summary": "U.S. Treasury yields were little changed, as investors awaited the November jobs report ahead of next week’s Federal Reserve interest-rate decision.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T19:52:00+00:00"
+    },
     {
       "title": "ビットコインが一時2年4カ月ぶりの安値に　暗号技術の安全性に懸念",
       "link": "https://www.asahi.com/articles/ASVD3651QVD3UHBI03HM.html?ref=rss",
@@ -6728,6 +6764,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-03T19:48:06.158282+00:00"
+    },
+    {
+      "title": "NixOS 26.11 Released",
+      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/\nComments URL: https://news.ycombinator.com/item?id=50751083\nPoints: 55\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T19:24:34+00:00"
     },
     {
       "title": "会社役員の遺体遺棄疑い、３０歳男逮捕　約３年前不明に、殺人容疑視野―千葉県警",
@@ -6784,6 +6828,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-03T18:44:00+00:00"
+    },
+    {
+      "title": "Flux 3.1 Image",
+      "link": "https://bfl.ai/blog/flux-3-1",
+      "summary": "Article URL: https://bfl.ai/blog/flux-3-1\nComments URL: https://news.ycombinator.com/item?id=50750293\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T18:30:20+00:00"
     },
     {
       "title": "Post-quantum key exchange in Tailscale v1.106",
