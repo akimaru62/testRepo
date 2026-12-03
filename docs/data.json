@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:52:04.960480+00:00",
+  "generated_at": "2026-12-03T15:07:04.457843+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6634,6 +6634,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6660,6 +6664,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-03T14:44:00+00:00"
+    },
+    {
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "link": "https://www.grilled.media/feed-a-bee/",
+      "summary": "Article URL: https://www.grilled.media/feed-a-bee/\nComments URL: https://news.ycombinator.com/item?id=50746447\nPoints: 14\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T14:43:06+00:00"
     },
     {
       "title": "Dollar’s Correlation to Risk Appetite Looks Volatile",
