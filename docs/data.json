@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:13:23.109002+00:00",
+  "generated_at": "2026-12-03T13:28:16.847761+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6606,6 +6606,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6624,6 +6628,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "Core & Main to Acquire Harrington Process Solutions for $2.05 Billion",
+      "link": "https://www.wsj.com/business/energy-oil/core-main-to-acquire-harrington-process-solutions-for-2-05-billion-c524f35c?mod=rss_markets_main",
+      "summary": "Core & Main said the deal aims to expand its capabilities to cover infrastructure inside of industrial facilities, while giving it more exposure to attractive markets like data centers.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T13:24:00+00:00"
+    },
+    {
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T13:15:00+00:00"
     },
     {
       "title": "ルビオ氏、ウクライナ戦争の波及リスク増大に警鐘",
