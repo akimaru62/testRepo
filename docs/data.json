@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:30:25.345464+00:00",
+  "generated_at": "2026-12-03T08:48:20.097025+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6538,6 +6538,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6556,6 +6560,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "リニアのトンネル掘削完了は「25%程度」JR東海社長認める",
+      "link": "https://www.asahi.com/articles/ASVD32JTFVD3PLFA006M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T08:48:14.867240+00:00"
+    },
+    {
+      "title": "「密輸」「遠隔利用」が4割超　エヌビディアのAI半導体求める中国",
+      "link": "https://www.asahi.com/articles/ASVD32JSVVD3UHBI022M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T08:48:14.867221+00:00"
+    },
+    {
+      "title": "ウーバーイーツ側を公取委が聴取、飲食店に競合との契約制限を要求か",
+      "link": "https://www.asahi.com/articles/ASVD32CGYVD3UTIL00VM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T08:48:14.867182+00:00"
     },
     {
       "title": "ＩＭＦ・世銀首脳招かず　トランプ米政権、Ｇ２０サミットで異例対応―報道",
@@ -6588,6 +6616,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-03T08:30:21.160163+00:00"
+    },
+    {
+      "title": "丸亀製麺 12/24のディナー休業",
+      "link": "https://news.yahoo.co.jp/pickup/6604938?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-03T08:29:52+00:00"
     },
     {
       "title": "三菱自「eK」など22万台リコール",
@@ -6839,6 +6875,14 @@
     },
     {
       "title": "The 56 watchdogs policing Wall Street’s insurance boom",
+      "link": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
+      "summary": "Private capital has come for insurers. Insurance regulators are trying to keep up",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T05:00:05+00:00"
+    },
+    {
+      "title": "Is private equity here to spoil the insurance party?",
       "link": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
       "summary": "Private capital has come for insurers. Insurance regulators are trying to keep up",
       "source": "Financial Times",
