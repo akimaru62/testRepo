@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:52:35.375524+00:00",
+  "generated_at": "2026-12-03T14:07:30.882128+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6618,6 +6618,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6636,6 +6640,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "This is the most common move investors make when the stock markets swing",
+      "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
+      "summary": "Investors have kept a close eye on their portfolios this year, with 24% monitoring their investments daily — double last year’s rate, a Fidelity survey finds.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T14:01:00+00:00"
+    },
+    {
+      "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+      "link": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
+      "summary": "The U.S. stock market has rebounded after a huge selloff and the economy is growing at a surprisingly fast pace. Now the Federal Reserve would like to see a “Goldilocks” November jobs report that allows the Fed to keep its focus on fighting inflation.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T13:53:00+00:00"
     },
     {
       "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
@@ -6678,12 +6698,28 @@
       "published": "2026-12-03T13:28:00+00:00"
     },
     {
+      "title": "Workers' share of economic pie has slid to less than 50%",
+      "link": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+      "summary": "Article URL: https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236\nComments URL: https://news.ycombinator.com/item?id=50745275\nPoints: 13\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T13:25:18+00:00"
+    },
+    {
       "title": "Core & Main to Acquire Harrington Process Solutions for $2.05 Billion",
       "link": "https://www.wsj.com/business/energy-oil/core-main-to-acquire-harrington-process-solutions-for-2-05-billion-c524f35c?mod=rss_markets_main",
       "summary": "Core & Main said the deal aims to expand its capabilities to cover infrastructure inside of industrial facilities, while giving it more exposure to attractive markets like data centers.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-03T13:24:00+00:00"
+    },
+    {
+      "title": "Transferring Human Thoughts into Qwen",
+      "link": "https://ruxytrace.com/research/thought-transfer/",
+      "summary": "Article URL: https://ruxytrace.com/research/thought-transfer/\nComments URL: https://news.ycombinator.com/item?id=50745210\nPoints: 13\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T13:20:42+00:00"
     },
     {
       "title": "All Software Sucks",
