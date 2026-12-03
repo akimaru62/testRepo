@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:04:12.273777+00:00",
+  "generated_at": "2026-12-03T01:31:50.785010+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6410,9 +6410,97 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "502 Server Error: Bad Gateway for url: https://hnrss.org/frontpage"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "選手会、ロックアウトを批判　「野球とファンを人質に」―米大リーグ",
+      "link": "https://www.jiji.com/jc/article?k=2026120300263&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T01:31:45.833759+00:00"
+    },
+    {
+      "title": "半自動小銃禁止に懐疑　保守派判事、憲法抵触と判断か―米最高裁",
+      "link": "https://www.jiji.com/jc/article?k=2026120300273&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T01:31:45.833738+00:00"
+    },
+    {
+      "title": "ロシア攻撃で２４人死亡　独英外交拠点も被害―ウクライナ",
+      "link": "https://www.jiji.com/jc/article?k=2026120300206&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-03T01:31:45.833698+00:00"
+    },
+    {
+      "title": "日米財務相、３日夜にオンライン会談へ　為替相場めぐり意見交換か",
+      "link": "https://www.asahi.com/articles/ASVD30C1MVD3ULFA00BM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T01:31:45.685275+00:00"
+    },
+    {
+      "title": "苦手な人がいるのは､あなたの｢コミュ力不足｣のせいではありません！　\"合わない人\"が勝手に遠ざかっていく意外な方法 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965706?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "｢嫌われたくないから｣と､初対面の人に対して無理をしていませんか。本当は疲れているのに笑顔を作る――その｢少し｣が､のちに苦手な人を増やす原因になります。自分も周りも楽になる､人間関係の始め方を紹介…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-03T01:30:00+00:00"
+    },
+    {
+      "title": "エネルギー対策特別会計の借入金の入札予定（令和8年12月3日公表）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-offer261203.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-03T01:30:00+00:00"
+    },
+    {
+      "title": "5年利付国債（12月債）の発行予定額等（令和8年12月3日公表）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261203.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-03T01:30:00+00:00"
+    },
+    {
+      "title": "10年利付国債（第385回）の入札発行（令和8年12月3日入札）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261203.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-03T01:30:00+00:00"
+    },
+    {
+      "title": "東京と地方の年収差 最大251万円",
+      "link": "https://news.yahoo.co.jp/pickup/6604876?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-03T01:22:11+00:00"
+    },
+    {
+      "title": "Oil Gains Amid Rising Middle East Tensions",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae?mod=rss_markets_main",
+      "summary": "Oil gained in early Asian trade. Increasing hostilities in the Middle East have raised concerns that rising oil flows from the Persian Gulf may be under threat, ANZ said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T01:08:00+00:00"
+    },
     {
       "title": "｢愛猫を死後に剥製に｣｢山猫を連れ歩く｣猫が好きすぎてヤバい！谷崎潤一郎やダリなど偉人たちの\"猫好きエピソード\" | キャリア・教育 | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966143?utm_source=rss&utm_medium=http&utm_campaign=link_back",
