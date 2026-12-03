@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:26:12.447104+00:00",
+  "generated_at": "2026-12-03T09:41:51.880273+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6550,6 +6550,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6568,6 +6572,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "「日本カー・オブ・ザ・イヤー」に日産エルグランド　16年ぶり刷新",
+      "link": "https://www.asahi.com/articles/ASVD32V8BVD3ULFA02GM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-03T09:41:47.482022+00:00"
+    },
+    {
+      "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
+      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+      "summary": "Anthropic, Microsoft and OpenAI among those saying organizations must beef up security now",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-03T09:31:00+00:00"
+    },
+    {
+      "title": "赤字のクールジャパン機構 廃止へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604949?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-03T09:30:51+00:00"
+    },
+    {
+      "title": "Dollar Hits 21-Month High But Could Struggle to Sustain Rally",
+      "link": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
+      "summary": "The DXY dollar index rose to a 21-month high, but MUFG said it could struggle to remain elevated over coming days.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-03T09:30:00+00:00"
     },
     {
       "title": "妻の死体遺棄容疑、５５歳夫を逮捕　遺体未発見、殺害にも関与か―三重県警",
@@ -6744,6 +6780,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-03T08:12:00+00:00"
+    },
+    {
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "link": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "summary": "Article URL: https://github.com/welcome-to-the-sunny-side/misa77/tree/main\nComments URL: https://news.ycombinator.com/item?id=50742379\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T08:07:51+00:00"
     },
     {
       "title": "ウォーレン･バフェットが生前に｢繰り返し勧めていた投資先｣　現金の10％を短期国債に､残りの90％は… | 政治・経済・投資 | 東洋経済オンライン",
@@ -6987,6 +7031,14 @@
     },
     {
       "title": "Is private equity here to spoil the insurance party?",
+      "link": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
+      "summary": "Private capital has come for insurers. Insurance regulators are trying to keep up",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T05:00:05+00:00"
+    },
+    {
+      "title": "The unlikely policemen of Wall Street’s new money machine",
       "link": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
       "summary": "Private capital has come for insurers. Insurance regulators are trying to keep up",
       "source": "Financial Times",
