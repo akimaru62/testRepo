@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:33:20.151888+00:00",
+  "generated_at": "2026-12-04T11:47:53.365708+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6962,6 +6962,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7046,7 +7050,31 @@
       "published": "2026-12-04T11:33:15.443036+00:00"
     },
     {
+      "title": "Fortune 500 companies aren’t driving the AI boom, JPMorgan warns. Who’s actually buying is a red flag.",
+      "link": "https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d?mod=mw_rss_topstories",
+      "summary": "Just as the leadership of Nvidia is being questioned by Congress, one veteran market commentator is illustrating some of the drawback’s of the company’s  growth strategy",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T11:32:00+00:00"
+    },
+    {
+      "title": "Potato Chips Are Trouncing Microchips. Don’t Overpay.",
+      "link": "https://www.wsj.com/finance/investing/potato-chips-are-trouncing-microchips-dont-overpay-8a413546?mod=rss_markets_main",
+      "summary": "Plus, OpenAI has hit a rut",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T11:30:00+00:00"
+    },
+    {
       "title": "Cybersecurity stock rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
+      "link": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories",
+      "summary": "For analysts at the firm, cybersecurity companies have largely already experienced the extent of the revenue boost from vulnerabilities.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T11:26:00+00:00"
+    },
+    {
+      "title": "Cybersecurity stocks rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
       "link": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories",
       "summary": "For analysts at the firm, cybersecurity companies have largely already experienced the extent of the revenue boost from vulnerabilities.",
       "source": "MarketWatch",
