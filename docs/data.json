@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:18:55.477271+00:00",
+  "generated_at": "2026-12-04T20:33:29.855170+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7106,9 +7106,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "AI isn’t coming for your job. It’s creating new ones instead.",
+      "link": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
+      "summary": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it’s destroying.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T20:22:00+00:00"
+    },
     {
       "title": "「次世代暗号へ移行を」　ＡＩで解読懸念―米官民呼び掛け",
       "link": "https://www.jiji.com/jc/article?k=2026120404244&g=int&m=rss",
@@ -7116,6 +7128,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-04T20:18:50.011427+00:00"
+    },
+    {
+      "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+      "link": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+      "summary": "Fresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T20:16:00+00:00"
     },
     {
       "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
