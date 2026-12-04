@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:17:50.968109+00:00",
+  "generated_at": "2026-12-04T17:33:37.632067+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7058,9 +7058,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "U.S. Stocks Fall as OpenAI Slowdown Sparks Tech Slide",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+      "summary": "U.S. stocks fell after signs of slowing growth at OpenAI put tech stocks under pressure.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T17:30:00+00:00"
+    },
+    {
+      "title": "Icewind Dale",
+      "link": "https://www.filfre.net/2026/12/icewind-dale/",
+      "summary": "Article URL: https://www.filfre.net/2026/12/icewind-dale/\nComments URL: https://news.ycombinator.com/item?id=50763626\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T17:08:25+00:00"
+    },
     {
       "title": "This hedge-fund manager says these two stocks could be the real AI play",
       "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
