@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:05:47.778394+00:00",
+  "generated_at": "2026-12-04T13:19:23.247951+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6986,6 +6986,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7054,12 +7058,60 @@
       "published": "2026-12-04T15:00:00+00:00"
     },
     {
+      "title": "Ｆ東京、３戦ぶり勝利　Ｊ１",
+      "link": "https://www.jiji.com/jc/article?k=2026120404524&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T13:19:18.797234+00:00"
+    },
+    {
+      "title": "学生募集停止、勧告可能に　私大の経営破綻恐れ、文科省検討",
+      "link": "https://www.jiji.com/jc/article?k=2026120404530&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T13:19:18.797217+00:00"
+    },
+    {
+      "title": "取引停止後も関係継続　米議会、対中規制へ追及―エヌビディア",
+      "link": "https://www.jiji.com/jc/article?k=2026120404267&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T13:19:18.797186+00:00"
+    },
+    {
+      "title": "We have $4 million in a traditional 401(k) after 50 years of marriage. Do we face astronomical taxes?",
+      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T13:15:00+00:00"
+    },
+    {
       "title": "Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
       "link": "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c?mod=mw_rss_topstories",
       "summary": "Banks are concerned that consumers themselves are willingly handing their passwords over to AI agents.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-04T13:00:00+00:00"
+    },
+    {
+      "title": "Buffett’s ‘one of a kind’ example for investors",
+      "link": "https://www.ft.com/content/fe0e5d7c-253d-4ed1-a370-1bc71244a4c9?syn-25a6b1a6=1",
+      "summary": "Calling the Berkshire Hathaway sage the best is a significant understatement",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T12:56:52+00:00"
+    },
+    {
+      "title": "Ask HN: What non-AI products are you working on?",
+      "link": "https://news.ycombinator.com/item?id=50760079",
+      "summary": "Many products don't need AI feature at all.\n\nComments URL: https://news.ycombinator.com/item?id=50760079\nPoints: 17\n# Comments: 12",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T12:52:27+00:00"
     },
     {
       "title": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
