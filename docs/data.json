@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:05:48.659599+00:00",
+  "generated_at": "2026-12-04T05:19:19.725828+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6850,6 +6850,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6862,12 +6866,76 @@
       "published": "2026-12-04T10:00:00+00:00"
     },
     {
+      "title": "「誰と寝たかは本質ではない」　フアン氏を追及、米議員が抱く危機感",
+      "link": "https://www.asahi.com/articles/ASVD4157BVD4UHBI01KM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-04T05:19:11.859826+00:00"
+    },
+    {
       "title": "ドンキ、「逆風」の飲食店に共同開発よびかけ　人気メニューを総菜に",
       "link": "https://www.asahi.com/articles/ASVD41D42VD4ULFA003M.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-04T05:05:43.395586+00:00"
+    },
+    {
+      "title": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings",
+      "link": "https://www.wsj.com/finance/currencies/yen-again-facing-intervention-risk-ahead-of-fed-boj-meetings-586336a4?mod=rss_markets_main",
+      "summary": "The yen’s renewed slide against the dollar has revived intervention warnings, but there are doubts about how effective another round of market smoothing could be as Bank of Japan and Federal Reserve rate decisions loom.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T05:05:00+00:00"
+    },
+    {
+      "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+      "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "summary": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T05:00:23+00:00"
+    },
+    {
+      "title": "Gold has taken a turn for the weird",
+      "link": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1",
+      "summary": "The usual logical correlations with equity prices and interest rates have broken down in a baffling way",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T05:00:13+00:00"
+    },
+    {
+      "title": "China’s DeepSeek and Moonshot push into ‘physical AI’ for robots",
+      "link": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
+      "summary": "Leading Chinese labs join Google DeepMind in race to build ‘brain’ that will power humanoids",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T05:00:13+00:00"
+    },
+    {
+      "title": "The incredible inefficiency of global trade",
+      "link": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
+      "summary": "Digital documents could replace customs paperwork, saving billions. But people don’t like change",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T05:00:04+00:00"
+    },
+    {
+      "title": "Peter Thiel’s Europe defence footprint highlights sovereignty paradox",
+      "link": "https://www.ft.com/content/ded3df21-03d4-413e-a001-82401ae2240b?syn-25a6b1a6=1",
+      "summary": "Entrepreneur has become an important backer of the continent’s ambitions through his direct or indirect investment stakes",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T05:00:04+00:00"
+    },
+    {
+      "title": "Wall Street set to open lower after new AI fears spook investors",
+      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "summary": "Asian markets go into reverse with OpenAI investor SoftBank one of the biggest fallers",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T04:53:58+00:00"
     },
     {
       "title": "\"盟友\"に続いて\"女房役\"まで… 高市内閣を揺るがす｢政治資金パーティー｣疑惑､窮地の宰相に問われる｢馬謖を斬る｣覚悟 | 政治・経済・投資 | 東洋経済オンライン",
