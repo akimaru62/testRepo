@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:08:54.939360+00:00",
+  "generated_at": "2026-12-04T06:27:13.796705+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6870,6 +6870,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6896,6 +6900,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "title": "【独自】介抱装い、性的暴行か　タクシー運転手の男逮捕―警視庁",
+      "link": "https://www.jiji.com/jc/article?k=2026120404044&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T06:27:08.462801+00:00"
+    },
+    {
+      "title": "「空き家税」関西で続々、神戸も導入へ　住宅不足の解消につながるか",
+      "link": "https://www.asahi.com/articles/ASVD41SJ5VD4PLFA005M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-04T06:27:08.125744+00:00"
     },
     {
       "title": "トミカ新ロゴ発表 変更は43年ぶり",
@@ -6936,6 +6956,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-04T05:19:11.859826+00:00"
+    },
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "summary": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/\nComments URL: https://news.ycombinator.com/item?id=50756729\nPoints: 31\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T05:16:56+00:00"
     },
     {
       "title": "ドンキ、「逆風」の飲食店に共同開発よびかけ　人気メニューを総菜に",
