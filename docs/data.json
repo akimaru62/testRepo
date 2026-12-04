@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:07:56.267199+00:00",
+  "generated_at": "2026-12-04T12:24:08.815350+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6970,6 +6970,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7036,6 +7040,70 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "title": "公安庁係官２人、刑事裁判に　アレフ検査巡る職権乱用罪―名古屋地裁",
+      "link": "https://www.jiji.com/jc/article?k=2026120404458&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T12:24:04.209792+00:00"
+    },
+    {
+      "title": "自民・岩屋氏、中国に苦言　首相接遇「大国らしからぬ」",
+      "link": "https://www.jiji.com/jc/article?k=2026120404468&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T12:24:04.209780+00:00"
+    },
+    {
+      "title": "無関係な人の情報まで一括登録　組対部門データベースに―運転免許流用、広島県警もか",
+      "link": "https://www.jiji.com/jc/article?k=2026120404489&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T12:24:04.209769+00:00"
+    },
+    {
+      "title": "共同通信記者が取材で暴力　神戸市が被害届",
+      "link": "https://www.jiji.com/jc/article?k=2026120404482&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T12:24:04.209731+00:00"
+    },
+    {
+      "title": "Dollar Could Rise Further if Fed Signals Back-To-Back Hikes",
+      "link": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
+      "summary": "The euro fell against the dollar, and the greenback will likely strengthen if the Federal Reserve raises interest rates on Wednesday and signals another increase for January.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T12:19:00+00:00"
+    },
+    {
+      "title": "Global carbon tax on ice as US doubles down on threats to shipping nations",
+      "link": "https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220?syn-25a6b1a6=1",
+      "summary": "Talks over proposal to cut emissions end without resolution at International Maritime Organization negotiations",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T12:14:29+00:00"
+    },
+    {
+      "title": "Will home prices and mortgage rates fall next year? This is your 2027 real-estate playbook.",
+      "link": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
+      "summary": "Most experts expect housing-market conditions to improve in 2027, but buyers and sellers will continue to face some familiar pressures.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T12:11:00+00:00"
+    },
+    {
+      "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+      "link": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories",
+      "summary": "Get ready for the jobs report as another blow may have landed on the AI trade.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T12:10:00+00:00"
     },
     {
       "title": "楽天証券の情報漏洩、規定の「保全措置」取らず　顧客への補償検討",
