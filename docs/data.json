@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:32:44.333523+00:00",
+  "generated_at": "2026-12-04T21:47:32.495603+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7126,9 +7126,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "YouTube to stop paying subscription royalties for AI-made music",
+      "link": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1",
+      "summary": "Platform says ‘low-effort music’ has been drawing money away from artists",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T21:34:18+00:00"
+    },
+    {
+      "title": "日本がもっと頑張ってほしかったAPECの｢裏の読み解き方｣､トランプ大統領は14～15日の｢マイアミG20｣で｢マルチ外交｣を仕切ることができるのか | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966710?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "国際会議APECは､見た目のパフォーマンスやSNS映えが注目される一方で､その舞台裏の外交駆け引きや各国の思惑が複雑に絡み合っています。米中対立やロシアの存在感､日本の熱意の変化など､時代とともに変…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-04T21:30:00+00:00"
+    },
+    {
+      "title": "2027年登場｢次期BMW M3｣プロトタイプに先行試乗！最高出力約625kW､4モーター制御の衝撃 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966119?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "BMWの超高性能スポーツセダン｢M3｣が､まもなくローンチされる。2026年11月に､新世代のM3のプロトタイプに乗ることができた。｢えぇぇ｣と思わず声が出るほどの､超絶な走りであった。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-04T21:30:00+00:00"
+    },
     {
       "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
       "link": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main",
@@ -7136,6 +7164,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-04T21:27:00+00:00"
+    },
+    {
+      "title": "Bruce Schneier: I just heard from a reliable source that ECC P-256 was broken",
+      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html\nComments URL: https://news.ycombinator.com/item?id=50767100\nPoints: 8\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T21:25:29+00:00"
     },
     {
       "title": "OpenAI Misses Targets",
@@ -7264,6 +7300,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-04T21:00:00+00:00"
+    },
+    {
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "link": "https://offlaneai.com/",
+      "summary": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. There are fifty free tools for photos, video, audio and PDF. Some examples: background removal, subtitles for video, speech to text, video compression, converter.Files are not uploaded, everything stays on your device, the model downloads once and then it works offline.\nIt runs on the GPU/CPU and you dont need account.This 50 tools were created to help me with my own work and to make it faster, but in the end it became a product that can help many other people too.The site works on any operating system and on phones, but there is one minus that on phones not all tools work, because everything runs on the hardware of the device where you open the site: a phone, a laptop or a tablet.The code is not open souce.I am not an IT guy and not a hacker. I built this site for my own needs with the help of AI and I belive this site will help many other people too.\n\nComments URL: https://news.ycombinator.com/item?id=50766754\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T20:58:12+00:00"
     },
     {
       "title": "Oil Futures Extend Losses on Supply Outlook",
