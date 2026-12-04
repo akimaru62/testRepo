@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:33:37.632067+00:00",
+  "generated_at": "2026-12-04T17:47:46.216142+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7062,9 +7062,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Gold Futures Turn Positive as U.S. Jobs Data Hit Dollar, Yields",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
+      "summary": "Gold futures moved into positive territory in the wake of a surprisingly weak U.S. payrolls report that sent the dollar and yields lower.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T17:42:00+00:00"
+    },
     {
       "title": "U.S. Stocks Fall as OpenAI Slowdown Sparks Tech Slide",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
@@ -7176,6 +7188,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-04T16:47:29+00:00"
+    },
+    {
+      "title": "AI Victory Conditions",
+      "link": "https://cottageindustry.ai/p/victory-conditions",
+      "summary": "Article URL: https://cottageindustry.ai/p/victory-conditions\nComments URL: https://news.ycombinator.com/item?id=50763235\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T16:42:32+00:00"
     },
     {
       "title": "Freedom Holding Charged With Defrauding Investors Through Brokerage Firm",
