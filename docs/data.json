@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:33:29.770010+00:00",
+  "generated_at": "2026-12-04T13:47:32.027453+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6994,6 +6994,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7060,6 +7064,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "title": "US economy unexpectedly loses 6,000 jobs in November",
+      "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+      "summary": "Report comes ahead of Federal Reserve meeting next week",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T13:31:29+00:00"
     },
     {
       "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
@@ -7417,6 +7429,14 @@
       "title": "Jobs Report Today: Slowing Growth at OpenAI Sparks Tech Slide Ahead of Payroll Data",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
       "summary": "SoftBank, big investor in ChatGPT maker, drops 7%",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T10:21:45+00:00"
+    },
+    {
+      "title": "Jobs Report Today: U.S. Lost 6,000 Jobs in November; OpenAI Slowdown Sparks Tech Slide",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
+      "summary": "Bond yields slip after weaker-than-expected labor data",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-04T10:21:45+00:00"
