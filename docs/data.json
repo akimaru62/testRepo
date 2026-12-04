@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:05:22.705387+00:00",
+  "generated_at": "2026-12-04T11:17:34.214885+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6954,6 +6954,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7020,6 +7024,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "title": "韓国・尹前大統領に懲役２３年　北朝鮮への無人機事件―ソウル高裁",
+      "link": "https://www.jiji.com/jc/article?k=2026120404432&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T11:17:28.990360+00:00"
+    },
+    {
+      "title": "ＡＩ活用へ「規制」総点検　政府、法令１．６万件",
+      "link": "https://www.jiji.com/jc/article?k=2026120404416&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T11:17:28.990344+00:00"
+    },
+    {
+      "title": "楽天証券、規定の「保全措置」取らず情報漏洩　社内手続きも踏まず",
+      "link": "https://www.asahi.com/articles/ASVD43GTTVD4ULFA01QM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-04T11:17:28.870001+00:00"
+    },
+    {
+      "title": "書類不備など165万件でも「個別公表は不要」　中国電、過大請求も",
+      "link": "https://www.asahi.com/articles/ASVD43D7DVD4PLFA009M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-04T11:17:28.869974+00:00"
     },
     {
       "title": "麻生コンクリートのJIS規格外コンクリート　福岡空港施設に使用",
