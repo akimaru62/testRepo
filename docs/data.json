@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:05:37.822815+00:00",
+  "generated_at": "2026-12-04T20:18:55.477271+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7102,9 +7102,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「次世代暗号へ移行を」　ＡＩで解読懸念―米官民呼び掛け",
+      "link": "https://www.jiji.com/jc/article?k=2026120404244&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T20:18:50.011427+00:00"
+    },
+    {
+      "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+      "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+      "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T20:15:00+00:00"
+    },
+    {
+      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+      "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+      "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T20:00:08+00:00"
+    },
+    {
+      "title": "｢世帯年収1000万円以上｣の割合が高い市区町村ランキング…トップの東京都千代田区は約4割も | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966826?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "冬のボーナスを機に家計を見直す今､全国で年収1000万円以上の世帯はどれほど存在するのでしょうか。総務省調査をもとに､世帯年収1000万円超が多い地域をランキング。意外な地域差や､憧れの高収入エリア…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-04T20:00:00+00:00"
+    },
     {
       "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
@@ -7176,6 +7212,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-04T19:17:29.268258+00:00"
+    },
+    {
+      "title": "Show HN: Plastic disk force chain simulator",
+      "link": "https://forcechains.jkool.dev/",
+      "summary": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process.You can add disks or increase pressure and see how the force redistibutes itself through the pile.\n\nComments URL: https://news.ycombinator.com/item?id=50765469\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T19:15:57+00:00"
     },
     {
       "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
