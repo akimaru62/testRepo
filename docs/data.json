@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:47:31.364505+00:00",
+  "generated_at": "2026-12-04T20:05:37.822815+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7098,6 +7098,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7110,12 +7114,36 @@
       "published": "2026-12-04T19:41:00+00:00"
     },
     {
+      "title": "Nvidia stock tumbles as new AI concerns spook investors",
+      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "summary": "Two-year Treasuries rally following weak US payrolls data",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T19:39:28+00:00"
+    },
+    {
       "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
       "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
       "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-04T19:35:00+00:00"
+    },
+    {
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "link": "https://github.com/needlestack/lest-c64",
+      "summary": "Article URL: https://github.com/needlestack/lest-c64\nComments URL: https://news.ycombinator.com/item?id=50765708\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T19:33:25+00:00"
+    },
+    {
+      "title": "Measuring model capabilities for pacing the frontier",
+      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nComments URL: https://news.ycombinator.com/item?id=50765700\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T19:32:35+00:00"
     },
     {
       "title": "中国製車両､欧米の鉄道が抱く｢品質以外｣の警戒感　性能や技術向上でも別の｢深刻リスク｣が浮上 | ビジネス | 東洋経済オンライン",
@@ -7132,6 +7160,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-04T19:24:00+00:00"
+    },
+    {
+      "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+      "link": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+      "summary": "Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html\nComments URL: https://news.ycombinator.com/item?id=50765576\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T19:23:31+00:00"
     },
     {
       "title": "フィリピン副大統領、自身の弾劾裁判で初証言　資産疑惑、年内に評決か",
@@ -7244,6 +7280,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-04T18:12:51+00:00"
+    },
+    {
+      "title": "Bitcoin plunges below $50,000 on fears AI could crack its security",
+      "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "summary": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T18:11:59+00:00"
     },
     {
       "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
