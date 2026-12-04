@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:33:29.909225+00:00",
+  "generated_at": "2026-12-04T10:47:44.021110+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6946,6 +6946,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7012,6 +7016,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "title": "麻生コンクリートのJIS規格外コンクリート　福岡空港施設に使用",
+      "link": "https://www.asahi.com/articles/ASVD43CF3VD4ULFA01PM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-04T10:47:37.684500+00:00"
     },
     {
       "title": "ロシア核開発拠点で事故、５人死亡　周辺への影響否定",
@@ -7705,6 +7717,14 @@
       "title": "China’s DeepSeek and Moonshot push into ‘physical AI’ for robots",
       "link": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
       "summary": "Leading Chinese labs join Google DeepMind in race to build ‘brain’ that will power humanoids",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T05:00:13+00:00"
+    },
+    {
+      "title": "US doubles down on threats to major shipping nations over carbon tax",
+      "link": "https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220?syn-25a6b1a6=1",
+      "summary": "Talks over proposal to cut emissions likely to end inconclusively at International Maritime Organization talks",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-04T05:00:13+00:00"
