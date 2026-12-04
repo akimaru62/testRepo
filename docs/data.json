@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:33:22.662659+00:00",
+  "generated_at": "2026-12-04T14:47:28.732817+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7010,6 +7010,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7078,6 +7082,14 @@
       "published": "2026-12-04T15:00:00+00:00"
     },
     {
+      "title": "Wall Street stocks fall after new AI fears spook investors",
+      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "summary": "Nasdaq 100 drops 1.6% and Nvidia loses 7.5% in early trading",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T14:33:34+00:00"
+    },
+    {
       "title": "A new memory stock could soon be headed to the U.S. market",
       "link": "https://www.marketwatch.com/story/a-new-memory-stock-could-soon-be-headed-to-the-u-s-market-4d6e875e?mod=mw_rss_topstories",
       "summary": "Japan’s Kioxia is targeting a U.S. listing, following in SK Hynix’s footsteps.",
@@ -7140,6 +7152,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-04T13:57:00+00:00"
+    },
+    {
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off\nComments URL: https://news.ycombinator.com/item?id=50760716\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T13:52:04+00:00"
     },
     {
       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
@@ -7545,6 +7565,14 @@
       "title": "Jobs Report Today: Yields Slip on Stalling Labor Market; OpenAI Slowdown Sparks Tech Slide",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
       "summary": "Payrolls unexpectedly fell, but the unemployment rate slipped, a sign the job market is relatively healthy",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T10:21:45+00:00"
+    },
+    {
+      "title": "Stock Market Today: OpenAI Slowdown Sparks Tech Slide, Yields Slip After Jobs Report",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
+      "summary": "U.S. unexpectedly lost 6,000 jobs in November, but labor market looks stable",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-04T10:21:45+00:00"
