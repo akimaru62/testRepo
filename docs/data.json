@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:17:34.734093+00:00",
+  "generated_at": "2026-12-04T19:33:28.406047+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7090,9 +7090,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
+      "link": "https://www.wsj.com/finance/investing/ponzi-schemer-paul-regan-sentenced-to-15-years-in-federal-prison-59179181?mod=rss_markets_main",
+      "summary": "Wall Street Journal articles had cast doubt on the fraudster’s background and promise of “guaranteed” returns.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T19:24:00+00:00"
+    },
     {
       "title": "フィリピン副大統領、自身の弾劾裁判で初証言　資産疑惑、年内に評決か",
       "link": "https://www.jiji.com/jc/article?k=2026120404455&g=int&m=rss",
@@ -7100,6 +7112,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-04T19:17:29.268258+00:00"
+    },
+    {
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T19:15:00+00:00"
     },
     {
       "title": "Gold Futures Pick Up on Weaker-Than-Expected U.S. Payrolls",
@@ -7116,6 +7136,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-04T18:58:00+00:00"
+    },
+    {
+      "title": "Rust is being rewritten in C#",
+      "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+      "summary": "Article URL: https://rust.facepunch.com/news/skin-deep#RustEngine\nComments URL: https://news.ycombinator.com/item?id=50765213\nPoints: 8\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T18:57:46+00:00"
     },
     {
       "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
@@ -7465,6 +7493,14 @@
       "title": "Where Does the Fourier Transform Come From?",
       "link": "https://fasterik.net/blog/where-does-the-fourier-transform-come-from/",
       "summary": "Article URL: https://fasterik.net/blog/where-does-the-fourier-transform-come-from/\nComments URL: https://news.ycombinator.com/item?id=50762626\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T16:03:22+00:00"
+    },
+    {
+      "title": "Where does the Fourier transform come from?",
+      "link": "https://fasterik.net/blog/where-does-the-fourier-transform-come-from/",
+      "summary": "Article URL: https://fasterik.net/blog/where-does-the-fourier-transform-come-from/\nComments URL: https://news.ycombinator.com/item?id=50762626\nPoints: 28\n# Comments: 10",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-04T16:03:22+00:00"
