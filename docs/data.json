@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:45:31.905249+00:00",
+  "generated_at": "2026-12-04T02:08:49.653544+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6794,6 +6794,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6804,6 +6808,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "title": "エヌビディア半導体、ＰＣで密輸　フアンＣＥＯが証言―米上院公聴会",
+      "link": "https://www.jiji.com/jc/article?k=2026120403591&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T02:08:44.731475+00:00"
+    },
+    {
+      "title": "Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
+      "link": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=rss_markets_main",
+      "summary": "CEO Greg Abel faces investors far less tolerant of what makes Berkshire different—and far more willing to share those views when the stock underperforms",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T02:04:00+00:00"
+    },
+    {
+      "title": "Oil Muted as Positive Supply Signs Vie With War Risks",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97?mod=rss_markets_main",
+      "summary": "Oil prices were subdued at the start of the Asian session after declining as the prospect of oversupply overshadowed continued concerns about hostilities in the Middle East.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T02:02:00+00:00"
+    },
+    {
+      "title": "Impact of Any Yen Intervention Could Be Short-Lived",
+      "link": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
+      "summary": "The yen’s renewed weakness has raised alarm over possible currency intervention, but some analysts are doubtful about the effectiveness of such action.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T01:48:00+00:00"
     },
     {
       "title": "Yen Faces Intervention Risk Between Fed and BOJ Decisions",
