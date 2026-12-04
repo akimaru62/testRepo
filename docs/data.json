@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:08:49.653544+00:00",
+  "generated_at": "2026-12-04T02:24:57.235321+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6798,6 +6798,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6808,6 +6812,54 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "title": "業過致死容疑で書類送検　容疑者不詳、東京ドームシティ作業員死亡―警視庁",
+      "link": "https://www.jiji.com/jc/article?k=2026120403744&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T02:24:52.029857+00:00"
+    },
+    {
+      "title": "仙台高裁長官に福井氏",
+      "link": "https://www.jiji.com/jc/article?k=2026120403742&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T02:24:52.029831+00:00"
+    },
+    {
+      "title": "関文科相は２０２１年の政治資金パーティーに高市首相が出席したと明かした",
+      "link": "https://www.jiji.com/jc/article?k=2026120403754&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T02:24:52.029819+00:00"
+    },
+    {
+      "title": "米国土安保省、ロシア人記者を逮捕　国外追放へ、ロは対抗措置示唆",
+      "link": "https://www.jiji.com/jc/article?k=2026120403624&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T02:24:52.029804+00:00"
+    },
+    {
+      "title": "関文科相パーティーに高市首相出席",
+      "link": "https://www.jiji.com/jc/article?k=2026120403784&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T02:24:52.029772+00:00"
+    },
+    {
+      "title": "クールジャパン機構の廃止提案、赤沢経産相が同意　2年以内に廃止へ",
+      "link": "https://www.asahi.com/articles/ASVD40HK9VD4ULFA00GM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-04T02:24:51.742411+00:00"
     },
     {
       "title": "エヌビディア半導体、ＰＣで密輸　フアンＣＥＯが証言―米上院公聴会",
@@ -6925,6 +6977,14 @@
       "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
       "link": "https://drawsolve.com/blog/building-with-ai",
       "summary": "Article URL: https://drawsolve.com/blog/building-with-ai\nComments URL: https://news.ycombinator.com/item?id=50754860\nPoints: 12\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T00:55:48+00:00"
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "link": "https://drawsolve.com/blog/building-with-ai",
+      "summary": "Article URL: https://drawsolve.com/blog/building-with-ai\nComments URL: https://news.ycombinator.com/item?id=50754860\nPoints: 61\n# Comments: 44",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-04T00:55:48+00:00"
@@ -8053,6 +8113,14 @@
       "title": "How Far Behind Are Open-Weight Models?",
       "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html\nComments URL: https://news.ycombinator.com/item?id=50748168\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T16:22:57+00:00"
+    },
+    {
+      "title": "How far behind are open-weight models?",
+      "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html\nComments URL: https://news.ycombinator.com/item?id=50748168\nPoints: 523\n# Comments: 437",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-03T16:22:57+00:00"
