@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:06:48.751263+00:00",
+  "generated_at": "2026-12-04T08:22:13.978714+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6902,6 +6902,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6978,6 +6986,54 @@
       "published": "2026-12-04T10:00:00+00:00"
     },
     {
+      "title": "違法手法、全国で１４件　スマホデータ提供命令―警察庁",
+      "link": "https://www.jiji.com/jc/article?k=2026120404211&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T08:22:04.233126+00:00"
+    },
+    {
+      "title": "インド中銀、０．５％利上げ　２会合連続、インフレ抑制へ",
+      "link": "https://www.jiji.com/jc/article?k=2026120404220&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T08:22:04.233116+00:00"
+    },
+    {
+      "title": "島サミット、来年７月に横浜開催　中国念頭、経済安保で連携―閣僚会合",
+      "link": "https://www.jiji.com/jc/article?k=2026120404217&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T08:22:04.233103+00:00"
+    },
+    {
+      "title": "暴風雨の川でインフルエンサーが迷惑ラフティング、拘束―ロサンゼルス",
+      "link": "https://www.jiji.com/jc/article?k=2026120404164&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T08:22:04.233085+00:00"
+    },
+    {
+      "title": "「愛猫入りの小包」誤発送　９００キロ先で発見、無事飼い主の元へ―米",
+      "link": "https://www.jiji.com/jc/article?k=2026120404223&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T08:22:04.233052+00:00"
+    },
+    {
+      "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
+      "summary": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T08:11:00+00:00"
+    },
+    {
       "title": "関文科相パーティーに高市首相出席　２１年１２月、当時政調会長",
       "link": "https://www.jiji.com/jc/article?k=2026120403784&g=pol&m=rss",
       "summary": "",
@@ -6994,11 +7050,35 @@
       "published": "2026-12-04T08:06:43.058902+00:00"
     },
     {
+      "title": "Anthropic to join Nasdaq 100 in December",
+      "link": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
+      "summary": "AI group to join index of tech stocks after exchange operator loosened entry requirements",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T08:03:12+00:00"
+    },
+    {
+      "title": "『米国会社四季報』編集長が解説､巨額IPOのアンソロピックとスペースXの決算から見えるAI相場を動かすカネの流れ | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966597?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "ロケット開発のスペースXとAI開発のアンソロピックは､互いに巨大な顧客･供給者関係にあり､その莫大な計算資源の取引がナスダックを賑わせています。急成長を映す両社の決算から､AI時代のマネーの流れを解…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-04T08:01:00+00:00"
+    },
+    {
       "title": "国債投資家懇談会（第101回）議事要旨",
       "link": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html",
       "summary": "",
       "source": "財務省",
       "category": "公的機関",
+      "published": "2026-12-04T08:00:00+00:00"
+    },
+    {
+      "title": "2027年に株価上昇が期待できる有望10大テーマの関連70銘柄を厳選 ｢ロボット｣｢AIエージェント｣｢値上げ｣… | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966593?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "日本株は停滞局面にあるものの､業績好調な企業や注目の成長テーマが次々と浮上しています。『会社四季報』新春号から､ロボット･AI･サイバーセキュリティーなど､今知るべき有望企業や話題の銘柄をお届けしま…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
       "published": "2026-12-04T08:00:00+00:00"
     },
     {
@@ -7024,6 +7104,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-04T07:33:16.828458+00:00"
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/\nComments URL: https://news.ycombinator.com/item?id=50757517\nPoints: 18\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T07:24:44+00:00"
     },
     {
       "title": "佐藤輝明、甲子園の歓声「忘れない」　米大リーグ・カブス移籍、阪神へ感謝",
@@ -7204,6 +7292,14 @@
     {
       "title": "第556回日本高速道路保有・債務返済機構債券（ソーシャルボンド）に対する政府保証の付与",
       "link": "https://www.mof.go.jp/jgbs/topics/gov_guaranteed_bonds/hu2040.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-04T06:00:00+00:00"
+    },
+    {
+      "title": "外為法改正に伴う各種資料の公表について（ガイドライン・事前届出に係る添付書類）",
+      "link": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261127184342.html",
       "summary": "",
       "source": "財務省",
       "category": "公的機関",
