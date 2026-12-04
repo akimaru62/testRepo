@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:17:34.214885+00:00",
+  "generated_at": "2026-12-04T11:33:20.151888+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6958,6 +6958,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7026,6 +7030,38 @@
       "published": "2026-12-04T15:00:00+00:00"
     },
     {
+      "title": "備蓄米、28年にも適正水準に回復へ　保管期間は5年→3年に短縮",
+      "link": "https://www.asahi.com/articles/ASVD433GTVD4ULFA00MM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-04T11:33:15.443066+00:00"
+    },
+    {
+      "title": "「Yahoo!メール」宛先も無断で外部送信　通信の秘密に抵触か",
+      "link": "https://www.asahi.com/articles/ASVD43HCRVD4ULFA01SM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-04T11:33:15.443036+00:00"
+    },
+    {
+      "title": "Cybersecurity stock rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
+      "link": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories",
+      "summary": "For analysts at the firm, cybersecurity companies have largely already experienced the extent of the revenue boost from vulnerabilities.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T11:26:00+00:00"
+    },
+    {
+      "title": "The Booming Economy Doesn’t Benefit All Americans",
+      "link": "https://www.wsj.com/finance/investing/the-booming-economy-doesnt-benefit-all-americans-fb8fa7b5?mod=rss_markets_main",
+      "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T11:25:00+00:00"
+    },
+    {
       "title": "韓国・尹前大統領に懲役２３年　北朝鮮への無人機事件―ソウル高裁",
       "link": "https://www.jiji.com/jc/article?k=2026120404432&g=int&m=rss",
       "summary": "",
@@ -7056,6 +7092,22 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-04T11:17:28.869974+00:00"
+    },
+    {
+      "title": "The humbling of Jensen Huang",
+      "link": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
+      "summary": "A gruelling three days in Washington leave Nvidia’s chief struggling to retain credibility with lawmakers and industry colleagues",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T11:00:31+00:00"
+    },
+    {
+      "title": "‘GTA VI’ sparks outrage in China over Taiwanese flag",
+      "link": "https://www.ft.com/content/5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a?syn-25a6b1a6=1",
+      "summary": "Blockbuster video game is latest in list of foreign properties to offend Chinese censors",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T10:55:47+00:00"
     },
     {
       "title": "麻生コンクリートのJIS規格外コンクリート　福岡空港施設に使用",
@@ -7776,6 +7828,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-04T05:00:13+00:00"
+    },
+    {
+      "title": "The German machinery exporter caught in a Kremlin money laundering scheme",
+      "link": "https://www.ft.com/content/4ade6eb1-c986-4fce-8008-e7d716693dda?syn-25a6b1a6=1",
+      "summary": "A small business near Frankfurt was among hundreds of western groups whose customers used the now-sanctioned Russian payment provider A7",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T05:00:05+00:00"
     },
     {
       "title": "The incredible inefficiency of global trade",
