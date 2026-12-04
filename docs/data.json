@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:47:53.365708+00:00",
+  "generated_at": "2026-12-04T12:07:56.267199+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6966,6 +6966,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7032,6 +7036,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "title": "楽天証券の情報漏洩、規定の「保全措置」取らず　顧客への補償検討",
+      "link": "https://www.asahi.com/articles/ASVD43GTTVD4ULFA01QM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-04T12:07:51.727355+00:00"
+    },
+    {
+      "title": "Seven Favorite Leadership Quotes From Warren Buffett",
+      "link": "https://www.wsj.com/cfo-journal/seven-favorite-leadership-quotes-from-warren-buffett-ce64842a?mod=rss_markets_main",
+      "summary": "Plus, key takeaways from Jensen Huang’s Capitol Hill grilling.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T12:00:00+00:00"
     },
     {
       "title": "備蓄米、28年にも適正水準に回復へ　保管期間は5年→3年に短縮",
