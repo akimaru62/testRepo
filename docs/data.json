@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:33:13.680782+00:00",
+  "generated_at": "2026-12-04T05:47:47.006213+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6858,6 +6858,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6868,6 +6872,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "title": "不倫問題のフアン氏追及「安全保障を危機にさらし…」　米議員の焦り",
+      "link": "https://www.asahi.com/articles/ASVD4157BVD4UHBI01KM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-04T05:47:41.938208+00:00"
     },
     {
       "title": "「誰と寝たかは本質ではない」　フアン氏を追及、米議員が抱く危機感",
