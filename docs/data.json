@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:34:30.267063+00:00",
+  "generated_at": "2026-12-04T18:47:38.733323+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7078,9 +7078,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
+      "link": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
+      "summary": "Department of Justice had asked US District Judge to order the former Trump official to serve five years in prison",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T18:36:42+00:00"
+    },
+    {
+      "title": "Why has the stock market’s most famous predictor failed?",
+      "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+      "summary": "The market might not be as overvalued as we thought, but it’s not all good news",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T18:35:00+00:00"
+    },
     {
       "title": "We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill?",
       "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
@@ -7122,6 +7142,22 @@
       "published": "2026-12-04T18:03:19+00:00"
     },
     {
+      "title": "Open Source Volumetric Capture",
+      "link": "https://ritmps.github.io/chumps/",
+      "summary": "Article URL: https://ritmps.github.io/chumps/\nComments URL: https://news.ycombinator.com/item?id=50764457\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T18:01:59+00:00"
+    },
+    {
+      "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+      "link": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+      "summary": "Article URL: https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707\nComments URL: https://news.ycombinator.com/item?id=50764421\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T17:59:22+00:00"
+    },
+    {
       "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
       "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
       "summary": "Article URL: https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/\nComments URL: https://news.ycombinator.com/item?id=50764364\nPoints: 5\n# Comments: 0",
@@ -7160,6 +7196,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-04T17:37:31+00:00"
+    },
+    {
+      "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+      "link": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+      "summary": "Article URL: https://psycnet.apa.org/fulltext/2026-76741-001.html\nComments URL: https://news.ycombinator.com/item?id=50763966\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T17:31:39+00:00"
     },
     {
       "title": "U.S. Stocks Fall as OpenAI Slowdown Sparks Tech Slide",
@@ -7981,6 +8025,14 @@
       "title": "Stock Market Today: OpenAI Slowdown Sparks Tech Slide",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
       "summary": "Nasdaq drops 2%; Bonds rally after weak jobs report",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T10:21:45+00:00"
+    },
+    {
+      "title": "Stock Market Today: Nvidia Shares Lead Renewed Slide in Tech Shares",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
+      "summary": "Bitcoin slips below $50,000; Bonds rally after weak jobs report",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-04T10:21:45+00:00"
