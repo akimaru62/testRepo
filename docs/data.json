@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:05:58.024422+00:00",
+  "generated_at": "2026-12-04T16:21:08.390071+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7038,6 +7038,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7088,6 +7092,54 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T17:00:00+00:00"
+    },
+    {
+      "title": "プーチン氏、「Ｇ２０出席せず」　トランプ氏",
+      "link": "https://www.jiji.com/jc/article?k=2026120404611&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T16:21:04.551248+00:00"
+    },
+    {
+      "title": "高市首相「改憲発議めど」は来春　自民・小林鷹之氏が見解",
+      "link": "https://www.jiji.com/jc/article?k=2026120404574&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T16:21:04.551235+00:00"
+    },
+    {
+      "title": "１１月の米雇用、６０００人減　予想外の縮小、失業率４．０％に改善",
+      "link": "https://www.jiji.com/jc/article?k=2026120404589&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T16:21:04.551191+00:00"
+    },
+    {
+      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+      "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+      "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T16:16:00+00:00"
+    },
+    {
+      "title": "‘We have $4,000 a month in interest we don’t even touch’: I’m 66 and financially secure. Why is it so hard to spend money?",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "summary": "“We live on a pension and Social Security, which is more than enough.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T16:15:00+00:00"
+    },
+    {
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "link": "https://cleanyour.tv",
+      "summary": "Article URL: https://cleanyour.tv\nComments URL: https://news.ycombinator.com/item?id=50762368\nPoints: 9\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T15:44:29+00:00"
     },
     {
       "title": "苦戦で光った守備　Ｆ東京、１点守り抜く―Ｊリーグ",
