@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:17:32.038310+00:00",
+  "generated_at": "2026-12-04T23:33:12.156698+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7154,6 +7154,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7204,6 +7208,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-04T23:17:27.139892+00:00"
+    },
+    {
+      "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+      "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+      "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T23:08:10+00:00"
     },
     {
       "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
