@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:17:17.005429+00:00",
+  "generated_at": "2026-12-04T01:45:31.905249+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6790,6 +6790,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6800,6 +6804,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "title": "Yen Faces Intervention Risk Between Fed and BOJ Decisions",
+      "link": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
+      "summary": "Investors should watch for the risk of another intervention between the December Federal Reserve and Bank of Japan meetings, said SMBC Nikko Securities.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T01:32:00+00:00"
+    },
+    {
+      "title": "国庫短期証券（第1425回）の発行予定額等",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261204.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-04T01:20:00+00:00"
+    },
+    {
+      "title": "国庫短期証券（第1423回）の入札発行",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261204.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-04T01:20:00+00:00"
     },
     {
       "title": "秋篠宮ご夫妻、１５日タイへ　王太后葬儀に参列―宮内庁",
@@ -6824,6 +6852,22 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-04T01:10:00+00:00"
+    },
+    {
+      "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+      "link": "https://ctlogs.dev/",
+      "summary": "Article URL: https://ctlogs.dev/\nComments URL: https://news.ycombinator.com/item?id=50754944\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T01:05:36+00:00"
+    },
+    {
+      "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
+      "link": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
+      "summary": "Lawmakers interrogate the tech executive over his romantic relationships and their national security implications",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T01:02:35+00:00"
     },
     {
       "title": "会社という｢ブラックボックス｣の謎を解く合言葉は｢法人｣ 　あなたが働く時､必要な原理とは | ライフ | 東洋経済オンライン",
@@ -6930,6 +6974,14 @@
       "published": "2026-12-04T00:16:59.420355+00:00"
     },
     {
+      "title": "Chicago Restaurant Staff Expel Nick Fuentes and Throw Raw Beef",
+      "link": "https://demokratis.co.id/en/fuentes-expelled-chicago-restaurant",
+      "summary": "Article URL: https://demokratis.co.id/en/fuentes-expelled-chicago-restaurant\nComments URL: https://news.ycombinator.com/item?id=50754395\nPoints: 7\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T00:06:34+00:00"
+    },
+    {
       "title": "Tesla chair points to ‘progress’ on SpaceX merger",
       "link": "https://www.ft.com/content/0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d?syn-25a6b1a6=1",
       "summary": "Robyn Denholm cautions that there is no ‘guarantee’ the deal will succeed",
@@ -7013,6 +7065,14 @@
       "title": "Jensen Huang Bombs in the Senate",
       "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
       "summary": "Article URL: https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031\nComments URL: https://news.ycombinator.com/item?id=50753804\nPoints: 28\n# Comments: 11",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-03T23:09:47+00:00"
+    },
+    {
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "summary": "https://www.reuters.com/world/china/us-senators-grill-nvidia...https://www.nytimes.com/2026/12/03/business/jensen-huang-sec..., https://archive.ph/6Yopp\n\nComments URL: https://news.ycombinator.com/item?id=50753804\nPoints: 79\n# Comments: 245",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-03T23:09:47+00:00"
