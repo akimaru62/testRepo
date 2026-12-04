@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:19:41.944267+00:00",
+  "generated_at": "2026-12-04T14:33:22.662659+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7006,6 +7006,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7074,6 +7078,22 @@
       "published": "2026-12-04T15:00:00+00:00"
     },
     {
+      "title": "A new memory stock could soon be headed to the U.S. market",
+      "link": "https://www.marketwatch.com/story/a-new-memory-stock-could-soon-be-headed-to-the-u-s-market-4d6e875e?mod=mw_rss_topstories",
+      "summary": "Japan’s Kioxia is targeting a U.S. listing, following in SK Hynix’s footsteps.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T14:29:00+00:00"
+    },
+    {
+      "title": "Gold Futures Curb Losses Following U.S. Jobs Report",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
+      "summary": "Gold futures pulled up after the U.S. employment report showed an unexpected loss of 6,000 jobs in November, sending yields lower.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T14:20:00+00:00"
+    },
+    {
       "title": "英国王ら「ＡＩ原則」を提言　人間中心の利用・開発を",
       "link": "https://www.jiji.com/jc/article?k=2026120404552&g=int&m=rss",
       "summary": "",
@@ -7096,6 +7116,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-04T14:14:00+00:00"
+    },
+    {
+      "title": "Wall Street set to slide after new AI fears spook investors",
+      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "summary": "Futures trading points to a 1.5% drop for the tech-focused Nasdaq 100",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T14:11:21+00:00"
     },
     {
       "title": "11月の米国雇用統計、就業者数6千人減　市場予想を大きく下回る",
@@ -7240,6 +7268,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-04T12:37:54.588154+00:00"
+    },
+    {
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "summary": "Article URL: https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/\nComments URL: https://news.ycombinator.com/item?id=50759957\nPoints: 26\n# Comments: 8",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T12:37:52+00:00"
     },
     {
       "title": "Micron’s stock tends to look cheapest right before a bust. Is this time different?",
