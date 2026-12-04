@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:47:35.598786+00:00",
+  "generated_at": "2026-12-04T16:05:58.024422+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7034,6 +7034,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7100,6 +7104,22 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-04T15:18:18.517563+00:00"
+    },
+    {
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "link": "https://tarides.com/blog/2026-11-26-wax/",
+      "summary": "Article URL: https://tarides.com/blog/2026-11-26-wax/\nComments URL: https://news.ycombinator.com/item?id=50761885\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T15:12:21+00:00"
+    },
+    {
+      "title": "US economy unexpectedly loses jobs in November with unemployment rate at 4%",
+      "link": "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/",
+      "summary": "Article URL: https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/\nComments URL: https://news.ycombinator.com/item?id=50761865\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T15:11:15+00:00"
     },
     {
       "title": "「金融サービス利用者相談室」における相談等の受付状況等（期間：令和７年７月１日～同年９月30日）を公表しました。",
