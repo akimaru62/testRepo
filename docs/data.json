@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:24:57.235321+00:00",
+  "generated_at": "2026-12-04T02:36:15.132015+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6802,6 +6802,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6812,6 +6820,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "title": "〈極右か急進左派か〉政治の年を迎えるヨーロッパの焦点…フランス大統領選で急進派の勝利がEUを揺るがす | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966270?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "2027年､フランス大統領選挙がヨーロッパ全体を揺るがす一大イベントとなります。左右急進派の台頭､拡大する財政赤字､揺れるEUやNATOとの関係——フランスと欧州はどこへ向かうのでしょうか。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-04T02:30:00+00:00"
     },
     {
       "title": "業過致死容疑で書類送検　容疑者不詳、東京ドームシティ作業員死亡―警視庁",
@@ -6860,6 +6876,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-04T02:24:51.742411+00:00"
+    },
+    {
+      "title": "Qwen4-35B-A3B",
+      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Article URL: https://huggingface.co/Qwen/Qwen4-35B-A3B\nComments URL: https://news.ycombinator.com/item?id=50755448\nPoints: 29\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T02:12:12+00:00"
     },
     {
       "title": "エヌビディア半導体、ＰＣで密輸　フアンＣＥＯが証言―米上院公聴会",
