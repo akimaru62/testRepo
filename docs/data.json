@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:47:32.027453+00:00",
+  "generated_at": "2026-12-04T14:05:42.052108+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6998,6 +6998,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7066,6 +7070,30 @@
       "published": "2026-12-04T15:00:00+00:00"
     },
     {
+      "title": "11月の米国雇用統計、就業者数6千人減　市場予想を大きく下回る",
+      "link": "https://www.asahi.com/articles/ASVD44HZ2VD4UHBI00BM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-04T14:05:36.046978+00:00"
+    },
+    {
+      "title": "Gold Recoups Some Losses After U.S. Nonfarm Payrolls",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
+      "summary": "Gold prices clawed back a portion of earlier losses as a surprisingly soft U.S. nonfarm payrolls report weighed on the dollar.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T13:57:00+00:00"
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "summary": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/\nComments URL: https://news.ycombinator.com/item?id=50760520\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T13:35:38+00:00"
+    },
+    {
       "title": "US economy unexpectedly loses 6,000 jobs in November",
       "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
       "summary": "Report comes ahead of Federal Reserve meeting next week",
@@ -7088,6 +7116,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-04T13:29:28+00:00"
+    },
+    {
+      "title": "Why Aren't We Working Less?",
+      "link": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "summary": "Article URL: https://teodordermendzhiev.com/writing/why-arent-we-working-less/\nComments URL: https://news.ycombinator.com/item?id=50760374\nPoints: 42\n# Comments: 16",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T13:21:58+00:00"
     },
     {
       "title": "Stock Futures Mostly Lower as Tech Jitters Return",
@@ -7437,6 +7473,14 @@
       "title": "Jobs Report Today: U.S. Lost 6,000 Jobs in November; OpenAI Slowdown Sparks Tech Slide",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
       "summary": "Bond yields slip after weaker-than-expected labor data",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T10:21:45+00:00"
+    },
+    {
+      "title": "Jobs Report Today: Yields Slip on Stalling Labor Market; OpenAI Slowdown Sparks Tech Slide",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
+      "summary": "Payrolls unexpectedly fell, but the unemployment rate slipped, a sign the job market is relatively healthy",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-04T10:21:45+00:00"
