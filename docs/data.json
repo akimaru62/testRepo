@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:47:02.884350+00:00",
+  "generated_at": "2026-12-04T10:05:50.040744+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6934,6 +6934,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7002,12 +7006,60 @@
       "published": "2026-12-04T15:00:00+00:00"
     },
     {
+      "title": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
+      "summary": "Treasury and European government bond yields fell as equity and cryptocurrency market jitters continued.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T10:02:00+00:00"
+    },
+    {
+      "title": "AI-led attacks pose ‘significant’ threat to economies, OECD warns",
+      "link": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1",
+      "summary": "Paris-based forecaster says artificial intelligence can cause ‘real-world harm’ even as it is driving global economic growth",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T10:00:04+00:00"
+    },
+    {
       "title": "「スタートアップ企業向け融資の持続的・安定的な発展に向けた考え方」（案）について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/sonota/20261204/20261204.html",
       "summary": "",
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "title": "Escaping mold, humidity and toxic metals: 6 celebrities  talk about moving to save their health",
+      "link": "https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
+      "summary": "These celebrities have spoken candidly about the health-related circumstances that inspired them to make a big move to a new home.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T09:58:00+00:00"
+    },
+    {
+      "title": "楽天証券 情報漏れで被害補償検討",
+      "link": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-04T09:52:30+00:00"
+    },
+    {
+      "title": "Global Food Prices Ease on Cheaper Sugar, Cereal, UN Says",
+      "link": "https://www.wsj.com/economy/global/global-food-prices-ease-on-cheaper-sugar-cereal-un-says-77c319d5?mod=rss_markets_main",
+      "summary": "Cheaper sugar and cereal dragged global food prices lower in November, but higher farming costs and weather risks threaten the overall outlook, the United Nations Food and Agriculture Organization said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T09:52:00+00:00"
+    },
+    {
+      "title": "An OS with no threads: The Actor Model",
+      "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "summary": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/\nComments URL: https://news.ycombinator.com/item?id=50758542\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T09:34:13+00:00"
     },
     {
       "title": "支援金1人最大10万円、子ども加算4万円　29年度から政府検討",
@@ -7203,6 +7255,14 @@
     },
     {
       "title": "Anthropic to join Nasdaq 100 in December",
+      "link": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
+      "summary": "AI group to join index of tech stocks after exchange operator loosened entry requirements",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T08:03:12+00:00"
+    },
+    {
+      "title": "Anthropic to join Nasdaq 100 on December 21",
       "link": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
       "summary": "AI group to join index of tech stocks after exchange operator loosened entry requirements",
       "source": "Financial Times",
@@ -7488,6 +7548,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-04T05:16:56+00:00"
+    },
+    {
+      "title": "The Profound Benefits of Disrupting Your Circadian Rhythm",
+      "link": "https://thoughtcurrents.substack.com/p/the-profound-benefits-of-disrupting",
+      "summary": "Article URL: https://thoughtcurrents.substack.com/p/the-profound-benefits-of-disrupting\nComments URL: https://news.ycombinator.com/item?id=50756716\nPoints: 11\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T05:15:04+00:00"
     },
     {
       "title": "ドンキ、「逆風」の飲食店に共同開発よびかけ　人気メニューを総菜に",
