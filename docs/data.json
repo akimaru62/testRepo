@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:18:52.022428+00:00",
+  "generated_at": "2026-12-04T10:33:29.909225+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6942,6 +6942,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7008,6 +7012,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "title": "ロシア核開発拠点で事故、５人死亡　周辺への影響否定",
+      "link": "https://www.jiji.com/jc/article?k=2026120404378&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T10:33:24.313432+00:00"
+    },
+    {
+      "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
+      "link": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
+      "summary": "Surges in share supply have historically dragged on the market.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T10:30:00+00:00"
+    },
+    {
+      "title": "Stock Market Today: Slowing Growth at OpenAI Sparks Tech Slide Ahead of Jobs Report",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
+      "summary": "SoftBank, big investor in ChatGPT maker, drops 7%",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T10:21:45+00:00"
     },
     {
       "title": "滞留資金、原則国庫返納へ　基金運用で新ルール―行革会議",
@@ -7728,6 +7756,14 @@
       "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-04T04:30:00+00:00"
+    },
+    {
+      "title": "Plain Text Accounting",
+      "link": "https://plaintextaccounting.org/",
+      "summary": "Article URL: https://plaintextaccounting.org/\nComments URL: https://news.ycombinator.com/item?id=50756452\nPoints: 15\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T04:29:23+00:00"
     },
     {
       "title": "丸亀製麺12/24ディナー休業 狙い",
