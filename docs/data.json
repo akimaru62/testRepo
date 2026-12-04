@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:34:02.377368+00:00",
+  "generated_at": "2026-12-04T08:47:43.989971+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6914,6 +6914,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6988,6 +6992,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "title": "ルネサス、シャープ亀山第2工場買収へ　AI普及で液晶→半導体拠点",
+      "link": "https://www.asahi.com/articles/ASVD42H4YVD4ULFA013M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-04T08:47:39.774996+00:00"
+    },
+    {
+      "title": "European Markets Open Mixed, FTSE 100 Continues Record Run",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-rally-need-fundamentals-beyond-buybacks-support-measures-ca8bdc4b?mod=rss_markets_main",
+      "summary": "European markets open mixed, with London’s FTSE 100 index extending its run after closing at new records in the last two trading sessions.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T08:38:00+00:00"
+    },
+    {
+      "title": "月30万円投資も NISAブームの背景",
+      "link": "https://news.yahoo.co.jp/pickup/6605036?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-04T08:33:56+00:00"
     },
     {
       "title": "違法手法、全国で１４件　スマホデータ提供命令―警察庁",
