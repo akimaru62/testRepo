@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:05:45.225289+00:00",
+  "generated_at": "2026-12-04T04:18:00.814633+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6834,6 +6834,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6844,6 +6848,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "title": "高市首相、７日に特別委出席　自・立参院国対委員長が合意",
+      "link": "https://www.jiji.com/jc/article?k=2026120403970&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T04:17:55.900078+00:00"
+    },
+    {
+      "title": "気ままに1日過ごせる書店「BOOKHOME」　京都にオープン",
+      "link": "https://www.asahi.com/articles/ASVD31QYNVD3PLZB007M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-04T04:17:55.246951+00:00"
+    },
+    {
+      "title": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
+      "link": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
+      "summary": "TeraWulf’s bond offering will cover cost of building Kentucky facility",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T04:00:32+00:00"
     },
     {
       "title": "気ままに１日過ごせる書店「ＢＯＯＫＨＯＭＥ」　京都にオープン",
@@ -6940,6 +6968,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-04T02:55:36+00:00"
+    },
+    {
+      "title": "Qwen4 35B A3B – Artificial Analysis",
+      "link": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+      "summary": "Article URL: https://artificialanalysis.ai/models/qwen4-35b-a3b\nComments URL: https://news.ycombinator.com/item?id=50755775\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T02:55:06+00:00"
     },
     {
       "title": "文科相パーティーに高市首相出席　２１年１２月、当時政調会長",
@@ -7052,6 +7088,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-04T02:02:00+00:00"
+    },
+    {
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "link": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+      "summary": "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler\nComments URL: https://news.ycombinator.com/item?id=50755297\nPoints: 6\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T01:49:01+00:00"
     },
     {
       "title": "Impact of Any Yen Intervention Could Be Short-Lived",
@@ -8116,6 +8160,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-03T17:50:40+00:00"
+    },
+    {
+      "title": "Russia escalates rhetoric over Kaliningrad",
+      "link": "https://www.ft.com/content/3b1d5269-2ed6-452b-9945-f52a70ff1828?syn-25a6b1a6=1",
+      "summary": "Moscow angry over western moves to further restrict its borders with Europe",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-03T17:50:25+00:00"
     },
     {
       "title": "Stocks are bouncing — but bonds are still stressed out about the AI trade",
