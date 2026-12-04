@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:47:56.664964+00:00",
+  "generated_at": "2026-12-04T17:04:58.058047+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7050,9 +7050,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "NYSE and Nasdaq Are About to Open Overnight. It’s Only the Beginning.",
+      "link": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1?mod=rss_markets_main",
+      "summary": "On the night of Dec. 6, exchanges including the Nasdaq and the New York Stock Exchange’s all-electronic sister exchange will open up a new overnight trading session for U.S. stocks and ETFs.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T17:02:00+00:00"
+    },
+    {
+      "title": "S&P 500 changes are coming. These companies are top picks to join the index.",
+      "link": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
+      "summary": "Cheniere Energy, Astera Labs and Atlassian are among the large eligible contenders.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T17:01:00+00:00"
+    },
+    {
+      "title": "How One Walmart Executive Changed Card Fees Everywhere",
+      "link": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=rss_markets_main",
+      "summary": "Mike Cook wanted lower fees and more options for debit-cards and credit-cards. ‘To be a great negotiator, you have to be someone who’s not afraid of conflict.’",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T17:01:00+00:00"
+    },
     {
       "title": "企業会計審議会第３回サステナビリティ情報保証部会議事録について掲載しました。",
       "link": "https://www.fsa.go.jp/singi/singi_kigyou/gijiroku/hoshou/20261029.html",
@@ -7102,6 +7130,14 @@
       "published": "2026-12-04T17:00:00+00:00"
     },
     {
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+      "summary": "Article URL: https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve\nComments URL: https://news.ycombinator.com/item?id=50763308\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T16:47:29+00:00"
+    },
+    {
       "title": "Freedom Holding Charged With Defrauding Investors Through Brokerage Firm",
       "link": "https://www.wsj.com/finance/regulation/freedom-holding-charged-with-defrauding-investors-through-brokerage-firm-a60ebb7e?mod=rss_markets_main",
       "summary": "The SEC said the financial services company was misleading about its overseas brokerage business and financial condition, and now owes customers almost $4 billion.",
@@ -7148,6 +7184,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-04T16:15:00+00:00"
+    },
+    {
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "link": "https://github.com/weavon/weavon",
+      "summary": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 syntax highlighting languages. Across 65,937 Pandoc 3.13 baseline tests, Weavon matches 65,891 units, or 99.93%, and the remaining 46 differ on purpose. On 1 MB benchmarks on Apple Silicon, it runs 15.3x to 49.7x faster than Pandoc 3.13 with 5.6x to 19.2x lower peak memory.Beyond drop-in Pandoc mode, v0.2.0 includes a pure-Rust embedded PDF engine with Unicode font subsetting, TeX math, SVG rendering, and PDF/A and PDF/UA tags so you don't need TeX Live. It also adds lossless DOCX and PPTX round-trips, sandboxed WebAssembly filters, built-in LSP and MCP servers, live preview, a git diff driver for Office and PDF files, and Python and Node bindings.You can test it locally in your browser at https://weavon.org/playground or install the CLI with `curl -fsSL https://weavon.org/install.sh | sh`. Benchmarks and docs are at https://weavon.org.\n\nComments URL: https://news.ycombinator.com/item?id=50762625\nPoints: 5\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T16:03:19+00:00"
     },
     {
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
