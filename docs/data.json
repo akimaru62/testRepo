@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:47:38.733323+00:00",
+  "generated_at": "2026-12-04T19:03:53.113342+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7082,9 +7082,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+      "link": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
+      "summary": "Freedom Holding, run by Kazakhstani Timur Turlov, faked holdings in big deals like Airbnb, the agency says.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T18:58:00+00:00"
+    },
+    {
+      "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
+      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
+      "summary": "The flagship cryptocurrency fell to its lowest level since January 2024, amid growing concerns over the security of the cryptography underpinning digital assets.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T18:52:00+00:00"
+    },
     {
       "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
       "link": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
@@ -7110,6 +7130,14 @@
       "published": "2026-12-04T18:30:00+00:00"
     },
     {
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+      "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/\nComments URL: https://news.ycombinator.com/item?id=50764816\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T18:28:08+00:00"
+    },
+    {
       "title": "高市首相、７日に消費税特委出席　関文科相問題も野党追及へ",
       "link": "https://www.jiji.com/jc/article?k=2026120403970&g=pol&m=rss",
       "summary": "",
@@ -7132,6 +7160,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-04T18:16:00+00:00"
+    },
+    {
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/\nComments URL: https://news.ycombinator.com/item?id=50764602\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T18:12:51+00:00"
     },
     {
       "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
