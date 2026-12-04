@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:47:28.732817+00:00",
+  "generated_at": "2026-12-04T15:05:39.326433+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7014,6 +7014,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x77e2d4849400>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7080,6 +7088,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "title": "Crude Futures Extend Losses As Oil Flows Continue",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97?mod=rss_markets_main",
+      "summary": "Crude futures were in the red with oil flows continuing out of the Middle East despite shipping risks.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "summary": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T14:59:00+00:00"
+    },
+    {
+      "title": "Tech Stocks Slide After OpenAI Slowdown",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+      "summary": "Signs of slowing growth at OpenAI are putting tech stocks under pressure.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T14:55:00+00:00"
+    },
+    {
+      "title": "There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem",
+      "link": "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories",
+      "summary": "Some recommendations to take advantage of the “buy” signals for the S&amp;P 500 and other stocks using options.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T14:47:00+00:00"
     },
     {
       "title": "Wall Street stocks fall after new AI fears spook investors",
