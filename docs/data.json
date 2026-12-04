@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:05:57.006472+00:00",
+  "generated_at": "2026-12-04T09:19:59.451917+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6922,6 +6922,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6996,6 +7000,54 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "title": "犯罪被害者理解「進まず」８割　「自分に関係ない」４４％―内閣府調査",
+      "link": "https://www.jiji.com/jc/article?k=2026120404314&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T09:19:54.481747+00:00"
+    },
+    {
+      "title": "渡部海「目標は新人王」　楽天が新入団発表―プロ野球",
+      "link": "https://www.jiji.com/jc/article?k=2026120404298&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T09:19:54.481736+00:00"
+    },
+    {
+      "title": "労組系団体、議員会館でパーティー　国民・浅野氏が手配、処分検討",
+      "link": "https://www.jiji.com/jc/article?k=2026120404285&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T09:19:54.481713+00:00"
+    },
+    {
+      "title": "２５年収入、高市首相トップ２億６５３２万円　みらい安野氏、個人献金が倍増―党首比較・政治資金",
+      "link": "https://www.jiji.com/jc/article?k=2026120404297&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T09:19:54.481682+00:00"
+    },
+    {
+      "title": "Dollar Gains on Rate-Rise Bets, Weaker Risk Sentiment",
+      "link": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
+      "summary": "The dollar further rose as markets bet on additional U.S. interest-rate rises and as investors sought safe-haven assets ahead of U.S. non-farm payrolls data.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T09:17:00+00:00"
+    },
+    {
+      "title": "Bitcoin Falls Further on Mounting Encryption Security Concerns",
+      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
+      "summary": "Bitcoin extended its losses to reach a 28-month low on Friday on growing concerns over the security of the cryptography underpinning digital assets.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T09:08:00+00:00"
     },
     {
       "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月4日(金曜日))",
@@ -7148,6 +7200,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-04T07:33:16.828458+00:00"
+    },
+    {
+      "title": "Avoiding embarrassment is getting expensive",
+      "link": "https://tornikeo.com/avoiding-embarrassment/",
+      "summary": "Article URL: https://tornikeo.com/avoiding-embarrassment/\nComments URL: https://news.ycombinator.com/item?id=50757548\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T07:29:18+00:00"
     },
     {
       "title": "Intellectual Debt After Generative AI",
