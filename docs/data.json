@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:21:34.033194+00:00",
+  "generated_at": "2026-12-04T03:34:45.141174+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6822,6 +6822,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6832,6 +6836,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "title": "監禁容疑で両親を再逮捕　柵に２時間閉じ込めか―大阪女児虐待死・府警",
+      "link": "https://www.jiji.com/jc/article?k=2026120403890&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T03:34:39.108981+00:00"
+    },
+    {
+      "title": "国庫短期証券（第1423回）の入札結果",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261204.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-04T03:30:00+00:00"
+    },
+    {
+      "title": "Asian Stocks Fall as Investors Weigh Nvidia Testimony",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main",
+      "summary": "Investors weighed Nvidia Chief Executive Jensen Huang’s Senate testimony, while major cryptocurrencies continued to slide on security concerns.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T03:28:00+00:00"
+    },
+    {
+      "title": "｢なぜ被害者の住所を｣馬喰町駅事件の毎日新聞報道に批判､遺族宅の特定を危ぶむ声も…SNS時代に問われる《報道基準》 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966713?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "JR馬喰町駅で起きた女性殺害事件を巡り､毎日新聞が被害者の実名と詳細な住所を報道したことでSNS上に批判が噴出しています。個人情報公開の\"必要性\"は誰が判断すべきか。メディアと読者の溝が問われる中､…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-04T03:25:00+00:00"
     },
     {
       "title": "海外同性婚「日本でも有効」　初判断、市長に受理命じる―神戸家裁支部",
