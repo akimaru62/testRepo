@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:19:23.247951+00:00",
+  "generated_at": "2026-12-04T13:33:29.770010+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6990,6 +6990,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7056,6 +7060,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
+      "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
+      "summary": "Michael Hartnett wants to see the Fed’s tightening cycle completed and positioning flushed out completely before pivoting to a bullish, pro-cyclical portfolio toward the end of the first half of the 2027.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-04T13:31:00+00:00"
+    },
+    {
+      "title": "備蓄米の保管 3年に短縮する方針",
+      "link": "https://news.yahoo.co.jp/pickup/6605068?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-04T13:29:28+00:00"
+    },
+    {
+      "title": "Stock Futures Mostly Lower as Tech Jitters Return",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+      "summary": "U.S. stock futures were mostly lower on revived fears over the sustainability of a tech-led market rebound, but European stocks recovered after opening lower.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T13:20:00+00:00"
     },
     {
       "title": "Ｆ東京、３戦ぶり勝利　Ｊ１",
@@ -7240,6 +7268,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-04T12:00:00+00:00"
+    },
+    {
+      "title": "Got PQC?",
+      "link": "https://www.gotpqc.com",
+      "summary": "Article URL: https://www.gotpqc.com\nComments URL: https://news.ycombinator.com/item?id=50759568\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T11:50:20+00:00"
     },
     {
       "title": "備蓄米、28年にも適正水準に回復へ　保管期間は5年→3年に短縮",
