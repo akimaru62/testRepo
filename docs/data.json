@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:03:53.113342+00:00",
+  "generated_at": "2026-12-04T19:17:34.734093+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7086,9 +7086,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "フィリピン副大統領、自身の弾劾裁判で初証言　資産疑惑、年内に評決か",
+      "link": "https://www.jiji.com/jc/article?k=2026120404455&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T19:17:29.268258+00:00"
+    },
+    {
+      "title": "Gold Futures Pick Up on Weaker-Than-Expected U.S. Payrolls",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
+      "summary": "Gold futures shook off early weakness and settled higher after the November employment report showed an unexpected drop in payrolls, pressuring yields and the dollar.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T19:12:00+00:00"
+    },
     {
       "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
       "link": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
@@ -7173,6 +7193,14 @@
       "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
       "link": "https://spectrum.ieee.org/anthropic-ipo-security",
       "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security\nComments URL: https://news.ycombinator.com/item?id=50764475\nPoints: 18\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-04T18:03:19+00:00"
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security\nComments URL: https://news.ycombinator.com/item?id=50764475\nPoints: 75\n# Comments: 26",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-04T18:03:19+00:00"
