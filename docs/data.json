@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:05:42.052108+00:00",
+  "generated_at": "2026-12-04T14:19:41.944267+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7002,6 +7002,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7068,6 +7072,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "title": "英国王ら「ＡＩ原則」を提言　人間中心の利用・開発を",
+      "link": "https://www.jiji.com/jc/article?k=2026120404552&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-04T14:19:37.012889+00:00"
+    },
+    {
+      "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
+      "summary": "Treasury and European government bond yields extended their falls on Friday after a sharp miss in November’s employment report.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T14:14:00+00:00"
+    },
+    {
+      "title": "Dollar Falls as Dismal Payrolls Weigh on Fed Outlook",
+      "link": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
+      "summary": "The dollar weakened alongside Treasury yields, as disappointing payrolls data reduced the prospect of prolonged monetary tightening.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-04T14:14:00+00:00"
     },
     {
       "title": "11月の米国雇用統計、就業者数6千人減　市場予想を大きく下回る",
