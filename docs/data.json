@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:47:47.006213+00:00",
+  "generated_at": "2026-12-04T06:08:54.939360+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6862,9 +6862,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7c00e82652b0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「金融サービス利用者相談室」における相談等の受付状況等（期間：令和７年７月１日～同年９月30日）を公表しました。",
+      "link": "https://www.fsa.go.jp/soudan/2025soudan07-09/2025_7-9.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "title": "「金融サービス利用者相談室」における相談等の受付状況等（期間：令和８年７月１日～同年９月30日）について公表しました。",
+      "link": "https://www.fsa.go.jp/soudan/2026soudan07-09/2026_07-09.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-04T15:00:00+00:00"
+    },
     {
       "title": "「スタートアップ企業向け融資の持続的・安定的な発展に向けた考え方」（案）について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/sonota/20261204/20261204.html",
@@ -6872,6 +6896,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "title": "トミカ新ロゴ発表 変更は43年ぶり",
+      "link": "https://news.yahoo.co.jp/pickup/6605027?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-04T06:03:41+00:00"
+    },
+    {
+      "title": "第58回住宅金融支援機構債券（グリーンボンド）に対する政府保証の付与",
+      "link": "https://www.mof.go.jp/jgbs/topics/gov_guaranteed_bonds/hu2041.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-04T06:00:00+00:00"
+    },
+    {
+      "title": "第556回日本高速道路保有・債務返済機構債券（ソーシャルボンド）に対する政府保証の付与",
+      "link": "https://www.mof.go.jp/jgbs/topics/gov_guaranteed_bonds/hu2040.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-04T06:00:00+00:00"
     },
     {
       "title": "不倫問題のフアン氏追及「安全保障を危機にさらし…」　米議員の焦り",
@@ -6941,6 +6989,14 @@
       "title": "Peter Thiel’s Europe defence footprint highlights sovereignty paradox",
       "link": "https://www.ft.com/content/ded3df21-03d4-413e-a001-82401ae2240b?syn-25a6b1a6=1",
       "summary": "Entrepreneur has become an important backer of the continent’s ambitions through his direct or indirect investment stakes",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T05:00:04+00:00"
+    },
+    {
+      "title": "Google data centres in Saudi Arabia buy political violence cover",
+      "link": "https://www.ft.com/content/cb897c0d-229f-49bb-a41e-5abec2392a63?syn-25a6b1a6=1",
+      "summary": "Insurance prices surge in Gulf countries as repair bills expected to exceed $200bn",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-04T05:00:04+00:00"
