@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:51:31.432240+00:00",
+  "generated_at": "2026-12-04T07:05:53.434409+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -6882,6 +6882,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -6908,6 +6912,54 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "title": "令和8年度第2・四半期国庫の状況報告書（財務省調査）",
+      "link": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/index.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-04T07:01:00+00:00"
+    },
+    {
+      "title": "令和8年度第2・四半期国庫の状況の概要",
+      "link": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/r082gai.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-04T07:01:00+00:00"
+    },
+    {
+      "title": "個人向け国債の応募額（令和8年11月）",
+      "link": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-04T07:00:00+00:00"
+    },
+    {
+      "title": "令和8年度第2・四半期予算使用の状況の概要",
+      "link": "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-04T07:00:00+00:00"
+    },
+    {
+      "title": "令和8年度第2・四半期予算使用の状況(財務省調査)",
+      "link": "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-04T07:00:00+00:00"
+    },
+    {
+      "title": "神戸で全国初「空室税」可決 解説",
+      "link": "https://news.yahoo.co.jp/pickup/6605029?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-04T06:53:30+00:00"
     },
     {
       "title": "「メタバースで高報酬」うたい6400人から集金か　金商法違反容疑",
