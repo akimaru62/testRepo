@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:47:28.087276+00:00",
+  "generated_at": "2026-12-05T02:07:21.559755+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7190,9 +7190,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go",
+      "link": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5?mod=rss_markets_main",
+      "summary": "The lawyer by trade was viewed as a steady hand in the wake of the financial crisis, but now some say his cautious approach is costing the bank.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-05T02:00:00+00:00"
+    },
+    {
+      "title": "Lessons From Years of Conversation With Warren Buffett",
+      "link": "https://www.wsj.com/finance/investing/lessons-from-years-of-conversation-with-warren-buffett-4837a326?mod=rss_markets_main",
+      "summary": "The investing legend seemed even more curious and eager to learn in person.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-05T02:00:00+00:00"
+    },
+    {
+      "title": "Nvidia Should Not Be Too Big to Fail",
+      "link": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=rss_markets_main",
+      "summary": "Treating Nvidia like a national champion makes the U.S. more vulnerable and the AI industry more fragile.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-05T02:00:00+00:00"
+    },
+    {
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "link": "https://tinybrowser.ericc.ch/",
+      "summary": "Article URL: https://tinybrowser.ericc.ch/\nComments URL: https://news.ycombinator.com/item?id=50769304\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T01:48:41+00:00"
+    },
     {
       "title": "ノーベル賞選考は「大変慎重」　５０年後に資料公開―東大教授が分析",
       "link": "https://www.jiji.com/jc/article?k=2026120404129&g=soc&m=rss",
@@ -7216,6 +7252,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-05T01:18:48.852167+00:00"
+    },
+    {
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "summary": "Article URL: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\nComments URL: https://news.ycombinator.com/item?id=50769076\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T01:08:51+00:00"
     },
     {
       "title": "《豊臣兄弟！》大病を患った秀長､生前には｢死亡説｣が何度も流布…死の間際に下した\"最後の決断\" | キャリア・教育 | 東洋経済オンライン",
@@ -7800,6 +7844,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-04T20:50:00+00:00"
+    },
+    {
+      "title": "US Supreme Court allows firing squad execution of former soldier",
+      "link": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1",
+      "summary": "Nidal Malik Hasan is set to be executed on Saturday for killing 13 people in Fort Hood, Texas, in 2009",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-04T20:47:13+00:00"
     },
     {
       "title": "｢しめ縄の味｣と酷評され8カ月で終売…ベースフードのカップ焼きそばが100万個のヒットへ大化けした舞台裏 | ビジネス | 東洋経済オンライン",
