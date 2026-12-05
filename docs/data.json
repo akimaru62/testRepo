@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:21:37.881422+00:00",
+  "generated_at": "2026-12-05T12:34:30.979459+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7366,9 +7366,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+      "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+      "summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-05T12:30:00+00:00"
+    },
     {
       "title": "瀬戸大也、決意新たに　競泳ジャパンオープン",
       "link": "https://www.jiji.com/jc/article?k=2026120500442&g=spo&m=rss",
@@ -7400,6 +7412,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-05T12:00:09+00:00"
+    },
+    {
+      "title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
+      "link": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
+      "summary": "Article URL: https://www.reddit.com/r/thinkpad/s/NPoyFragud\nComments URL: https://news.ycombinator.com/item?id=50772629\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T11:57:53+00:00"
     },
     {
       "title": "Bank of America Investors Privately Question CEO’s Future",
@@ -7464,6 +7484,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-05T10:33:01.482643+00:00"
+    },
+    {
+      "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+      "link": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+      "summary": "Article URL: https://soghoian.net/blog/silence-at-nist-panic-on-x/\nComments URL: https://news.ycombinator.com/item?id=50772060\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T10:19:11+00:00"
     },
     {
       "title": "千葉、接戦制す　新体制長崎は引き分け―Ｊ１",
