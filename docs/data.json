@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:17:04.630439+00:00",
+  "generated_at": "2026-12-05T19:32:56.566553+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7478,9 +7478,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "link": "https://dreamstation.systems/personal/dkimdebian.html",
+      "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html\nComments URL: https://news.ycombinator.com/item?id=50776787\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T19:12:56+00:00"
+    },
+    {
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "link": "https://ibexlang.org/polars.html",
+      "summary": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:    from ibex_polars import IbexEngine\n\n    df = query.collect(engine=IbexEngine())  # df: pl.DataFrame\n\nThe results below are against Polars 2.2 streaming:- h2o groupby: 2.2x faster on 1 core, 1.6x on 8- PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores)- h2o joins: 27% faster on 1 core, 13% slower on 8Of 3,519 queries from Polars' test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected. Ibex doesn't support columns containing lists and supports a smaller number of int types, forcing most of the refusals. In practice, this shouldn't matter too much. Unsupported plans raise NotImplementedError before query execution so you don't waste time with late runtime errors. For a quick start:    try:\n\n        df = query.collect(engine=IbexEngine())\n\n    except NotImplementedError:\n\n        df = query.collect(engine=\"streaming\")\n\nCaveats: experimental, single person, LLM's, and pinned to exactly Polars 2.2.0 because it uses Polars' internal plan format. Wheels for Linux, Windows and macOS:    pip install ibex-polars --find-links https://github.com/bobjansen/Ibex/releases/expanded_assets/v0.6.0\n\nThe Ibex DSL itself is a statically typed DataFrame language (without loops) written in C++, with a REPL and C++23 code generation. I think Ibex itself is amazing but the Polars engine is the quickets way to try it on your existing projects.\n\nComments URL: https://news.ycombinator.com/item?id=50776426\nPoints: 4\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T18:37:56+00:00"
+    },
     {
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
       "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
@@ -7669,6 +7689,14 @@
       "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
       "link": "https://kidger.site/thoughts/just-know-stuff/",
       "summary": "Article URL: https://kidger.site/thoughts/just-know-stuff/\nComments URL: https://news.ycombinator.com/item?id=50773386\nPoints: 11\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T13:36:57+00:00"
+    },
+    {
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "link": "https://kidger.site/thoughts/just-know-stuff/",
+      "summary": "Article URL: https://kidger.site/thoughts/just-know-stuff/\nComments URL: https://news.ycombinator.com/item?id=50773386\nPoints: 43\n# Comments: 14",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-05T13:36:57+00:00"
