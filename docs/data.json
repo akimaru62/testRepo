@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:04:35.932064+00:00",
+  "generated_at": "2026-12-05T21:17:33.280553+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7506,9 +7506,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米戦闘機墜落、操縦士救助　「友軍誤射」とイラン主張―ホルムズ周辺",
+      "link": "https://www.jiji.com/jc/article?k=2026120500269&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-05T21:17:28.514213+00:00"
+    },
+    {
+      "title": "中日、来季のスローガンは「変革」　プロ野球",
+      "link": "https://www.jiji.com/jc/article?k=2026120600074&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-05T21:17:28.514189+00:00"
+    },
+    {
+      "title": "首相動静（１２月５日）",
+      "link": "https://www.jiji.com/jc/article?k=2026120500227&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-05T21:17:28.514143+00:00"
+    },
+    {
+      "title": "《エヌビディア･フアンCEO》表情と仕草ににじみ出た｢言葉には出なかった本音｣…眉や目､口元､手の動きから読む\"心理\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966837?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "スパイ疑惑の女性との関係､半導体の中国流出――。アメリカ上院の追及に､エヌビディアのフアンCEOは何を認め､何を否定したのでしょうか。表情のプロが映像を分析すると､手元や口元にはっきりした｢違い｣が…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-05T21:05:00+00:00"
+    },
     {
       "title": "専業主婦の年金3号廃止論が問う｢生き方の自由｣…特定の物差しで｢不公平｣｢就業の壁｣と決めつける政治的圧力の怖さ | 政治・経済・投資 | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966606?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -7604,6 +7640,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-05T19:33:59+00:00"
+    },
+    {
+      "title": "The need for at least a third mobile OS option",
+      "link": "https://blog.ovalerio.net/archives/3359",
+      "summary": "Article URL: https://blog.ovalerio.net/archives/3359\nComments URL: https://news.ycombinator.com/item?id=50776982\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T19:30:07+00:00"
     },
     {
       "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
