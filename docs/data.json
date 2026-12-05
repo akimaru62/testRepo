@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:32:44.749292+00:00",
+  "generated_at": "2026-12-05T14:47:25.984981+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7402,6 +7402,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7412,6 +7416,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-05T14:17:06.631374+00:00"
+    },
+    {
+      "title": "Claude refuse to share any info on Dario Amodei's wife",
+      "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/\nComments URL: https://news.ycombinator.com/item?id=50773686\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T14:04:26+00:00"
     },
     {
       "title": "Website where an animated cat generates your password",
