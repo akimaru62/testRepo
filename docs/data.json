@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:47:34.242318+00:00",
+  "generated_at": "2026-12-05T18:05:39.115347+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7454,9 +7454,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-05T18:01:00+00:00"
+    },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
@@ -7616,6 +7628,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-05T13:49:49+00:00"
+    },
+    {
+      "title": "A growing number of heists target cargoes of kit for data centres",
+      "link": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+      "summary": "Article URL: https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme\nComments URL: https://news.ycombinator.com/item?id=50773480\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T13:46:02+00:00"
     },
     {
       "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
