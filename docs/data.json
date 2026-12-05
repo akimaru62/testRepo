@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:05:11.302111+00:00",
+  "generated_at": "2026-12-05T20:17:15.561684+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7490,9 +7490,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "US military executes Fort Hood murderer by firing squad",
+      "link": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+      "summary": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-05T20:04:42+00:00"
+    },
     {
       "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
       "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
