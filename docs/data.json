@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:19:06.303889+00:00",
+  "generated_at": "2026-12-05T04:33:01.516336+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7230,9 +7230,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ホンダ社長に四竈取締役が昇格へ　49歳、経営体制を若返り",
+      "link": "https://www.asahi.com/articles/ASVD511X4VD5ULFA004M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-05T04:32:56.622783+00:00"
+    },
     {
       "title": "ビットコイン、３年ぶり安値　ＡＩ進歩で暗号技術に不安",
       "link": "https://www.jiji.com/jc/article?k=2026120500306&g=int&m=rss",
@@ -7258,12 +7270,28 @@
       "published": "2026-12-05T04:19:01.291390+00:00"
     },
     {
+      "title": "Jensen Huang’s closed-door House testimony: five takeaways",
+      "link": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
+      "summary": "Transcript shows Nvidia CEO denied additional affairs but said devices were left accessible to suspected Chinese spy Alice Huang",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-05T04:18:42+00:00"
+    },
+    {
       "title": "教員の奨学金返還免除はズルい？　30年前に消えた制度がなぜ今復活を検討されているのか | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966484?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "教員として一定期間働けば奨学金返還が免除される制度が､約30年ぶりに復活する見込みです。背景には教員不足や勤務の厳しさがあり､経済的支援で人材確保を目指していますが､その是非や対象範囲には議論も。果…",
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-05T04:00:00+00:00"
+    },
+    {
+      "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+      "link": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+      "summary": "Article URL: https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html\nComments URL: https://news.ycombinator.com/item?id=50770069\nPoints: 3\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T03:53:54+00:00"
     },
     {
       "title": "海外客が3.6倍増えた旅館　でも「急拡大」は狙わない伊勢の戦略",
