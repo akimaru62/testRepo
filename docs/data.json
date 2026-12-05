@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:17:33.280553+00:00",
+  "generated_at": "2026-12-05T21:33:06.515452+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7510,6 +7510,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7aa86b6916a0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7536,6 +7544,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-05T21:17:28.514143+00:00"
+    },
+    {
+      "title": "1浪4留の早稲田卒男性､｢就職や転職で苦労｣→大手広告代理店に入り｢留年採用｣を考えるまで | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966538?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "浪人や留年といった｢遠回り｣が､人生やキャリアにどんな価値をもたらすのか――1年浪人の末に早稲田へ進学し､4度の留年を経験した丸本翔一さんが､自身の｢黒歴史｣と成功の軌跡を赤裸々に語ります。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-05T21:15:00+00:00"
     },
     {
       "title": "《エヌビディア･フアンCEO》表情と仕草ににじみ出た｢言葉には出なかった本音｣…眉や目､口元､手の動きから読む\"心理\" | ライフ | 東洋経済オンライン",
