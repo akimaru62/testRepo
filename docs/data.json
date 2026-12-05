@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:05:30.956711+00:00",
+  "generated_at": "2026-12-05T10:17:57.240595+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7330,9 +7330,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "千葉、接戦制す　新体制長崎は引き分け―Ｊ１",
+      "link": "https://www.jiji.com/jc/article?k=2026120500402&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-05T10:17:53.916241+00:00"
+    },
+    {
+      "title": "田中希実が初Ｖ、世界選手権代表に　男子は鈴木芽吹が連覇―陸上日本選手権１万メートル",
+      "link": "https://www.jiji.com/jc/article?k=2026120500384&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-05T10:17:53.916163+00:00"
+    },
+    {
+      "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+      "link": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+      "summary": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-05T09:50:43+00:00"
+    },
     {
       "title": "北京の日本人学校、ピーク時から在籍者激減　創立５０年記念式典開かれる―中国",
       "link": "https://www.jiji.com/jc/article?k=2026120500389&g=soc&m=rss",
@@ -7388,6 +7416,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-05T08:20:29.653819+00:00"
+    },
+    {
+      "title": "California to require businesses to provide customers with human support",
+      "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "summary": "Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278\nComments URL: https://news.ycombinator.com/item?id=50771319\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T08:00:58+00:00"
     },
     {
       "title": "エヌビディア 内部統制に重大不備",
