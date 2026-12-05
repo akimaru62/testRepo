@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:07:21.559755+00:00",
+  "generated_at": "2026-12-05T02:22:38.911782+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7194,9 +7194,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ロシアは早期和平交渉を　米欧含む特使級協議提唱―ＥＵ・ＮＡＴＯ",
+      "link": "https://www.jiji.com/jc/article?k=2026120500264&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-05T02:22:34.545999+00:00"
+    },
+    {
+      "title": "アメリカ軍の戦闘機墜落、パイロット救助　ホルムズ海峡周辺　艦船の護衛やイラン攻撃に従事",
+      "link": "https://www.jiji.com/jc/article?k=2026120500269&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-05T02:22:34.545954+00:00"
+    },
     {
       "title": "Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go",
       "link": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5?mod=rss_markets_main",
@@ -7220,6 +7240,30 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-05T02:00:00+00:00"
+    },
+    {
+      "title": "〈書評〉『プライベート･ガバメント』『スキルとデキル ｢能力｣から見る近現代労働史』『メンタルメンテナンス大全』 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966603?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "経営者､ビジネスパーソンのための東洋経済書評。今回の3冊は『プライベート･ガバメント 会社はいかに私たちを支配するのか』（エリザベス･アンダーソン 著）､『スキルとデキル 』（濱口桂一郎 著）､『メ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-05T02:00:00+00:00"
+    },
+    {
+      "title": "コーヒーの｢モカ｣は産地名じゃない！　世界史の教科書は教えてくれない名前に影響する\"最強\"のビジネス拠点 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966072?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "コーヒー｢モカ｣の名に隠された､世界史の広がりをご存じですか？　イエメンの港町モカや日本の伊万里焼､ポートワイン——商品名に港の名前が残る背景には､意外な歴史と人々の交流がありました。普段の学びを面…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-05T02:00:00+00:00"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50769342\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T01:56:13+00:00"
     },
     {
       "title": "Tinybrowser: A browser running directly in the browser",
@@ -7252,6 +7296,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-05T01:18:48.852167+00:00"
+    },
+    {
+      "title": "Millennium Prize Problems Update",
+      "link": "https://www.claymath.org/news/millennium-prize-problems-update/",
+      "summary": "Article URL: https://www.claymath.org/news/millennium-prize-problems-update/\nComments URL: https://news.ycombinator.com/item?id=50769114\nPoints: 12\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T01:15:34+00:00"
     },
     {
       "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
