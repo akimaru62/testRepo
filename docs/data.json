@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:18:59.627553+00:00",
+  "generated_at": "2026-12-05T18:33:05.134334+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7462,6 +7462,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7488,6 +7492,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-05T17:22:31+00:00"
+    },
+    {
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote\nComments URL: https://news.ycombinator.com/item?id=50775540\nPoints: 14\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T17:09:04+00:00"
     },
     {
       "title": "東・西日本は大雨突風注意　８日まで前線の影響で―気象庁",
