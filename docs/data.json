@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:32:59.199359+00:00",
+  "generated_at": "2026-12-05T17:47:34.242318+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7450,9 +7450,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "summary": "Article URL: https://openai.com/index/joint-statement-recent-advances-cryptography/\nComments URL: https://news.ycombinator.com/item?id=50775658\nPoints: 27\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T17:24:50+00:00"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "Article URL: https://www.anthropic.com/news/joint-statement-cryptography\nComments URL: https://news.ycombinator.com/item?id=50775641\nPoints: 20\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T17:22:31+00:00"
+    },
     {
       "title": "東・西日本は大雨突風注意　８日まで前線の影響で―気象庁",
       "link": "https://www.jiji.com/jc/article?k=2026120500406&g=soc&m=rss",
@@ -7620,6 +7640,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-05T13:30:00+00:00"
+    },
+    {
+      "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+      "link": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+      "summary": "Article URL: https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/\nComments URL: https://news.ycombinator.com/item?id=50773291\nPoints: 11\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T13:28:06+00:00"
     },
     {
       "title": "Why not rewrite ESLint in Rust?",
