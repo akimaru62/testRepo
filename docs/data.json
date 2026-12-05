@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:17:11.099555+00:00",
+  "generated_at": "2026-12-05T14:32:44.749292+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7398,6 +7398,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7506,6 +7510,14 @@
       "published": "2026-12-05T13:00:00+00:00"
     },
     {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8\nComments URL: https://news.ycombinator.com/item?id=50772977\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T12:51:07+00:00"
+    },
+    {
       "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
       "link": "https://github.com/microtun/microtun-boot",
       "summary": "Article URL: https://github.com/microtun/microtun-boot\nComments URL: https://news.ycombinator.com/item?id=50772972\nPoints: 6\n# Comments: 3",
@@ -7520,6 +7532,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-05T12:39:32+00:00"
+    },
+    {
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "link": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "summary": "Article URL: https://www.vulncheck.com/blog/openemr-under-siege\nComments URL: https://news.ycombinator.com/item?id=50772881\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T12:37:21+00:00"
     },
     {
       "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
