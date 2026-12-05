@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:33:04.528178+00:00",
+  "generated_at": "2026-12-05T16:47:12.522879+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7434,6 +7434,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7476,6 +7480,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-05T15:17:42.632426+00:00"
+    },
+    {
+      "title": "Nepotism at Anthropic",
+      "link": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+      "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/\nComments URL: https://news.ycombinator.com/item?id=50774350\nPoints: 22\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T15:16:06+00:00"
     },
     {
       "title": "Pond – A Linux Operating System",
