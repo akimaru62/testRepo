@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:18:07.216746+00:00",
+  "generated_at": "2026-12-05T05:33:31.542191+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7246,6 +7246,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7256,6 +7260,38 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-05T05:15:38+00:00"
+    },
+    {
+      "title": "The rise of the populist right is not a mystery",
+      "link": "https://www.ft.com/content/dd5b4b67-8d25-4552-a89a-2d51f837205c?syn-25a6b1a6=1",
+      "summary": "After 10 years, a prominent populist right may be better understood as the norm rather than a blip",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-05T05:01:15+00:00"
+    },
+    {
+      "title": "Suffer more to savour more",
+      "link": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
+      "summary": "The case for winter and other hardships",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-05T05:00:57+00:00"
+    },
+    {
+      "title": "Investing after Buffett",
+      "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+      "summary": "Value still matters in an era of frothy technology stocks and social media hype",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-05T05:00:56+00:00"
+    },
+    {
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "summary": "Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f\nComments URL: https://news.ycombinator.com/item?id=50770294\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T04:34:53+00:00"
     },
     {
       "title": "ホンダ社長に四竈取締役が昇格へ　49歳、経営体制を若返り",
