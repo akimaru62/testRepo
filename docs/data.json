@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:47:22.989447+00:00",
+  "generated_at": "2026-12-05T08:05:43.936880+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7286,9 +7286,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "エヌビディア 内部統制に重大不備",
+      "link": "https://news.yahoo.co.jp/pickup/6605137?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-05T07:59:35+00:00"
+    },
     {
       "title": "YouTubeが歌手まねたAI動画に歯止め策「声の不当利用防ぐ」",
       "link": "https://www.asahi.com/articles/ASVD526M9VD5SFVU2DSM.html?ref=rss",
@@ -7362,6 +7374,14 @@
       "published": "2026-12-05T07:00:00+00:00"
     },
     {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "summary": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems\nComments URL: https://news.ycombinator.com/item?id=50770970\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T06:44:19+00:00"
+    },
+    {
       "title": "エヌビディア、四半期報告書提出できず　内部統制に「重大な不備」",
       "link": "https://www.asahi.com/articles/ASVD51W22VD5KJHL00CM.html?ref=rss",
       "summary": "",
@@ -7376,6 +7396,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-05T06:32:39+00:00"
+    },
+    {
+      "title": "NSA, NIST, and post-quantum cryptography",
+      "link": "https://blog.cr.yp.to/20220805-nsa.html",
+      "summary": "Article URL: https://blog.cr.yp.to/20220805-nsa.html\nComments URL: https://news.ycombinator.com/item?id=50770896\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T06:29:36+00:00"
     },
     {
       "title": "「トランプ負けて幸せ」　ブラジル大統領、対米批判強める",
