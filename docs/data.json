@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:47:12.522879+00:00",
+  "generated_at": "2026-12-05T17:03:51.647059+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7438,6 +7438,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7456,6 +7460,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-05T15:44:25+00:00"
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "link": "https://mistral.ai/products/vibe/",
+      "summary": "Article URL: https://mistral.ai/products/vibe/\nComments URL: https://news.ycombinator.com/item?id=50774578\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T15:38:36+00:00"
     },
     {
       "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
@@ -7568,6 +7580,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-05T13:49:49+00:00"
+    },
+    {
+      "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+      "link": "https://kidger.site/thoughts/just-know-stuff/",
+      "summary": "Article URL: https://kidger.site/thoughts/just-know-stuff/\nComments URL: https://news.ycombinator.com/item?id=50773386\nPoints: 11\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T13:36:57+00:00"
     },
     {
       "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
@@ -7813,6 +7833,14 @@
       "title": "Attention Costs $100k",
       "link": "https://tornikeo.com/your-attention-costs-100k/",
       "summary": "Article URL: https://tornikeo.com/your-attention-costs-100k/\nComments URL: https://news.ycombinator.com/item?id=50772169\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T10:41:53+00:00"
+    },
+    {
+      "title": "Your Attention Costs $100k",
+      "link": "https://tornikeo.com/your-attention-costs-100k/",
+      "summary": "Article URL: https://tornikeo.com/your-attention-costs-100k/\nComments URL: https://news.ycombinator.com/item?id=50772169\nPoints: 760\n# Comments: 353",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-05T10:41:53+00:00"
