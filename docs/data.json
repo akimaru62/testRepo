@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:47:41.165271+00:00",
+  "generated_at": "2026-12-05T14:05:03.613909+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7390,9 +7390,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Website where an animated cat generates your password",
+      "link": "https://www.catpassword.com",
+      "summary": "Article URL: https://www.catpassword.com\nComments URL: https://news.ycombinator.com/item?id=50773516\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T13:49:49+00:00"
+    },
     {
       "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
       "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
@@ -7482,6 +7494,14 @@
       "published": "2026-12-05T13:00:00+00:00"
     },
     {
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "link": "https://github.com/microtun/microtun-boot",
+      "summary": "Article URL: https://github.com/microtun/microtun-boot\nComments URL: https://news.ycombinator.com/item?id=50772972\nPoints: 6\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T12:50:49+00:00"
+    },
+    {
       "title": "大型クロマグロ漁獲枠 25%増決定",
       "link": "https://news.yahoo.co.jp/pickup/6605174?source=rss",
       "summary": "",
@@ -7496,6 +7516,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-05T12:30:00+00:00"
+    },
+    {
+      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+      "link": "https://github.com/jiaminres/drop-the-ffn",
+      "summary": "Article URL: https://github.com/jiaminres/drop-the-ffn\nComments URL: https://news.ycombinator.com/item?id=50772813\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T12:25:26+00:00"
     },
     {
       "title": "瀬戸大也、決意新たに　競泳ジャパンオープン",
@@ -7544,6 +7572,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-05T11:56:00+00:00"
+    },
+    {
+      "title": "I'm Done Playing with My Python",
+      "link": "https://grandimam.net/posts/i-m-done-playing-with-my-python/",
+      "summary": "Article URL: https://grandimam.net/posts/i-m-done-playing-with-my-python/\nComments URL: https://news.ycombinator.com/item?id=50772373\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T11:21:20+00:00"
     },
     {
       "title": "ＳＣＯグループと契約終了　日本サッカー協会が申し入れ",
@@ -8095,6 +8131,14 @@
       "summary": "コーヒー｢モカ｣の名に隠された､世界史の広がりをご存じですか？　イエメンの港町モカや日本の伊万里焼､ポートワイン——商品名に港の名前が残る背景には､意外な歴史と人々の交流がありました。普段の学びを面…",
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
+      "published": "2026-12-05T02:00:00+00:00"
+    },
+    {
+      "title": "Lessons From My Years of Conversation With Warren Buffett",
+      "link": "https://www.wsj.com/finance/investing/lessons-from-years-of-conversation-with-warren-buffett-4837a326?mod=rss_markets_main",
+      "summary": "The investing legend seemed even more curious and eager to learn in person.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
       "published": "2026-12-05T02:00:00+00:00"
     },
     {
