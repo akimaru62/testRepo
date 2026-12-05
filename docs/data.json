@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:05:10.805037+00:00",
+  "generated_at": "2026-12-05T15:17:49.636143+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7410,9 +7410,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "谷川、出色の２ゴール　なでしこジャパン",
+      "link": "https://www.jiji.com/jc/article?k=2026120500452&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-05T15:17:42.632426+00:00"
+    },
+    {
+      "title": "Fans delay Manchester United match by blocking team in at training ground",
+      "link": "https://www.ft.com/content/60b8aa40-7036-4abc-bd79-b48ecc771b01?syn-25a6b1a6=1",
+      "summary": "Police say they are present at an ‘ongoing protest’ as team says game delayed due to ‘unforeseen circumstances’",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-05T15:06:09+00:00"
+    },
     {
       "title": "日本、韓国下し決勝進出　卓球混合団体Ｗ杯",
       "link": "https://www.jiji.com/jc/article?k=2026120500465&g=spo&m=rss",
@@ -7425,6 +7445,14 @@
       "title": "Claude refuse to share any info on Dario Amodei's wife",
       "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
       "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/\nComments URL: https://news.ycombinator.com/item?id=50773686\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T14:04:26+00:00"
+    },
+    {
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/\nComments URL: https://news.ycombinator.com/item?id=50773686\nPoints: 25\n# Comments: 6",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-05T14:04:26+00:00"
@@ -7905,6 +7933,14 @@
       "title": "NSA, NIST, and post-quantum cryptography",
       "link": "https://blog.cr.yp.to/20220805-nsa.html",
       "summary": "Article URL: https://blog.cr.yp.to/20220805-nsa.html\nComments URL: https://news.ycombinator.com/item?id=50770896\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T06:29:36+00:00"
+    },
+    {
+      "title": "NSA, NIST, and post-quantum cryptography (2022)",
+      "link": "https://blog.cr.yp.to/20220805-nsa.html",
+      "summary": "Article URL: https://blog.cr.yp.to/20220805-nsa.html\nComments URL: https://news.ycombinator.com/item?id=50770896\nPoints: 163\n# Comments: 18",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-05T06:29:36+00:00"
