@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:17:55.034727+00:00",
+  "generated_at": "2026-12-06T11:33:05.322249+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7750,6 +7750,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7784,6 +7788,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-06T11:17:50.534129+00:00"
+    },
+    {
+      "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
+      "link": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+      "summary": "Lawmakers in new Congress could force a US withdrawal by blocking funds",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-06T11:12:24+00:00"
     },
     {
       "title": "A Wall Street flame-thrower learns the art of diplomacy",
@@ -8117,6 +8129,14 @@
       "title": "Chipmakers seek to reduce dependence on Nvidia",
       "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
       "summary": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-06T05:00:06+00:00"
+    },
+    {
+      "title": "The concert that pitted a hardline cleric against Iran’s president",
+      "link": "https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2?syn-25a6b1a6=1",
+      "summary": "Dispute over whether to hold a classical music performance in the holy city of Mashhad highlights the challenges in keeping the population onside",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-06T05:00:06+00:00"
