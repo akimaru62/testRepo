@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:05:20.357977+00:00",
+  "generated_at": "2026-12-06T14:17:16.638674+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7802,6 +7802,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7812,6 +7816,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-06T14:00:00+00:00"
+    },
+    {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\nComments URL: https://news.ycombinator.com/item?id=50783703\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T13:36:11+00:00"
     },
     {
       "title": "Senate Democratic leader Schumer to step down in 2028",
@@ -7838,12 +7850,28 @@
       "published": "2026-12-06T13:00:00+00:00"
     },
     {
+      "title": "An Antikythera Field Trip",
+      "link": "https://analogue.press/p/an-antikythera-field-trip",
+      "summary": "Article URL: https://analogue.press/p/an-antikythera-field-trip\nComments URL: https://news.ycombinator.com/item?id=50783448\nPoints: 5\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T12:57:20+00:00"
+    },
+    {
       "title": "滝川クリステルさんが人身事故　６歳長男と警備員重軽傷―警視庁",
       "link": "https://www.jiji.com/jc/article?k=2026120600304&g=soc&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-06T12:47:40.441979+00:00"
+    },
+    {
+      "title": "Local models are good enough now",
+      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now\nComments URL: https://news.ycombinator.com/item?id=50783316\nPoints: 18\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T12:32:50+00:00"
     },
     {
       "title": "日体大のデルゲルバトがアマ横綱　全日本相撲選手権",
