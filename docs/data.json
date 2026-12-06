@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:04:05.464576+00:00",
+  "generated_at": "2026-12-06T19:17:21.418246+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7882,13 +7882,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
     {
+      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/\nComments URL: https://news.ycombinator.com/item?id=50786310\nPoints: 4\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T18:38:33+00:00"
+    },
+    {
       "title": "How fast can *you* break an elliptic curve?",
       "link": "https://ecdlp.live/",
       "summary": "Article URL: https://ecdlp.live/\nComments URL: https://news.ycombinator.com/item?id=50785772\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T17:44:04+00:00"
+    },
+    {
+      "title": "How fast can you break an elliptic curve?",
+      "link": "https://ecdlp.live/",
+      "summary": "Article URL: https://ecdlp.live/\nComments URL: https://news.ycombinator.com/item?id=50785772\nPoints: 72\n# Comments: 17",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-06T17:44:04+00:00"
@@ -8009,6 +8029,14 @@
       "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
       "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en\nComments URL: https://news.ycombinator.com/item?id=50784883\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T16:04:41+00:00"
+    },
+    {
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en\nComments URL: https://news.ycombinator.com/item?id=50784883\nPoints: 528\n# Comments: 175",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-06T16:04:41+00:00"
