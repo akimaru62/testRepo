@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:33:01.305880+00:00",
+  "generated_at": "2026-12-06T15:47:11.016835+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7826,6 +7826,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7876,6 +7880,22 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-06T14:46:44+00:00"
+    },
+    {
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "summary": "Article URL: https://twitter.com/ns123abc/status/2128911006709457268\nComments URL: https://news.ycombinator.com/item?id=50784182\nPoints: 11\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T14:46:23+00:00"
+    },
+    {
+      "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+      "link": "https://rootbar.app/",
+      "summary": "Article URL: https://rootbar.app/\nComments URL: https://news.ycombinator.com/item?id=50784033\nPoints: 5\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T14:23:59+00:00"
     },
     {
       "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
