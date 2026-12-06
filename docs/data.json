@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:32:58.699278+00:00",
+  "generated_at": "2026-12-06T08:47:42.251878+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7698,6 +7698,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7881,6 +7885,14 @@
       "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
       "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
       "summary": "The greenback has reached its strongest level since March 2025 against a basket of peers after a near-10% surge",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-06T05:00:07+00:00"
+    },
+    {
+      "title": "BCG ties promotions to Saudi relocation for Dubai staff",
+      "link": "https://www.ft.com/content/390aed63-e604-49b2-99e6-0aae0a1bac4f?syn-25a6b1a6=1",
+      "summary": "Firm urges UAE-based employees to move to Riyadh as pressure mounts on consultancies to shift operations",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-06T05:00:07+00:00"
