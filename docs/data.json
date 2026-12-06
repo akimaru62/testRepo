@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:20:52.232086+00:00",
+  "generated_at": "2026-12-06T03:33:32.450098+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7610,6 +7610,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7700,6 +7704,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-06T02:22:43.565840+00:00"
+    },
+    {
+      "title": "Six Experts on Reclaiming AI for the Public Good",
+      "link": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/\nComments URL: https://news.ycombinator.com/item?id=50780151\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T02:04:16+00:00"
     },
     {
       "title": "Open Music Theory",
