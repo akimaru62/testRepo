@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:17:42.353432+00:00",
+  "generated_at": "2026-12-06T22:33:02.040937+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7938,6 +7938,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8084,6 +8088,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-06T21:05:00+00:00"
+    },
+    {
+      "title": "Bay Area man who took Bliss, one of most-viewed photos on Earth, dies",
+      "link": "https://www.sfgate.com/bayarea/article/charles-orear-obituary-22567575.php",
+      "summary": "Article URL: https://www.sfgate.com/bayarea/article/charles-orear-obituary-22567575.php\nComments URL: https://news.ycombinator.com/item?id=50787711\nPoints: 13\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T21:01:17+00:00"
     },
     {
       "title": "たった1つの企業買収がバフェットを〈投資の神様〉に導いた…｢割安株に長期投資｣という理想像の裏にあるスキームとは | 政治・経済・投資 | 東洋経済オンライン",
@@ -8545,6 +8557,14 @@
       "title": "LLM UI Smells and How to Avoid Them",
       "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\nComments URL: https://news.ycombinator.com/item?id=50783703\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T13:36:11+00:00"
+    },
+    {
+      "title": "LLM UI smells and how to avoid them",
+      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\nComments URL: https://news.ycombinator.com/item?id=50783703\nPoints: 544\n# Comments: 247",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-06T13:36:11+00:00"
