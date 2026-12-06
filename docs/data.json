@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:17:39.914550+00:00",
+  "generated_at": "2026-12-06T16:33:09.680559+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7838,6 +7838,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7850,12 +7854,36 @@
       "published": "2026-12-06T16:17:33.951287+00:00"
     },
     {
+      "title": "Man City leaders castigated in full misconduct ruling",
+      "link": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
+      "summary": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-06T16:14:33+00:00"
+    },
+    {
       "title": "Opinion | How the Fed’s Regulators Failed at Silicon Valley Bank",
       "link": "https://www.wsj.com/opinion/silicon-valley-bank-report-michelle-bowman-bdeed3fb?mod=rss_markets_main",
       "summary": "An independent probe shows the folly of Barr-Warren supervision.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-06T16:13:00+00:00"
+    },
+    {
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en\nComments URL: https://news.ycombinator.com/item?id=50784883\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T16:04:41+00:00"
+    },
+    {
+      "title": "America must not turn its chip controls on allies",
+      "link": "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c",
+      "summary": "A push for more export restrictions could lead to another transatlantic rift unless Europe acts collectively to protect ASML",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-06T16:00:08+00:00"
     },
     {
       "title": "Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.",
