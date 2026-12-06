@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:33:19.451529+00:00",
+  "generated_at": "2026-12-06T04:47:51.688347+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7630,9 +7630,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "乗客がカスハラ 必要な対策は?",
+      "link": "https://news.yahoo.co.jp/pickup/6605232?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-06T04:45:19+00:00"
+    },
+    {
+      "title": "若年層でNISA取り崩す動き なぜ",
+      "link": "https://news.yahoo.co.jp/pickup/6605234?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-06T04:41:07+00:00"
+    },
     {
       "title": "九州北部など前線で大雨　気象庁",
       "link": "https://www.jiji.com/jc/article?k=2026120600168&g=soc&m=rss",
