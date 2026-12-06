@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:06:45.303584+00:00",
+  "generated_at": "2026-12-06T03:20:52.232086+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7606,9 +7606,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "自民の小林政調会長、減税前の食品値上げ「自然」　野党は効果疑問視",
+      "link": "https://www.jiji.com/jc/article?k=2026120600163&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-06T03:20:46.564225+00:00"
+    },
+    {
+      "title": "福岡国際マラソン、悪天候で中止",
+      "link": "https://www.jiji.com/jc/article?k=2026120600156&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-06T03:20:46.564208+00:00"
+    },
+    {
+      "title": "母グマか、前橋市で２人襲われけが　地下水路から出没、捕獲へ準備",
+      "link": "https://www.jiji.com/jc/article?k=2026120600159&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-06T03:20:46.564176+00:00"
+    },
+    {
+      "title": "金沢おでん 値上げ続くも連日行列",
+      "link": "https://news.yahoo.co.jp/pickup/6605222?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-06T03:08:08+00:00"
+    },
     {
       "title": "データセンター向け半導体のマーベル･テクノロジーが来期の売り上げ見通しを再引き上げ AIバブル懸念を一蹴 | 政治・経済・投資 | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966547?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -7616,6 +7652,30 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-06T02:30:00+00:00"
+    },
+    {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key\nComments URL: https://news.ycombinator.com/item?id=50780294\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T02:30:00+00:00"
+    },
+    {
+      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+      "link": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+      "summary": "Article URL: https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd\nComments URL: https://news.ycombinator.com/item?id=50780292\nPoints: 13\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T02:29:31+00:00"
+    },
+    {
+      "title": "Show HN: Bebox – back end in a box, inside a single process",
+      "link": "https://bebox.run",
+      "summary": "api router, database, route handlers, and more, all in one process.cache settings, auth checks, rate limiting, etc are configured in a TOML.write your handlers in virtually any language, and even mix and match languages\n\nComments URL: https://news.ycombinator.com/item?id=50780266\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T02:25:51+00:00"
     },
     {
       "title": "松山英樹、１２位に後退　ツアー外大会、ウッズ１９位―米男子ゴルフ",
