@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:38:38.212606+00:00",
+  "generated_at": "2026-12-06T06:47:53.939383+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7666,6 +7666,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7852,6 +7856,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-06T04:03:56+00:00"
+    },
+    {
+      "title": "Time to Replace the Managers with AI?",
+      "link": "https://openexecutive.ai",
+      "summary": "Article URL: https://openexecutive.ai\nComments URL: https://news.ycombinator.com/item?id=50780803\nPoints: 8\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T03:58:28+00:00"
     },
     {
       "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
