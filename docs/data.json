@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:17:37.489329+00:00",
+  "generated_at": "2026-12-06T15:33:01.305880+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7822,6 +7822,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7864,6 +7868,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-06T15:00:00+00:00"
+    },
+    {
+      "title": "Man City leaders attacked in full misconduct ruling",
+      "link": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
+      "summary": "Independent commission finds chair ‘sanctioned and approved’ scheme to disguise owner funding",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-06T14:46:44+00:00"
     },
     {
       "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
