@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:47:11.016835+00:00",
+  "generated_at": "2026-12-06T16:05:12.115548+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7830,9 +7830,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.",
+      "link": "https://www.wsj.com/finance/investing/warren-buffett-giving-philanthropy-aea83cb5?mod=rss_markets_main",
+      "summary": "As the ultrarich keep getting richer, their fortunes come under growing public scrutiny.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-06T16:00:00+00:00"
+    },
     {
       "title": "日本外相としてトンガ初訪問　茂木氏、防衛協力深化確認",
       "link": "https://www.jiji.com/jc/article?k=2026120500345&g=pol&m=rss",
@@ -8936,6 +8948,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-05T22:00:00+00:00"
+    },
+    {
+      "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+      "link": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
+      "summary": "Article URL: https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/\nComments URL: https://news.ycombinator.com/item?id=50778191\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T21:46:45+00:00"
     },
     {
       "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
