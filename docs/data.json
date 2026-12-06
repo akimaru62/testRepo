@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:08:06.360516+00:00",
+  "generated_at": "2026-12-06T06:25:00.428276+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7658,9 +7658,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "母グマか、緊急銃猟で駆除　前橋市住宅街、２人襲われけが",
+      "link": "https://www.jiji.com/jc/article?k=2026120600159&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-06T06:24:53.455347+00:00"
+    },
+    {
+      "title": "米国株 1日23時間取引を開始へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605249?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-06T06:18:48+00:00"
+    },
     {
       "title": "母グマか、前橋市で２人襲われけが　地下水路から出没、緊急銃猟へ",
       "link": "https://www.jiji.com/jc/article?k=2026120600159&g=soc&m=rss",
@@ -7668,6 +7688,22 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-06T06:08:01.140542+00:00"
+    },
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\nComments URL: https://news.ycombinator.com/item?id=50781297\nPoints: 13\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T05:37:18+00:00"
+    },
+    {
+      "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+      "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+      "summary": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/\nComments URL: https://news.ycombinator.com/item?id=50781274\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T05:32:56+00:00"
     },
     {
       "title": "風呂に父親沈めた疑い、男逮捕　「介護にお金、殺すことに」―埼玉県警",
@@ -7684,6 +7720,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-06T05:17:16+00:00"
+    },
+    {
+      "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+      "link": "https://github.com/csa7mdm/a2a-gateway",
+      "summary": "Article URL: https://github.com/csa7mdm/a2a-gateway\nComments URL: https://news.ycombinator.com/item?id=50781207\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T05:17:00+00:00"
     },
     {
       "title": "忘年会参加に積極的? 若手の意識",
@@ -7804,6 +7848,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-06T04:03:56+00:00"
+    },
+    {
+      "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+      "link": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+      "summary": "Article URL: https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset\nComments URL: https://news.ycombinator.com/item?id=50780801\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T03:58:14+00:00"
     },
     {
       "title": "Singapore on the hunt for energy security deals",
