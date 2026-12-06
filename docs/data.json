@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:47:24.462050+00:00",
+  "generated_at": "2026-12-06T18:05:43.889787+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7862,9 +7862,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "How fast can *you* break an elliptic curve?",
+      "link": "https://ecdlp.live/",
+      "summary": "Article URL: https://ecdlp.live/\nComments URL: https://news.ycombinator.com/item?id=50785772\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T17:44:04+00:00"
+    },
     {
       "title": "Man City leaders rebuked in full misconduct ruling",
       "link": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
@@ -7872,6 +7884,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-06T17:28:28+00:00"
+    },
+    {
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/\nComments URL: https://news.ycombinator.com/item?id=50785466\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T17:08:35+00:00"
     },
     {
       "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
