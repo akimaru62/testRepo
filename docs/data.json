@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:17:28.170323+00:00",
+  "generated_at": "2026-12-06T23:32:58.423615+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7954,9 +7954,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "管理人室の現金なくなる　４９歳男を強盗殺人容疑で再逮捕へ―駐輪場刺殺・福岡県警",
+      "link": "https://www.jiji.com/jc/article?k=2026120700123&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-06T23:32:53.798409+00:00"
+    },
     {
       "title": "米民主シューマー氏が引退表明　上院トップ、７６歳",
       "link": "https://www.jiji.com/jc/article?k=2026120700147&g=int&m=rss",
@@ -8012,6 +8024,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-06T23:00:00+00:00"
+    },
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "link": "https://twitter.com/game00dev/status/2129709935953076495",
+      "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495\nComments URL: https://news.ycombinator.com/item?id=50788769\nPoints: 16\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T22:53:09+00:00"
     },
     {
       "title": "｢AI相場第2幕｣を支える｢高市成長戦略｣の｢最大リスク｣､2027年はやっぱり｢金利の年｣になる | 政治・経済・投資 | 東洋経済オンライン",
@@ -8119,6 +8139,14 @@
     },
     {
       "title": "Downed US F-16 was mistakenly shot down by American aircraft",
+      "link": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
+      "summary": "Military says pilot is in good condition after friendly fire incident over Strait of Hormuz",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-06T21:28:58+00:00"
+    },
+    {
+      "title": "Crashed US F-16 was mistakenly shot down by American aircraft",
       "link": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
       "summary": "Military says pilot is in good condition after friendly fire incident over Strait of Hormuz",
       "source": "Financial Times",
