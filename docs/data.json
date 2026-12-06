@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:47:51.688347+00:00",
+  "generated_at": "2026-12-06T05:05:06.467724+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7638,6 +7638,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7656,6 +7660,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-06T04:41:07+00:00"
+    },
+    {
+      "title": "New York court bars Kalshi from offering sports bets to users under 21",
+      "link": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
+      "summary": "Article URL: https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/\nComments URL: https://news.ycombinator.com/item?id=50781026\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T04:38:39+00:00"
     },
     {
       "title": "九州北部など前線で大雨　気象庁",
@@ -8261,6 +8273,14 @@
       "title": "I'm Archiving the GTK Bindings",
       "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
       "summary": "Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601\nComments URL: https://news.ycombinator.com/item?id=50777899\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-05T21:14:57+00:00"
+    },
+    {
+      "title": "I'm archiving the GTK bindings",
+      "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+      "summary": "Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601\nComments URL: https://news.ycombinator.com/item?id=50777899\nPoints: 71\n# Comments: 49",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-05T21:14:57+00:00"
