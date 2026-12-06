@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:17:16.638674+00:00",
+  "generated_at": "2026-12-06T14:33:07.278092+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7806,6 +7806,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -7888,6 +7892,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-06T12:21:45.090347+00:00"
+    },
+    {
+      "title": "The US Fed should hold its nerve on inflation",
+      "link": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
+      "summary": "But rate-setters need to be increasingly wary of aggravating market ructions",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-06T12:00:07+00:00"
     },
     {
       "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
