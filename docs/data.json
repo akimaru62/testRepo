@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:05:48.224073+00:00",
+  "generated_at": "2026-12-07T16:19:28.325832+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8218,6 +8218,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8230,12 +8234,52 @@
       "published": "2026-12-07T17:00:00+00:00"
     },
     {
+      "title": "米制裁撤回へ対話グループ設置　締約国会議で決議採択―ＩＣＣ",
+      "link": "https://www.jiji.com/jc/article?k=2026120701012&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T16:19:23.586850+00:00"
+    },
+    {
+      "title": "「急に具合が悪くなる」が候補　作品賞など５部門―米Ｇグローブ賞",
+      "link": "https://www.jiji.com/jc/article?k=2026120700989&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T16:19:23.586807+00:00"
+    },
+    {
+      "title": "Will the U.S. government shut down this week? Here are the odds.",
+      "link": "https://www.marketwatch.com/story/will-the-u-s-government-shut-down-this-week-here-are-the-odds-6321c331?mod=mw_rss_topstories",
+      "summary": "Flight disruptions, economic data delays and more could result if funding lapses",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-07T16:14:00+00:00"
+    },
+    {
+      "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service",
+      "link": "https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/",
+      "summary": "Bajaj General Insurance modernized its centralized observability platform with Amazon OpenSearch Service, moving off a 15 TB PostgreSQL backend. Learn how tiered storage, Amazon ElastiCache for Redis, and OpenSearch Dashboards cut log search from tens of seconds to milliseconds and gave every engineering team self-service access.",
+      "source": "AWS ブログ (アーキテクチャ)",
+      "category": "開発者向け",
+      "published": "2026-12-07T16:11:10+00:00"
+    },
+    {
       "title": "The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim",
       "link": "https://www.wsj.com/finance/banking/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main",
       "summary": "An Indiana bank with nearly $6 billion in assets collapsed due to its heavy exposure to troubled loans on apartment buildings.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-07T16:04:00+00:00"
+    },
+    {
+      "title": "Nvidia shares fall 5% after delay to quarterly report",
+      "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+      "summary": "Chipmaker’s decline puts pressure on tech stocks in early trading",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T16:00:23+00:00"
     },
     {
       "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
@@ -8286,6 +8330,14 @@
       "published": "2026-12-07T15:37:13+00:00"
     },
     {
+      "title": "SpaceX-Tesla mega-merger is still more ‘when’ than ‘if’",
+      "link": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1",
+      "summary": "The maths of a $3.5tn merger didn’t stack up, but a future union of Elon Musk’s two listed companies could happen one day",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T15:37:13+00:00"
+    },
+    {
       "title": "Bento: Take Software Apart",
       "link": "https://takeitapart.app/",
       "summary": "Article URL: https://takeitapart.app/\nComments URL: https://news.ycombinator.com/item?id=50796407\nPoints: 7\n# Comments: 0",
@@ -8316,6 +8368,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-07T15:21:00+00:00"
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/\nComments URL: https://news.ycombinator.com/item?id=50796259\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T15:19:41+00:00"
     },
     {
       "title": "CoreWeave Secures Financing to Fund Backlog Through 2027",
