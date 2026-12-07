@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:06:02.589420+00:00",
+  "generated_at": "2026-12-07T13:19:46.190937+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8170,6 +8170,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8180,6 +8184,78 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "title": "欧州企業の大型化を後押し　合併審査指針を抜本改定―ＥＵ",
+      "link": "https://www.jiji.com/jc/article?k=2026120700945&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T13:19:42.084991+00:00"
+    },
+    {
+      "title": "米テスラは、スペースＸとの統合協議を打ち切ったと発表した",
+      "link": "https://www.jiji.com/jc/article?k=2026120700942&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T13:19:42.084980+00:00"
+    },
+    {
+      "title": "前途多難な少数連立　ネタニヤフ氏、今後も抵抗か―イスラエル",
+      "link": "https://www.jiji.com/jc/article?k=2026120700804&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T13:19:42.084964+00:00"
+    },
+    {
+      "title": "過去に両親に暴力も　容疑者、謝罪や反省の言葉なく―女性突き落とし事件１週間",
+      "link": "https://www.jiji.com/jc/article?k=2026120700534&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T13:19:42.084943+00:00"
+    },
+    {
+      "title": "米テスラとスペースＸ、統合破談　「条件合意できず」",
+      "link": "https://www.jiji.com/jc/article?k=2026120700946&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T13:19:42.084922+00:00"
+    },
+    {
+      "title": "「財務省なぎ倒す」発言を批判　公明幹部、市場との対話求める",
+      "link": "https://www.jiji.com/jc/article?k=2026120404368&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T13:19:42.084886+00:00"
+    },
+    {
+      "title": "Nasdaq Futures Fall as Nvidia, SpaceX Dominate First 23-Hour Trading Day",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
+      "summary": "Nasdaq futures fell as the collapse of a mooted merger between SpaceX and Tesla as well as Nvidia’s uncertain role at the center of the artificial-intelligence ecosystem dragged sentiment.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T13:15:00+00:00"
+    },
+    {
+      "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+      "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+      "summary": "The drug, which is called retatrutide, could produce $15 billion in sales in five years, according to one analyst.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-07T13:13:00+00:00"
+    },
+    {
+      "title": "BOE, U.K. Watchdog Set out Plans for Regulating Blockchain-Based Assets",
+      "link": "https://www.wsj.com/world/uk/boe-u-k-watchdog-set-out-plans-for-regulating-blockchain-based-assets-4163606a?mod=rss_markets_main",
+      "summary": "The Bank of England and the U.K.’s markets regulator have set out a three-year timetable for introducing rules around tokenization, in a push to drive the adoption of digital assets.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T13:08:00+00:00"
     },
     {
       "title": "テスラ、スペースXとの統合協議打ち切りを発表　条件折り合わず",
@@ -8476,6 +8552,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-07T11:12:22+00:00"
+    },
+    {
+      "title": "China signals loose fiscal policy for 2027",
+      "link": "https://www.ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4?syn-25a6b1a6=1",
+      "summary": "Politburo calls for policymakers to prioritise lagging domestic demand to boost economy",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T11:12:21+00:00"
     },
     {
       "title": "Nvidia shares fall 4% in pre-market trading after delay to quarterly report",
