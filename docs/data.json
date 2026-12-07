@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:47:37.569025+00:00",
+  "generated_at": "2026-12-07T15:05:23.623626+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8198,6 +8198,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8208,6 +8212,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "title": "Stocks Mixed, Tesla Shares Slide After SpaceX Merger Talks End",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
+      "summary": "U.S. stocks were mostly lower as tech stocks continued their slide after Tesla and SpaceX ended their merger talks.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T14:50:00+00:00"
     },
     {
       "title": "Retire your Kafka consumer loop with Amazon MSK and AWS Lambda",
@@ -8224,6 +8236,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-07T14:37:00+00:00"
+    },
+    {
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "link": "https://www.materia-ui.com/",
+      "summary": "Article URL: https://www.materia-ui.com/\nComments URL: https://news.ycombinator.com/item?id=50795676\nPoints: 8\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T14:32:15+00:00"
     },
     {
       "title": "Nvidia shares fall 7% after delay to quarterly report",
