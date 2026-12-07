@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:33:20.744779+00:00",
+  "generated_at": "2026-12-07T15:47:23.493221+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8210,6 +8210,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8220,6 +8224,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "title": "Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.",
+      "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+      "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-07T15:44:00+00:00"
+    },
+    {
+      "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+      "summary": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-07T15:39:00+00:00"
+    },
+    {
+      "title": "Bento: Take Software Apart",
+      "link": "https://takeitapart.app/",
+      "summary": "Article URL: https://takeitapart.app/\nComments URL: https://news.ycombinator.com/item?id=50796407\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T15:30:00+00:00"
     },
     {
       "title": "Natural Gas Falls as Traders Evaluate Weather Outlook",
