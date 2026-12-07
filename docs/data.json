@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:05:09.952144+00:00",
+  "generated_at": "2026-12-07T22:17:43.456735+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8310,9 +8310,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "防衛費「財政余力も必要」　自民幹事長",
+      "link": "https://www.jiji.com/jc/article?k=2026120700927&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T22:17:38.217017+00:00"
+    },
+    {
+      "title": "ロ軍「最も弱体化」　英首相、皇太子と会談―ウクライナ大統領",
+      "link": "https://www.jiji.com/jc/article?k=2026120800126&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T22:17:38.216985+00:00"
+    },
     {
       "title": "映画《VIVANT》が公開3日で｢興収58億円｣！ドラマよりも\"はるかに面白かった\"3つのポイント | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966857?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -8480,6 +8504,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-07T21:00:53+00:00"
+    },
+    {
+      "title": "UK demands India ‘immediately’ resolve whisky trade dispute",
+      "link": "https://www.ft.com/content/e3e021bf-7020-427b-8918-4780b28b7f5a?syn-25a6b1a6=1",
+      "summary": "The issue is set to be part of talks between chancellor John Healey and his Indian counterpart",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T21:00:06+00:00"
     },
     {
       "title": "エヌビディア半導体｢中国密輸｣対策の実態…自社の取引禁止リストを無視､1300億円相当のAI機器がメガスピードに | 政治・経済・投資 | 東洋経済オンライン",
