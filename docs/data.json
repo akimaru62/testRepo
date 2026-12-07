@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:07:41.636930+00:00",
+  "generated_at": "2026-12-07T09:23:29.633492+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8098,6 +8098,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8124,6 +8128,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T11:00:00+00:00"
+    },
+    {
+      "title": "高市首相は就業者負担軽減支援金の本格導入時の所要額は２兆円台後半に上るとの見通しを示した",
+      "link": "https://www.jiji.com/jc/article?k=2026120700735&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T09:23:26.203971+00:00"
+    },
+    {
+      "title": "小泉防衛相にも接触　けがなし、妻の滝川クリステルさん事故―警視庁",
+      "link": "https://www.jiji.com/jc/article?k=2026120700716&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T09:23:26.203952+00:00"
+    },
+    {
+      "title": "３割負担の対象者拡大へ　高齢者医療費の窓口負担―自維",
+      "link": "https://www.jiji.com/jc/article?k=2026120700682&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T09:23:26.203920+00:00"
+    },
+    {
+      "title": "ネットの誹謗中傷、投稿者を特定しやすく　命令従わぬ事業者に制裁へ",
+      "link": "https://www.asahi.com/articles/ASVD72QG1VD7ULFA006M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-07T09:23:25.723311+00:00"
     },
     {
       "title": "麻生コンクリートの規格外品、福岡市の学校基礎に　構造部判明初めて",
