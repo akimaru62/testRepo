@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:18:37.287343+00:00",
+  "generated_at": "2026-12-07T11:33:05.831589+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8134,6 +8134,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8144,6 +8148,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "title": "Weighing U.S. Jobs Data and the Labor Supply",
+      "link": "https://www.wsj.com/finance/investing/weighing-u-s-jobs-data-and-the-labor-supply-2a81edee?mod=rss_markets_main",
+      "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T11:25:00+00:00"
+    },
+    {
+      "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
+      "link": "https://www.wsj.com/finance/stocks/nvidia-shares-extend-losses-as-accounts-huang-future-in-focus-902697d6?mod=rss_markets_main",
+      "summary": "Nvidia stock fell sharply in early extended trade, as investors scrutinized the chip company’s accounts and the congressional appearances of its leader, Jensen Huang.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T11:24:00+00:00"
+    },
+    {
+      "title": "Nonstop Stock Trading Is Hazardous to Your Wealth",
+      "link": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
+      "summary": "Plus, bitcoin’s wild ride.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T11:22:00+00:00"
     },
     {
       "title": "小田原市職員を収賄容疑で逮捕　家財処分業者から２５万円―神奈川県警",
@@ -8432,6 +8460,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-07T09:07:36.450247+00:00"
+    },
+    {
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "link": "https://wasmdroid.dev/",
+      "summary": "Article URL: https://wasmdroid.dev/\nComments URL: https://news.ycombinator.com/item?id=50792971\nPoints: 8\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T09:06:27+00:00"
     },
     {
       "title": "Gold Above $3,800 an Ounce Ahead of Fed Meeting",
