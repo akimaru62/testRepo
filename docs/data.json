@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:47:35.188348+00:00",
+  "generated_at": "2026-12-07T13:06:02.589420+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8166,6 +8166,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8176,6 +8180,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "title": "テスラ、スペースXとの統合協議打ち切りを発表　条件折り合わず",
+      "link": "https://www.asahi.com/articles/ASVD7454KVD7SFVU37PM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-07T13:05:57.426654+00:00"
+    },
+    {
+      "title": "U.S. Treasury, Eurozone Government Bond Yields Turn Lower",
+      "link": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_markets_main",
+      "summary": "Treasury yields turned lower as the dollar pulled back in anticipation of a fully-priced interest-rate hike by the Federal Reserve this week, while eurozone bond yields also fell.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T13:00:00+00:00"
+    },
+    {
+      "title": "Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns",
+      "link": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=rss_markets_main",
+      "summary": "Oil prices pared earlier gains as traders weighed renewed threats to Middle Eastern oil exports against signs of improving global supplies.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T12:56:00+00:00"
     },
     {
       "title": "The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump’s Truce",
@@ -8274,6 +8302,14 @@
       "published": "2026-12-07T12:23:00+00:00"
     },
     {
+      "title": "Tesla, SpaceX Call Off Merger Talks",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+      "summary": "Article URL: https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV\nComments URL: https://news.ycombinator.com/item?id=50794338\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T12:18:03+00:00"
+    },
+    {
       "title": "Tesla’s stock slides as SpaceX merger talks are called off",
       "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
       "summary": "Elon Musk had been seeking to join his two major companies.",
@@ -8317,6 +8353,14 @@
       "title": "The smooth 4D Poincaré conjecture is apparently false",
       "link": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
       "summary": "Article URL: https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/\nComments URL: https://news.ycombinator.com/item?id=50794140\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T11:53:21+00:00"
+    },
+    {
+      "title": "The smooth 4D Poincaré conjecture is false",
+      "link": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "summary": "Article URL: https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/\nComments URL: https://news.ycombinator.com/item?id=50794140\nPoints: 42\n# Comments: 15",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-07T11:53:21+00:00"
@@ -8704,6 +8748,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-07T09:06:27+00:00"
+    },
+    {
+      "title": "Show HN: Low-Poly Version of Helsinki",
+      "link": "https://helsinki.catjam.fi/",
+      "summary": "After getting inspired by the breadth of open data available by the city of Helsinki (like https://www.hel.fi/en/decision-making/information-on-helsink...), I decided to make a small project rendering that combined with the freely available data stream of real-time public transport vehicle locations\n\nComments URL: https://news.ycombinator.com/item?id=50792969\nPoints: 17\n# Comments: 10",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T09:06:16+00:00"
     },
     {
       "title": "Gold Above $3,800 an Ounce Ahead of Fed Meeting",
