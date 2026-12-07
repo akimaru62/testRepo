@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:47:23.493221+00:00",
+  "generated_at": "2026-12-07T16:05:48.224073+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8214,6 +8214,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8224,6 +8228,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "title": "The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim",
+      "link": "https://www.wsj.com/finance/banking/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main",
+      "summary": "An Indiana bank with nearly $6 billion in assets collapsed due to its heavy exposure to troubled loans on apartment buildings.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T16:04:00+00:00"
+    },
+    {
+      "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
+      "link": "https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/",
+      "summary": "Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach, results, and lessons for large-scale JVM workloads.",
+      "source": "AWS ブログ (アーキテクチャ)",
+      "category": "開発者向け",
+      "published": "2026-12-07T15:58:41+00:00"
+    },
+    {
+      "title": "The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI",
+      "link": "https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/",
+      "summary": "Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS PrivateLink.",
+      "source": "AWS ブログ (アーキテクチャ)",
+      "category": "開発者向け",
+      "published": "2026-12-07T15:55:42+00:00"
+    },
+    {
+      "title": "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
+      "link": "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories",
+      "summary": "Financial conditions have already tightened ahead of the Federal Reserve’s next interest-rate decision, according to Morgan Stanley.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-07T15:51:00+00:00"
     },
     {
       "title": "Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.",
@@ -8240,6 +8276,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-07T15:39:00+00:00"
+    },
+    {
+      "title": "SpaceX-Tesla is still more ‘when’ than ‘if’",
+      "link": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1",
+      "summary": "The maths of a $3.5tn merger didn’t stack up, but a future union of Elon Musk’s two listed companies could happen one day",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T15:37:13+00:00"
     },
     {
       "title": "Bento: Take Software Apart",
@@ -8285,6 +8329,14 @@
       "title": "Stocks Mixed, Tesla Shares Slide After SpaceX Merger Talks End",
       "link": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
       "summary": "U.S. stocks were mostly lower as tech stocks continued their slide after Tesla and SpaceX ended their merger talks.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T14:50:00+00:00"
+    },
+    {
+      "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
+      "summary": "U.S. stocks fell as tech stocks continued their slide after Tesla and SpaceX ended their merger talks.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-07T14:50:00+00:00"
