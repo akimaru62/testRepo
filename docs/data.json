@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:47:28.785357+00:00",
+  "generated_at": "2026-12-07T14:05:47.303651+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8182,6 +8182,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8192,6 +8196,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "title": "CoreWeave Seeks Nearly $3 Billion in Stock-and-Warrant Offering",
+      "link": "https://www.wsj.com/finance/stocks/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41?mod=rss_markets_main",
+      "summary": "Cloud-computing company CoreWeave plans to raise about $2.96 billion in a stock-and-warrant offering.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T14:02:00+00:00"
+    },
+    {
+      "title": "Standard of living drops in retirement as emergency savings lag and costs climb",
+      "link": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
+      "summary": "35% of retirees reported saving much less than was needed for retirement, new research shows",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-07T14:00:00+00:00"
+    },
+    {
+      "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+      "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-07T13:49:00+00:00"
     },
     {
       "title": "Technology Is Enabling an Always-On Economy",
@@ -8208,6 +8236,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-07T13:26:00+00:00"
+    },
+    {
+      "title": "Crypto companies accelerate plans to tackle AI security threat",
+      "link": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
+      "summary": "Coinbase, Binance and OKX step up move to post-quantum cryptography after NSA warning",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T13:21:48+00:00"
     },
     {
       "title": "欧州企業の大型化を後押し　合併審査指針を抜本改定―ＥＵ",
@@ -8288,6 +8324,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-07T13:05:57.426654+00:00"
+    },
+    {
+      "title": "AI encryption warnings prompt ‘panic and confusion’ in corporate America",
+      "link": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
+      "summary": "Companies are racing to assess just how vulnerable they are to advances in hacking capabilities",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T13:00:08+00:00"
     },
     {
       "title": "U.S. Treasury, Eurozone Government Bond Yields Turn Lower",
