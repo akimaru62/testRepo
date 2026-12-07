@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:47:15.676307+00:00",
+  "generated_at": "2026-12-07T12:07:34.825658+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8142,6 +8142,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8152,6 +8160,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "title": "Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
+      "link": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
+      "summary": "“It’s very difficult for plus-size retailers to capture that demand when people are changing sizes so rapidly,” one analyst says.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-07T12:00:00+00:00"
+    },
+    {
+      "title": "Tesla and SpaceX end merger talks",
+      "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "summary": "Elon Musk’s companies failed to agree on terms including valuation",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T11:53:22+00:00"
+    },
+    {
+      "title": "The smooth 4D Poincaré conjecture is apparently false",
+      "link": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "summary": "Article URL: https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/\nComments URL: https://news.ycombinator.com/item?id=50794140\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T11:53:21+00:00"
+    },
+    {
+      "title": "Glencore Lifts Earnings View for Trading Unit on Boost from Volatile Energy Market",
+      "link": "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=rss_markets_main",
+      "summary": "The miner said it now expects full-year adjusted earnings from its marketing and trading division to exceed $5.5 billion, previously expecting $5 billion.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T11:51:00+00:00"
     },
     {
       "title": "西武HD、不正アクセスで個人情報286万件漏洩　パスモの番号も",
@@ -8168,6 +8208,22 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-07T11:44:00+00:00"
+    },
+    {
+      "title": "RCE Exploit in TeamViewer",
+      "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "summary": "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/\nComments URL: https://news.ycombinator.com/item?id=50793983\nPoints: 46\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T11:35:17+00:00"
+    },
+    {
+      "title": "Accenture fires Americas chief over relationship with employee",
+      "link": "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1",
+      "summary": "John Walsh forced out after 40-year career at IT consulting group",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T11:35:08+00:00"
     },
     {
       "title": "Weighing U.S. Jobs Data and the Labor Supply",
@@ -8274,6 +8330,14 @@
       "published": "2026-12-07T10:47:40.588339+00:00"
     },
     {
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "summary": "Article URL: https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/\nComments URL: https://news.ycombinator.com/item?id=50793627\nPoints: 38\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T10:46:20+00:00"
+    },
+    {
       "title": "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
       "link": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
       "summary": "Goldman Sachs thinks $1 trillion dollar buyback years  will become the new norm for the S&amp;P 500 and investors will increasingly focus on those corporates with the robust cash flow to  conduct them",
@@ -8370,6 +8434,14 @@
       "published": "2026-12-07T10:08:32+00:00"
     },
     {
+      "title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main",
+      "summary": "Nvidia stock drops as tech dominates first extended trading session",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T10:08:32+00:00"
+    },
+    {
       "title": "U.S. Stock Indexes Steady as 23-Hour Trade Arrives",
       "link": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
       "summary": "U.S. stock indexes steadied though concerns around Nvidia’s uncertain role at the center of the artificial-intelligence ecosystem dragged sentiment.",
@@ -8424,6 +8496,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-07T09:54:00+00:00"
+    },
+    {
+      "title": "What would it mean if RSA and ECC were \"broken\"",
+      "link": "https://blog.apnic.net/2026/12/07/what-would-it-really-mean-if-rsa-and-ecc-were-broken/",
+      "summary": "Article URL: https://blog.apnic.net/2026/12/07/what-would-it-really-mean-if-rsa-and-ecc-were-broken/\nComments URL: https://news.ycombinator.com/item?id=50793260\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T09:52:04+00:00"
     },
     {
       "title": "どん兵衛出汁缶 なぜ西日本のつゆ",
@@ -8512,6 +8592,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-07T08:45:00+00:00"
+    },
+    {
+      "title": "So all software is free as in money now?",
+      "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "summary": "Article URL: https://matduggan.com/so-all-software-is-free-as-in-money-now/\nComments URL: https://news.ycombinator.com/item?id=50792816\nPoints: 22\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T08:43:46+00:00"
     },
     {
       "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
