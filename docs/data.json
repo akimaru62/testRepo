@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:19:02.303651+00:00",
+  "generated_at": "2026-12-07T10:33:07.413974+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8118,6 +8118,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8144,6 +8148,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T11:00:00+00:00"
+    },
+    {
+      "title": "【独自】消費減税法案、参院でも反対へ　公明最終調整",
+      "link": "https://www.jiji.com/jc/article?k=2026120700780&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T10:33:02.794152+00:00"
+    },
+    {
+      "title": "109シネマズ、8・9日は全館休館　不正アクセスで安全性を確認",
+      "link": "https://www.asahi.com/articles/ASVD73CCJVD7ULFA020M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-07T10:33:02.029409+00:00"
+    },
+    {
+      "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
+      "link": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?mod=rss_markets_main",
+      "summary": "Growing competition and sky-high valuations leave the industry’s biggest names little room for error.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T10:30:00+00:00"
     },
     {
       "title": "西日本は大雨突風注意　８日まで前線停滞―気象庁",
@@ -8320,6 +8348,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-07T08:45:00+00:00"
+    },
+    {
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "link": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "summary": "Article URL: https://www.doubleai.com/research/gb300-speed-on-b200-hardware\nComments URL: https://news.ycombinator.com/item?id=50792703\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T08:28:33+00:00"
     },
     {
       "title": "Dollar Trades Flat as Investors Await Fed Rate Meeting This Week",
