@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:44:05.322864+00:00",
+  "generated_at": "2026-12-07T00:57:42.068919+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7970,9 +7970,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Oil Flat; Risk-Off Tone Likely Weighing on Sentiment",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-risk-off-tone-likely-weighing-on-sentiment-12ba90fe?mod=rss_markets_main",
+      "summary": "Oil was flat in Asian trade. A risk-off tone could be weighing on sentiment, as traders appear reluctant to build aggressive positions in Brent, said ANZ.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T00:55:00+00:00"
+    },
+    {
+      "title": "Dollar’s Further Gains Face a Higher Bar",
+      "link": "https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904?mod=rss_markets_main",
+      "summary": "The dollar should stay supported by wide gaps between U.S. and other interest rates and fragile risk appetite, but the gains appear to be limited, OCBC said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T00:52:00+00:00"
+    },
     {
       "title": "国債金利情報(令和8年12月4日)",
       "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
