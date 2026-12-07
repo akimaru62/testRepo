@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:34:04.524906+00:00",
+  "generated_at": "2026-12-07T01:47:26.570097+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7986,9 +7986,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Gold Falls as Investors Assess Outlook for U.S. Monetary Policy",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main",
+      "summary": "Gold prices were lower in early Asian trade. Investors are assessing the outlook for U.S. monetary policy ahead of the Fed’s decision and inflation data, said Guangfa Futures.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T01:39:00+00:00"
+    },
     {
       "title": "障害のある方を対象とした募集について",
       "link": "https://www.mof.go.jp/about_mof/recruit/mof/shougai/index.html",
@@ -8348,6 +8360,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-06T21:32:53.043614+00:00"
+    },
+    {
+      "title": "Israel’s Eisenkot says he can form government",
+      "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
+      "summary": "Former military chief’s plan to be put to Knesset vote in a move that could herald end of Benjamin Netanyahu’s long tenure",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-06T21:30:14+00:00"
     },
     {
       "title": "風邪薬でも咳止めでも治らない長引く咳､実は風邪の後遺症じゃなかった? 研究で判明｢咳喘息｣｢後鼻漏｣とは【医師解説】 | ライフ | 東洋経済オンライン",
