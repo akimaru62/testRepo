@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:47:43.552413+00:00",
+  "generated_at": "2026-12-07T18:06:09.479104+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8246,9 +8246,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Jensen Huang Says Quiet Part Out Loud: In Silicon Valley, Laws Are Optional",
+      "link": "https://www.techpolicy.press/jensen-huang-says-quiet-part-out-loud-in-silicon-valley-laws-are-optional/",
+      "summary": "Article URL: https://www.techpolicy.press/jensen-huang-says-quiet-part-out-loud-in-silicon-valley-laws-are-optional/\nComments URL: https://news.ycombinator.com/item?id=50797974\nPoints: 16\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T17:37:37+00:00"
+    },
+    {
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "link": "https://news.ycombinator.com/item?id=50797973",
+      "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" in 25 minutes.They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin.It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn't seem all that far fetched when looking 5-10 years into the future) what's the point in learning these things?If someone like me is looking to build skills that they hope will be marketable in the future, what are we supposed to focus on now? How are we supposed to know what won't just be made obsolete by a smarter computer?The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them. I learned about time zones, handling offline + syncing across devices, indexedDB, matching up state across tabs, web locks, lots of cool tech and it was all interesting and fun, but I was also hoping these skills I spent time on would contribute to a career down the road.Now I'm not so sure. And I don't know what to focus on next. I like learning, but I also need to make money to survive. Do I start a poop scooping business or something?How am I supposed to know what to invest my time into career-wise when things are changing so quickly?\n\nComments URL: https://news.ycombinator.com/item?id=50797973\nPoints: 20\n# Comments: 12",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T17:37:36+00:00"
+    },
     {
       "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
       "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
@@ -8266,12 +8286,36 @@
       "published": "2026-12-07T17:30:00+00:00"
     },
     {
+      "title": "This Month in Ladybird – November 2026",
+      "link": "https://ladybird.org/newsletter/2026-11-30/",
+      "summary": "Article URL: https://ladybird.org/newsletter/2026-11-30/\nComments URL: https://news.ycombinator.com/item?id=50797630\nPoints: 14\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T17:10:00+00:00"
+    },
+    {
+      "title": "Berkshire Hathaway Busted for Gas Price Manipulation the Day Warren Buffett Died",
+      "link": "https://www.thebignewsletter.com/p/warren-buffett-was-caught-manipulating",
+      "summary": "Article URL: https://www.thebignewsletter.com/p/warren-buffett-was-caught-manipulating\nComments URL: https://news.ycombinator.com/item?id=50797568\nPoints: 47\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T17:05:07+00:00"
+    },
+    {
       "title": "Converge (YC S23) is hiring a product engineer (NYC)",
       "link": "https://www.runconverge.com/careers/product-engineer",
       "summary": "Article URL: https://www.runconverge.com/careers/product-engineer\nComments URL: https://news.ycombinator.com/item?id=50797518\nPoints: 0\n# Comments: 0",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-07T17:01:25+00:00"
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/\nComments URL: https://news.ycombinator.com/item?id=50797510\nPoints: 26\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T17:00:54+00:00"
     },
     {
       "title": "国際関係,バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」について公表しました。",
