@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:05:21.318206+00:00",
+  "generated_at": "2026-12-07T10:19:02.303651+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8114,6 +8114,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8140,6 +8144,62 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T11:00:00+00:00"
+    },
+    {
+      "title": "西日本は大雨突風注意　８日まで前線停滞―気象庁",
+      "link": "https://www.jiji.com/jc/article?k=2026120700766&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T10:18:58.657937+00:00"
+    },
+    {
+      "title": "【独自】公明、消費税法案反対へ",
+      "link": "https://www.jiji.com/jc/article?k=2026120700780&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T10:18:58.657911+00:00"
+    },
+    {
+      "title": "駅突き落とし事件に遺憾の意　「反日教育ない」―中国外務省",
+      "link": "https://www.jiji.com/jc/article?k=2026120700759&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T10:18:58.657900+00:00"
+    },
+    {
+      "title": "【独自】公明党は消費税減税法案に反対する方向で最終調整に入った",
+      "link": "https://www.jiji.com/jc/article?k=2026120700775&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T10:18:58.657866+00:00"
+    },
+    {
+      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?",
+      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "summary": "“My husband received $5,000, but I believe the rest of his family received more.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-07T10:15:00+00:00"
+    },
+    {
+      "title": "Stock Market Today: Tech Stocks Dominate First Extended Trading Session",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main",
+      "summary": "Nvidia shares drop premarket; bitcoin regains ground but remains below $50,000",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T10:08:32+00:00"
+    },
+    {
+      "title": "U.S. Stock Indexes Steady as 23-Hour Trade Arrives",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
+      "summary": "U.S. stock indexes steadied though concerns around Nvidia’s uncertain role at the center of the artificial-intelligence ecosystem dragged sentiment.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T10:04:00+00:00"
     },
     {
       "title": "Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million — in just 7 weeks",
@@ -8428,6 +8488,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-07T07:18:12.309780+00:00"
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "summary": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html\nComments URL: https://news.ycombinator.com/item?id=50792109\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T07:08:03+00:00"
     },
     {
       "title": "単身高齢女性の貧困を防ぐ政策は何か…夫と離別した女性の51％は年100万円未満の低年金 | 政治・経済・投資 | 東洋経済オンライン",
