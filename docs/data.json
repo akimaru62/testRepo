@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:22:58.801345+00:00",
+  "generated_at": "2026-12-07T03:37:11.906762+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8014,9 +8014,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "個人向け国債「プラス」販売開始　マンション管理組合も購入可能に",
+      "link": "https://www.asahi.com/articles/ASVD70T5ZVD7ULFA01YM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-07T03:37:08.052091+00:00"
+    },
     {
       "title": "国内ラッコ、大阪にも　アラスカで保護、４頭お披露目―海遊館",
       "link": "https://www.jiji.com/jc/article?k=2026120700125&g=soc&m=rss",
@@ -8042,12 +8054,44 @@
       "published": "2026-12-07T03:22:53.021834+00:00"
     },
     {
+      "title": "Asian Currencies Mixed as Traders Digest U.S. Jobs Report",
+      "link": "https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904?mod=rss_markets_main",
+      "summary": "Asian currencies were mixed against the dollar, as traders digest the U.S. jobs report released last Friday.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T03:22:00+00:00"
+    },
+    {
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "link": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "summary": "Article URL: https://www.cnas.org/publications/reports/sovereign-agents\nComments URL: https://news.ycombinator.com/item?id=50790538\nPoints: 8\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T03:10:45+00:00"
+    },
+    {
+      "title": "Wall Street begins 23-hour trading",
+      "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+      "summary": "Start of US stock exchange activity moves up to Asia morning",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T03:09:20+00:00"
+    },
+    {
       "title": "｢もう自分のことなど気にしていないのでは｣離れて暮らす子どもに何度も電話してしまう親を襲う《心の老い》の切実 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/965372?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "年齢を重ねると､心にもさまざまな｢老い｣の兆しが現れます。意欲が湧かず無気力になる｢枯渇型｣だけでなく､些細なことが不安でたまらなくなる｢過敏型｣も。心のエネルギーが減ることで広がる悪循環､そのきっ…",
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-07T03:00:00+00:00"
+    },
+    {
+      "title": "Enough with the Implausible 'Alice Huang Might Not Be a Spy' Spin",
+      "link": "https://www.nationalreview.com/corner/enough-with-the-implausible-alice-huang-might-not-be-a-spy-spin",
+      "summary": "Article URL: https://www.nationalreview.com/corner/enough-with-the-implausible-alice-huang-might-not-be-a-spy-spin\nComments URL: https://news.ycombinator.com/item?id=50790478\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T02:59:43+00:00"
     },
     {
       "title": "パチンコ店 大手と中小で格差顕著",
@@ -8096,6 +8140,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-07T02:24:29.459684+00:00"
+    },
+    {
+      "title": "The Proof in the Code",
+      "link": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+      "summary": "Article URL: https://www.quantabooks.org/books/the-proof-in-the-code/\nComments URL: https://news.ycombinator.com/item?id=50790124\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T02:03:46+00:00"
     },
     {
       "title": "私鉄駅員への暴力減 対策効果か",
