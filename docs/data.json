@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:19:46.712427+00:00",
+  "generated_at": "2026-12-07T14:33:17.832273+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8190,6 +8190,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8202,12 +8206,28 @@
       "published": "2026-12-07T17:00:00+00:00"
     },
     {
+      "title": "万博バスを販売のEVMJ社 破産へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-07T14:21:36+00:00"
+    },
+    {
       "title": "出産単価、５０万円台半ばに　現金給付は１０万円未満―厚労省方針",
       "link": "https://www.jiji.com/jc/article?k=2026120700972&g=soc&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-07T14:19:42.718005+00:00"
+    },
+    {
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "link": "https://news.ycombinator.com/item?id=50795410",
+      "summary": "This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach.According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses.What caught my attention was this statement regarding DoorDash's disclosure:DoorDash advised that they had shut down the unauthorised access and had \"directly notified affected users as required\".I've searched my email history and found no such notification from DoorDash.Curious how many others on HN received their first notification of this breach from HIBP rather than DoorDash itself.Also curious how much legal latitude companies have in determining which affected users qualify for direct notification under the \"as required\" language.\n\nComments URL: https://news.ycombinator.com/item?id=50795410\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T14:06:55+00:00"
     },
     {
       "title": "Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist",
@@ -8240,6 +8260,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-07T13:49:00+00:00"
+    },
+    {
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "link": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "summary": "Article URL: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era\nComments URL: https://news.ycombinator.com/item?id=50795092\nPoints: 8\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T13:37:15+00:00"
     },
     {
       "title": "Technology Is Enabling an Always-On Economy",
