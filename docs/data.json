@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:47:45.662060+00:00",
+  "generated_at": "2026-12-07T06:12:20.283335+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8054,9 +8054,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米、日本のパトリオット増産拒否か　国内備蓄を優先",
+      "link": "https://www.jiji.com/jc/article?k=2026120700472&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T06:12:15.097708+00:00"
+    },
+    {
+      "title": "Arrival of Extended U.S. Trading Lands to Much Fanfare, Little Action in Asia",
+      "link": "https://www.wsj.com/finance/stocks/arrival-of-extended-u-s-trading-lands-to-much-fanfare-little-action-in-asia-8cba6998?mod=rss_markets_main",
+      "summary": "Brokers expect most of the action in extended hours to be concentrated on high-end tech counters such as Nvidia and Tesla, which are popular with Asian investors.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T06:02:00+00:00"
+    },
+    {
+      "title": "コール市場残高（11月）",
+      "link": "http://www.boj.or.jp/statistics/market/short/call/call.xlsx",
+      "summary": "",
+      "source": "日本銀行",
+      "category": "公的機関",
+      "published": "2026-12-07T06:00:00+00:00"
+    },
+    {
+      "title": "Standard Chartered Suffers Digital Banking Outages Amid Cybersecurity Upgrade",
+      "link": "https://www.wsj.com/finance/banking/standard-chartered-suffers-digital-banking-outages-amid-cybersecurity-upgrade-12394416?mod=rss_markets_main",
+      "summary": "The London-based lender suffered disruptions to digital banking services in several markets after it moved to strengthen cybersecurity over the weekend, adding to the string of tech issues at major companies.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T06:00:00+00:00"
+    },
     {
       "title": "野党党首、組閣完了を報告　近く信任投票、ネタニヤフ氏退陣も―イスラエル",
       "link": "https://www.jiji.com/jc/article?k=2026120700118&g=int&m=rss",
