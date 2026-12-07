@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:07:34.825658+00:00",
+  "generated_at": "2026-12-07T12:24:49.235933+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8150,6 +8150,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8162,12 +8166,76 @@
       "published": "2026-12-07T17:00:00+00:00"
     },
     {
+      "title": "そあいさん、若手研究者にエール　ノーベル受賞者が記者会見",
+      "link": "https://www.jiji.com/jc/article?k=2026120700873&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T12:24:44.405065+00:00"
+    },
+    {
+      "title": "上海市トップに張国清副首相　前任者の規律違反で―中国",
+      "link": "https://www.jiji.com/jc/article?k=2026120700879&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T12:24:44.405056+00:00"
+    },
+    {
+      "title": "労組系団体、２６年にもパーティー　国民民主議員が手配",
+      "link": "https://www.jiji.com/jc/article?k=2026120700872&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T12:24:44.405046+00:00"
+    },
+    {
+      "title": "ＡＩ活用、制度設計の前提に　政府、医療・建設で数値目標―改革原則",
+      "link": "https://www.jiji.com/jc/article?k=2026120700887&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T12:24:44.405010+00:00"
+    },
+    {
+      "title": "西武HD、個人情報286万件漏洩　パスモが不正利用される恐れも",
+      "link": "https://www.asahi.com/articles/ASVD73RWPVD7ULFA025M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-07T12:24:44.069745+00:00"
+    },
+    {
+      "title": "Tesla’s stock slides as SpaceX merger talks are called off",
+      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+      "summary": "Elon Musk had been seeking to join his two major companies.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-07T12:11:00+00:00"
+    },
+    {
+      "title": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
+      "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+      "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-07T12:06:00+00:00"
+    },
+    {
       "title": "Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
       "link": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
       "summary": "“It’s very difficult for plus-size retailers to capture that demand when people are changing sizes so rapidly,” one analyst says.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-07T12:00:00+00:00"
+    },
+    {
+      "title": "Tesla and SpaceX end talks over blockbuster merger",
+      "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "summary": "Elon Musk’s companies failed to agree on terms including valuation",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T11:59:01+00:00"
     },
     {
       "title": "Tesla and SpaceX end merger talks",
@@ -8939,6 +9007,14 @@
     },
     {
       "title": "Greg Brockman: OpenAI’s leader-in-waiting",
+      "link": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8?syn-25a6b1a6=1",
+      "summary": "The pragmatic engineer has stepped out of Sam Altman’s shadow and is tasked with bringing discipline and focus before IPO",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T05:00:15+00:00"
+    },
+    {
+      "title": "Greg Brockman steps out of Altman’s shadow at OpenAI",
       "link": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8?syn-25a6b1a6=1",
       "summary": "The pragmatic engineer has stepped out of Sam Altman’s shadow and is tasked with bringing discipline and focus before IPO",
       "source": "Financial Times",
