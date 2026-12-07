@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:24:33.214701+00:00",
+  "generated_at": "2026-12-07T02:35:37.695374+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7998,6 +7998,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8032,6 +8036,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-07T02:02:42+00:00"
+    },
+    {
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html\nComments URL: https://news.ycombinator.com/item?id=50790089\nPoints: 14\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T01:58:58+00:00"
     },
     {
       "title": "カルビー 就活生限定ファンミ開催",
@@ -8728,6 +8740,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-06T20:21:36+00:00"
+    },
+    {
+      "title": "John Scalzi – Five Years a Church Owner",
+      "link": "https://whatever.scalzi.com/2026/12/06/five-years-a-church-owner/",
+      "summary": "Article URL: https://whatever.scalzi.com/2026/12/06/five-years-a-church-owner/\nComments URL: https://news.ycombinator.com/item?id=50787271\nPoints: 26\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T20:16:22+00:00"
     },
     {
       "title": "Learnings from running an LLM honeypot network",
