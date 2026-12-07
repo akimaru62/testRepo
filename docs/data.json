@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:18:42.110709+00:00",
+  "generated_at": "2026-12-07T15:33:20.744779+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8206,6 +8206,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8216,6 +8220,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "title": "Natural Gas Falls as Traders Evaluate Weather Outlook",
+      "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-higher-u-s-supplies-c3f2aeab?mod=rss_markets_main",
+      "summary": "Natural gas futures dropped as the market evaluated the risk of severe winter weather hitting the U.S. and spurring a sudden rush in demand.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T15:29:00+00:00"
+    },
+    {
+      "title": "Dollar Expected to Lose Steam",
+      "link": "https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904?mod=rss_markets_main",
+      "summary": "The dollar remained near recent highs, but change is in the air. Markets expect a Fed hike, but support for the dollar based on rate differentials is fading, Corpay’s Karl Schamotta wrote.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T15:29:00+00:00"
+    },
+    {
+      "title": "Gold Remains Above $3,800 an Ounce, With Fed Meeting in Focus",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main",
+      "summary": "Gold prices were little changed in afternoon trading, with futures in New York rising 0.6%, as investors await the Fed’s rate decision for more clues on the policy ​path ahead.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T15:21:00+00:00"
     },
     {
       "title": "CoreWeave Secures Financing to Fund Backlog Through 2027",
