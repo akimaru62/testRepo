@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:14:07.531227+00:00",
+  "generated_at": "2026-12-07T00:44:05.322864+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7966,9 +7966,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "国債金利情報(令和8年12月4日)",
+      "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-07T00:30:00+00:00"
+    },
     {
       "title": "「保護司」社会全体で支援　担い手確保へ改正法施行",
       "link": "https://www.jiji.com/jc/article?k=2026120600180&g=pol&m=rss",
@@ -8000,6 +8012,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-07T00:06:21+00:00"
+    },
+    {
+      "title": "Data centers in space don't work",
+      "link": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+      "summary": "Article URL: https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/\nComments URL: https://news.ycombinator.com/item?id=50789257\nPoints: 61\n# Comments: 51",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T00:02:37+00:00"
     },
     {
       "title": "結婚の予定は? 残業は大丈夫? 採用面接でつい口にしがちな｢NG質問｣を｢OK質問｣に変える\"絶妙な言い換え\"のコツ | キャリア・教育 | 東洋経済オンライン",
@@ -8056,6 +8076,14 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-06T23:50:00+00:00"
+    },
+    {
+      "title": "\"ARR\" Stands for \"Fraud\"",
+      "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html\nComments URL: https://news.ycombinator.com/item?id=50789142\nPoints: 23\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T23:45:32+00:00"
     },
     {
       "title": "管理人室の現金なくなる　４９歳男を強盗殺人容疑で再逮捕へ―駐輪場刺殺・福岡県警",
@@ -8136,6 +8164,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-06T23:00:00+00:00"
+    },
+    {
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+      "summary": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/\nComments URL: https://news.ycombinator.com/item?id=50788834\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T22:59:51+00:00"
     },
     {
       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
@@ -8573,6 +8609,14 @@
       "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
       "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
       "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/\nComments URL: https://news.ycombinator.com/item?id=50786310\nPoints: 4\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T18:38:33+00:00"
+    },
+    {
+      "title": "Robotic dog designed to scare off bears",
+      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/\nComments URL: https://news.ycombinator.com/item?id=50786310\nPoints: 34\n# Comments: 42",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-06T18:38:33+00:00"
