@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:36:35.342152+00:00",
+  "generated_at": "2026-12-07T08:47:38.848836+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8090,6 +8090,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8116,6 +8120,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T11:00:00+00:00"
+    },
+    {
+      "title": "「具体的な成果求めず」関経連・松本会長　20日からの関西訪中団で",
+      "link": "https://www.asahi.com/articles/ASVD72PKXVD7PLFA003M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-07T08:47:33.169663+00:00"
     },
     {
       "title": "Dollar Trades Flat as Investors Await Fed Rate Meeting This Week",
@@ -8348,6 +8360,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-07T06:00:00+00:00"
+    },
+    {
+      "title": "Quantifying the Mathocalypse",
+      "link": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
+      "summary": "Article URL: https://defensesindepth.bio/quantifying-the-mathocalypse/\nComments URL: https://news.ycombinator.com/item?id=50791555\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T05:41:56+00:00"
     },
     {
       "title": "野党党首、組閣完了を報告　近く信任投票、ネタニヤフ氏退陣も―イスラエル",
