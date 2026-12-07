@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:24:49.235933+00:00",
+  "generated_at": "2026-12-07T12:37:33.045568+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8154,6 +8154,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8164,6 +8168,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "title": "Glencore Lifts Earnings View for Trading Unit on Boost From Volatile Energy Market",
+      "link": "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=rss_markets_main",
+      "summary": "The miner said it now expects full-year adjusted earnings from its marketing and trading division to exceed $5.5 billion, previously expecting $5 billion.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T12:32:00+00:00"
+    },
+    {
+      "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
+      "link": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
+      "summary": "Plus, what Wednesday’s Fed decision could tell us about interest rates in 2027, what a 23-hour trading day means for investors, and how to process Tesla and SpaceX’s called-off M&amp;A talks.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-07T12:31:00+00:00"
+    },
+    {
+      "title": "テスラとSpaceX合併協議打ち切り",
+      "link": "https://news.yahoo.co.jp/pickup/6605409?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-07T12:27:50+00:00"
     },
     {
       "title": "そあいさん、若手研究者にエール　ノーベル受賞者が記者会見",
@@ -8204,6 +8232,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-07T12:24:44.069745+00:00"
+    },
+    {
+      "title": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
+      "link": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
+      "summary": "Bitcoin pulled back from a fresh two-year low hit over the weekend and analysts are looking at what’s next, as well as its relation to the S&amp;P 500.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-07T12:23:00+00:00"
     },
     {
       "title": "Tesla’s stock slides as SpaceX merger talks are called off",
