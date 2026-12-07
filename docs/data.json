@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:47:38.848836+00:00",
+  "generated_at": "2026-12-07T09:07:41.636930+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8094,6 +8094,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8122,12 +8126,36 @@
       "published": "2026-12-07T11:00:00+00:00"
     },
     {
+      "title": "麻生コンクリートの規格外品、福岡市の学校基礎に　構造部判明初めて",
+      "link": "https://www.asahi.com/articles/ASVD7265FVD7TIPE001M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-07T09:07:36.450247+00:00"
+    },
+    {
+      "title": "Gold Above $3,800 an Ounce Ahead of Fed Meeting",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main",
+      "summary": "Gold prices rose, so too did silver futures, as focus remained on Wednesday’s Federal Reserve meeting and developments across AI-related equities and cryptocurrencies.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T08:48:00+00:00"
+    },
+    {
       "title": "「具体的な成果求めず」関経連・松本会長　20日からの関西訪中団で",
       "link": "https://www.asahi.com/articles/ASVD72PKXVD7PLFA003M.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-07T08:47:33.169663+00:00"
+    },
+    {
+      "title": "European Gas Prices Fall on Higher U.S. Supplies",
+      "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-higher-u-s-supplies-c3f2aeab?mod=rss_markets_main",
+      "summary": "European natural-gas prices fell and remained below 80 euros a megawatt-hour as rising U.S. supply eased concerns over winter shortages.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T08:45:00+00:00"
     },
     {
       "title": "Dollar Trades Flat as Investors Await Fed Rate Meeting This Week",
@@ -8520,6 +8548,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-07T04:07:05.936841+00:00"
+    },
+    {
+      "title": "The landmark 35-hour working week deal that is a ‘beacon’ for German industry",
+      "link": "https://www.ft.com/content/a42fa967-73ae-47e3-bf9c-f6e9a8d30624?syn-25a6b1a6=1",
+      "summary": "The move marks a break with decades of collective bargaining over labour conditions",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T04:00:02+00:00"
     },
     {
       "title": "Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired",
