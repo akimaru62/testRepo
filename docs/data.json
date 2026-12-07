@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:57:42.068919+00:00",
+  "generated_at": "2026-12-07T01:13:54.514030+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -7974,9 +7974,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "松山英樹は１５位　ツアー外大会、ウッズ１９位―米男子ゴルフ",
+      "link": "https://www.jiji.com/jc/article?k=2026120700203&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T01:13:47.204563+00:00"
+    },
+    {
+      "title": "モンゴルとの租税条約の締結交渉を開始します",
+      "link": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/261207mn.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-07T01:00:00+00:00"
+    },
+    {
+      "title": "Nikkei Rises 1.0%; Chip Stocks Lead Gains",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a?mod=rss_markets_main",
+      "summary": "Japanese stocks were higher, recovering from Friday’s sharp losses despite U.S. economic uncertainty following weak U.S. jobs data.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T00:59:00+00:00"
+    },
     {
       "title": "Oil Flat; Risk-Off Tone Likely Weighing on Sentiment",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-risk-off-tone-likely-weighing-on-sentiment-12ba90fe?mod=rss_markets_main",
