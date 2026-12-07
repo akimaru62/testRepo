@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:33:07.413974+00:00",
+  "generated_at": "2026-12-07T10:47:45.177819+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8122,6 +8122,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8150,6 +8154,22 @@
       "published": "2026-12-07T11:00:00+00:00"
     },
     {
+      "title": "農家に売り上げの5.4%給付　消費減税に伴う支援策　高市氏が表明",
+      "link": "https://www.asahi.com/articles/ASVD73FQ6VD7ULFA022M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-07T10:47:40.588339+00:00"
+    },
+    {
+      "title": "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
+      "link": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
+      "summary": "Goldman Sachs thinks $1 trillion dollar buyback years  will become the new norm for the S&amp;P 500 and investors will increasingly focus on those corporates with the robust cash flow to  conduct them",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-07T10:38:00+00:00"
+    },
+    {
       "title": "【独自】消費減税法案、参院でも反対へ　公明最終調整",
       "link": "https://www.jiji.com/jc/article?k=2026120700780&g=pol&m=rss",
       "summary": "",
@@ -8166,12 +8186,28 @@
       "published": "2026-12-07T10:33:02.029409+00:00"
     },
     {
+      "title": "Amazon backs founder Bezos’s Blue Origin at $140bn valuation",
+      "link": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3?syn-25a6b1a6=1",
+      "summary": "Rocket company raises additional $10bn in push to challenge SpaceX’s dominance of launch market",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T10:30:04+00:00"
+    },
+    {
       "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
       "link": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?mod=rss_markets_main",
       "summary": "Growing competition and sky-high valuations leave the industry’s biggest names little room for error.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-07T10:30:00+00:00"
+    },
+    {
+      "title": "Nvidia shares fall 3.5% in pre-market trading after delay to quarterly report",
+      "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+      "summary": "Chipmaker’s decline puts pressure on tech stocks in first extended pre-market session for Wall Street exchanges",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T10:28:46+00:00"
     },
     {
       "title": "西日本は大雨突風注意　８日まで前線停滞―気象庁",
@@ -8316,6 +8352,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-07T09:23:25.723311+00:00"
+    },
+    {
+      "title": "China touts stealth fighters and humanoid robots at Zhuhai air show",
+      "link": "https://www.ft.com/content/a0fe7fae-3a7a-45b3-ac22-cae3a2c074e6?syn-25a6b1a6=1",
+      "summary": "Beijing’s biennial showcase of military tech aims to demonstrate military ambitions and deter rivals",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T09:17:32+00:00"
     },
     {
       "title": "麻生コンクリートの規格外品、福岡市の学校基礎に　構造部判明初めて",
@@ -334291,6 +334335,14 @@
       "source": "ロイター",
       "category": "報道機関",
       "published": "2024-03-13T12:52:36+00:00"
+    },
+    {
+      "title": "RHBC.KL - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBad001REdJU1Fuc25EM1p2NmgzN0RseEJOeEpqeF90MktSMTVlSmwyeUFieTVpRDlpUVMtRzl6czhsSUZtNGtyMjBhUlNSdjktc3VXSkNpQmlFZldjNXZQSFJwbUsxQUpvYmFVRk13?oc=5",
+      "summary": "RHBC.KL&nbsp;&nbsp;Reuters",
+      "source": "ロイター",
+      "category": "報道機関",
+      "published": "2024-03-13T08:32:40+00:00"
     },
     {
       "title": "PDN.CHA - Reuters",
