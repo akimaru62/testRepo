@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:33:05.831589+00:00",
+  "generated_at": "2026-12-07T11:47:15.676307+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8138,6 +8138,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8148,6 +8152,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "title": "西武HD、不正アクセスで個人情報286万件漏洩　パスモの番号も",
+      "link": "https://www.asahi.com/articles/ASVD73RWPVD7ULFA025M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-07T11:47:11.989223+00:00"
+    },
+    {
+      "title": "Sterling’s Main Influences Likely U.S. Fed Rate Meeting, Global Risk Tone",
+      "link": "https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904?mod=rss_markets_main",
+      "summary": "Sterling rose against the dollar and Monex said the Federal Reserve’s interest rate meeting on Wednesday and wider risk sentiment could be the main drivers..",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T11:44:00+00:00"
     },
     {
       "title": "Weighing U.S. Jobs Data and the Labor Supply",
