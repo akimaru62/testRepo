@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:07:33.977016+00:00",
+  "generated_at": "2026-12-07T08:25:14.547063+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8082,6 +8082,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8110,11 +8114,107 @@
       "published": "2026-12-07T11:00:00+00:00"
     },
     {
+      "title": "高市首相「邦人保護に全力」　北海道新聞記者拘束巡り",
+      "link": "https://www.jiji.com/jc/article?k=2026120700547&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T08:25:09.481444+00:00"
+    },
+    {
+      "title": "軍事用人型ロボ初披露　新型無人機も―中国・珠海航空ショー",
+      "link": "https://www.jiji.com/jc/article?k=2026120700650&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T08:25:09.481433+00:00"
+    },
+    {
+      "title": "「無人機空母」就役へ　台湾作戦を想定―中国",
+      "link": "https://www.jiji.com/jc/article?k=2026120700660&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T08:25:09.481418+00:00"
+    },
+    {
+      "title": "「情報」拡充、コマ数調整可能に　次期指導要領の答申案示す―教科書精選し「余白」・中教審",
+      "link": "https://www.jiji.com/jc/article?k=2026120700540&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T08:25:09.481405+00:00"
+    },
+    {
+      "title": "米司法省、アリス・フアン氏捜査　無登録で外国政府代理か―報道",
+      "link": "https://www.jiji.com/jc/article?k=2026120700636&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T08:25:09.481390+00:00"
+    },
+    {
+      "title": "高市首相、文科相罷免を否定　関氏「補助金の話せず」―政治資金パーティー問題",
+      "link": "https://www.jiji.com/jc/article?k=2026120700300&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T08:25:09.481362+00:00"
+    },
+    {
+      "title": "LINEでAI新サービス　「物知りな友達」が旅行プラン作成も",
+      "link": "https://www.asahi.com/articles/ASVD72CL1VD7ULFA01BM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-07T08:25:09.188759+00:00"
+    },
+    {
+      "title": "European Indexes Largely Fall as AI Stocks Weaken",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a?mod=rss_markets_main",
+      "summary": "Japanese stocks were higher, recovering from Friday’s sharp losses despite U.S. economic uncertainty following weak U.S. jobs data.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T08:23:00+00:00"
+    },
+    {
+      "title": "Bitcoin Rises as AI Companies Seek to Ease Encryption Fears",
+      "link": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_markets_main",
+      "summary": "Bitcoin recovered after OpenAI and Anthropic sought to ease concerns over newly discovered weaknesses in cryptography that have rattled digital-asset markets.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T08:09:00+00:00"
+    },
+    {
+      "title": "玩具市場が好調 キダルト需要とは",
+      "link": "https://news.yahoo.co.jp/pickup/6605374?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-07T08:06:46+00:00"
+    },
+    {
       "title": "バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」の公表について",
       "link": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261207a.htm",
       "summary": "",
       "source": "日本銀行",
       "category": "公的機関",
+      "published": "2026-12-07T08:00:00+00:00"
+    },
+    {
+      "title": "エヌビディア騒動のカギを握るアリス･フアンの｢夫｣　中国史上最大級の金融詐欺､資産140億円､巨大データセンター… | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966898?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "それは中国史上最大級の金融詐欺事件の1つだった。上海の通信機器メーカー「斐訊（フィコム）」は、魅力的なうたい文句で無線ルーターを販売していた。「60ドルでルーターを購入し、金融アプリをダウンロードす…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-07T08:00:00+00:00"
+    },
+    {
+      "title": "｢引き分け｣に終わった台湾統一地方選挙が示す28年総統選への焦点…｢洋流｣ブームと野党連合のせめぎ合いを徹底分析 | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966890?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "台湾の統一地方選挙が閉幕し､｢洋流｣ブームや野党連合の巻き返しなど新たな政治潮流が台頭しました。民進党､国民党､民衆党が繰り広げた激戦の果てに5分5分の拮抗が生まれ､28年総統選への布石となる今､そ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
       "published": "2026-12-07T08:00:00+00:00"
     },
     {
@@ -8124,6 +8224,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-07T07:35:00.645307+00:00"
+    },
+    {
+      "title": "The Nvidia Trainwreck",
+      "link": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
+      "summary": "Article URL: https://www.youtube.com/watch?v=e0gg-QU7tTo\nComments URL: https://news.ycombinator.com/item?id=50792257\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T07:28:53+00:00"
     },
     {
       "title": "Bitcoin Rallies as AI Companies Seek to Ease Encryption Fears",
@@ -8308,6 +8416,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-07T05:00:24+00:00"
+    },
+    {
+      "title": "Greg Brockman: OpenAI’s leader-in-waiting",
+      "link": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8?syn-25a6b1a6=1",
+      "summary": "The pragmatic engineer has stepped out of Sam Altman’s shadow and is tasked with bringing discipline and focus before IPO",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T05:00:15+00:00"
     },
     {
       "title": "The bond yield that rules the world",
