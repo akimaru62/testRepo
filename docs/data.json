@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:05:47.303651+00:00",
+  "generated_at": "2026-12-07T14:19:46.712427+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8186,6 +8186,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8196,6 +8200,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "title": "出産単価、５０万円台半ばに　現金給付は１０万円未満―厚労省方針",
+      "link": "https://www.jiji.com/jc/article?k=2026120700972&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-07T14:19:42.718005+00:00"
+    },
+    {
+      "title": "Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist",
+      "link": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_markets_main",
+      "summary": "Bitcoin pared earlier gains Monday after recovering some of its recent losses as artificial-intelligence companies OpenAI and Anthropic sought to ease concerns.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T14:05:00+00:00"
     },
     {
       "title": "CoreWeave Seeks Nearly $3 Billion in Stock-and-Warrant Offering",
