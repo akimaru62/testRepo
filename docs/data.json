@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:33:15.758911+00:00",
+  "generated_at": "2026-12-07T21:47:34.183955+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8302,9 +8302,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Nvidia shares fall 6% after delay to quarterly report",
+      "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+      "summary": "Chipmaker’s declines put pressure on US tech stocks",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T21:34:36+00:00"
+    },
     {
       "title": "〈猶予はあと2日〉エヌビディア報告書遅延でわかった｢重大欠陥｣､台湾を｢再調査｣も…不正輸出は日本も踏み台に | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966933?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -8344,6 +8356,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-07T21:24:00+00:00"
+    },
+    {
+      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\nComments URL: https://news.ycombinator.com/item?id=50800830\nPoints: 8\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T21:20:41+00:00"
     },
     {
       "title": "最優秀賞に広島・徳島の生徒ら　新聞コンクール入選作発表―協会",
