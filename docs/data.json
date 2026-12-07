@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:33:28.259314+00:00",
+  "generated_at": "2026-12-07T22:47:34.759041+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8322,6 +8322,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8354,6 +8358,70 @@
       "link": "https://toyokeizai.net/articles/-/966857?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "12月4日から公開中の映画｢VIVANT｣。大ヒットスタートを切った本作が､ドラマよりはるかに面白いと言える｢3つのポイント｣とは？",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-07T22:00:00+00:00"
+    },
+    {
+      "title": "昔からのシステムが“足かせ“に　マクロミル「システム刷新」、途中で“方針大転換“もうまくいったワケ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news052.html",
+      "summary": "アンケート大手のマクロミルが、中核システムの刷新に取り組んでいる。当初は「全面刷新」を予定していたが、途中で方針を変更した。20年分に及ぶという「技術負債」をどう返そうとしているのか。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-07T22:00:00+00:00"
+    },
+    {
+      "title": "「KPIは睡眠時間」──オードリー・タンに聞く、日本企業の生産性が上がらない根本原因",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news039.html",
+      "summary": "生産性の低さが指摘されている日本。人口減少が追い打ちをかける中で、現状を打開するためには、どうしたらいいのか。企業はAIをどのように使いこなしていくべきなのか。オードリー・タンさんに聞いた。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-07T22:00:00+00:00"
+    },
+    {
+      "title": "数百ページの調査資料を「数分でパワポ化」　矢野経済が「レポート1400冊をAI化」したワケ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news036.html",
+      "summary": "数百ページに及ぶ市場調査レポートを読み込み、要点を抜き出してPowerPoint（パワーポイント）にまとめるだけで数日が消える──。経営企画や新規事業開発の現場で繰り返されてきた「調査の苦役」を、生成AIが一変させようとしている。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-07T22:00:00+00:00"
+    },
+    {
+      "title": "1人1万6000円「バスで回転ずし」予約殺到、なぜ？　体験を支えるシステムの数々がすごかった",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news006.html",
+      "summary": "レストランバスを活用した動く回転ずし「スシバス」が話題だ。この人気の裏には、最小限のオペレーションで回せる工夫や、予約システムの活用があった。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-07T22:00:00+00:00"
+    },
+    {
+      "title": "日程調整「3時間→1時間」に　Anthropic日韓“1人広報”が明かすClaude実践術",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news021.html",
+      "summary": "米ナスダック上場を果たした生成AI大手Anthropicで、日本と韓国の広報を1人で担う寒田美緒氏。ZoomやSlackでも1人広報を立ち上げた経験を持つ同氏に、少人数チームでのClaude実践術を聞いた。3時間かかっていた日程調整を1時間以内に短縮した自動化ノウハウや、「アイデア出しの拡張より苦手業務の自動化から始めるべき」という鉄則、AI時代でも人間が担うべき判断の境界線に迫る。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-07T22:00:00+00:00"
+    },
+    {
+      "title": "レゾナック社長「社員にとって、僕の経歴は気持ち悪い」　“よそ者社長“が会社を変えた、その秘訣",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news019.html",
+      "summary": "経営統合からわずか数年で、官僚的だった組織が自律的な集団へ変貌した。レゾナック・ホールディングスの高橋秀仁社長が実践した、文化改革の裏側に迫る。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-07T22:00:00+00:00"
+    },
+    {
+      "title": "サービスを止めるな！　「東京アプリ」開発陣が語る、“後悔しない意思決定“のこだわり",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news050.html",
+      "summary": "「東京アプリ」の次世代版開発が進行中だ。開発を手掛けるGovTech東京の井原正博CTOは、行政サービスとして「アプリを止めないための技術選定」を重視した。同氏が意思決定の背景を語った。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-07T22:00:00+00:00"
+    },
+    {
+      "title": "ガーナチョコレート担当「業務に追われる日々」　目視やExcel作業→AI導入でどう変えた？　成果は「社員50人分」",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news051.html",
+      "summary": "チョコレートの値上げを受け、付加価値の創出に挑むロッテ。しかし現場はアナログ作業に疲弊していた。作業をAIで代替できないか――ガーナチョコレート担当者が、ICT部門らとともにAIアプリ開発に挑んだ。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-07T22:00:00+00:00"
     },
