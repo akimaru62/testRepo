@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:48:05.168685+00:00",
+  "generated_at": "2026-12-07T17:04:59.079947+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8230,6 +8230,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8240,6 +8244,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "title": "How IBM automated IAM access key governance at enterprise scale",
+      "link": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/",
+      "summary": "IBM's Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in your own environment.",
+      "source": "AWS ブログ (アーキテクチャ)",
+      "category": "開発者向け",
+      "published": "2026-12-07T16:59:46+00:00"
+    },
+    {
+      "title": "Little Snitch 7 is available",
+      "link": "https://www.obdev.at/products/littlesnitch/index.html",
+      "summary": "Article URL: https://www.obdev.at/products/littlesnitch/index.html\nComments URL: https://news.ycombinator.com/item?id=50797207\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T16:35:15+00:00"
     },
     {
       "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
@@ -8290,12 +8310,28 @@
       "published": "2026-12-07T16:04:00+00:00"
     },
     {
+      "title": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
+      "link": "https://www.ft.com/content/7d72501b-97cc-4477-b9fc-5e219fd53b2c?syn-25a6b1a6=1",
+      "summary": "Support comes as supplies of US-made Patriot missiles dwindle and Russia intensifies its bombardment of Kyiv and other cities",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T16:02:54+00:00"
+    },
+    {
       "title": "Nvidia shares fall 5% after delay to quarterly report",
       "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
       "summary": "Chipmaker’s decline puts pressure on tech stocks in early trading",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-07T16:00:23+00:00"
+    },
+    {
+      "title": "AI could break Nato’s encryption sooner than feared, chief warns",
+      "link": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
+      "summary": "Mark Rutte says alliance is taking threat to its military secrets ‘extremely seriously’",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T16:00:14+00:00"
     },
     {
       "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
@@ -8768,6 +8804,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-07T12:18:03+00:00"
+    },
+    {
+      "title": "Tesla and SpaceX end talks over merger",
+      "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "summary": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-...\n\nComments URL: https://news.ycombinator.com/item?id=50794287\nPoints: 120\n# Comments: 218",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T12:12:10+00:00"
     },
     {
       "title": "Tesla’s stock slides as SpaceX merger talks are called off",
@@ -9677,6 +9721,14 @@
       "title": "The landmark 35-hour working week deal that is a ‘beacon’ for German industry",
       "link": "https://www.ft.com/content/a42fa967-73ae-47e3-bf9c-f6e9a8d30624?syn-25a6b1a6=1",
       "summary": "The move marks a break with decades of collective bargaining over labour conditions",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T04:00:02+00:00"
+    },
+    {
+      "title": "CEO of Ukraine’s biggest company: ‘We should end war and find a just peace’",
+      "link": "https://www.ft.com/content/9ce1643a-0f44-4ba9-a1c5-3bc54c98c39a?syn-25a6b1a6=1",
+      "summary": "Yuriy Ryzhenkov criticises EU for undermining aid as he battles to keep the country’s biggest company alive",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-07T04:00:02+00:00"
