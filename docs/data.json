@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:47:45.177819+00:00",
+  "generated_at": "2026-12-07T11:05:17.859987+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8126,6 +8126,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10309,6 +10313,14 @@
       "title": "Intel confirms Hyper-Threading flaw in several CPUs",
       "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
       "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m\nComments URL: https://news.ycombinator.com/item?id=50781892\nPoints: 65\n# Comments: 30",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-06T07:53:47+00:00"
+    },
+    {
+      "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+      "link": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+      "summary": "https://edc.intel.com/content/www/us/en/design/ipla/software...https://edc.intel.com/content/www/us/en/design/products/plat...https://edc.intel.com/content/www/us/en/design/products/plat...https://edc.intel.com/content/www/us/en/design/products/plat...\n\nComments URL: https://news.ycombinator.com/item?id=50781892\nPoints: 342\n# Comments: 156",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-06T07:53:47+00:00"
