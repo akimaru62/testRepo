@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:47:33.319601+00:00",
+  "generated_at": "2026-12-08T18:06:36.319835+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8638,9 +8638,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+      "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+      "summary": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock’s decline may limit any selling, according to one analyst.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-08T17:56:00+00:00"
+    },
+    {
+      "title": "Stocks Edge Higher as Tesla Continues Slide",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?mod=rss_markets_main",
+      "summary": "U.S. markets ticked higher as tech stocks staged  a tentative recovery after a two-day selloff, with Nvidia in focus ahead of a deadline to file its delayed quarterly report.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T17:54:00+00:00"
+    },
+    {
+      "title": "DOJ charges Chinese executive working on Megaspeed’s behalf of diverting Nvidia chips, with two others also accused",
+      "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+      "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-08T17:48:00+00:00"
+    },
     {
       "title": "Why the risks for a government shutdown this week are rising in Washington",
       "link": "https://www.marketwatch.com/story/why-the-risks-for-a-government-shutdown-this-week-are-rising-in-washington-ba7a7864?mod=mw_rss_topstories",
@@ -8682,6 +8714,14 @@
       "published": "2026-12-08T17:15:41+00:00"
     },
     {
+      "title": "Frank Miller, Comic Book Titan, Dies at 69",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/\nComments URL: https://news.ycombinator.com/item?id=50811152\nPoints: 34\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T17:15:28+00:00"
+    },
+    {
       "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea?",
       "link": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
       "summary": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
@@ -8704,6 +8744,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-08T17:03:55+00:00"
+    },
+    {
+      "title": "State of AI 2026 by OpenRouter",
+      "link": "https://openrouter.ai/state-of-ai/2026",
+      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026\nComments URL: https://news.ycombinator.com/item?id=50810899\nPoints: 26\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T17:00:16+00:00"
     },
     {
       "title": "金融審議会「保険制度ワーキング・グループ」（第３回）議事次第について公表しました。",
@@ -8840,6 +8888,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-08T15:54:00+00:00"
+    },
+    {
+      "title": "The dangerous idea that we can just replace someone",
+      "link": "https://neatread.net/the-dangerous-idea-that-we-can-just-replace-someone-if-they-are-not-up-to-the-expectation",
+      "summary": "Article URL: https://neatread.net/the-dangerous-idea-that-we-can-just-replace-someone-if-they-are-not-up-to-the-expectation\nComments URL: https://news.ycombinator.com/item?id=50809854\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T15:46:47+00:00"
     },
     {
       "title": "‘AI is veering off course,’ Microsoft executive says. Why this warning is different.",
