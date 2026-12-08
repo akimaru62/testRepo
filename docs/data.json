@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:47:34.671462+00:00",
+  "generated_at": "2026-12-08T11:05:23.304669+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8518,6 +8518,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8552,6 +8556,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "title": "Why Musk’s Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen",
+      "link": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=rss_markets_main",
+      "summary": "Plus, Pete Hegseth drafts a shutdown order to halt Ukraine aid and pull troops from Europe, and see what’s driving wild market swings.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T11:01:00+00:00"
+    },
+    {
+      "title": "Will Warsh Backstop the Market?",
+      "link": "https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec?mod=rss_markets_main",
+      "summary": "Plus, the job market’s November stumble, how math pays off, and has France found its Milei?",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T10:52:00+00:00"
     },
     {
       "title": "メタ、豪州で153万アカウント削除　16歳未満禁止の法施行1年",
