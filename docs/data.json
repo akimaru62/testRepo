@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:34:00.432263+00:00",
+  "generated_at": "2026-12-08T01:47:45.300121+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8366,9 +8366,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Australian Dollar Slumps on Data Showing Economy Has Slowed",
+      "link": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
+      "summary": "The Australian dollar could test its lowest levels since December 2025 after news that business conditions in November slumped to their lowest level since 2009 outside of the pandemic.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T01:40:00+00:00"
+    },
     {
       "title": "流動性供給(第467回)入札の発行予定額等",
       "link": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261208.htm",
@@ -8861,6 +8873,14 @@
       "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
       "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
       "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\nComments URL: https://news.ycombinator.com/item?id=50800830\nPoints: 8\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T21:20:41+00:00"
+    },
+    {
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\nComments URL: https://news.ycombinator.com/item?id=50800830\nPoints: 151\n# Comments: 34",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-07T21:20:41+00:00"
