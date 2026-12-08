@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:39:14.976629+00:00",
+  "generated_at": "2026-12-08T00:53:13.295758+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8350,6 +8350,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10173,6 +10177,14 @@
       "title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main",
       "summary": "Nvidia stock drops as tech dominates first extended trading session",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-07T10:08:32+00:00"
+    },
+    {
+      "title": "Stock Market News Dec. 7, 2026: Tesla Shares Slide After SpaceX Merger Talks End",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main",
+      "summary": "Nasdaq drops; Nvidia slumps at start of another testing week",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-07T10:08:32+00:00"
