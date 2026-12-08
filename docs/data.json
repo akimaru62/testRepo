@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:33:10.983436+00:00",
+  "generated_at": "2026-12-08T14:47:38.051282+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8586,6 +8586,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8620,6 +8624,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "title": "US tech stocks rise after Nvidia sparks sell-off",
+      "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+      "summary": "Wall Street gains following latest bout of volatility for AI trade",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T14:31:48+00:00"
+    },
+    {
+      "title": "Making second homes great again for billionaires",
+      "link": "https://www.ft.com/content/3934371e-5af1-456f-9e84-25d351251ac6?syn-25a6b1a6=1",
+      "summary": "DoJ attack on New York’s pied-à-terre tax carries risks for millions of ordinary homeowners",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T14:21:37+00:00"
     },
     {
       "title": "中国公船２隻が一時領海侵入　沖縄・尖閣沖",
