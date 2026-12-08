@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:12:40.863867+00:00",
+  "generated_at": "2026-12-08T00:39:14.976629+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8346,9 +8346,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "国債金利情報(令和8年12月7日)",
+      "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-08T00:30:00+00:00"
+    },
+    {
+      "title": "10月の実質賃金 10カ月連続プラス",
+      "link": "https://news.yahoo.co.jp/pickup/6605443?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-08T00:28:31+00:00"
+    },
+    {
+      "title": "Nikkei Falls 1.1%, Dragged by Electronics Makers, Trading Houses",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-falls-1-1-dragged-by-electronics-makers-trading-houses-12019405?mod=rss_markets_main",
+      "summary": "Japanese stocks were lower following declines in U.S. technology shares overnight, as concerns about high borrowing costs persist.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T00:23:00+00:00"
+    },
     {
       "title": "ＡＩ時代、変わる国算理社　「人生の場面転換」に備え―次期指導要領",
       "link": "https://www.jiji.com/jc/article?k=2026120700643&g=soc&m=rss",
@@ -8372,6 +8400,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-08T00:12:35.997617+00:00"
+    },
+    {
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "link": "https://ai-circular-economy.com/",
+      "summary": "Article URL: https://ai-circular-economy.com/\nComments URL: https://news.ycombinator.com/item?id=50802529\nPoints: 15\n# Comments: 8",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T00:08:07+00:00"
     },
     {
       "title": "で､ぶっちゃけ《AIエージェント》って何？　今さら聞けない｢超基本的な仕組み｣と｢リスク｣を専門家が平易に解説 | ライフ | 東洋経済オンライン",
