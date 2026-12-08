@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:53:13.295758+00:00",
+  "generated_at": "2026-12-08T01:06:08.303904+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8354,9 +8354,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "AIが人間の仕事をなくす時代に雇用を守る策はある。労働時間を研究してきた経済学者が教える｢週休3日制｣のメリット | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966744?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "AIやロボットが進化し続ける現代､雇用や労働時間はどのように変わるのでしょうか。週4日勤務の大規模実験をもとに､AI時代の雇用維持策を経済学の視点から探ります。私たちが未来をコントロールできる可能性…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-08T01:00:00+00:00"
+    },
+    {
+      "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+      "link": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+      "summary": "Article URL: https://github.com/FrickHazard/typescript-riemann-hypothesis\nComments URL: https://news.ycombinator.com/item?id=50802686\nPoints: 6\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T00:30:19+00:00"
+    },
     {
       "title": "国債金利情報(令和8年12月7日)",
       "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
