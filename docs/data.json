@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:33:29.011035+00:00",
+  "generated_at": "2026-12-08T18:47:23.074257+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8654,6 +8654,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9114,6 +9118,14 @@
       "published": "2026-12-08T14:48:53+00:00"
     },
     {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end\nComments URL: https://news.ycombinator.com/item?id=50809071\nPoints: 344\n# Comments: 251",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T14:48:53+00:00"
+    },
+    {
       "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
       "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
       "summary": "Article URL: https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d\nComments URL: https://news.ycombinator.com/item?id=50809016\nPoints: 3\n# Comments: 0",
@@ -9360,6 +9372,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-08T12:47:49+00:00"
+    },
+    {
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "link": "https://github.com/riseandignite/minimail",
+      "summary": "I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client.It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them. It's free and open source.How I use it:1. All my Gmail accounts sit in one inbox2. From time to time I ask Claude or Codex to read, draft or send something over MCP3. Claude CLI does summaries, tags, drafts and auto-spam4. Unsubscribe from promotions and marketing email in one click, snooze things, view mail as plain text and keep images off, so senders don't know I opened itWhat it can't, yet:1. It's local, so no mobile support2. Gmail only3. No local models support. AI features use Claude CLI, so that text goes to AnthropicYou can run a quick demo without connecting anything: \"bun i && bun run demo\".\nIf you want to use it after, you have to create a Google Cloud OAuth client to connect Gmail, takes under 5 minutes.I know that many spend hours in email every day and want to optimize/automate different things.\nI see Minimail as a primitive or starting point for others to build on.\nSo fork it and tell your Claude/Codex what you wish your Gmail would do.Any feedback is welcome.\n\nComments URL: https://news.ycombinator.com/item?id=50807502\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T12:47:36+00:00"
     },
     {
       "title": "Rubio and Vance’s futile battle to succeed Trump",
