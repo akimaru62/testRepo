@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:37:14.817806+00:00",
+  "generated_at": "2026-12-08T12:47:48.188643+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8546,6 +8546,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8580,6 +8588,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "title": "Amazon’s stock could surge more than 40% as heavy AI spending pays off, analyst says",
+      "link": "https://www.marketwatch.com/story/amazons-stock-could-surge-more-than-40-as-heavy-ai-spending-pays-off-analyst-says-024383ff?mod=mw_rss_topstories",
+      "summary": "TD Cowen expects Amazon’s cloud growth to accelerate sharply in 2027 as the company’s AI products take off.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-08T12:42:00+00:00"
     },
     {
       "title": "東京都の税収、5千億円程度を地方に配分案　政府・与党が検討",
