@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:19:18.339952+00:00",
+  "generated_at": "2026-12-08T01:34:00.432263+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8362,9 +8362,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "流動性供給(第467回)入札の発行予定額等",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261208.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-08T01:30:00+00:00"
+    },
+    {
+      "title": "30年利付国債（第92回）の入札発行（令和8年12月8日入札）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261208.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-08T01:30:00+00:00"
+    },
+    {
+      "title": "Aussie Dollar Down, But Not Out as RBA Looms",
+      "link": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
+      "summary": "The Australian dollar remains vulnerable to weak risk sentiment and greenback strength, but a hawkish Reserve Bank of Australia hold could offer support, OCBC said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T01:22:00+00:00"
+    },
     {
       "title": "トランプ氏、真珠湾「残虐な攻撃」　８５年でＳＮＳ投稿",
       "link": "https://www.jiji.com/jc/article?k=2026120800225&g=int&m=rss",
@@ -8503,6 +8531,14 @@
     },
     {
       "title": "Twitchy Trading Strategies Are Fueling Market Volatility",
+      "link": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
+      "summary": "Automated strategies, sky-high leverage and a booming options market are magnifying market moves, leading to a stomach-churning stretch for stock investors.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T00:00:00+00:00"
+    },
+    {
+      "title": "The Feedback Loops and Risky Bets Driving the Stock Market’s Wild Swings",
       "link": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
       "summary": "Automated strategies, sky-high leverage and a booming options market are magnifying market moves, leading to a stomach-churning stretch for stock investors.",
       "source": "WSJ マーケット",
