@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:33:09.053215+00:00",
+  "generated_at": "2026-12-08T16:47:41.275979+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8618,6 +8618,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8636,6 +8640,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-08T17:00:00+00:00"
+    },
+    {
+      "title": "US announces final rules opening up retirement funds to private equity",
+      "link": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
+      "summary": "Trump administration hands key victory to private capital industry, though rules fall short of sector’s initial hopes",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T16:26:39+00:00"
     },
     {
       "title": "１０月の米貿易赤字、１５％増　輸出入とも過去最高",
@@ -8676,6 +8688,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-08T16:00:00+00:00"
+    },
+    {
+      "title": "Mamdani proposes $8bn in new taxes on New York City’s wealthiest residents",
+      "link": "https://www.ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1",
+      "summary": "Plan is latest in socialist mayor’s drive to ‘tax the rich’ to address the cost of living crisis",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T15:54:34+00:00"
     },
     {
       "title": "Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice.",
