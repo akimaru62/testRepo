@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:32:59.166319+00:00",
+  "generated_at": "2026-12-08T19:47:48.296545+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8674,9 +8674,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7d64feeea270>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
+      "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
+      "summary": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not entirely a bad thing.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-08T19:43:00+00:00"
+    },
+    {
+      "title": "Stocks Gain as Tesla Continues Slide",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?mod=rss_markets_main",
+      "summary": "U.S. markets climbed as tech stocks staged  a tentative recovery after a two-day selloff, but Tesla shares resumed yesterday’s losses.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T19:43:00+00:00"
+    },
+    {
+      "title": "西武6000系､黄色のイメージ塗り替えた｢青い電車｣　ステンレス車体で10両編成､定番覆した｢西武初｣ | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966863?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "1992年に登場した西武鉄道の｢6000系｣とはいったいどんな車両なのでしょうか。車両基地での独占取材だからこそよくわかる外観や客室内､運転席の特徴は､本文中の【写真を見る】からご覧いただけます。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-08T19:30:00+00:00"
+    },
     {
       "title": "4 reasons why inflation may have peaked",
       "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
