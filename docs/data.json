@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:33:23.291277+00:00",
+  "generated_at": "2026-12-08T15:47:45.221470+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8602,6 +8602,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8628,6 +8632,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-08T16:00:00+00:00"
+    },
+    {
+      "title": "‘AI is veering off course,’ Microsoft executive says. Why this warning is different.",
+      "link": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
+      "summary": "Microsoft president Brad Smith is calling on Washington to act decisively on AI regulation and not to leave decisions in the hands of top AI model developers.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-08T15:37:00+00:00"
     },
     {
       "title": "Natural Gas Bounces on Short Covering",
@@ -9393,6 +9405,14 @@
       "title": "Stock Market Today: Stocks Stage Tentative Rebound",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main",
       "summary": "Tesla shares stumble, extending Monday's slide",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T09:48:43+00:00"
+    },
+    {
+      "title": "Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main",
+      "summary": "Rocket company claws back yesterday's losses; Nasdaq stages tentative rebound",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-08T09:48:43+00:00"
