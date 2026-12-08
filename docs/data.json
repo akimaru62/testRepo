@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:05:23.304669+00:00",
+  "generated_at": "2026-12-08T11:17:48.204792+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8522,6 +8522,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8558,12 +8562,52 @@
       "published": "2026-12-08T15:00:00+00:00"
     },
     {
+      "title": "「軍国主義復活防ぐ」　真珠湾攻撃８５年でけん制―中国外務省",
+      "link": "https://www.jiji.com/jc/article?k=2026120801832&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T11:17:44.360489+00:00"
+    },
+    {
+      "title": "防衛関連費にＡＩ・宇宙　政府、ＧＤＰ比かさ増し狙う",
+      "link": "https://www.jiji.com/jc/article?k=2026120801829&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T11:17:44.360466+00:00"
+    },
+    {
+      "title": "フィジカルＡＩ、３５万台導入　官民投資、実行計画の原案提示―成長戦略会議",
+      "link": "https://www.jiji.com/jc/article?k=2026120801868&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T11:17:44.360427+00:00"
+    },
+    {
+      "title": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
+      "link": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
+      "summary": "The U.S. is reportedly in discussions with Glencore and a Canadian mining and exploration company to build a third copper smelter in the U.S.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-08T11:06:00+00:00"
+    },
+    {
       "title": "Why Musk’s Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen",
       "link": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=rss_markets_main",
       "summary": "Plus, Pete Hegseth drafts a shutdown order to halt Ukraine aid and pull troops from Europe, and see what’s driving wild market swings.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-08T11:01:00+00:00"
+    },
+    {
+      "title": "Trafigura to hand $8bn to traders as profits hit record",
+      "link": "https://www.ft.com/content/5dc73712-926c-4341-819f-7ddb9e545711?syn-25a6b1a6=1",
+      "summary": "Earnings at Swiss trading company soar after Middle East conflict raises volatility in energy and metals markets",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T10:59:59+00:00"
     },
     {
       "title": "Will Warsh Backstop the Market?",
