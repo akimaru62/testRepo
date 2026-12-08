@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:05:28.666004+00:00",
+  "generated_at": "2026-12-08T13:18:51.327781+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8558,6 +8558,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8592,6 +8596,54 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "title": "元営業マンのインフルエンサー　３６歳、豊富な右翼人脈―ジークムント氏",
+      "link": "https://www.jiji.com/jc/article?k=2026120801994&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T13:18:45.928153+00:00"
+    },
+    {
+      "title": "仏、原子炉新設１４基に　ＡＩとＥＶ対応へ８基増",
+      "link": "https://www.jiji.com/jc/article?k=2026120802011&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T13:18:45.928142+00:00"
+    },
+    {
+      "title": "盗用・捏造で２０代記者解雇　共同通信社",
+      "link": "https://www.jiji.com/jc/article?k=2026120802000&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T13:18:45.928124+00:00"
+    },
+    {
+      "title": "極右ＡｆＤ、初の州首相　戦後ドイツに転機―旧東独",
+      "link": "https://www.jiji.com/jc/article?k=2026120801968&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T13:18:45.928090+00:00"
+    },
+    {
+      "title": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
+      "link": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908?mod=mw_rss_topstories",
+      "summary": "Toll Brothers’ stock declined on Tuesday after the luxury homebuilder’s fourth-quarter financial results came in shy of Wall Street consensus, signalling that the U.S. housing market is even weighing on affluent buyers.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-08T13:06:00+00:00"
+    },
+    {
+      "title": "AI is telling us the truth about cryptography",
+      "link": "https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862",
+      "summary": "The technology will show us vulnerabilities but also what is secure and how to build defences",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T13:00:01+00:00"
     },
     {
       "title": "My adviser wants me to sell my mutual funds before year-end and start tax-loss harvesting. Is that wise?",
@@ -8632,6 +8684,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-08T13:00:00+00:00"
+    },
+    {
+      "title": "HashiCorp Has Been Breached",
+      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844\nComments URL: https://news.ycombinator.com/item?id=50807594\nPoints: 39\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T12:57:15+00:00"
     },
     {
       "title": "Tech stocks are a ‘screaming buy’ right now, says a top Morgan Stanley fund manager. Here’s why.",
