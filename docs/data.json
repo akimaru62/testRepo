@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:18:50.733758+00:00",
+  "generated_at": "2026-12-08T14:33:10.983436+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8582,6 +8582,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8648,6 +8652,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-08T14:03:21+00:00"
+    },
+    {
+      "title": "US unveils final rules opening up retirement funds to private equity",
+      "link": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
+      "summary": "Trump administration hands key victory to private capital industry, though rules fall short of sector’s initial hopes",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T14:01:54+00:00"
     },
     {
       "title": "Ask HN: How do I make less mistakes?",
@@ -9213,6 +9225,14 @@
       "title": "Stock Market Today: Stock Futures Point to Tech Rebound",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main",
       "summary": "Tesla shares on course to slip again",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T09:48:43+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stocks Stage Tentative Rebound",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main",
+      "summary": "Tesla shares stumble, extending Monday's slide",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-08T09:48:43+00:00"
