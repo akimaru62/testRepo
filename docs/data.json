@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:47:45.300121+00:00",
+  "generated_at": "2026-12-08T02:07:21.048884+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8370,9 +8370,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "前期比マイナス0.2%に下方修正　7～9月期GDPの改定値",
+      "link": "https://www.asahi.com/articles/ASVD80FG7VD8ULFA00KM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-08T02:07:16.683506+00:00"
+    },
+    {
+      "title": "人類が積み上げた決して返せそうにない300兆ドルの世界の債務をどうするのか。歴史が教える｢債務の帳消し｣という策 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966746?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "世界の債務総額は300兆ドルを超え､個人も国も返済の重圧に苦しんでいます。お金は本質的には人間が作ったシステムに過ぎず､時に操作や破綻も繰り返されてきました。債務社会からの脱却策として提示される｢現…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-08T02:00:00+00:00"
+    },
+    {
+      "title": "村上　茂久様に「行政官の基礎教養としての決算分析」について、ご講演いただきました",
+      "link": "https://www.mof.go.jp/insideLink/20261207134304.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-08T02:00:00+00:00"
+    },
+    {
+      "title": "Asian Currencies Mixed; Softer Dollar Likely Supportive",
+      "link": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
+      "summary": "Asian currencies were mixed against the dollar, but could receive support from a softer greenback.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T01:56:00+00:00"
+    },
     {
       "title": "Australian Dollar Slumps on Data Showing Economy Has Slowed",
       "link": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
