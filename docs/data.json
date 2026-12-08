@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:33:25.686706+00:00",
+  "generated_at": "2026-12-08T17:47:33.319601+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8634,6 +8634,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8644,6 +8648,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-08T17:30:00+00:00"
+    },
+    {
+      "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
+      "link": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
+      "summary": "Statement comes amid growing concerns over cyber security",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T17:28:30+00:00"
     },
     {
       "title": "Charter’s stock is leading S&P 500 gainers, and Comcast’s isn’t far behind. Here’s why.",
@@ -8671,6 +8683,14 @@
     },
     {
       "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea?",
+      "link": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+      "summary": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-08T17:11:00+00:00"
+    },
+    {
+      "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
       "link": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
       "summary": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
       "source": "MarketWatch",
@@ -8777,6 +8797,14 @@
       "title": "LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech",
       "link": "https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/",
       "summary": "Article URL: https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/\nComments URL: https://news.ycombinator.com/item?id=50810194\nPoints: 136\n# Comments: 29",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T16:11:31+00:00"
+    },
+    {
+      "title": "Record number of downloads and donations for LibreOffice",
+      "link": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+      "summary": "Article URL: https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/\nComments URL: https://news.ycombinator.com/item?id=50810194\nPoints: 220\n# Comments: 62",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-08T16:11:31+00:00"
@@ -11324,6 +11352,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-07T18:00:00+00:00"
+    },
+    {
+      "title": "Submit your questions: What happens if AI cracks encryption?",
+      "link": "https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1",
+      "summary": "Take part in a live written Q&amp;A with cyber security correspondent Tom Wilson and global tech correspondent Tim Bradshaw on Wednesday, December 9 at 2pm GMT",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-07T17:47:36+00:00"
     },
     {
       "title": "Jensen Huang Says Quiet Part Out Loud: In Silicon Valley, Laws Are Optional",
