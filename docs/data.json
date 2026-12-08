@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:07:21.048884+00:00",
+  "generated_at": "2026-12-08T02:23:16.820301+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8374,9 +8374,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Oil Falls; Crude Market Likely Remains Vulnerable",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc?mod=rss_markets_main",
+      "summary": "Oil declined in early Asian trade. The market appears to be shrugging off the latest incidents in the Middle East, including a spate of attacks on tankers in the Middle East threatening Persian Gulf exports, said ANZ.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T02:17:00+00:00"
+    },
     {
       "title": "前期比マイナス0.2%に下方修正　7～9月期GDPの改定値",
       "link": "https://www.asahi.com/articles/ASVD80FG7VD8ULFA00KM.html?ref=rss",
@@ -8384,6 +8396,22 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-08T02:07:16.683506+00:00"
+    },
+    {
+      "title": "Trump threatens to cut military aid to Ukraine",
+      "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
+      "summary": "The Republican-led Congress must pass bills funding the government by the end of the week",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T02:06:05+00:00"
+    },
+    {
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "link": "https://zhoujingyu.com/nedo/",
+      "summary": "Article URL: https://zhoujingyu.com/nedo/\nComments URL: https://news.ycombinator.com/item?id=50803387\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T02:03:23+00:00"
     },
     {
       "title": "人類が積み上げた決して返せそうにない300兆ドルの世界の債務をどうするのか。歴史が教える｢債務の帳消し｣という策 | ライフ | 東洋経済オンライン",
@@ -8408,6 +8436,30 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-08T01:56:00+00:00"
+    },
+    {
+      "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+      "link": "https://postbirdapp.com/",
+      "summary": "Article URL: https://postbirdapp.com/\nComments URL: https://news.ycombinator.com/item?id=50803342\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T01:55:52+00:00"
+    },
+    {
+      "title": "Nvidia legal chief distances himself from customer vetting over chip smuggling links",
+      "link": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
+      "summary": "Tim Teter rejects the idea he had ‘ultimate responsibility’ for compliance with US export controls and points to sales team",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T01:50:45+00:00"
+    },
+    {
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "summary": "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/\nComments URL: https://news.ycombinator.com/item?id=50803268\nPoints: 9\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T01:43:08+00:00"
     },
     {
       "title": "Australian Dollar Slumps on Data Showing Economy Has Slowed",
