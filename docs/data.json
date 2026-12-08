@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:47:29.929646+00:00",
+  "generated_at": "2026-12-08T14:05:39.658855+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8570,6 +8570,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www.asahi.com/rss/asahi/business.rdf",
+      "error": "403 Client Error: Forbidden for url: https://www.asahi.com/rss/asahi/business.rdf"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8604,6 +8612,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "title": "しゃぶ葉 カニ食べ放題を巡り謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6605524?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-08T14:03:21+00:00"
+    },
+    {
+      "title": "IBM’s stock is sitting in the sweet spot of Washington’s cybersecurity overhaul, analysts say",
+      "link": "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8?mod=mw_rss_topstories",
+      "summary": "As businesses look to enhance their security standards and brace for more powerful quantum computers, “the first call enterprises will make is to IBM,” according to one analyst.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-08T13:55:00+00:00"
+    },
+    {
+      "title": "Sterling Likely to Hold Steady Ahead of Fed Rate Decision",
+      "link": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
+      "summary": "The dollar index hovered, treading water after a mild pullback in the wake of weaker-than-expected jobs data.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T13:46:00+00:00"
     },
     {
       "title": "Nvidia Shares Rise as Investors Embrace Extended Trading",
