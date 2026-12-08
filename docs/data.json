@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:17:25.672486+00:00",
+  "generated_at": "2026-12-08T22:33:11.746941+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8722,6 +8722,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8740,6 +8744,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-08T22:16:00+00:00"
+    },
+    {
+      "title": "24時間ジムが《築114年の医院》を改装したカフェに1日250人…｢照明がダンベル｣｢ギルティフリー｣な店《本当の狙い》 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966849?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "急成長を遂げる24時間ジム｢フィットイージー｣が､本社敷地内で築114年の歴史的建造物をカフェへとリノベーション。健康志向と美味しさを両立した独自メニューや､運動後の理想的な食事空間を実現しています…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-08T22:15:00+00:00"
     },
     {
       "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
@@ -8766,6 +8778,46 @@
       "published": "2026-12-08T22:00:00+00:00"
     },
     {
+      "title": "AIの機能がすぐ変わり、マニュアル更新が追い付きません……どうしたらいい？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/09/news049.html",
+      "summary": "AIツールの機能やモデルが次々にアップデートされ「AIの振る舞いが変わった」「マニュアル更新が追い付かない」など変更に対応することが難しいケースがある。AIの進化にどう対応すればよいのか。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-08T22:00:00+00:00"
+    },
+    {
+      "title": "ツルハ・ウエルシア“大連合”、利益率でマツキヨココカラに勝てない3つの理由",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/09/news050.html",
+      "summary": "ドラッグストア業界で売上高1位のツルハ連合。しかし、利益率では2位のマツキヨ連合に及ばない。「稼ぐ効率」の差はどこから来ているのか。ツルハは、勝ち筋をどう描いているのか。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-08T22:00:00+00:00"
+    },
+    {
+      "title": "モスバーガー「note」好調　なぜ、AI時代に“手づくりの記事“にこだわるのか",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/09/news004.html",
+      "summary": "モスバーガーが、noteを活用した“手づくり”の記事制作に取り組んでいる。なぜ、人の手にこだわるのか。そして、何を伝えてファンを獲得しようとしているのか。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-08T22:00:00+00:00"
+    },
+    {
+      "title": "原料価格「2.6倍」でも抹茶で勝てるワケ　「5坪の極小店」を武器に世界300店舗へ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/09/news015.html",
+      "summary": "世界的な抹茶ブームで原料価格が1年で2.6倍に高騰する中、カフェブランド「nana's green tea」を展開する七葉が新ブランド「THIS IS MATCHA」を立ち上げる。5～10坪の極小店を軸に国内外300店舗を構想し、目の前で茶筅（ちゃせん）で抹茶を点てる手仕事で差別化を図る。25年来の取引先である老舗・山政小山園、エイトブランディングデザインと組む世界戦略の勝算を3社のトップに聞いた。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-08T22:00:00+00:00"
+    },
+    {
+      "title": "AIを使って成果を出した若手、そのまま昇進させて大丈夫か？――真の実力を見抜く「1つの質問」",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/09/news005.html",
+      "summary": "AIを活用して効率的に成果を出す若手が増えてきた。しかし、答えが用意されていない仕事で成果を出すためには、現場での経験が必要となるケースも多い。企業は、昇進後も成果を出せる社員を育てるために、どうすればいいのか。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-08T22:00:00+00:00"
+    },
+    {
       "title": "Has inflation peaked? This bond giant says yes.",
       "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
       "summary": "Pimco has made a bold contrarian call. Here’s what investors need to consider.",
@@ -8780,6 +8832,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-08T21:53:00+00:00"
+    },
+    {
+      "title": "You-Must-Not-Be-in-My-Tribe Disease",
+      "link": "https://asopposedtowhat.com/posts/you-must-not-be-in-my-tribe-disease/",
+      "summary": "Article URL: https://asopposedtowhat.com/posts/you-must-not-be-in-my-tribe-disease/\nComments URL: https://news.ycombinator.com/item?id=50815150\nPoints: 5\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T21:51:31+00:00"
     },
     {
       "title": "｢親の七光り｣｢コネにも限度がある｣との声まで⋯辻希美の娘･希空への過剰バッシングに見る｢2世代でたたかれる｣残酷さ | ライフ | 東洋経済オンライン",
