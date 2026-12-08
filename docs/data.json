@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:47:34.067274+00:00",
+  "generated_at": "2026-12-08T12:07:47.833806+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8534,6 +8534,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8688,6 +8692,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-08T10:47:29.217869+00:00"
+    },
+    {
+      "title": "Audi clashes with workers over plan to cut 12,500 jobs",
+      "link": "https://www.ft.com/content/9a8bdfaf-c81c-4391-8c8f-f61e394fbd02?syn-25a6b1a6=1",
+      "summary": "Workers fight proposed factory closures in Germany but have backed a plan for the VW subsidiary to open a new US plant",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T10:34:52+00:00"
     },
     {
       "title": "メタ、豪州で153万アカウント削除　16歳未満禁止の法施行１年",
