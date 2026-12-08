@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:05:58.530770+00:00",
+  "generated_at": "2026-12-08T04:20:05.247765+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8406,9 +8406,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「私的訓練」後に２０代自衛隊員死亡　山中で暴行か、防衛省調査",
+      "link": "https://www.jiji.com/jc/article?k=2026120800487&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T04:20:00.086710+00:00"
+    },
+    {
+      "title": "１１月の中国輸出、３０．２％増　ＡＩ需要で、黒字高水準",
+      "link": "https://www.jiji.com/jc/article?k=2026120800461&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T04:20:00.086685+00:00"
+    },
+    {
+      "title": "女子高生死体遺棄容疑で３４歳男再逮捕　死亡経緯も捜査―宮城２遺体・神奈川県警など",
+      "link": "https://www.jiji.com/jc/article?k=2026120800393&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T04:20:00.086616+00:00"
+    },
     {
       "title": "｢外遊びって関係するの？｣眼科医が語る､子どもの近視と学校･家庭にまだ届いていない知識 | キャリア・教育 | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966393?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -8888,6 +8916,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-07T23:45:13+00:00"
+    },
+    {
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "link": "https://getfrostbyte.dev/?via=hn",
+      "summary": "Hi HN! I'm Thomas.I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem.Most of my code now is written by Claude or Codex. Last year, I kept my plan/vision in local markdown files that were stored in the repo. This worked for a while, but it got confusing for me rather quickly. I couldn't easily corrolate my plan to any product feedback, and I needed something more visual that would update as I worked (I need to review whatever the agent is doing).Frostbyte is a leaner take on Linear and Jira, where your agent works from and manages the product plan alongisde you and anyone else in your team. It connects via MCP, with plugins for Claude Code, Codex, Cursor and other agents. At the start of a session the agent reads any active task, the active release currently in development and any decisions it's made along the way, and update's them as it goes.The biggest improvment I've found over the other platforms is the less complicated approach. I never used most of the features the big tools offer, so Frostbyte railroads you into the three things I think are the most important:- Getting ideas out of my head and into a more detailed plan before I forget them- Planning work in releases, so the first version and any that follow only have what they need- Turning user requests into shipped changes, through a feedback page users can post toYou can click around a sample project on the homepage (or the use case pages found in the nav) wihtout an account, and signing up is one click with Google or GitHub. The free plan is one project and 250 tasks to get started and see if Frostbyte works for you. Paid plans start at $19 and $39 a month.Frostbyte never sees your code either. The agent only reads & writes plan data through the MCP tools (unless you connect GitHub to link pull requests and isues), and you can always export or delete your data anytime.I'm building it solo from Adelaide, Australia, and its definitely still evolving. I'd love to hear from anyone if Frostbyte helps solve similar issues they have whilst working on their SaaS, app, game, or anything else.All the best :)\nThomas\n\nComments URL: https://news.ycombinator.com/item?id=50802246\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-07T23:38:36+00:00"
     },
     {
       "title": "東大の新学部はなぜ｢志望理由｣を聞かないのか わずか50語の英語も課す｢異例のエッセイ課題｣の中身 | ライフ | 東洋経済オンライン",
