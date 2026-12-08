@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:47:23.074257+00:00",
+  "generated_at": "2026-12-08T19:04:45.249636+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8658,9 +8658,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+      "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-08T18:58:00+00:00"
+    },
+    {
+      "title": "US indictment links Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
+      "link": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
+      "summary": "Justice department accuses a Chinese businessman of conspiring to ship advanced AI chips in violation of US export rules",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T18:42:58+00:00"
+    },
     {
       "title": "The right — and wrong — reasons to buy value stocks in 2027",
       "link": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
@@ -9196,6 +9216,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-08T14:01:54+00:00"
+    },
+    {
+      "title": "Every infra tool eventually hosts a Minecraft server",
+      "link": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+      "summary": "Article URL: https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/\nComments URL: https://news.ycombinator.com/item?id=50808399\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T14:01:33+00:00"
     },
     {
       "title": "Ask HN: How do I make less mistakes?",
