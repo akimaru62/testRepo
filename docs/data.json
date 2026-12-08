@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:47:38.051282+00:00",
+  "generated_at": "2026-12-08T15:05:27.089660+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8590,6 +8590,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8618,12 +8622,52 @@
       "published": "2026-12-08T16:00:00+00:00"
     },
     {
+      "title": "Crude Oil Flat Amid New Middle East Fighting",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc?mod=rss_markets_main",
+      "summary": "Crude oil futures were little changed, with developments in the Middle East providing some underlying support.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T15:03:00+00:00"
+    },
+    {
       "title": "「自己資本比率規制（第１の柱・第３の柱）に関する告示の一部改正（案）」について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/ginkou/20261208.html",
       "summary": "",
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "title": "I’m 70, on Social Security and working some, but it isn’t enough. What now?",
+      "link": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
+      "summary": "Here are your options when you’re already in retirement and money is tight",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "title": "Why AT&T’s stock is falling in the wake of new financial projections",
+      "link": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
+      "summary": "While AT&amp;T boosted its profit forecast for the full year, investors are processing the potential for far weaker-than-expected fiber performance.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-08T14:59:00+00:00"
+    },
+    {
+      "title": "Stocks Stage Tentative Rebound",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?mod=rss_markets_main",
+      "summary": "U.S. markets moved higher as tech stocks staged  a tentative recovery after a two-day selloff, with Nvidia in focus ahead of a deadline to file its delayed quarterly report.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T14:57:00+00:00"
+    },
+    {
+      "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
+      "link": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
+      "summary": "It might be easier than you think to get your money back on impulse buys.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-08T14:53:00+00:00"
     },
     {
       "title": "US tech stocks rise after Nvidia sparks sell-off",
