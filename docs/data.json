@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:17:48.204792+00:00",
+  "generated_at": "2026-12-08T11:33:19.253635+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8526,6 +8526,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8562,6 +8566,30 @@
       "published": "2026-12-08T15:00:00+00:00"
     },
     {
+      "title": "三井住友信託銀、住宅ローン「5年ルール」「125%ルール」廃止へ",
+      "link": "https://www.asahi.com/articles/ASVD83K69VD8ULFA00XM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-08T11:33:14.652929+00:00"
+    },
+    {
+      "title": "Gold Can Glitter Again, but Be Careful What You Wish For",
+      "link": "https://www.wsj.com/finance/stocks/gold-can-glitter-again-but-be-careful-what-you-wish-for-ff01a45b?mod=rss_markets_main",
+      "summary": "Plus, Tesla’s failure to launch",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T11:27:00+00:00"
+    },
+    {
+      "title": "Fed Chairman Warsh’s Strategy of Saying Less",
+      "link": "https://www.wsj.com/finance/investing/fed-chairman-warshs-strategy-of-saying-less-7a8e73f2?mod=rss_markets_main",
+      "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T11:26:00+00:00"
+    },
+    {
       "title": "「軍国主義復活防ぐ」　真珠湾攻撃８５年でけん制―中国外務省",
       "link": "https://www.jiji.com/jc/article?k=2026120801832&g=int&m=rss",
       "summary": "",
@@ -8584,6 +8612,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-08T11:17:44.360427+00:00"
+    },
+    {
+      "title": "US tech stocks set to edge higher after Nvidia sparks sell-off",
+      "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+      "summary": "Futures point to a modest rebound on Wall Street following latest bout of volatility for AI trade",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T11:12:27+00:00"
     },
     {
       "title": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
@@ -8968,6 +9004,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-08T07:54:20+00:00"
+    },
+    {
+      "title": "Asked coding agents to record the problems while working, they recorded nothing",
+      "link": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+      "summary": "Article URL: https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/\nComments URL: https://news.ycombinator.com/item?id=50805448\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T07:52:09+00:00"
     },
     {
       "title": "Dollar Might Be Open to Pullbacks as Fed Looms",
