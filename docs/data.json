@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:20:18.690590+00:00",
+  "generated_at": "2026-12-08T03:33:13.578663+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8394,6 +8394,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8430,6 +8434,14 @@
       "published": "2026-12-08T03:15:00+00:00"
     },
     {
+      "title": "China’s exports jump by a third despite pushback from EU and US",
+      "link": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
+      "summary": "Latest data comes as report shows Donald Trump’s new tariffs will hit Beijing harder than other trading partners",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T03:14:05+00:00"
+    },
+    {
       "title": "オルツ粉飾事件 前社長に実刑判決",
       "link": "https://news.yahoo.co.jp/pickup/6605464?source=rss",
       "summary": "",
@@ -8442,6 +8454,14 @@
       "link": "https://toyokeizai.net/articles/-/965407?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "将棋ビジネスは今､藤井聡太の登場によって大きく変貌を遂げています。従来の伝統と格式に革新をもたらした｢公開対局｣と､急増した観客や協賛企業。将棋界最高峰の｢名人戦｣を共催する朝日新聞社が､その変化を…",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-08T03:00:00+00:00"
+    },
+    {
+      "title": "データセンターどこに建つ？　9地域の「地図あり計画概要」、経産省が公開　事業者に求めるものは",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news037.html",
+      "summary": "北海道など国内9地域にデータセンターを集積させる。経済産業省が公表した「計画概要」には、建設用地の詳細が地図付きで説明されている。同用地を使う事業者は、どのような対応が必要なのか。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-08T03:00:00+00:00"
     },
