@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:33:18.398824+00:00",
+  "generated_at": "2026-12-08T09:47:37.533008+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8498,9 +8498,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "車の銘板から木製御朱印帳へ　印刷加工会社がBtoCに挑む狙いとは",
+      "link": "https://www.asahi.com/articles/ASVD80J5TVD8OIPE00VM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-08T09:47:33.634441+00:00"
+    },
+    {
+      "title": "万博EVバスのEVMJ、破産へ　全国に330台納入、広がる動揺",
+      "link": "https://www.asahi.com/articles/ASVD80R75VD8PLFA001M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-08T09:47:33.634411+00:00"
+    },
+    {
+      "title": "US tech stocks set to rise after Nvidia sparks sell-off",
+      "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+      "summary": "Futures point to a modest rebound on Wall Street following latest bout of volatility for AI trade",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T09:38:35+00:00"
+    },
+    {
+      "title": "Brent Still Below $90 a Barrel Despite Middle East Vessel Attacks",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc?mod=rss_markets_main",
+      "summary": "Oil prices edged higher in early European trading, though Brent crude traded below $90 a barrel.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T09:33:00+00:00"
+    },
     {
       "title": "European Chip Stocks Rise After Monday Selloff as AI Sentiment Improves",
       "link": "https://www.wsj.com/finance/stocks/nikkei-falls-1-1-dragged-by-electronics-makers-trading-houses-12019405?mod=rss_markets_main",
