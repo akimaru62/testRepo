@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:24:00.743469+00:00",
+  "generated_at": "2026-12-08T12:37:14.817806+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8542,6 +8542,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8576,6 +8580,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "title": "東京都の税収、5千億円程度を地方に配分案　政府・与党が検討",
+      "link": "https://www.asahi.com/articles/ASVD83QJXVD8ULFA02DM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-08T12:37:10.264697+00:00"
+    },
+    {
+      "title": "Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.",
+      "link": "https://www.marketwatch.com/story/tesla-shed-168-billion-in-market-value-as-spacex-talks-ended-value-stocks-are-on-pace-to-beat-growth-by-a-record-margin-a7848f69?mod=mw_rss_topstories",
+      "summary": "Plus, why one analyst compares Apple’s stock to Walmart’s, and what a government shutdown could mean for your travel plans if Congress misses Friday’s deadline.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-08T12:25:00+00:00"
     },
     {
       "title": "「私的訓練」後に２０代自衛隊員死亡　山中で暴行か、長野県警が捜査",
