@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:18:31.490139+00:00",
+  "generated_at": "2026-12-08T05:33:15.732892+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8426,6 +8426,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8460,6 +8464,30 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-08T05:05:16.789612+00:00"
+    },
+    {
+      "title": "Who killed the teen Saturday job?",
+      "link": "https://www.ft.com/content/87ce7010-d126-48df-bd78-0b6156237396?syn-25a6b1a6=1",
+      "summary": "Casual work in shops and cafés isn’t glamorous, but it has a powerfully positive effect on young people’s prospects",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T05:00:37+00:00"
+    },
+    {
+      "title": "Chinese smugglers reroute AI chips through Europe",
+      "link": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
+      "summary": "US crackdown on illegal trading through south-east Asia has left Beijing’s technology sector racing to shore up AI computing power",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T05:00:29+00:00"
+    },
+    {
+      "title": "Investment-grade inflation",
+      "link": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
+      "summary": "Top credit ratings are opening the way for complex deals to fund the AI boom. Retirement savings could be at risk",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T05:00:08+00:00"
     },
     {
       "title": "物価高倒産 初の年間1000件突破",
