@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:06:08.303904+00:00",
+  "generated_at": "2026-12-08T01:19:18.339952+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8358,9 +8358,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "トランプ氏、真珠湾「残虐な攻撃」　８５年でＳＮＳ投稿",
+      "link": "https://www.jiji.com/jc/article?k=2026120800225&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T01:19:13.268705+00:00"
+    },
+    {
+      "title": "女子は表彰台独占も　三者三様の強み―フィギュアＧＰファイナル",
+      "link": "https://www.jiji.com/jc/article?k=2026120700529&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T01:19:13.268694+00:00"
+    },
+    {
+      "title": "ＮＹ円、１６０円台前半",
+      "link": "https://www.jiji.com/jc/article?k=2026120800187&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T01:19:13.268669+00:00"
+    },
+    {
+      "title": "アジア・欧州から「駐留米軍移動」　トランプ氏、政府閉鎖巡り民主に圧力",
+      "link": "https://www.jiji.com/jc/article?k=2026120800214&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T01:19:13.268638+00:00"
+    },
+    {
+      "title": "個人向け社債発行額 初3兆円超え",
+      "link": "https://news.yahoo.co.jp/pickup/6605447?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-08T01:11:28+00:00"
+    },
     {
       "title": "AIが人間の仕事をなくす時代に雇用を守る策はある。労働時間を研究してきた経済学者が教える｢週休3日制｣のメリット | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966744?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -8368,6 +8412,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-08T01:00:00+00:00"
+    },
+    {
+      "title": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
+      "link": "https://www.sidewalkarchive.com",
+      "summary": "Article URL: https://www.sidewalkarchive.com\nComments URL: https://news.ycombinator.com/item?id=50802780\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T00:42:03+00:00"
     },
     {
       "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
