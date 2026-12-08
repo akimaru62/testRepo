@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:05:39.658855+00:00",
+  "generated_at": "2026-12-08T14:18:50.733758+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8578,6 +8578,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8614,12 +8618,44 @@
       "published": "2026-12-08T15:00:00+00:00"
     },
     {
+      "title": "中国公船２隻が一時領海侵入　沖縄・尖閣沖",
+      "link": "https://www.jiji.com/jc/article?k=2026120800337&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T14:18:47.074607+00:00"
+    },
+    {
+      "title": "「日本の再軍備、断固阻止」　中ロ高官、北京で戦略対話",
+      "link": "https://www.jiji.com/jc/article?k=2026120802023&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-08T14:18:47.074565+00:00"
+    },
+    {
+      "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount",
+      "link": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_markets_main",
+      "summary": "Qatar called the incident a serious escalation as persistent attacks on commercial vessels in the Persian Gulf put the region’s export recovery at risk.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T14:05:00+00:00"
+    },
+    {
       "title": "しゃぶ葉 カニ食べ放題を巡り謝罪",
       "link": "https://news.yahoo.co.jp/pickup/6605524?source=rss",
       "summary": "",
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-08T14:03:21+00:00"
+    },
+    {
+      "title": "Ask HN: How do I make less mistakes?",
+      "link": "https://news.ycombinator.com/item?id=50808369",
+      "summary": "I make a lot of mistakes, overlooking small things that can lead to big issues. So I slow down and then everything takes too long. It's across my entire life, not one area. Had anyone dealt with this? Not sure where to look.\n\nComments URL: https://news.ycombinator.com/item?id=50808369\nPoints: 13\n# Comments: 11",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T13:59:44+00:00"
     },
     {
       "title": "IBM’s stock is sitting in the sweet spot of Washington’s cybersecurity overhaul, analysts say",
