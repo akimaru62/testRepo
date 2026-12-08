@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:18:42.142731+00:00",
+  "generated_at": "2026-12-08T15:33:23.291277+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8598,6 +8598,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8624,6 +8628,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-08T16:00:00+00:00"
+    },
+    {
+      "title": "Natural Gas Bounces on Short Covering",
+      "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-bounces-on-short-covering-6e38c77d?mod=rss_markets_main",
+      "summary": "Natural gas futures have bounced back after falling roughly 3% the prior day on short covering amid steady demand, said Ritterbusch & Associates.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T15:27:00+00:00"
+    },
+    {
+      "title": "US tech stocks rise as Nvidia steadies after sell-off",
+      "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+      "summary": "Modest Wall Street gains follow latest bout of volatility for AI trade",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-08T15:19:43+00:00"
     },
     {
       "title": "ＵＥＦＡがソマリア人主審採用　Ｗ杯で米入国拒否―サッカー",
@@ -8664,6 +8684,22 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-08T15:18:00+00:00"
+    },
+    {
+      "title": "Australia Post Hacked",
+      "link": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "summary": "Article URL: https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html\nComments URL: https://news.ycombinator.com/item?id=50809429\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T15:15:31+00:00"
+    },
+    {
+      "title": "Updates to R2 Pricing in 2027",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/\nComments URL: https://news.ycombinator.com/item?id=50809372\nPoints: 14\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T15:11:58+00:00"
     },
     {
       "title": "Crude Oil Flat Amid New Middle East Fighting",
@@ -8712,6 +8748,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-08T14:53:00+00:00"
+    },
+    {
+      "title": "Donald Knuth, Near the End",
+      "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end\nComments URL: https://news.ycombinator.com/item?id=50809071\nPoints: 41\n# Comments: 8",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-08T14:48:53+00:00"
     },
     {
       "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
