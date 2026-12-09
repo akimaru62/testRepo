@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:34:43.969911+00:00",
+  "generated_at": "2026-12-09T20:48:06.380162+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9082,9 +9082,57 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7d911d00e900>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "COVID cases are rising — with a new variant that’s ‘primed to infect more people’",
+      "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+      "summary": "COVID, flu and RSV cases are all increasing right as the holiday season begins",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-09T20:45:00+00:00"
+    },
+    {
+      "title": "Micron’s stock is bouncing back from a bruising selloff",
+      "link": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
+      "summary": "The market “is barely giving credit” to long-term supply agreements that cushion the memory-chip maker against price volatility, an analyst says.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-09T20:33:00+00:00"
+    },
+    {
+      "title": "自民党｢第3子以降1000万円｣案に反発した人が気づいた…日本の少子化が止まらない\"本当の理由\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967019?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "自民党の｢第3子以降1000万円｣提言案が話題を集めましたが､本当に求められているのは第1子誕生のハードルを下げる政策です。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-09T20:30:00+00:00"
+    },
+    {
+      "title": "関税､原料高､中国勢…逆風下のマツダ･毛籠勝弘社長が語る｢原価を構造的に下げる｣経営 国内生産70万台以上の真意 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966838?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "関税や原材料高､中国勢の攻勢と逆風が強まる中､マツダの毛籠勝弘社長は｢原価を値切るのではなく､構造的に下げていく｣と語ります。国内生産70万台以上の真意､開発期間を縮める改革､日本やASEANでの巻…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-09T20:30:00+00:00"
+    },
+    {
+      "title": "会社四季報｢新春号｣超先取りランキング③営業増益率加速100､来期にかけて営業利益が飛躍する3月決算企業はどこだ | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966589?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "年末に差しかかると､株式市場は3月期決算企業の来期業績に早くも注目し始めます。『会社四季報』新春号の予想を基に､来期に大幅な営業増益が期待される注目銘柄ランキングを公開します。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-09T20:30:00+00:00"
+    },
     {
       "title": "Crude Oil Settles Lower Following EIA Report",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-middle-east-flows-seem-resilient-6b2bddab?mod=rss_markets_main",
