@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:06:25.279991+00:00",
+  "generated_at": "2026-12-09T18:22:07.880889+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9042,9 +9042,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "日航と全日空、一時システム不具合　国内線で運航遅延、欠航も",
+      "link": "https://www.jiji.com/jc/article?k=2026120900843&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-09T18:22:03.130812+00:00"
+    },
+    {
+      "title": "Fed expected to raise interest rates",
+      "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+      "summary": "Latest deliberations on monetary policy take place as Donald Trump doubles down on demands for lower borrowing costs",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T17:59:42+00:00"
+    },
     {
       "title": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
       "link": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
