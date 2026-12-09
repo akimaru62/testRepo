@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:04:45.947079+00:00",
+  "generated_at": "2026-12-09T19:17:29.615868+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9058,9 +9058,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "イスラエル、１０日に新政権信任投票　ネタニヤフ氏退陣の可能性",
+      "link": "https://www.jiji.com/jc/article?k=2026120900296&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-09T19:17:23.848151+00:00"
+    },
+    {
+      "title": "防衛費増の期待伝達か　米国防次官補、日本側に",
+      "link": "https://www.jiji.com/jc/article?k=2026120901136&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-09T19:17:23.848124+00:00"
+    },
+    {
+      "title": "FRB、政策金利を0.25%幅引き上げ　9月会合に続き今年2回目",
+      "link": "https://www.asahi.com/articles/ASVD953B1VD9UHBI006M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-09T19:17:23.546200+00:00"
+    },
+    {
+      "title": "Supreme Court questions Trump’s 24-hour deportations to third countries",
+      "link": "https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1",
+      "summary": "Justices heard the first of three major cases on the president’s aggressive immigration policies",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T19:04:10+00:00"
+    },
+    {
+      "title": "France bill would jail Monero and crypto-mixer users for five years",
+      "link": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+      "summary": "Article URL: https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s\nComments URL: https://news.ycombinator.com/item?id=50826852\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T18:48:27+00:00"
+    },
     {
       "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of market hasn’t caught onto yet",
       "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
@@ -9129,6 +9173,14 @@
       "title": "The Internet Needs New Locks. Don't Let NSA Pick Them (Christopher Soghoian)",
       "link": "https://soghoian.net/blog/internet-needs-new-locks/",
       "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/\nComments URL: https://news.ycombinator.com/item?id=50826306\nPoints: 37\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T18:16:47+00:00"
+    },
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/\nComments URL: https://news.ycombinator.com/item?id=50826306\nPoints: 63\n# Comments: 9",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-09T18:16:47+00:00"
@@ -9441,6 +9493,14 @@
       "title": "Theta. The first foundation model of neural networks",
       "link": "https://weightspacelabs.ai/theta/",
       "summary": "Article URL: https://weightspacelabs.ai/theta/\nComments URL: https://news.ycombinator.com/item?id=50823377\nPoints: 69\n# Comments: 24",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T14:59:58+00:00"
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "link": "https://weightspacelabs.ai/theta/",
+      "summary": "Article URL: https://weightspacelabs.ai/theta/\nComments URL: https://news.ycombinator.com/item?id=50823377\nPoints: 336\n# Comments: 122",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-09T14:59:58+00:00"
@@ -9895,6 +9955,14 @@
     },
     {
       "title": "Fed Meeting Today: Fed Raises Key Interest Rate by a Quarter Percentage Point",
+      "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+      "summary": "Focus now turns to Warsh press conference, 2027 Path",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T10:11:52+00:00"
+    },
+    {
+      "title": "Fed Meeting Today: Stocks Fall After Fed Raises Key Interest Rate",
       "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
       "summary": "Focus now turns to Warsh press conference, 2027 Path",
       "source": "WSJ マーケット",
