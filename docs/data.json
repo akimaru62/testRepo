@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:17:29.615868+00:00",
+  "generated_at": "2026-12-09T19:33:37.889684+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9062,9 +9062,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Stocks Slide After Fed Statement",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
+      "summary": "Stocks slipped as investors turned their attention what the Federal Reserve will do after today’s rate hike as the central bank continues its fight against persistent inflation.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T19:31:00+00:00"
+    },
+    {
+      "title": "Dollar Rises on Fed Hike",
+      "link": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+      "summary": "The dollar strengthened after the Fed raised interest rates by a quarter percentage point, as expected.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T19:28:00+00:00"
+    },
     {
       "title": "イスラエル、１０日に新政権信任投票　ネタニヤフ氏退陣の可能性",
       "link": "https://www.jiji.com/jc/article?k=2026120900296&g=int&m=rss",
@@ -9136,6 +9156,14 @@
       "source": "GitHub Blog",
       "category": "開発者向け",
       "published": "2026-12-09T18:29:37+00:00"
+    },
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "summary": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges\nComments URL: https://news.ycombinator.com/item?id=50826435\nPoints: 21\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T18:24:12+00:00"
     },
     {
       "title": "Proofs for Free",
@@ -9965,6 +9993,14 @@
       "title": "Fed Meeting Today: Stocks Fall After Fed Raises Key Interest Rate",
       "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
       "summary": "Focus now turns to Warsh press conference, 2027 Path",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T10:11:52+00:00"
+    },
+    {
+      "title": "Watch Live: Warsh Speaks on Fed Rate Hike, Stocks Fall",
+      "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+      "summary": "Investors turn focus to central bank's interest-rate plans for 2027",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-09T10:11:52+00:00"
