@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:47:56.659595+00:00",
+  "generated_at": "2026-12-09T11:06:07.323085+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8922,9 +8922,49 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "広島市の歯科医院で発砲、２人死亡　８５歳患者が院長撃ち自殺か―「撃たれた」と通報・県警",
+      "link": "https://www.jiji.com/jc/article?k=2026120900508&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-09T11:06:03.155007+00:00"
+    },
+    {
+      "title": "Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse",
+      "link": "https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f?mod=rss_markets_main",
+      "summary": "Plus, Wall Street searches for allies in the changing mix of the Democratic Party, and lobbyists discover a secret weapon: Susie Wiles’s daughters.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T11:02:00+00:00"
+    },
+    {
+      "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
+      "link": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
+      "summary": "If Nvidia misses the Wednesday deadline to file its 10-Q , the company will be found in noncompliance, an expert says",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-09T11:00:00+00:00"
+    },
+    {
+      "title": "Dollar Rises to 20-Month High Vs Swiss Franc on Prospect of Diverging Rate Decisions",
+      "link": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+      "summary": "The dollar rose to 0.8564 against the Swiss franc, its highest level since April 2025, before easing slightly.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T10:55:00+00:00"
+    },
     {
       "title": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
       "link": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=rss_markets_main",
