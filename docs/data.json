@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:47:51.640858+00:00",
+  "generated_at": "2026-12-09T22:06:36.360272+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9106,9 +9106,49 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Nvidia Files Its Delayed Quarterly Financial Report",
+      "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=rss_markets_main",
+      "summary": "The company released its earnings statement after a five-day delay over concerns about internal controls.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T22:01:00+00:00"
+    },
+    {
+      "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+      "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+      "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-09T21:55:00+00:00"
+    },
+    {
+      "title": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More ‘27 Increases",
+      "link": "https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992?mod=rss_markets_main",
+      "summary": "U.S. stocks finished more or less flat as the Federal Reserve raised interest rates for the second time in Chairman Kevin Warsh’s term and signaled more hikes were ahead.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T21:52:00+00:00"
+    },
+    {
+      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "summary": "Broadcom issues an upbeat forecast that comes on the heels of 245% growth in AI chip revenue for the latest quarter.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-09T21:48:00+00:00"
+    },
     {
       "title": "道新記者の勾留３カ月延長　「私は記者」、スパイ容疑否定―ロシア裁判所",
       "link": "https://www.jiji.com/jc/article?k=2026121000204&g=int&m=rss",
@@ -9116,6 +9156,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-09T21:47:47.357478+00:00"
+    },
+    {
+      "title": "｢もう人間が対戦ゲームやる意味ないわ｣という声も…ポケモンやシャドバにAI利用で起こった\"異変\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967114?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "AI技術の急速な進歩が､いまや対戦型ゲームのプレイヤーにも劇的な影響を与え始めています。AIが人間を凌駕し､世界トップに立つ衝撃的な事例も登場。ゲームの\"遊び方\"自体が問われる時代､私たちはどんな選…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-09T21:45:00+00:00"
     },
     {
       "title": "Micron’s stock leads S&P 500 gainers as it rebounds from a bruising selloff",
@@ -9132,6 +9180,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-09T21:30:00+00:00"
+    },
+    {
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "link": "https://olo-desktop.com/",
+      "summary": "Article URL: https://olo-desktop.com/\nComments URL: https://news.ycombinator.com/item?id=50829167\nPoints: 19\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T21:29:44+00:00"
     },
     {
       "title": "U.S. Stocks Little Changed After Fed Hikes Rates, Hints at More Increases",
@@ -9204,6 +9260,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-09T21:18:57.631572+00:00"
+    },
+    {
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "summary": "Article URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/\nComments URL: https://news.ycombinator.com/item?id=50828982\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T21:16:45+00:00"
     },
     {
       "title": "介護現場で相次ぐ痛ましい事件…ケアマネの3人に1人がカスハラ被害､自分や親が加害者にならないための3つの心得 | ライフ | 東洋経済オンライン",
