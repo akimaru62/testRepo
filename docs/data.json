@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:06:48.754175+00:00",
+  "generated_at": "2026-12-09T04:24:32.168906+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8814,9 +8814,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "１１月の中国消費者物価、０．６％上昇　通年でプラス転換も",
+      "link": "https://www.jiji.com/jc/article?k=2026120900669&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-09T04:24:27.145477+00:00"
+    },
+    {
+      "title": "新聞テレビ番組表が緊急体裁　日刊スポーツに不正アクセスか",
+      "link": "https://www.jiji.com/jc/article?k=2026120900597&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-09T04:24:27.145420+00:00"
+    },
+    {
+      "title": "How to stop money anxiety from ruining your holidays",
+      "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+      "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-09T04:08:00+00:00"
+    },
     {
       "title": "広島市の歯科医院で発砲、２人死亡　１人が院長撃ち自殺か―「撃たれた」と通報・県警",
       "link": "https://www.jiji.com/jc/article?k=2026120900508&g=soc&m=rss",
@@ -8824,6 +8852,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-09T03:51:31.437033+00:00"
+    },
+    {
+      "title": "Apple launches iPhone which can be restricted remotely for missed payments",
+      "link": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
+      "summary": "Article URL: https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/\nComments URL: https://news.ycombinator.com/item?id=50818115\nPoints: 12\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T03:39:24+00:00"
     },
     {
       "title": "Anneal – Formal verification for Rust programs in Lean 4",
@@ -9051,6 +9087,14 @@
     },
     {
       "title": "Houthis attack Kingdom Tower in Saudi Arabian capital",
+      "link": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
+      "summary": "Strike is latest to target skyscrapers in the heart of Riyadh",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T02:00:27+00:00"
+    },
+    {
+      "title": "Houthi attack on Saudi Arabia’s Kingdom Tower injures 13",
       "link": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
       "summary": "Strike is latest to target skyscrapers in the heart of Riyadh",
       "source": "Financial Times",
