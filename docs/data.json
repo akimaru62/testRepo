@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:39:05.100530+00:00",
+  "generated_at": "2026-12-09T07:48:13.999248+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8866,9 +8866,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Economic Divergences in Eurozone Might Justify Caution on Euro",
+      "link": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+      "summary": "The euro fell against the dollar. BNY said it remained cautious on the euro as solid aggregate eurozone data hid divergences among countries.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T07:41:00+00:00"
+    },
     {
       "title": "道頓堀のグリコ看板、ランナーが白いシルエットに　巨大幕に覆われる",
       "link": "https://www.asahi.com/articles/ASVD925N6VD9PLFA004M.html?ref=rss",
