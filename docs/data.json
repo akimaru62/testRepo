@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:19:01.771977+00:00",
+  "generated_at": "2026-12-09T21:33:51.432053+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9098,9 +9098,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "U.S. Stocks Little Changed After Fed Hikes Rates, Hints at More Increases",
+      "link": "https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992?mod=rss_markets_main",
+      "summary": "U.S. stocks finished more or less flat as the Federal Reserve raised interest rates for the second time in Chairman Kevin Warsh’s term and signaled more hikes were ahead.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T21:25:00+00:00"
+    },
+    {
+      "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
+      "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+      "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-09T21:23:00+00:00"
+    },
+    {
+      "title": "Fed Hikes Rates",
+      "link": "https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main",
+      "summary": "Plus, investors await Nvidia’s delayed quarterly filing and stocks have a mixed day.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T21:20:00+00:00"
+    },
     {
       "title": "カナダ中銀、０．２５％利上げ　２会合連続、インフレ抑制",
       "link": "https://www.jiji.com/jc/article?k=2026121000240&g=int&m=rss",
@@ -9158,12 +9186,36 @@
       "published": "2026-12-09T21:15:00+00:00"
     },
     {
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "summary": "Article URL: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/\nComments URL: https://news.ycombinator.com/item?id=50828924\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T21:12:15+00:00"
+    },
+    {
       "title": "米FRBが0.25%利上げ 今年2回目",
       "link": "https://news.yahoo.co.jp/pickup/6605653?source=rss",
       "summary": "",
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-09T21:11:34+00:00"
+    },
+    {
+      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
+      "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+      "summary": "Article URL: https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds\nComments URL: https://news.ycombinator.com/item?id=50828826\nPoints: 23\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T21:04:49+00:00"
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "summary": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/\nComments URL: https://news.ycombinator.com/item?id=50828791\nPoints: 9\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T21:02:22+00:00"
     },
     {
       "title": "｢100種類のお土産無料｣で年商3億を稼ぐ《岐阜の名物モーニング》その本業は\"意外すぎる業種\"だった | ビジネス | 東洋経済オンライン",
@@ -9252,6 +9304,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-09T21:00:00+00:00"
+    },
+    {
+      "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+      "link": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+      "summary": "Article URL: https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l\nComments URL: https://news.ycombinator.com/item?id=50828710\nPoints: 20\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T20:56:23+00:00"
     },
     {
       "title": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
