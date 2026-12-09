@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:06:18.885810+00:00",
+  "generated_at": "2026-12-09T13:22:30.301725+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8962,9 +8962,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "台湾新幹線、１２編成追加購入へ　日立・東芝連合から、１２５０億円",
+      "link": "https://www.jiji.com/jc/article?k=2026120901285&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-09T13:22:25.860626+00:00"
+    },
+    {
+      "title": "「毎日がとてもつらい」　自衛隊私的訓練で隊員死亡、遺族が会見",
+      "link": "https://www.jiji.com/jc/article?k=2026120901316&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-09T13:22:25.860616+00:00"
+    },
+    {
+      "title": "俳優の北村総一朗（きたむら・そういちろう）さんが死去した。９１歳だった",
+      "link": "https://www.jiji.com/jc/article?k=2026120901318&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-09T13:22:25.860596+00:00"
+    },
+    {
+      "title": "俳優の北村総一朗さん死去、９１歳　「踊る大捜査線」シリーズ",
+      "link": "https://www.jiji.com/jc/article?k=2026120901330&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-09T13:22:25.860562+00:00"
+    },
+    {
+      "title": "Israel’s Eisenkot strikes vital coalition deal",
+      "link": "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1",
+      "summary": "Agreement with ultra-Orthodox party bolsters former general’s bid to oust Benjamin Netanyahu on Thursday",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T13:07:27+00:00"
+    },
     {
       "title": "Washington needs to restrict imports of Chinese tech products — to help American companies succeed",
       "link": "https://www.marketwatch.com/story/washington-needs-to-restrict-imports-of-chinese-tech-products-to-help-american-companies-succeed-dfb6f384?mod=mw_rss_topstories",
@@ -8975,6 +9019,14 @@
     },
     {
       "title": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle.",
+      "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
+      "summary": "Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-09T12:57:00+00:00"
+    },
+    {
+      "title": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle",
       "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
       "summary": "Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks.",
       "source": "MarketWatch",
@@ -9108,6 +9160,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-09T11:25:00+00:00"
+    },
+    {
+      "title": "Iran holds public holiday to conserve fuel",
+      "link": "https://www.ft.com/content/6c151e05-38f5-4273-9c49-e893ac92254e",
+      "summary": "US war and blockade have exacerbated shortages of gas and medicine during the country’s cold winter",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T11:22:27+00:00"
     },
     {
       "title": "国民民主、消費税法案に反対へ　与党との交渉進展せず",
