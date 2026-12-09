@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:47:37.347835+00:00",
+  "generated_at": "2026-12-09T19:04:45.947079+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9054,6 +9054,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9061,6 +9065,14 @@
       "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of market hasn’t caught onto yet",
       "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
       "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t caught up to.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-09T18:46:00+00:00"
+    },
+    {
+      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+      "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+      "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t absorbed.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-09T18:46:00+00:00"
@@ -9080,6 +9092,14 @@
       "source": "GitHub Blog",
       "category": "開発者向け",
       "published": "2026-12-09T18:29:37+00:00"
+    },
+    {
+      "title": "Proofs for Free",
+      "link": "https://elm-lang.org/news/proofs-for-free",
+      "summary": "Article URL: https://elm-lang.org/news/proofs-for-free\nComments URL: https://news.ycombinator.com/item?id=50826406\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T18:22:51+00:00"
     },
     {
       "title": "日航と全日空、一時システム不具合　国内線で運航遅延、欠航も",
@@ -9106,6 +9126,14 @@
       "published": "2026-12-09T18:18:31+00:00"
     },
     {
+      "title": "The Internet Needs New Locks. Don't Let NSA Pick Them (Christopher Soghoian)",
+      "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/\nComments URL: https://news.ycombinator.com/item?id=50826306\nPoints: 37\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T18:16:47+00:00"
+    },
+    {
       "title": "Weil’s London staff angered over pay deal U-turn",
       "link": "https://www.ft.com/content/dac64018-3eb6-4517-9aa3-29b91fd46faa?syn-25a6b1a6=1",
       "summary": "Junior lawyers at collapsed firm were initially offered upfront payment for their notice periods",
@@ -9117,6 +9145,14 @@
       "title": "Fed expected to raise interest rates",
       "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
       "summary": "Latest deliberations on monetary policy take place as Donald Trump doubles down on demands for lower borrowing costs",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T17:59:42+00:00"
+    },
+    {
+      "title": "Fed raises rates for second time in 2026 in bid to tame inflation",
+      "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+      "summary": "Decision defies Donald Trump’s calls for central bank to slash borrowing costs",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-09T17:59:42+00:00"
@@ -9853,6 +9889,14 @@
       "title": "Fed Meeting Today: Investors Await Rate Decision, With Focus on 2027 Path",
       "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
       "summary": "Quarter-point rate hike widely expected today",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T10:11:52+00:00"
+    },
+    {
+      "title": "Fed Meeting Today: Fed Raises Key Interest Rate by a Quarter Percentage Point",
+      "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+      "summary": "Focus now turns to Warsh press conference, 2027 Path",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-09T10:11:52+00:00"
