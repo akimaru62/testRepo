@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:51:37.496191+00:00",
+  "generated_at": "2026-12-09T04:06:48.754175+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8810,6 +8810,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -8820,6 +8824,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-09T03:51:31.437033+00:00"
+    },
+    {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "link": "https://github.com/google/anneal",
+      "summary": "Article URL: https://github.com/google/anneal\nComments URL: https://news.ycombinator.com/item?id=50818064\nPoints: 22\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T03:30:24+00:00"
     },
     {
       "title": "男同士の恋から風俗まで…Netflix『ハニートラップ』きわどい演出に賛否も一気見されるワケ､TBS藤井健太郎が破った\"ドッキリの限界\" | ライフ | 東洋経済オンライン",
