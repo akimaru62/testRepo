@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:48:14.903786+00:00",
+  "generated_at": "2026-12-09T20:06:30.642892+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9070,9 +9070,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Front Month Nymex Natural Gas Rose 1.14% to Settle at $3.6480",
+      "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-higher-even-with-weaker-fundamentals-10a4bae9?mod=rss_markets_main",
+      "summary": "Natural gas futures settled higher for the second straight session despite weaker fundamentals.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T20:03:00+00:00"
+    },
+    {
+      "title": "Comex Gold Settles 0.13% Higher at $3776.10",
+      "link": "https://www.wsj.com/finance/investing/gold-prices-fall-ahead-of-fed-decision-8525bc87?mod=rss_markets_main",
+      "summary": "Gold settled higher for a sixth consecutive session. Silver also rose.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T19:59:00+00:00"
+    },
+    {
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "link": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "summary": "Article URL: https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394\nComments URL: https://news.ycombinator.com/item?id=50827884\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T19:55:07+00:00"
+    },
     {
       "title": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
       "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
@@ -9251,6 +9279,14 @@
     },
     {
       "title": "Fed raises rates for second time in 2026 in bid to tame inflation",
+      "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+      "summary": "Decision defies Donald Trump’s calls for central bank to slash borrowing costs",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T17:59:42+00:00"
+    },
+    {
+      "title": "Federal Reserve raises rates and signals further increases in 2027",
       "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
       "summary": "Decision defies Donald Trump’s calls for central bank to slash borrowing costs",
       "source": "Financial Times",
