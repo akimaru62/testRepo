@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:48:53.970630+00:00",
+  "generated_at": "2026-12-09T09:07:15.574891+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8886,9 +8886,49 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x78bd3f3ae510>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "原潜導入に懐疑論、自民党内から相次ぐ　「生煮え」「他にやることが」",
+      "link": "https://www.jiji.com/jc/article?k=2026120900813&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-09T09:07:10.907388+00:00"
+    },
+    {
+      "title": "東京→地方へ5千億円で格差是正？　都の子育て支援への影響は",
+      "link": "https://www.asahi.com/articles/ASVD92GPPVD9OXIE01PM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-09T09:07:10.492980+00:00"
+    },
+    {
+      "title": "JAL不具合復旧 10日は通常運航へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605619?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-09T08:53:51+00:00"
+    },
+    {
+      "title": "European Indexes Rise as AI Stocks Fall",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-falls-1-3-as-chip-metals-stocks-weigh-e6028dc9?mod=rss_markets_main",
+      "summary": "European stock indexes were largely higher at the open even as AI-related stocks weakened, with industrial stocks rising across the continent.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T08:53:00+00:00"
+    },
     {
       "title": "官邸突入、男に懲役１５年　自民党に火炎瓶「極めて危険」―東京地裁",
       "link": "https://www.jiji.com/jc/article?k=2026120900768&g=soc&m=rss",
@@ -8912,6 +8952,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-09T08:30:00+00:00"
+    },
+    {
+      "title": "US tech stocks under pressure ahead of Fed decision",
+      "link": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+      "summary": "Nasdaq futures fall as investors await deadline for Nvidia’s delayed quarterly report",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T08:29:30+00:00"
     },
     {
       "title": "Fed’s Signals About Future Policy Are Key For Dollar",
