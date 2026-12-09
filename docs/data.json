@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:48:10.127569+00:00",
+  "generated_at": "2026-12-09T23:05:29.278880+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9130,15 +9130,35 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+      "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-09T22:52:00+00:00"
+    },
     {
       "title": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
       "link": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_markets_main",
       "summary": "Plus, the American Bar Association is stripped of authority to accredit law schools and home sales plunged to their lowest level since 2010.",
       "source": "WSJ マーケット",
       "category": "海外金融",
+      "published": "2026-12-09T22:45:00+00:00"
+    },
+    {
+      "title": "｢ハムスター55匹踏み潰し｣でも実刑見送り？ ｢犬を叩きつけ殺害｣も罰金30万円…なぜ日本の動物虐待は重く罰せないのか | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966806?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "地中海のマルタで日本人による猫虐待事件が注目を集めました。実刑判決や飼育禁止命令が下された一方､日本国内では動物虐待に対する量刑が依然として軽い現実があります。海外との温度差､その根底には何があるの…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
       "published": "2026-12-09T22:45:00+00:00"
     },
     {
@@ -9550,6 +9570,14 @@
       "published": "2026-12-09T21:04:49+00:00"
     },
     {
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "summary": "Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce\nComments URL: https://news.ycombinator.com/item?id=50828804\nPoints: 8\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T21:03:04+00:00"
+    },
+    {
       "title": "How much water and electricity does AI use?",
       "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
       "summary": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/\nComments URL: https://news.ycombinator.com/item?id=50828791\nPoints: 9\n# Comments: 4",
@@ -9671,6 +9699,14 @@
     },
     {
       "title": "US urges traders and shipowners to send more oil through Strait of Hormuz",
+      "link": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
+      "summary": "American officials ask companies to transport larger volumes of crude through the strategic waterway despite attacks by Iran",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T20:46:57+00:00"
+    },
+    {
+      "title": "US pleads with shipowners to take more risk to get oil through Strait of Hormuz",
       "link": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
       "summary": "American officials ask companies to transport larger volumes of crude through the strategic waterway despite attacks by Iran",
       "source": "Financial Times",
