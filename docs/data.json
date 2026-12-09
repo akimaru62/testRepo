@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:55:20.305854+00:00",
+  "generated_at": "2026-12-09T01:05:58.863999+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8758,9 +8758,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x79777a5523c0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "なぜ｢要領のいい人｣より｢不器用な人｣のほうが信頼されるのか？　人気家系ラーメン店主が語る《成長する人》の本質 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966162?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "効率やタイパ重視が当たり前となった現代。けれど､｢無駄｣を恐れ遠回りを避けるほど､大切なものを積み上げられなくなっていませんか？",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-09T01:00:00+00:00"
+    },
+    {
+      "title": "企画官級ポストの公募について（国際局為替市場課資金管理専門官）",
+      "link": "https://www.mof.go.jp/about_mof/recruit/mof/20261201151457.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-09T01:00:00+00:00"
+    },
+    {
+      "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+      "link": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main",
+      "summary": "Whether the accounting firm can rely on the Nvidia CEO’s word could make or break his return to the company.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T01:00:00+00:00"
+    },
     {
       "title": "高級シェア別荘「NOT A HOTEL」上場、初日は株価急落",
       "link": "https://www.asahi.com/articles/ASVD81348VD8ULFA006M.html?ref=rss",
@@ -8770,12 +8802,28 @@
       "published": "2026-12-09T00:55:15.432378+00:00"
     },
     {
+      "title": "Pelosi calls for ‘transformational’ action in next Congress as she prepares to retire",
+      "link": "https://www.ft.com/content/66aef22d-8994-4120-be03-9e99f1e5f94d?syn-25a6b1a6=1",
+      "summary": "Democratic Party titan wants lawmakers to ‘change how our country works so that it works for everyone’",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T00:51:07+00:00"
+    },
+    {
       "title": "ファミマの靴下 なぜ47都道府県別",
       "link": "https://news.yahoo.co.jp/pickup/6605549?source=rss",
       "summary": "",
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-09T00:49:45+00:00"
+    },
+    {
+      "title": "Alexandria Ocasio-Cortez blows Democratic presidential race ‘wide open’",
+      "link": "https://www.ft.com/content/1fa0453e-6c7c-4057-a78b-6ae33618f001?syn-25a6b1a6=1",
+      "summary": "New York representative’s decision to run for the Senate leaves progressives without an obvious national champion",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T00:48:47+00:00"
     },
     {
       "title": "GameStop sells Bitcoin stake for over $300M.00 loss",
