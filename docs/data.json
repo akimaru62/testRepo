@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:32:44.860563+00:00",
+  "generated_at": "2026-12-09T06:57:03.689036+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8850,9 +8850,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "半導体展示会「セミコン」50回目　AI特需いつまで、日本の勝機は",
+      "link": "https://www.asahi.com/articles/ASVD91QJ2VD9ULFA00WM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-09T06:57:00.060778+00:00"
+    },
     {
       "title": "自民党本部と首相官邸が襲撃された事件で、東京地裁は被告の男に懲役１５年を言い渡した",
       "link": "https://www.jiji.com/jc/article?k=2026120900765&g=flash&m=rss",
@@ -8916,6 +8928,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-09T05:21:56.706657+00:00"
+    },
+    {
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "summary": "Article URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/\nComments URL: https://news.ycombinator.com/item?id=50818663\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T05:08:06+00:00"
     },
     {
       "title": "China shock 2.0 is shaking global trade",
