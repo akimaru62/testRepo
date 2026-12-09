@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:22:01.785693+00:00",
+  "generated_at": "2026-12-09T05:37:17.989036+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8834,9 +8834,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "生保の破綻に備えた契約者保護機構、政府補助を恒久化へ　財源も拡充",
+      "link": "https://www.asahi.com/articles/ASVD91JGCVD9ULFA004M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-09T05:37:14.213516+00:00"
+    },
     {
       "title": "木原官房長官、不服棄却に「遺憾」　ロシアの道新記者拘束",
       "link": "https://www.jiji.com/jc/article?k=2026120900569&g=pol&m=rss",
@@ -8862,9 +8874,25 @@
       "published": "2026-12-09T05:00:24+00:00"
     },
     {
+      "title": "US budget watchdog chief warns of reckoning over ballooning debt",
+      "link": "https://www.ft.com/content/ac867f55-1e5e-44ae-8e6f-cef9e7520d0b?syn-25a6b1a6=1",
+      "summary": "Departing Congressional Budget Office director Phillip Swagel is still optimistic that the country has time to avert the worst",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T05:00:24+00:00"
+    },
+    {
       "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
       "link": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
       "summary": "Cryptocurrency’s sharp decline is squeezing the company’s balance sheet and has triggered multiple margin calls",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T05:00:13+00:00"
+    },
+    {
+      "title": "Investors bet on higher interest rates into 2029",
+      "link": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1",
+      "summary": "Markets expect borrowing costs to remain above current levels across major economies despite economists’ predictions of inflation easing",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-09T05:00:13+00:00"
@@ -8932,6 +8960,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-09T04:08:00+00:00"
+    },
+    {
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "link": "https://daemonless.io/",
+      "summary": "Article URL: https://daemonless.io/\nComments URL: https://news.ycombinator.com/item?id=50818260\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T04:05:02+00:00"
     },
     {
       "title": "Surging dollar hits lucrative carry trades",
