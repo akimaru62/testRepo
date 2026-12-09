@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:12:44.863551+00:00",
+  "generated_at": "2026-12-09T00:40:06.149114+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -8750,9 +8750,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "GameStop sells Bitcoin stake for over $300M.00 loss",
+      "link": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
+      "summary": "Article URL: https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx\nComments URL: https://news.ycombinator.com/item?id=50816784\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T00:32:14+00:00"
+    },
+    {
+      "title": "アメリカの金融ジャーナリストが提言！　貪欲がいきすぎた世界をただすために金利に上限を設けることの効果とは　 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966745?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "なぜ現代社会はこれほどまでに債務に依存し､お金が人間の貪欲を助長するのか──。歴史を遡り､｢お金と貪欲｣の関係に切り込む『22世紀の貪欲論』は､バランスを失った世界に警鐘を鳴らします。果たして､わた…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-09T00:30:00+00:00"
+    },
+    {
+      "title": "国債金利情報(令和8年12月8日)",
+      "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-09T00:30:00+00:00"
+    },
     {
       "title": "米共和党、つなぎ予算発表　政府閉鎖回避で採決へ",
       "link": "https://www.jiji.com/jc/article?k=2026120900327&g=int&m=rss",
@@ -10723,6 +10751,14 @@
     },
     {
       "title": "Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main",
+      "summary": "Rocket company claws back yesterday's losses; Nasdaq stages tentative rebound",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-08T09:48:43+00:00"
+    },
+    {
+      "title": "Stock Market News, Dec. 8, 2026: Tesla Extends Slide After Failed SpaceX Talks",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main",
       "summary": "Rocket company claws back yesterday's losses; Nasdaq stages tentative rebound",
       "source": "WSJ マーケット",
