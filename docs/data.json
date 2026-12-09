@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:20:02.048408+00:00",
+  "generated_at": "2026-12-09T20:34:43.969911+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9078,9 +9078,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Crude Oil Settles Lower Following EIA Report",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-middle-east-flows-seem-resilient-6b2bddab?mod=rss_markets_main",
+      "summary": "Crude oil futures settled down after the EIA’s weekly petroleum status report.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T20:27:00+00:00"
+    },
+    {
+      "title": "Major U.S. Stock Indexes Fall; Fed’s Warsh Defends Rate Increase",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
+      "summary": "Stocks slipped as investors turned their attention to what the Federal Reserve will do after today’s rate hike as the central bank continues its fight against persistent inflation.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T20:26:00+00:00"
+    },
+    {
+      "title": "Analysts Forecast 30 Bcf Withdrawal in Nat Gas Storage",
+      "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-higher-even-with-weaker-fundamentals-10a4bae9?mod=rss_markets_main",
+      "summary": "Natural gas futures climbed as traders look for potential weather hiccups in January.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T20:25:00+00:00"
+    },
+    {
+      "title": "U.S. Treasury Yields Choppy After Fed Rate Hike",
+      "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0?mod=rss_markets_main",
+      "summary": "Treasury yields rose briefly before turning lower again after the Federal Reserve raised interest rates as expected and indicated more tightening ahead.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T20:22:00+00:00"
+    },
     {
       "title": "ＦＲＢの利上げ決定は全会一致だった",
       "link": "https://www.jiji.com/jc/article?k=2026121000180&g=flash&m=rss",
@@ -9200,6 +9236,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-09T19:17:23.546200+00:00"
+    },
+    {
+      "title": "GPUI Has Its Own Repository",
+      "link": "https://zed.dev/blog/gpui-own-repository",
+      "summary": "Article URL: https://zed.dev/blog/gpui-own-repository\nComments URL: https://news.ycombinator.com/item?id=50827147\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T19:05:35+00:00"
     },
     {
       "title": "Supreme Court questions Trump’s 24-hour deportations to third countries",
