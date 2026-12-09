@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:05:47.227570+00:00",
+  "generated_at": "2026-12-09T17:18:42.928376+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9026,9 +9026,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "宮崎友花ら白星発進　バドミントン",
+      "link": "https://www.jiji.com/jc/article?k=2026120901391&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-09T17:18:39.018247+00:00"
+    },
+    {
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.\nThe post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "category": "開発者向け",
+      "published": "2026-12-09T17:01:50+00:00"
+    },
     {
       "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
       "link": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
