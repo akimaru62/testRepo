@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:06:54.122496+00:00",
+  "generated_at": "2026-12-09T16:22:59.417959+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9010,9 +9010,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "道新記者勾留、３カ月延長　ロシア裁判所",
+      "link": "https://www.jiji.com/jc/article?k=2026121000016&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-09T16:22:53.351365+00:00"
+    },
+    {
+      "title": "ロシアの裁判所は北海道新聞記者の勾留を３カ月延長した",
+      "link": "https://www.jiji.com/jc/article?k=2026121000013&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-09T16:22:53.351332+00:00"
+    },
     {
       "title": "The affordability crisis is barreling down on retirees. Here’s what might help.",
       "link": "https://www.marketwatch.com/story/the-affordability-crisis-is-barreling-down-on-retirees-heres-what-might-help-2e0c0dc7?mod=mw_rss_topstories",
@@ -9020,6 +9040,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-09T15:59:00+00:00"
+    },
+    {
+      "title": "US existing home sales hit 16-year low in sign of housing market stress",
+      "link": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
+      "summary": "Annual pace of transactions involving previously built properties falls to lowest level since 2010 against backdrop of high borrowing costs",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T15:43:09+00:00"
     },
     {
       "title": "Hetzner threatened to lock out BetterStack",
@@ -9100,6 +9128,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-09T15:18:00+00:00"
+    },
+    {
+      "title": "US tech stocks rise ahead of Fed decision",
+      "link": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+      "summary": "Nasdaq rebounds from early decline as investors await deadline for Nvidia’s delayed quarterly report",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T15:13:39+00:00"
     },
     {
       "title": "Trump’s Calls For Rate Cuts Could Have Limited Impact on Dollar",
