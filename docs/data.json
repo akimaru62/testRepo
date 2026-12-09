@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:34:50.344512+00:00",
+  "generated_at": "2026-12-09T18:47:37.347835+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9050,9 +9050,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of market hasn’t caught onto yet",
+      "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+      "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t caught up to.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-09T18:46:00+00:00"
+    },
     {
       "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
       "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
@@ -9060,6 +9072,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-09T18:30:00+00:00"
+    },
+    {
+      "title": "Creative coding from algoraves to quantum computing",
+      "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.\nThe post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "category": "開発者向け",
+      "published": "2026-12-09T18:29:37+00:00"
     },
     {
       "title": "日航と全日空、一時システム不具合　国内線で運航遅延、欠航も",
@@ -9076,6 +9096,22 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-09T18:21:00+00:00"
+    },
+    {
+      "title": "Trump is using a children's privacy payout to build a monument to himself",
+      "link": "https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement",
+      "summary": "Article URL: https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement\nComments URL: https://news.ycombinator.com/item?id=50826329\nPoints: 13\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T18:18:31+00:00"
+    },
+    {
+      "title": "Weil’s London staff angered over pay deal U-turn",
+      "link": "https://www.ft.com/content/dac64018-3eb6-4517-9aa3-29b91fd46faa?syn-25a6b1a6=1",
+      "summary": "Junior lawyers at collapsed firm were initially offered upfront payment for their notice periods",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T18:15:24+00:00"
     },
     {
       "title": "Fed expected to raise interest rates",
@@ -9188,6 +9224,14 @@
       "source": "GitHub Blog",
       "category": "開発者向け",
       "published": "2026-12-09T17:01:50+00:00"
+    },
+    {
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844\nComments URL: https://news.ycombinator.com/item?id=50825254\nPoints: 31\n# Comments: 10",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T17:01:47+00:00"
     },
     {
       "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
