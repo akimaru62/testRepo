@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:19:28.377794+00:00",
+  "generated_at": "2026-12-09T22:33:44.637279+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9118,9 +9118,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+      "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+      "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-09T22:27:00+00:00"
+    },
+    {
+      "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+      "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+      "summary": "Nicky Hilton Rothschild went viral for complaining that her nanny picked an expensive dish. How should you handle lunch with your boss?",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-09T22:27:00+00:00"
+    },
+    {
+      "title": "Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy",
+      "link": "https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483?mod=mw_rss_topstories",
+      "summary": "Historically, more than 100% of the S&amp;P 500’s return has been produced overnight",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-09T22:27:00+00:00"
+    },
     {
       "title": "極右ＡｆＤ州政権が発足　「暗黒の日」「新時代」―旧東独",
       "link": "https://www.jiji.com/jc/article?k=2026120900381&g=int&m=rss",
@@ -9136,6 +9168,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-09T22:19:24.075348+00:00"
+    },
+    {
+      "title": "Nvidia Cuts Jensen Huang’s Pay to $1, Gives Retention Bonuses to Other Executives",
+      "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=rss_markets_main",
+      "summary": "The company released details of extensive probes that are ongoing at the artificial-intelligence chip maker.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T22:18:00+00:00"
     },
     {
       "title": "東京より｢安さ｣にシビアでない県はどこ？ 1万人調査で判明した47都道府県｢消費価値観｣の驚くべき格差 | ビジネス | 東洋経済オンライン",
@@ -9190,6 +9230,30 @@
       "link": "https://toyokeizai.net/articles/-/966909?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "ギャップ炸裂!! ポンコツ見守りコメディ!!「顔だけは、デキる男なんです……」凛々しい顔立ちで“デキる男”オーラ満載の会社員・多田野は、メールも電話もミスだらけ。ついには「氷の帝王」と恐れられる氷鷹…",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-09T22:00:00+00:00"
+    },
+    {
+      "title": "年会費「5万円超」でも20代会員「2年で3倍」に　アメックス・ダイナースの牙城を崩した「金属製クレカ」",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news023.html",
+      "summary": "知名度も会員基盤もないまま2016年に日本へ参入した後発のブランド、ラグジュアリーカードは、いかにして富裕層との接点を築いてきたのか。日本法人の菊地望CEOに聞いた。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-09T22:00:00+00:00"
+    },
+    {
+      "title": "「50代ばかりでIT苦手」の総務が成し遂げた――味の素の研究所が「2500の機器・設備をシール管理」から脱却",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news020.html",
+      "summary": "味の素のバイオ・ファイン研究所では、総務と研究員の共創により、2500台を超える機器・設備の管理や、年間1000件を超える各種申請のワークフローを見直した。ITの知見やノウハウがなかった総務は、どのように協力体制をつくり上げたのか。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-09T22:00:00+00:00"
+    },
+    {
+      "title": "再雇用のシニア部下「モチベもなく、ポツンと座っている」を防ぐには？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news007.html",
+      "summary": "再雇用した後のシニア社員の、意欲低下が課題となっている。問題を引き起こす要因の一つが「期待する役割」が伝わっていないことだ。現場任せにせず、企業として取り組むべきことは何か。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-09T22:00:00+00:00"
     },
