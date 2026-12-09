@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:33:54.483247+00:00",
+  "generated_at": "2026-12-09T17:47:50.819915+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9034,9 +9034,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Major U.S. Stock Indexes Down Ahead of Fed Decision",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
+      "summary": "Stocks were down slightly as investors turned their attention to the Fed’s rate-setting meeting for signs of how aggressively it plans to fight persistent inflation.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-09T17:38:00+00:00"
+    },
     {
       "title": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
       "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
@@ -9054,12 +9066,36 @@
       "published": "2026-12-09T17:23:00+00:00"
     },
     {
+      "title": "US stocks waver ahead of Fed decision",
+      "link": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+      "summary": "Major indices bounce between small gains and losses as investors await deadline for Nvidia’s delayed quarterly report",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-09T17:22:42+00:00"
+    },
+    {
       "title": "宮崎友花ら白星発進　バドミントン",
       "link": "https://www.jiji.com/jc/article?k=2026120901391&g=spo&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-09T17:18:39.018247+00:00"
+    },
+    {
+      "title": "Fourteen US sailors took their lives during Iran war, Navy confirms",
+      "link": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
+      "summary": "Article URL: https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides\nComments URL: https://news.ycombinator.com/item?id=50825485\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T17:17:44+00:00"
+    },
+    {
+      "title": "Years Long Infiltration of a Clearnet Pedophile Advocacy Network",
+      "link": "https://gpatricksec.substack.com/p/hidden-in-plain-site-a-years-long",
+      "summary": "Article URL: https://gpatricksec.substack.com/p/hidden-in-plain-site-a-years-long\nComments URL: https://news.ycombinator.com/item?id=50825340\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T17:07:12+00:00"
     },
     {
       "title": "Anthropic tries to block Claude from being used to crack security systems",
