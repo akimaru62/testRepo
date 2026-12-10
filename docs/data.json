@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:21:06.440683+00:00",
+  "generated_at": "2026-12-10T16:35:34.606015+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9402,6 +9402,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9420,6 +9424,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T16:30:00+00:00"
+    },
+    {
+      "title": "Treasury Yield Curve Flattens as Markets Brace for Fed Hikes",
+      "link": "https://www.wsj.com/finance/treasury-yields-near-5-seen-compelling-6683dfaa?mod=rss_markets_main",
+      "summary": "Treasury yields fell, but the two-year tenor slipped more slowly than the 10-year. Investors expect the Fed to keep hiking in coming months.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T16:25:00+00:00"
     },
     {
       "title": "ピレイ氏にノーベル平和賞授与　ＩＣＣ元判事、国際法推進に貢献",
@@ -9934,6 +9946,14 @@
       "published": "2026-12-10T11:32:00+00:00"
     },
     {
+      "title": "Time to Scoop Up Losing Stocks",
+      "link": "https://www.wsj.com/finance/stocks/tis-the-season-to-scoop-up-losing-stocks-368e1d70?mod=rss_markets_main",
+      "summary": "Plus, Nvidia’s buzzer beater",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T11:32:00+00:00"
+    },
+    {
       "title": "Israel’s Eisenkot readies for vote to oust Netanyahu",
       "link": "https://www.ft.com/content/f68cda41-ba27-4072-a134-dfa069a85bff?syn-25a6b1a6=1",
       "summary": "Former general will put his minority coalition to a vote of confidence in Israel’s parliament on Thursday",
@@ -9993,6 +10013,14 @@
       "title": "JPMorgan set to build giant glass pyramid for London HQ",
       "link": "https://www.ft.com/content/544d7932-44bf-440b-a212-13f16cb1fec0?syn-25a6b1a6=1",
       "summary": "New tower would dwarf Canary Wharf’s existing skyscrapers at 265 metres high",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T11:00:06+00:00"
+    },
+    {
+      "title": "US prosecutors lay out case against soldier who bet on Maduro raid",
+      "link": "https://www.ft.com/content/5b88d603-b0e9-4c1a-883c-184a337ef622?syn-25a6b1a6=1",
+      "summary": "Special forces operative’s $400,000 Polymarket windfall puts insider trading rules for prediction markets to the test",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-10T11:00:06+00:00"
