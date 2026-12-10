@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:12:08.269367+00:00",
+  "generated_at": "2026-12-10T01:28:25.863415+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9158,6 +9158,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f39c4bee900>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9168,6 +9176,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "国庫短期証券（第1427回）の発行予定額等",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261210.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-10T01:20:00+00:00"
     },
     {
       "title": "上田綺世が決勝ゴール　レアルは６連勝―サッカー欧州ＣＬ",
