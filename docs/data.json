@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:47:30.122008+00:00",
+  "generated_at": "2026-12-10T13:06:54.525803+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9342,6 +9342,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9408,6 +9412,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-10T12:47:25.690852+00:00"
+    },
+    {
+      "title": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
+      "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+      "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T12:47:00+00:00"
     },
     {
       "title": "中国、ＡＩ振興と雇用確保を両立　貿易不均衡に対応―２７年経済方針",
@@ -9733,6 +9745,14 @@
       "title": "Stock Market Today: Stock Futures Fall After Data-Center Firm Flags Financing Holdup",
       "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
       "summary": "November inflation expected at 3.7%",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T09:58:08+00:00"
+    },
+    {
+      "title": "CPI Report Today: Stock Futures Fall After Data-Center Project Gets Put on Hold",
+      "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
+      "summary": "This morning's inflation report will likely show November price pressures cooling, but annual rate still seen high at 3.7%",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-10T09:58:08+00:00"
