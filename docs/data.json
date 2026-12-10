@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:37:32.089028+00:00",
+  "generated_at": "2026-12-10T07:48:38.193680+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9262,6 +9262,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9312,6 +9316,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "【独自】死亡院長、胸１発撃たれたか　治療巡るトラブル捜査―広島発砲",
+      "link": "https://www.jiji.com/jc/article?k=2026121000549&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T07:48:33.816632+00:00"
     },
     {
       "title": "Dollar Gains as Traders Digest Rate Hike, Await Inflation Data",
