@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:06:33.783461+00:00",
+  "generated_at": "2026-12-10T16:21:06.440683+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9398,6 +9398,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9416,6 +9420,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T16:30:00+00:00"
+    },
+    {
+      "title": "ピレイ氏にノーベル平和賞授与　ＩＣＣ元判事、国際法推進に貢献",
+      "link": "https://www.jiji.com/jc/article?k=2026121000779&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T16:21:02.639155+00:00"
+    },
+    {
+      "title": "１１月の米消費者物価、３．７％上昇　インフレ圧力根強く",
+      "link": "https://www.jiji.com/jc/article?k=2026121001420&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T16:21:02.639131+00:00"
+    },
+    {
+      "title": "中国との貿易休戦「延長」　米大統領",
+      "link": "https://www.jiji.com/jc/article?k=2026121001482&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T16:21:02.639099+00:00"
+    },
+    {
+      "title": "EIA Reports 23 Bcf Draw of Natural Gas for Week Ended Dec. 4",
+      "link": "https://www.wsj.com/finance/commodities-futures/european-ttf-gas-rises-but-lng-supply-concerns-ease-ded71900?mod=rss_markets_main",
+      "summary": "Natural gas futures were up in morning trade. The EIA said natural gas storage declined for the week ended Dec. 4.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T16:05:00+00:00"
     },
     {
       "title": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
@@ -9488,6 +9524,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-10T15:25:37+00:00"
+    },
+    {
+      "title": "Wall Street banks given $60bn capital boost by final Basel rules",
+      "link": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
+      "summary": "Move marks major victory for lenders, which have lobbied regulators to loosen requirements",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T15:24:23+00:00"
     },
     {
       "title": "島田麻央、ＳＰ今季世界最高点で首位　中井亜美２位、千葉百音が３位―フィギュアＧＰファイナル",
@@ -9984,6 +10028,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-10T10:30:00+00:00"
+    },
+    {
+      "title": "‘We’re going to see this whole wave of initial insurance companies collapse’",
+      "link": "https://www.ft.com/content/dc4ecafc-fb8f-47d4-8fbd-c902bf03d2a7",
+      "summary": "Marc to market",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T10:23:29+00:00"
     },
     {
       "title": "暴力的兆候で会話停止も　チャットＧＰＴ、早期介入―米オープンＡＩ",
