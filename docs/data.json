@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:48:04.340596+00:00",
+  "generated_at": "2026-12-10T18:06:36.839262+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9430,9 +9430,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
+      "link": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories",
+      "summary": "You may be surprised by the stock market’s average return in the wake of past rate hikes",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T17:46:00+00:00"
+    },
     {
       "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
       "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
@@ -10373,6 +10385,14 @@
       "title": "Stock Market Today: Stocks Slide After November Inflation Cements Expectations of Fed Hikes",
       "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
       "summary": "CPI report compounds with worries that it's getting harder to finance the AI buildout",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T09:58:08+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stocks Slide After CPI Data Cements Expectations of Fed Hikes",
+      "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
+      "summary": "Dow drops more than 1,000 points; November inflation, AI financing woes add to investor worries",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-10T09:58:08+00:00"
