@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:06:28.711770+00:00",
+  "generated_at": "2026-12-10T11:20:35.114447+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9318,6 +9318,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9370,12 +9374,52 @@
       "published": "2026-12-10T16:00:00+00:00"
     },
     {
+      "title": "安保関連費、ＧＤＰ比３％に　３１年度、実質倍増を高市首相が表明へ―ＡＩ・テロ対策含めかさ増し",
+      "link": "https://www.jiji.com/jc/article?k=2026121001174&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T11:20:30.542483+00:00"
+    },
+    {
+      "title": "立民・民改、再結集協議へ　小川氏が回答、１１日に党首会談",
+      "link": "https://www.jiji.com/jc/article?k=2026121001159&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T11:20:30.542443+00:00"
+    },
+    {
+      "title": "消費減税で打撃の外食業界に7%割引クーポン　政府の支援策判明",
+      "link": "https://www.asahi.com/articles/ASVDB3FS3VDBULFA00DM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-10T11:20:30.287156+00:00"
+    },
+    {
+      "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+      "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+      "summary": "Nscale announced that it would be delaying construction of the major data center in West Virginia.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T11:06:00+00:00"
+    },
+    {
       "title": "The Fed’s New Headache: Cooling a Boom Without Triggering a Bust",
       "link": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main",
       "summary": "Plus, Nvidia cuts Jensen Huang’s pay to $1, and JetBlue hits financial turbulence.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-10T11:01:00+00:00"
+    },
+    {
+      "title": "JPMorgan set to build giant glass pyramid for London HQ",
+      "link": "https://www.ft.com/content/544d7932-44bf-440b-a212-13f16cb1fec0?syn-25a6b1a6=1",
+      "summary": "New tower would dwarf Canary Wharf’s existing skyscrapers at 265 metres high",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T11:00:06+00:00"
     },
     {
       "title": "EU、デジタルユーロ創設で合意　日米欧で初　通貨主権高める狙いも",
