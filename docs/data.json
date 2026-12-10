@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:35:08.801452+00:00",
+  "generated_at": "2026-12-10T17:48:04.340596+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9422,9 +9422,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://azure.microsoft.com/ja-jp/blog/feed/",
+      "error": "503 Server Error: Service Unavailable for url: https://azure.microsoft.com/ja-jp/blog/feed/"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+      "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+      "summary": "Three Democratic-appointed governors questioned the rule, which will allow America’s banks to hold billions of dollars less in capital to protect against economic downturns.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T17:38:00+00:00"
+    },
     {
       "title": "そあいさんにメダル授与　「非常に感激」―ノーベル賞授賞式",
       "link": "https://www.jiji.com/jc/article?k=2026121000841&g=pol&m=rss",
