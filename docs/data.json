@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:48:17.003904+00:00",
+  "generated_at": "2026-12-10T16:06:33.783461+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9394,6 +9394,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9473,6 +9477,14 @@
       "title": "Dollar gains after Fed signals further rate rises",
       "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
       "summary": "Stocks fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T15:25:37+00:00"
+    },
+    {
+      "title": "Stocks slide and dollar surges after Fed signals further rate rises",
+      "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+      "summary": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-10T15:25:37+00:00"
@@ -9593,6 +9605,14 @@
       "title": "FBI hack hit more than 100k people, including judges, White House staff",
       "link": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
       "summary": "Article URL: https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/\nComments URL: https://news.ycombinator.com/item?id=50838714\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T14:31:13+00:00"
+    },
+    {
+      "title": "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
+      "link": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+      "summary": "Article URL: https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/\nComments URL: https://news.ycombinator.com/item?id=50838714\nPoints: 49\n# Comments: 5",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-10T14:31:13+00:00"
@@ -11116,6 +11136,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-10T00:48:00+00:00"
+    },
+    {
+      "title": "The x86-64 levels do not match the hardware",
+      "link": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+      "summary": "Article URL: https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/\nComments URL: https://news.ycombinator.com/item?id=50831660\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T00:43:23+00:00"
     },
     {
       "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
