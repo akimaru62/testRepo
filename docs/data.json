@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:39:20.958405+00:00",
+  "generated_at": "2026-12-10T04:50:25.317317+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9222,6 +9222,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9232,6 +9236,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "積水ハウス 9年ぶりに社長交代へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605705?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-10T04:43:43+00:00"
     },
     {
       "title": "菅家利和さん死去　足利事件で再審無罪、８０歳",
@@ -9248,6 +9260,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-10T04:24:56.986671+00:00"
+    },
+    {
+      "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+      "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf\nComments URL: https://news.ycombinator.com/item?id=50833479\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T04:24:35+00:00"
     },
     {
       "title": "エネルギー対策特別会計の借入金の入札結果（令和8年12月10日入札）",
