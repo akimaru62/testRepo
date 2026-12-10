@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:06:35.441133+00:00",
+  "generated_at": "2026-12-10T10:22:00.205370+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9302,6 +9302,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9354,12 +9358,68 @@
       "published": "2026-12-10T16:00:00+00:00"
     },
     {
+      "title": "暴力的兆候で会話停止も　チャットＧＰＴ、早期介入―米オープンＡＩ",
+      "link": "https://www.jiji.com/jc/article?k=2026121001064&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T10:21:54.510344+00:00"
+    },
+    {
+      "title": "スギ薬局の総務課長、自宅でパソコン開いたまま死亡　３日前にインフルエンザ診断　過労死と認定",
+      "link": "https://www.jiji.com/jc/article?k=2026121000994&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T10:21:54.510312+00:00"
+    },
+    {
+      "title": "スルガ銀行不正融資問題でADR活用へ　最大約500件、金融庁方針",
+      "link": "https://www.asahi.com/articles/ASVDB368GVDBULFA014M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-10T10:21:54.169722+00:00"
+    },
+    {
+      "title": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T10:16:00+00:00"
+    },
+    {
+      "title": "P=NP claim (lean verified) by Nielsen, Semita [pdf]",
+      "link": "https://philpapers.org/archive/NIEPND.pdf",
+      "summary": "Article URL: https://philpapers.org/archive/NIEPND.pdf\nComments URL: https://news.ycombinator.com/item?id=50836008\nPoints: 9\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T10:09:35+00:00"
+    },
+    {
+      "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+      "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+      "summary": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T10:09:00+00:00"
+    },
+    {
       "title": "【独自】「訓練」は４日間連日連夜か　死亡３尉「病院行きたくない」―暴行も、陸自ＯＢが企画",
       "link": "https://www.jiji.com/jc/article?k=2026121000210&g=soc&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-10T10:06:31.141665+00:00"
+    },
+    {
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "link": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "summary": "Article URL: https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x\nComments URL: https://news.ycombinator.com/item?id=50835970\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T10:04:07+00:00"
     },
     {
       "title": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
@@ -9448,6 +9508,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-10T09:37:54.100609+00:00"
+    },
+    {
+      "title": "Stolen ebike recovery, the FLIT way",
+      "link": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+      "summary": "Article URL: https://flit.bike/stolen-ebike-recovery-the-flit-way/\nComments URL: https://news.ycombinator.com/item?id=50835779\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T09:37:38+00:00"
     },
     {
       "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
@@ -9551,6 +9619,14 @@
       "summary": "European natural-gas prices rose, but remained below 80 euros a megawatt-hour as rising LNG supply eased concerns about winter shortages.",
       "source": "WSJ マーケット",
       "category": "海外金融",
+      "published": "2026-12-10T08:34:00+00:00"
+    },
+    {
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "link": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "summary": "Article URL: https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/\nComments URL: https://news.ycombinator.com/item?id=50835309\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
       "published": "2026-12-10T08:34:00+00:00"
     },
     {
