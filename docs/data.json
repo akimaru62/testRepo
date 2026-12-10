@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:28:25.863415+00:00",
+  "generated_at": "2026-12-10T01:45:23.027999+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9166,6 +9166,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9176,6 +9180,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "5年利付国債（第190回）の入札発行（令和8年12月10日入札）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261210.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-10T01:30:00+00:00"
+    },
+    {
+      "title": "20年利付国債（12月債）の発行予定額等（令和8年12月10日公表）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-10T01:30:00+00:00"
     },
     {
       "title": "国庫短期証券（第1427回）の発行予定額等",
@@ -9224,6 +9244,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-10T01:12:01.743228+00:00"
+    },
+    {
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "summary": "Article URL: https://www.fortiguard.com/psirt/FG-IR-26-290\nComments URL: https://news.ycombinator.com/item?id=50831882\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T01:10:32+00:00"
     },
     {
       "title": "Too Early to Bet Against the Dollar",
@@ -9280,6 +9308,14 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-10T00:30:00+00:00"
+    },
+    {
+      "title": "I rebuilt Chromium in Rust to reduce the memory overhead",
+      "link": "https://github.com/ShikeChen01/feather-browser",
+      "summary": "Article URL: https://github.com/ShikeChen01/feather-browser\nComments URL: https://news.ycombinator.com/item?id=50831385\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T00:15:20+00:00"
     },
     {
       "title": "ＳＮＳ安全確保へ企業責任強化　子供禁止１年、効果薄く―豪",
