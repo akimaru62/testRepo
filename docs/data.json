@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:23:05.372177+00:00",
+  "generated_at": "2026-12-10T09:37:58.425444+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9290,6 +9290,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9348,6 +9352,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "エア・ウォーター、伊藤忠が筆頭株主に　約1千億円で13%を取得",
+      "link": "https://www.asahi.com/articles/ASVDB30WYVDBPLFA001M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-10T09:37:54.100637+00:00"
+    },
+    {
+      "title": "くら寿司、純利益が前期から49%減　「ちいかわ」コラボ中止で損失",
+      "link": "https://www.asahi.com/articles/ASVDB31HRVDBPLFA00NM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-10T09:37:54.100609+00:00"
+    },
+    {
+      "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
+      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T09:28:00+00:00"
+    },
+    {
+      "title": "ホンダ N-BOXなど1万台リコール",
+      "link": "https://news.yahoo.co.jp/pickup/6605744?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-10T09:23:53+00:00"
     },
     {
       "title": "阪神の小島和哉「骨うずめるつもり」　ロッテからＦＡ移籍―プロ野球",
