@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:33:48.741441+00:00",
+  "generated_at": "2026-12-10T22:47:54.648042+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9510,9 +9510,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+      "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+      "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T22:41:00+00:00"
+    },
     {
       "title": "間寛平（77）が語った｢いまの新喜劇に思うこと｣と､芸能界引退後にかなえたい\"意外な夢\" | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966490?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -9560,6 +9572,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-10T22:13:00+00:00"
+    },
+    {
+      "title": "Netanyahu is ousted as prime minister of Israel",
+      "link": "https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime-minister-israel-digvid-vrtc",
+      "summary": "Article URL: https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime-minister-israel-digvid-vrtc\nComments URL: https://news.ycombinator.com/item?id=50845418\nPoints: 20\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T22:11:26+00:00"
     },
     {
       "title": "Eisenkot’s next test: ‘repair’ Israel",
