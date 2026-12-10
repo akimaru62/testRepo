@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:28:41.514761+00:00",
+  "generated_at": "2026-12-10T02:43:54.911161+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9182,6 +9182,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9192,6 +9196,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "Asian Stock Markets Rise Post-Fed as AI Gains",
+      "link": "https://www.wsj.com/finance/stocks/asian-stock-markets-rise-post-fed-as-ai-gains-cff3033f?mod=rss_markets_main",
+      "summary": "Asian equities markets rose Thursday morning as investors took the Federal Reserve’s interest-rate hike in stride and artificial intelligence-related stocks gained.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T02:36:00+00:00"
+    },
+    {
+      "title": "ヨーロッパで強まる対中警戒､弱体化を狙って極右･極左ポピュリズムを利用した分断外交を加速する中国のロビー活動 | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967039?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "欧州の分断を狙う中国が､極右･極左のポピュリズム勢力に巧みに接近･操作する現実。影響は経済から政治､さらには安全保障分野にまで拡大している。欧州議会や各国選挙の舞台裏で蠢く中国のロビー戦略の実態とは…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-10T02:30:00+00:00"
     },
     {
       "title": "米下院、つなぎ予算可決　政府閉鎖回避へ前進",
@@ -9232,6 +9252,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-10T02:28:37.133089+00:00"
+    },
+    {
+      "title": "Japan grapples with ‘omni-flation’ after decades of cheap living",
+      "link": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f?syn-25a6b1a6=1",
+      "summary": "The deflationary era is over and costs are rising everywhere",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T02:28:17+00:00"
     },
     {
       "title": "US stocks set to fall after Fed decision",
