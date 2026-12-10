@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:19:23.736613+00:00",
+  "generated_at": "2026-12-10T19:33:47.712063+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9458,9 +9458,29 @@
     {
       "url": "https://www.ft.com/rss/home",
       "error": "409 Client Error: Conflict for url: https://www.ft.com/rss/home"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Time’s ‘Person of the Year’ Dario Amodei is now the face of AI",
+      "link": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
+      "summary": "Time chose Amodei ‘for pioneering a new form of intelligence’ and ‘giving voice to the promise and the risks of this new age;’ Editor-in-Chief Sam Jacobs wrote in a letter to readers",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T19:25:00+00:00"
+    },
+    {
+      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T19:21:00+00:00"
+    },
     {
       "title": "９条改正、自民が論点整理提案　中道・国民は慎重―衆院憲法審",
       "link": "https://www.jiji.com/jc/article?k=2026121001148&g=pol&m=rss",
@@ -9468,6 +9488,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-10T19:19:16.543946+00:00"
+    },
+    {
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "link": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "summary": "Article URL: https://maccus.fr/en/deepseek-ipo-250-billion/\nComments URL: https://news.ycombinator.com/item?id=50842707\nPoints: 20\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T19:11:45+00:00"
     },
     {
       "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
