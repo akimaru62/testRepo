@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:20:06.800444+00:00",
+  "generated_at": "2026-12-10T15:34:11.573788+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9382,6 +9382,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9434,6 +9438,22 @@
       "published": "2026-12-10T16:00:00+00:00"
     },
     {
+      "title": "11月の米消費者物価指数、前年同月比3.7%上昇　市場予想と一致",
+      "link": "https://www.asahi.com/articles/ASVDB4Q7NVDBUHBI01VM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-10T15:34:08.181985+00:00"
+    },
+    {
+      "title": "See the Designs for JPMorgan’s Pyramid-Shaped London Skyscraper",
+      "link": "https://www.wsj.com/finance/banking/see-the-designs-for-jpmorgans-pyramid-shaped-london-skyscraper-1ae8baf9?mod=rss_markets_main",
+      "summary": "Designed by the firm of British architect Norman Foster, the tower is set to be the 2.0 version of the bank’s shiny new Manhattan headquarters.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T15:29:00+00:00"
+    },
+    {
       "title": "島田麻央、ＳＰ今季世界最高点で首位　中井亜美２位、千葉百音が３位―フィギュアＧＰファイナル",
       "link": "https://www.jiji.com/jc/article?k=2026121000968&g=spo&m=rss",
       "summary": "",
@@ -9480,6 +9500,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-10T15:20:02.293232+00:00"
+    },
+    {
+      "title": "Natural Gas Jumps to Nearly $4/mmBtu",
+      "link": "https://www.wsj.com/finance/commodities-futures/european-ttf-gas-rises-but-lng-supply-concerns-ease-ded71900?mod=rss_markets_main",
+      "summary": "Natural gas futures were up 7.2% in early trading ahead of the EIA’s natural gas storage report.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T15:20:00+00:00"
     },
     {
       "title": "Dollar Rises to 21-Month High on Rate-Rise Prospects",
