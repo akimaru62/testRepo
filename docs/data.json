@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:51:38.798462+00:00",
+  "generated_at": "2026-12-10T04:06:49.787543+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9206,6 +9206,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f931e5de900>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9216,6 +9224,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "エネルギー対策特別会計の借入金の入札結果（令和8年12月10日入札）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-result261210.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-10T04:00:00+00:00"
     },
     {
       "title": "国家公務員にボーナス 平均78万円",
@@ -9254,6 +9270,14 @@
       "link": "https://toyokeizai.net/articles/-/967225?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "立憲民主党系の国会議員による｢再結集｣の動きが永田町に波紋を広げています。約17億円の政党交付金への思惑が見え隠れする状況に､SNS上には厳しい書き込みが相次いでいます。それでも｢再結集｣の動きを止…",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-10T03:30:00+00:00"
+    },
+    {
+      "title": "Google「AIモード」、もっと便利になる設定「4選」　“検索の延長”ではもったいない……？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news041.html",
+      "summary": "Google検索で表示されるAIモードを、検索結果からの流れで使っていますが、普通の検索とそこまで大きな違いを感じません。もっと使いこなす方法はありますか？",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-10T03:30:00+00:00"
     },
