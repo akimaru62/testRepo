@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:06:49.787543+00:00",
+  "generated_at": "2026-12-10T04:25:01.376673+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9214,6 +9214,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9224,6 +9228,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "菅家利和さん死去　足利事件で再審無罪、８０歳",
+      "link": "https://www.jiji.com/jc/article?k=2026121000684&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T04:24:56.986708+00:00"
+    },
+    {
+      "title": "足利事件で再審無罪となった菅家利和（すがや・としかず）さんが死去した。８０歳だった",
+      "link": "https://www.jiji.com/jc/article?k=2026121000641&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T04:24:56.986671+00:00"
     },
     {
       "title": "エネルギー対策特別会計の借入金の入札結果（令和8年12月10日入札）",
