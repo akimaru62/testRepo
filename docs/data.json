@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:29:13.294348+00:00",
+  "generated_at": "2026-12-10T12:47:30.122008+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9338,6 +9338,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9390,6 +9394,22 @@
       "published": "2026-12-10T16:00:00+00:00"
     },
     {
+      "title": "就活ルール前倒しへ　選考3月、内定7月に　29年春入社の学生から",
+      "link": "https://www.asahi.com/articles/ASVDB41JCVDBULFA01XM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-10T12:47:25.690882+00:00"
+    },
+    {
+      "title": "中国の自動車輸出、初の1千万台突破　前年比6割増　貿易摩擦激化も",
+      "link": "https://www.asahi.com/articles/ASVDB3VQ7VDBUHBI018M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-10T12:47:25.690852+00:00"
+    },
+    {
       "title": "中国、ＡＩ振興と雇用確保を両立　貿易不均衡に対応―２７年経済方針",
       "link": "https://www.jiji.com/jc/article?k=2026121001247&g=int&m=rss",
       "summary": "",
@@ -9420,6 +9440,22 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-10T12:29:07.148842+00:00"
+    },
+    {
+      "title": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
+      "link": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75?mod=mw_rss_topstories",
+      "summary": "The CPI report is in focus. Plus, Jensen Huang’s new $1 salary at Nvidia, Broadcom’s AI chip-sales boom and a “mega backdoor” Roth strategy for high earners.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T12:27:00+00:00"
+    },
+    {
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "summary": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/\nComments URL: https://news.ycombinator.com/item?id=50837118\nPoints: 38\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T12:11:35+00:00"
     },
     {
       "title": "Putin vows to expand Crimea corridor and fortify Kaliningrad",
