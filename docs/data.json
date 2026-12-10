@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:06:45.899721+00:00",
+  "generated_at": "2026-12-10T09:23:05.372177+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9286,6 +9286,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9344,6 +9348,62 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "阪神の小島和哉「骨うずめるつもり」　ロッテからＦＡ移籍―プロ野球",
+      "link": "https://www.jiji.com/jc/article?k=2026121001046&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T09:23:00.856471+00:00"
+    },
+    {
+      "title": "対日拡大抑止「永続的で不変」　非核三原則への明言避ける―米高官",
+      "link": "https://www.jiji.com/jc/article?k=2026121001075&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T09:23:00.856461+00:00"
+    },
+    {
+      "title": "青学大の原晋監督、２７年箱根駅伝で退任　「相談役」に、後任はコーチ陣",
+      "link": "https://www.jiji.com/jc/article?k=2026121001016&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T09:23:00.856444+00:00"
+    },
+    {
+      "title": "防衛省によると、弾道ミサイルの可能性があるものは、既に落下したとみられる",
+      "link": "https://www.jiji.com/jc/article?k=2026121001025&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T09:23:00.856417+00:00"
+    },
+    {
+      "title": "麻生コンクリートの不正生コン　天神の再開発ビル主要構造部でも使用",
+      "link": "https://www.asahi.com/articles/ASVDB2BWMVDBTIPE006M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-10T09:23:00.749734+00:00"
+    },
+    {
+      "title": "Swiss Franc Falls After SNB Holds Rates Steady",
+      "link": "https://www.wsj.com/finance/currencies/too-early-to-bet-against-the-dollar-a585c677?mod=rss_markets_main",
+      "summary": "The Swiss franc fell after the Swiss National Bank left interest rates unchanged at 0%.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T09:20:00+00:00"
+    },
+    {
+      "title": "FRBの利上げが続いても米国株は上がる　2027年のS&P500は｢利益主導｣で史上初の8000台へ | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967283?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "アメリカのFRB（連邦準備制度理事会）は12月9日のFOMC（連邦公開市場委員会）で0.25%ポイントの追加利上げを全会一致で決め、政策金利を4.00〜4.25%とした。9月に続く今年2回目の利上げ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-10T09:00:00+00:00"
     },
     {
       "title": "U.A.E. Combines Dubai, Abu Dhabi Stock Indices in New Benchmark",
