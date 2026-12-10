@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:06:26.739476+00:00",
+  "generated_at": "2026-12-10T15:20:06.800444+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9378,6 +9378,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9430,6 +9434,62 @@
       "published": "2026-12-10T16:00:00+00:00"
     },
     {
+      "title": "島田麻央、ＳＰ今季世界最高点で首位　中井亜美２位、千葉百音が３位―フィギュアＧＰファイナル",
+      "link": "https://www.jiji.com/jc/article?k=2026121000968&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T15:20:02.293307+00:00"
+    },
+    {
+      "title": "三浦、懸命に最低限　熱下がらぬまま―フィギュアＧＰファイナル",
+      "link": "https://www.jiji.com/jc/article?k=2026121001332&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T15:20:02.293298+00:00"
+    },
+    {
+      "title": "中井亜美、本番に強く　フィギュアＧＰファイナル",
+      "link": "https://www.jiji.com/jc/article?k=2026121001373&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T15:20:02.293289+00:00"
+    },
+    {
+      "title": "千葉百音、伸びやかに　フィギュアＧＰファイナル",
+      "link": "https://www.jiji.com/jc/article?k=2026121001412&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T15:20:02.293280+00:00"
+    },
+    {
+      "title": "島田麻央、文句なしのＳＰ　歴代３位のハイスコア　フィギュアＧＰファイナル",
+      "link": "https://www.jiji.com/jc/article?k=2026121001401&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T15:20:02.293265+00:00"
+    },
+    {
+      "title": "エメリ監督、３１年まで契約　鈴木彩艶のアストンビラ―イングランド・サッカー",
+      "link": "https://www.jiji.com/jc/article?k=2026121001444&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T15:20:02.293232+00:00"
+    },
+    {
+      "title": "Dollar Rises to 21-Month High on Rate-Rise Prospects",
+      "link": "https://www.wsj.com/finance/currencies/too-early-to-bet-against-the-dollar-a585c677?mod=rss_markets_main",
+      "summary": "The dollar rose to a 21-month high against a basket of currencies, supported by the prospect of the Federal Reserve delivering further interest-rate hikes.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T15:11:00+00:00"
+    },
+    {
       "title": "11月の米消費者物価指数、前年同月比3.7％上昇　市場予想と一致",
       "link": "https://www.asahi.com/articles/ASVDB4Q7NVDBUHBI01VM.html?ref=rss",
       "summary": "",
@@ -9446,12 +9506,28 @@
       "published": "2026-12-10T15:00:00+00:00"
     },
     {
+      "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+      "link": "https://whyileftgoogle.ai/",
+      "summary": "Article URL: https://whyileftgoogle.ai/\nComments URL: https://news.ycombinator.com/item?id=50839045\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T14:57:43+00:00"
+    },
+    {
       "title": "The Fed Is Set to Finalize Bank Capital Rules Over Rare Dissent",
       "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
       "summary": "Three Democratic-appointed governors questioned the rule, which will allow America’s banks to hold billions of dollars less in capital to protect against economic downturns.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-10T14:54:00+00:00"
+    },
+    {
+      "title": "Trump says US and China will extend trade truce",
+      "link": "https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1",
+      "summary": "Decision comes ahead of president’s meeting with Xi Jinping next week",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T14:36:18+00:00"
     },
     {
       "title": "Gold Turns Lower Following Cooler CPI",
@@ -10009,6 +10085,14 @@
       "title": "Stock Market Today: Dow Drops at Open After November Inflation Remains High",
       "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
       "summary": "CPI report adds to worries after data-center project put on hold",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T09:58:08+00:00"
+    },
+    {
+      "title": "Stock Market Today: Dow Drops 800 Points After November Inflation Remains High",
+      "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
+      "summary": "CPI report compounds with worries that it's getting harder to finance the AI buildout",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-10T09:58:08+00:00"
