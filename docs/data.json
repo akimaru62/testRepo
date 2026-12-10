@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:45:23.027999+00:00",
+  "generated_at": "2026-12-10T01:55:14.164453+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9170,6 +9170,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9180,6 +9184,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "GitHub availability report: November 2026",
+      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "category": "開発者向け",
+      "published": "2026-12-10T01:36:41+00:00"
     },
     {
       "title": "5年利付国債（第190回）の入札発行（令和8年12月10日入札）",
@@ -9262,6 +9274,14 @@
       "published": "2026-12-10T01:09:00+00:00"
     },
     {
+      "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+      "link": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+      "summary": "Article URL: https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds\nComments URL: https://news.ycombinator.com/item?id=50831834\nPoints: 16\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T01:02:39+00:00"
+    },
+    {
       "title": "まるでただの伝書鳩…上司の命令を右から左へと部下に伝えるだけの《中間管理職》が見失っている本当の\"存在意義\" | キャリア・教育 | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966743?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "役職が上がると､あなたの言葉1つが組織を動かす大きな力を持ちます。何気ない発言も､部下にとっては指示や命令と受け取られ､現場を翻弄することも。上司･部下･上層部の狭間で､発言の意味や役割とは何なのか…",
@@ -9278,6 +9298,14 @@
       "published": "2026-12-10T01:00:00+00:00"
     },
     {
+      "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+      "link": "https://canaryfile.com",
+      "summary": "For the curious and the paranoid.\nEncrypted on your device with AES-256-GCM.\nHybrid ML-KEM + X25519 protects the file key.\n\nComments URL: https://news.ycombinator.com/item?id=50831784\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T00:56:54+00:00"
+    },
+    {
       "title": "ホンダ社長に40代 約半世紀ぶり",
       "link": "https://news.yahoo.co.jp/pickup/6605673?source=rss",
       "summary": "",
@@ -9292,6 +9320,22 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-10T00:48:00+00:00"
+    },
+    {
+      "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "summary": "Article URL: https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/\nComments URL: https://news.ycombinator.com/item?id=50831621\nPoints: 16\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T00:38:34+00:00"
+    },
+    {
+      "title": "Free Domainsproject.org Tool – Domain Overview",
+      "link": "https://domainsproject.org/tools/overview",
+      "summary": "Article URL: https://domainsproject.org/tools/overview\nComments URL: https://news.ycombinator.com/item?id=50831613\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T00:38:07+00:00"
     },
     {
       "title": "《書く→AIに読ませる》でつかむ自分でも気づかない\"思考パターン\"…人間関係をラクにする｢本音日記｣付け方のコツ | ライフ | 東洋経済オンライン",
