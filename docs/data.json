@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:40:46.944173+00:00",
+  "generated_at": "2026-12-10T03:51:38.798462+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9202,6 +9202,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9212,6 +9216,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "国家公務員にボーナス 平均78万円",
+      "link": "https://news.yahoo.co.jp/pickup/6605697?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-10T03:41:23+00:00"
+    },
+    {
+      "title": "Nomura Sees Kospi at 7500-8000 by 1H 2027, Views 10000 as Bull Case",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-led-by-chip-stocks-d0c448b8?mod=rss_markets_main",
+      "summary": "Nomura now expects South Korea’s stock benchmark Kospi to reach 7500-8000 by 1H 2027 while viewing 10000 as a bull-case scenario.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T03:39:00+00:00"
     },
     {
       "title": "BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings",
