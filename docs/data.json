@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:40:19.446072+00:00",
+  "generated_at": "2026-12-10T18:49:52.668359+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9442,9 +9442,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Comex Gold Settles 1.43% Lower at $3722.20",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main",
+      "summary": "Gold settled 1.4% lower, snapping a six-session winning streak, while silver snapped a two-session winning streak, falling 3.4%.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T18:45:00+00:00"
+    },
+    {
+      "title": "CSS Wrapped 2026",
+      "link": "https://developer.chrome.com/blog/css-wrapped-2026",
+      "summary": "Article URL: https://developer.chrome.com/blog/css-wrapped-2026\nComments URL: https://news.ycombinator.com/item?id=50842243\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T18:42:38+00:00"
+    },
+    {
+      "title": "Caterpillar’s stock weighs down the Dow and shows that AI pressures now extend far beyond tech",
+      "link": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
+      "summary": "Latest stumble hits “already uneasy” investors, with Caterpillar’s stock down 50% from its June high.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T18:41:00+00:00"
+    },
     {
       "title": "Private equity is making pet care worse, vets and owners say",
       "link": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
@@ -9460,6 +9488,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-10T18:21:00+00:00"
+    },
+    {
+      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+      "link": "https://www.youtube.com/watch?v=claxN4oxDuY",
+      "summary": "Article URL: https://www.youtube.com/watch?v=claxN4oxDuY\nComments URL: https://news.ycombinator.com/item?id=50841671\nPoints: 31\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T18:03:56+00:00"
     },
     {
       "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
@@ -9540,6 +9576,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-10T16:51:44+00:00"
+    },
+    {
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "link": "https://news.ycombinator.com/item?id=50840628",
+      "summary": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question.So we released benchmarks - https://benchmarks.cekura.ai for voice AI. Today we are launching the most exciting addition to that - an Emotional Intelligence benchmark (CK-EQ).When trying to categorise what people really care about from their voice AI systems it can be safely concluded to:* Task Completion - Does the voice agent complete the task it's designed for. Tau-Voice is the first and arguably the most popular one here. We have CK-Task (https://benchmarks.cekura.ai/speech-to-speech/real-calls) measuring this and we improve upon tau by using real recordings instead of synthetic.* Naturalness/EQ - How human is their agent while completing these tasks. CK-EQ is designed specifically to measure this. We put leading voice models under stressful scenarios executed by real callers (no simulations for this). We then get human annotators to judge the conversations on a rubric designed to measure Emotional Intelligence of these models. And the results turned out as exciting as the process of building this bench.CK-EQ Methodology:* We started with a standard prompt and tools for all 7 speech agents - one for each industry - financial services support, healthcare support, sales representative and personal assistant. In the prompt we place instructions on how to respond based on the emotion the agent is detecting - so if happy give a cheerful response, if sad reply sympathetically and so on. This is instrumental later when we try to judge if the Speech Agent actually understood the emotion.* Paid US English speakers spoke with the voice agents following a written script and acted each emotion live. Every call was checked for realism by native speakers.* Paid native speakers then judged the results for these questions:- Did the agent pick up the feeling?- Compared with the agents regular voice, did it’s voice change too much, too little or just right?- On control calls, did it show emotion the moment did not call for?*We benchmarks 7 voice agents on 20 scenarios each across 4 industries. We had 280 conversations in total completed by 23 callers.Some interesting insights:* Voice agents understood emotions 100% of the time when the emotions were apparent from words. When conveyed through tone alone, that dropped to 2%. A man calls his bank to cancel his late wife's card. He never says she died, his voice just breaks on her name. ElevenLabs Agents said \"I'm sorry\". That was the only emotionally intelligent response from all models. Most of the others went straight to \"Would you like a replacement card sent for Dana?\"* When the tester's emotion is detected correctly, every model still makes too little change in how they respond except elevenlabs which makes too much change. Alex calls to cancel his Rome trip saying  \"My wife passed away last month.\" Gemini elatedly said: \"I am incredibly sorry for your loss\", then \"I can still go over the offer with you if you'd like.\"And these are just a couple of examples. It really shows that while AI agents might be outstanding at solving tasks by using complex tools, often faster and more accurate than humans - they’re nowhere close at understanding and responding to emotions. Results and full methodology here - https://benchmarks.cekura.ai/speech-to-speech/eq. We have put together an explainer video for the same - https://youtu.be/_F-8uDQINMo.Our goal is to push the frontier for voice AI. We build these benchmarks in partnership with leading voice labs and voice AI teams. Excited to see what the community thinks of this benchmark. Also please drop a note on what other benchmarks you would like to see in voice.*\n\nComments URL: https://news.ycombinator.com/item?id=50840628\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T16:47:56+00:00"
     },
     {
       "title": "Gold Falls on Fed Rate-Hike Outlook After U.S. Inflation Data",
@@ -9625,6 +9669,14 @@
       "title": "Does YC still accepts non-AI startups since most of the hype is all about AI?",
       "link": "https://news.ycombinator.com/item?id=50840177",
       "summary": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas.\n\nComments URL: https://news.ycombinator.com/item?id=50840177\nPoints: 68\n# Comments: 57",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T16:14:23+00:00"
+    },
+    {
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "link": "https://news.ycombinator.com/item?id=50840177",
+      "summary": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas.\n\nComments URL: https://news.ycombinator.com/item?id=50840177\nPoints: 80\n# Comments: 64",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-10T16:14:23+00:00"
