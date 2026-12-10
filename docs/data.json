@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:36:44.222363+00:00",
+  "generated_at": "2026-12-10T13:48:00.902024+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9354,6 +9354,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9404,6 +9408,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "title": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
+      "link": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
+      "summary": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T13:46:00+00:00"
+    },
+    {
+      "title": "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
+      "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+      "summary": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T13:45:00+00:00"
+    },
+    {
+      "title": "Bausch Health Submits Bid to Buy Vanda Pharmaceuticals",
+      "link": "https://www.wsj.com/finance/investing/bausch-health-submits-bid-to-buy-vanda-pharmaceuticals-3831f987?mod=rss_markets_main",
+      "summary": "Bausch Health has offered to acquire all of Vanda Pharmaceuticals’ outstanding shares for $7 apiece, as the company seeks a stronger footing in psychiatric medications.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T13:39:00+00:00"
+    },
+    {
+      "title": "US inflation held steady at 3.7% in November",
+      "link": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+      "summary": "Figure underlines persistent price pressures in world’s biggest economy",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T13:37:33+00:00"
     },
     {
       "title": "ガザで建物崩壊、３人死亡　復興進まず天井崩落",
@@ -9492,6 +9528,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-10T12:47:00+00:00"
+    },
+    {
+      "title": "Unpatched Critical Vulnerabilities in Orjson",
+      "link": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "summary": "Article URL: https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\nComments URL: https://news.ycombinator.com/item?id=50837317\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T12:32:16+00:00"
     },
     {
       "title": "中国、ＡＩ振興と雇用確保を両立　貿易不均衡に対応―２７年経済方針",
@@ -9831,6 +9875,14 @@
     },
     {
       "title": "CPI Report Today: November Inflation Reading at 3.7%, Stock Futures Fall",
+      "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
+      "summary": "Dow futures slip 1%, adding to earlier losses after data-center project put on hold",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T09:58:08+00:00"
+    },
+    {
+      "title": "CPI Report Today: Stock Futures Fall as November Inflation Remains High",
       "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
       "summary": "Dow futures slip 1%, adding to earlier losses after data-center project put on hold",
       "source": "WSJ マーケット",
