@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:15:08.915414+00:00",
+  "generated_at": "2026-12-10T00:50:33.431767+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9150,9 +9150,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Nikkei Rises 1.4%, Led by Chip Stocks",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-led-by-chip-stocks-d0c448b8?mod=rss_markets_main",
+      "summary": "Japanese stocks were higher as concerns about energy costs abate.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T00:48:00+00:00"
+    },
+    {
+      "title": "《書く→AIに読ませる》でつかむ自分でも気づかない\"思考パターン\"…人間関係をラクにする｢本音日記｣付け方のコツ | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965709?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "人間関係で悩んだとき､まず変えるべきは話し方ではなく､自分への問いかけだといいます。その鍵となるのが｢手書きの本音日記｣。AIが当たり前の時代だからこそ見直したい､アナログとテクノロジーの意外な組み…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-10T00:30:00+00:00"
+    },
+    {
+      "title": "国債金利情報(令和8年12月9日)",
+      "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-10T00:30:00+00:00"
+    },
     {
       "title": "ＳＮＳ安全確保へ企業責任強化　子供禁止１年、効果薄く―豪",
       "link": "https://www.jiji.com/jc/article?k=2026120900803&g=int&m=rss",
@@ -9200,6 +9228,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-10T00:13:08+00:00"
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "summary": "Article URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW\nComments URL: https://news.ycombinator.com/item?id=50831338\nPoints: 12\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T00:10:33+00:00"
     },
     {
       "title": "｢生まれ変わったら絶対にやらない｣ 『テルマエ･ロマエ』ヤマザキマリが明かした｢好きなことを仕事に｣の幻想 | ライフ | 東洋経済オンライン",
@@ -9576,6 +9612,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-09T21:52:00+00:00"
+    },
+    {
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "link": "https://claude.com/resources/articles/explore-artifacts",
+      "summary": "Article URL: https://claude.com/resources/articles/explore-artifacts\nComments URL: https://news.ycombinator.com/item?id=50829443\nPoints: 12\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-09T21:50:25+00:00"
     },
     {
       "title": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
