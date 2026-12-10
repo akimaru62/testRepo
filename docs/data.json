@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:09:43.333380+00:00",
+  "generated_at": "2026-12-10T12:29:13.294348+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9334,6 +9334,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9384,6 +9388,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "title": "中国、ＡＩ振興と雇用確保を両立　貿易不均衡に対応―２７年経済方針",
+      "link": "https://www.jiji.com/jc/article?k=2026121001247&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T12:29:07.148898+00:00"
+    },
+    {
+      "title": "非核三原則見直し「ハードル高い」　自民安保会長、高市首相に伝達",
+      "link": "https://www.jiji.com/jc/article?k=2026121001278&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T12:29:07.148890+00:00"
+    },
+    {
+      "title": "性犯罪歴書類、適正管理を　日本版ＤＢＳで、こども家庭庁",
+      "link": "https://www.jiji.com/jc/article?k=2026121001234&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T12:29:07.148879+00:00"
+    },
+    {
+      "title": "侵攻「主導権はロシアに」　プーチン氏、モスクワで内外記者会見",
+      "link": "https://www.jiji.com/jc/article?k=2026121000783&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T12:29:07.148842+00:00"
     },
     {
       "title": "Putin vows to expand Crimea corridor and fortify Kaliningrad",
