@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:25:19.413944+00:00",
+  "generated_at": "2026-12-10T03:40:46.944173+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9198,6 +9198,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9208,6 +9212,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings",
+      "link": "https://www.wsj.com/finance/currencies/too-early-to-bet-against-the-dollar-a585c677?mod=rss_markets_main",
+      "summary": "An interest-rate increase by the Bank of Japan in January can’t be ruled out if the yen weakens sharply around the turn of the year, said BNP Paribas.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T03:38:00+00:00"
+    },
+    {
+      "title": "5年利付国債（第190回）の入札結果（令和8年12月10日入札）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-10T03:35:00+00:00"
+    },
+    {
+      "title": "あまりの\"ナメプ\"ぶりに国民総スカン､それでも｢再結集｣模索を止めない立憲民主党\"交付金17億円狙い\"の苦しい台所事情 | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967225?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "立憲民主党系の国会議員による｢再結集｣の動きが永田町に波紋を広げています。約17億円の政党交付金への思惑が見え隠れする状況に､SNS上には厳しい書き込みが相次いでいます。それでも｢再結集｣の動きを止…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-10T03:30:00+00:00"
     },
     {
       "title": "「スクイーズ」子ども誤飲・やけど　モチモチ感触人気、注意喚起―消費者庁",
