@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:48:01.723770+00:00",
+  "generated_at": "2026-12-10T11:06:28.711770+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9314,6 +9314,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9364,6 +9368,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "title": "The Fed’s New Headache: Cooling a Boom Without Triggering a Bust",
+      "link": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main",
+      "summary": "Plus, Nvidia cuts Jensen Huang’s pay to $1, and JetBlue hits financial turbulence.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T11:01:00+00:00"
     },
     {
       "title": "EU、デジタルユーロ創設で合意　日米欧で初　通貨主権高める狙いも",
