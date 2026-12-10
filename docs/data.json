@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:22:55.047670+00:00",
+  "generated_at": "2026-12-10T13:36:44.222363+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9350,6 +9350,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9821,6 +9825,14 @@
       "title": "CPI Report Today: Stock Futures Fall After Data-Center Project Gets Put on Hold",
       "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
       "summary": "This morning's inflation report will likely show November price pressures cooling, but annual rate still seen high at 3.7%",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T09:58:08+00:00"
+    },
+    {
+      "title": "CPI Report Today: November Inflation Reading at 3.7%, Stock Futures Fall",
+      "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
+      "summary": "Dow futures slip 1%, adding to earlier losses after data-center project put on hold",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-10T09:58:08+00:00"
