@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:06:54.525803+00:00",
+  "generated_at": "2026-12-10T13:22:55.047670+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9346,6 +9346,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9396,6 +9400,70 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "title": "ガザで建物崩壊、３人死亡　復興進まず天井崩落",
+      "link": "https://www.jiji.com/jc/article?k=2026121001329&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T13:22:50.237153+00:00"
+    },
+    {
+      "title": "侵攻「主導権はロシアに」　ＪＴ原状回復に条件―プーチン氏、モスクワで内外記者会見",
+      "link": "https://www.jiji.com/jc/article?k=2026121000783&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T13:22:50.237142+00:00"
+    },
+    {
+      "title": "小沢系新党、年内結成で調整　代表に羽田次郎氏検討",
+      "link": "https://www.jiji.com/jc/article?k=2026121001296&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T13:22:50.237122+00:00"
+    },
+    {
+      "title": "ロシア大統領は、ＪＴなど外国企業の一時管理について、ウクライナ軍を支援しないことが原状回復の条件という認識を示した",
+      "link": "https://www.jiji.com/jc/article?k=2026121001350&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T13:22:50.237075+00:00"
+    },
+    {
+      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T13:15:00+00:00"
+    },
+    {
+      "title": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI-chip revenue for the latest quarter.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T13:07:00+00:00"
+    },
+    {
+      "title": "Qwen-SVG",
+      "link": "https://github.com/QwenLM/Qwen-SVG",
+      "summary": "Article URL: https://github.com/QwenLM/Qwen-SVG\nComments URL: https://news.ycombinator.com/item?id=50837516\nPoints: 15\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T12:50:21+00:00"
+    },
+    {
+      "title": "Programming Vehicles in Games",
+      "link": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "summary": "Article URL: https://wassimulator.com/blog/programming-vehicles-in-games\nComments URL: https://news.ycombinator.com/item?id=50837498\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T12:48:51+00:00"
     },
     {
       "title": "就活ルール前倒しへ　選考3月、内定7月に　29年春入社の学生から",
