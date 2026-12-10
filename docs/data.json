@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:49:52.668359+00:00",
+  "generated_at": "2026-12-10T19:05:41.470509+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9446,9 +9446,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
+      "link": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
+      "summary": "Weakening bank stocks may flashing a red light ahead of a potential yield-curve inversion",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T19:03:00+00:00"
+    },
+    {
+      "title": "Why Trump’s targeted tariffs are needed",
+      "link": "https://www.ft.com/content/693f823b-6b53-4905-92d6-016d60c8206c",
+      "summary": "China is not the only country running an industrial policy playbook that exacerbates distortions in the system",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T18:49:07+00:00"
+    },
+    {
+      "title": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
+      "link": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
+      "summary": "CEO Jensen Huang to tell Congress the mooted change to its business model would have avoided the smuggling issues that have plagued the chip giant",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T18:45:17+00:00"
+    },
     {
       "title": "Comex Gold Settles 1.43% Lower at $3722.20",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main",
@@ -9467,6 +9495,14 @@
     },
     {
       "title": "Caterpillar’s stock weighs down the Dow and shows that AI pressures now extend far beyond tech",
+      "link": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
+      "summary": "Latest stumble hits “already uneasy” investors, with Caterpillar’s stock down 50% from its June high.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T18:41:00+00:00"
+    },
+    {
+      "title": "Caterpillar’s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
       "link": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
       "summary": "Latest stumble hits “already uneasy” investors, with Caterpillar’s stock down 50% from its June high.",
       "source": "MarketWatch",
