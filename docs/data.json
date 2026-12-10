@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:17:35.623124+00:00",
+  "generated_at": "2026-12-10T07:37:32.089028+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9258,9 +9258,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-10T16:30:00+00:00"
+    },
     {
       "title": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-01.html",
@@ -9300,6 +9312,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "Dollar Gains as Traders Digest Rate Hike, Await Inflation Data",
+      "link": "https://www.wsj.com/finance/currencies/too-early-to-bet-against-the-dollar-a585c677?mod=rss_markets_main",
+      "summary": "The dollar rose after the 25-basis-point interest rate hike by the Federal Reserve.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T07:32:00+00:00"
+    },
+    {
+      "title": "フェイルの発生状況（11月）",
+      "link": "http://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
+      "summary": "",
+      "source": "日本銀行",
+      "category": "公的機関",
+      "published": "2026-12-10T07:30:00+00:00"
     },
     {
       "title": "非核三原則「守って」　平和賞２年、広島で献花―被団協箕牧さん",
@@ -9350,6 +9378,14 @@
       "published": "2026-12-10T06:57:57.633535+00:00"
     },
     {
+      "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
+      "link": "https://lapcatsoftware.com/articles/2026/12/3.html",
+      "summary": "Article URL: https://lapcatsoftware.com/articles/2026/12/3.html\nComments URL: https://news.ycombinator.com/item?id=50834526\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T06:51:04+00:00"
+    },
+    {
       "title": "日銀、1.5%程度に利上げの公算大　12月会合、37年ぶり年3回",
       "link": "https://www.asahi.com/articles/ASVDB218SVDBULFA02WM.html?ref=rss",
       "summary": "",
@@ -9358,12 +9394,28 @@
       "published": "2026-12-10T06:33:51.873051+00:00"
     },
     {
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "link": "https://github.com/apple-aiml-research/ml-simplefold",
+      "summary": "Article URL: https://github.com/apple-aiml-research/ml-simplefold\nComments URL: https://news.ycombinator.com/item?id=50834275\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T06:20:01+00:00"
+    },
+    {
       "title": "5年利付国債（第190回）の第II非価格競争入札結果（令和8年12月10日入札）",
       "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210a.htm",
       "summary": "",
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-10T06:15:00+00:00"
+    },
+    {
+      "title": "積水ハウスが9年ぶりにトップ交代へ　新社長には大村泰志氏が昇格",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news084.html",
+      "summary": "積水ハウスは10日、大村泰志取締役専務執行役員（58）が2027年2月1日付で社長に昇格する人事を発表した。仲井嘉浩社長（61）は代表権のある会長に就く。社長交代は9年ぶり。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-10T06:14:00+00:00"
     },
     {
       "title": "バンス氏、出馬検討「年明けに」　米大統領選、ふさわしいか自問",
