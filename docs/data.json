@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:48:58.080105+00:00",
+  "generated_at": "2026-12-10T06:11:12.332015+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9242,6 +9242,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9252,6 +9256,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "バンス氏、出馬検討「年明けに」　米大統領選、ふさわしいか自問",
+      "link": "https://www.jiji.com/jc/article?k=2026121000831&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T06:11:06.649289+00:00"
     },
     {
       "title": "Show HN: Ultra-wideband pt. 1 – how it works",
