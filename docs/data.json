@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:34:45.836370+00:00",
+  "generated_at": "2026-12-10T11:48:01.398149+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9326,6 +9326,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9378,6 +9382,22 @@
       "published": "2026-12-10T16:00:00+00:00"
     },
     {
+      "title": "消費減税採決、与野党の攻防大詰め　高市首相、１１日の参院委出席",
+      "link": "https://www.jiji.com/jc/article?k=2026121000623&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T11:47:56.771416+00:00"
+    },
+    {
+      "title": "Fed Attempts to Slow Inflation Without Upsetting the Job Market",
+      "link": "https://www.wsj.com/finance/investing/fed-attempts-to-slow-inflation-without-upsetting-the-job-market-9f25bd0b?mod=rss_markets_main",
+      "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T11:45:00+00:00"
+    },
+    {
       "title": "日銀、利上げの公算大　植田氏「非常に重視」の銀行貸出、異例の水準",
       "link": "https://www.asahi.com/articles/ASVDB3HJJVDBULFA01CM.html?ref=rss",
       "summary": "",
@@ -9416,6 +9436,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-10T11:20:30.287156+00:00"
+    },
+    {
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "link": "https://maccus.fr/en/theta-danish-social-network/",
+      "summary": "Article URL: https://maccus.fr/en/theta-danish-social-network/\nComments URL: https://news.ycombinator.com/item?id=50836606\nPoints: 29\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T11:14:54+00:00"
     },
     {
       "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
