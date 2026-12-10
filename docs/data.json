@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:55:14.164453+00:00",
+  "generated_at": "2026-12-10T02:09:34.228394+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9174,6 +9174,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9184,6 +9188,46 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "Oil Falls as Market Assesses Supply Outlook Against Geopolitical Tensions",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-as-market-assesses-supply-outlook-against-geopolitical-tensions-ad165846?mod=rss_markets_main",
+      "summary": "Oil dropped in Asian trading. Market participants were likely assessing the supply outlook against continuing geopolitical tensions, said Infinox.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T02:03:00+00:00"
+    },
+    {
+      "title": "職場の｢たわいもない雑談｣をなくすと組織は壊れる…人類が150人の壁を超えて大繁栄できた意外な理由 | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966824?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "リモートワークや効率化の波の中で｢雑談｣が失われつつありますが､雑談は単なるムダ話ではありません。太古の昔から､人類が生き延びるために｢おしゃべり｣は欠かせないものだったのです。現代の組織や経済活動…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-10T02:00:00+00:00"
+    },
+    {
+      "title": "（論文）金融研究所DPSの掲載について",
+      "link": "http://www.boj.or.jp/research/imes/dps/dps261210.htm",
+      "summary": "",
+      "source": "日本銀行",
+      "category": "公的機関",
+      "published": "2026-12-10T02:00:00+00:00"
+    },
+    {
+      "title": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
+      "link": "https://www.wsj.com/cio-journal/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?mod=rss_markets_main",
+      "summary": "Daniel Pinto stepped out of the C-suite nearly two years ago after disagreements with Jamie Dimon, but he’s leaving on good terms.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T02:00:00+00:00"
+    },
+    {
+      "title": "Nscale halts construction of $45bn Anthropic data centre",
+      "link": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+      "summary": "Pause comes as UK start-up races to secure financing for flagship project",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T01:44:48+00:00"
     },
     {
       "title": "GitHub availability report: November 2026",
