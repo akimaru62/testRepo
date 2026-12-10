@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:34:11.573788+00:00",
+  "generated_at": "2026-12-10T15:48:17.003904+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9386,6 +9386,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x75c531a0aa50>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9452,6 +9460,22 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-10T15:29:00+00:00"
+    },
+    {
+      "title": "See JPMorgan’s Proposed Pyramid-Shaped London Skyscraper",
+      "link": "https://www.wsj.com/finance/banking/see-the-designs-for-jpmorgans-pyramid-shaped-london-skyscraper-1ae8baf9?mod=rss_markets_main",
+      "summary": "Designed by the firm of British architect Norman Foster, the tower is set to be the 2.0 version of the bank’s shiny new Manhattan headquarters.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T15:29:00+00:00"
+    },
+    {
+      "title": "Dollar gains after Fed signals further rate rises",
+      "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+      "summary": "Stocks fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T15:25:37+00:00"
     },
     {
       "title": "島田麻央、ＳＰ今季世界最高点で首位　中井亜美２位、千葉百音が３位―フィギュアＧＰファイナル",
@@ -10119,6 +10143,14 @@
     },
     {
       "title": "Stock Market Today: Dow Drops 800 Points After November Inflation Remains High",
+      "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
+      "summary": "CPI report compounds with worries that it's getting harder to finance the AI buildout",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T09:58:08+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stocks Slide After November Inflation Cements Expectations of Fed Hikes",
       "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
       "summary": "CPI report compounds with worries that it's getting harder to finance the AI buildout",
       "source": "WSJ マーケット",
