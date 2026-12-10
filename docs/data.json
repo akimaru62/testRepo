@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:22:52.538887+00:00",
+  "generated_at": "2026-12-10T14:36:21.170199+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9366,6 +9366,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9448,6 +9452,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-10T14:09:00+00:00"
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary": "Article URL: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/\nComments URL: https://news.ycombinator.com/item?id=50838361\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T14:04:16+00:00"
     },
     {
       "title": "Treasury Yields Choppy Following Unsurprising U.S. Inflation Data",
@@ -9941,6 +9953,14 @@
       "title": "CPI Report Today: Stock Futures Fall as November Inflation Remains High",
       "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
       "summary": "Dow futures slip 1%, adding to earlier losses after data-center project put on hold",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T09:58:08+00:00"
+    },
+    {
+      "title": "Stock Market Today: Dow Drops at Open After November Inflation Remains High",
+      "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
+      "summary": "CPI report adds to worries after data-center project put on hold",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-10T09:58:08+00:00"
