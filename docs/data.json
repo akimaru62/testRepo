@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:33:47.712063+00:00",
+  "generated_at": "2026-12-10T19:47:49.831726+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9462,9 +9462,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Nscale board considers selling off flagship West Virginia site",
+      "link": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
+      "summary": "Sale of 2,250-acre data centre campus would be one of a number of options to raise capital amid financial uncertainty",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T19:29:53+00:00"
+    },
     {
       "title": "Time’s ‘Person of the Year’ Dario Amodei is now the face of AI",
       "link": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
@@ -9490,6 +9502,22 @@
       "published": "2026-12-10T19:19:16.543946+00:00"
     },
     {
+      "title": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
+      "link": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "summary": "Article URL: https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf\nComments URL: https://news.ycombinator.com/item?id=50842801\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T19:17:07+00:00"
+    },
+    {
+      "title": "Huang apologises for ‘poor judgment’ in intelligence committee testimony",
+      "link": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
+      "summary": "Lawmakers are seeking answers from Nvidia boss after 15 hours of questioning last week",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T19:16:16+00:00"
+    },
+    {
       "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
       "link": "https://maccus.fr/en/deepseek-ipo-250-billion/",
       "summary": "Article URL: https://maccus.fr/en/deepseek-ipo-250-billion/\nComments URL: https://news.ycombinator.com/item?id=50842707\nPoints: 20\n# Comments: 1",
@@ -9504,6 +9532,22 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-10T19:03:00+00:00"
+    },
+    {
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "link": "https://twitter.com/superalesha/status/2130956967006908910",
+      "summary": "Article URL: https://twitter.com/superalesha/status/2130956967006908910\nComments URL: https://news.ycombinator.com/item?id=50842509\nPoints: 26\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T18:59:11+00:00"
+    },
+    {
+      "title": "Claude likes to silently change your contracts",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "summary": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165\nComments URL: https://news.ycombinator.com/item?id=50842439\nPoints: 15\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T18:55:46+00:00"
     },
     {
       "title": "Why Trump’s targeted tariffs are needed",
