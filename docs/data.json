@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:43:54.911161+00:00",
+  "generated_at": "2026-12-10T02:51:36.986139+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9186,6 +9186,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9263,6 +9267,14 @@
     },
     {
       "title": "US stocks set to fall after Fed decision",
+      "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+      "summary": "Futures point to Nasdaq 100 and S&amp;P 500 opening lower following hawkish interest rate projections",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T02:14:12+00:00"
+    },
+    {
+      "title": "US stocks set to fall as forecasts show more rate rises to come",
       "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
       "summary": "Futures point to Nasdaq 100 and S&amp;P 500 opening lower following hawkish interest rate projections",
       "source": "Financial Times",
