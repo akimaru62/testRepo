@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:51:36.986139+00:00",
+  "generated_at": "2026-12-10T03:07:22.987464+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9190,6 +9190,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9200,6 +9204,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "世界EV販売台数 11月は今年最高",
+      "link": "https://news.yahoo.co.jp/pickup/6605693?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-10T02:55:31+00:00"
+    },
+    {
+      "title": "スギ薬局の課長が死亡 労災認定",
+      "link": "https://news.yahoo.co.jp/pickup/6605690?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-10T02:54:48+00:00"
+    },
+    {
+      "title": "Gold Prices Fall Amid Inflation Concerns",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main",
+      "summary": "Gold prices fell, as persistent inflation concerns and expectations for further Fed rate increases continued to weigh on the precious metal.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T02:51:00+00:00"
+    },
+    {
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "link": "https://github.com/facebookresearch/universal-brain",
+      "summary": "Article URL: https://github.com/facebookresearch/universal-brain\nComments URL: https://news.ycombinator.com/item?id=50832741\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T02:39:35+00:00"
     },
     {
       "title": "Asian Stock Markets Rise Post-Fed as AI Gains",
@@ -9264,6 +9300,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-10T02:28:17+00:00"
+    },
+    {
+      "title": "Always the one reaching out? Good. Stay that way.",
+      "link": "https://soonly.com/always-the-one-reaching-out/",
+      "summary": "Article URL: https://soonly.com/always-the-one-reaching-out/\nComments URL: https://news.ycombinator.com/item?id=50832504\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T02:15:30+00:00"
     },
     {
       "title": "US stocks set to fall after Fed decision",
