@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:35:34.606015+00:00",
+  "generated_at": "2026-12-10T16:48:03.135124+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9406,6 +9406,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9416,6 +9420,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T17:00:00+00:00"
+    },
+    {
+      "title": "Gold Falls on Fed Rate-Hike Outlook After U.S. Inflation Data",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main",
+      "summary": "Gold prices fell after the latest U.S. inflation data matched expectations, as the prospect of further Federal Reserve interest-rate hikes next year weighed on bullion’s outlook.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T16:44:00+00:00"
+    },
+    {
+      "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan",
+      "link": "https://www.wsj.com/finance/investing/bausch-health-submits-bid-to-buy-vanda-pharmaceuticals-3831f987?mod=rss_markets_main",
+      "summary": "Vanda Pharmaceuticals rejected an unsolicited $7-a-share takeover proposal and adopted a stockholder rights plan to block any hostile share accumulation.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T16:43:00+00:00"
+    },
+    {
+      "title": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks.",
+      "link": "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62?mod=mw_rss_topstories",
+      "summary": "Nvidia’s delayed 10-Q included a more expansive discussion of governance and regulatory risks, and analysts are split on how manageable these issues will be.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T16:39:00+00:00"
     },
     {
       "title": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
@@ -9456,6 +9484,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-10T16:21:02.639099+00:00"
+    },
+    {
+      "title": "Does YC still accepts NON AI startups since most of the hype is all about AI?",
+      "link": "https://news.ycombinator.com/item?id=50840177",
+      "summary": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas.\n\nComments URL: https://news.ycombinator.com/item?id=50840177\nPoints: 5\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T16:14:23+00:00"
     },
     {
       "title": "EIA Reports 23 Bcf Draw of Natural Gas for Week Ended Dec. 4",
