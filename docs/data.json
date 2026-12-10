@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:37:58.425444+00:00",
+  "generated_at": "2026-12-10T09:48:53.947098+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9294,6 +9294,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9352,6 +9356,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "ホンダ、49歳「開発のエース」に託す変革　抜擢の背景に危機感",
+      "link": "https://www.asahi.com/articles/ASVDB2HBWVDBDIFI018M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-10T09:48:50.020439+00:00"
+    },
+    {
+      "title": "くら寿司純利益 前年度から49%減",
+      "link": "https://news.yahoo.co.jp/pickup/6605746?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-10T09:40:50+00:00"
     },
     {
       "title": "エア・ウォーター、伊藤忠が筆頭株主に　約1千億円で13%を取得",
