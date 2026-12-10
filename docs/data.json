@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:07:01.448986+00:00",
+  "generated_at": "2026-12-10T14:22:52.538887+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9362,6 +9362,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9412,6 +9416,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "title": "イスラエルのアイゼンコット氏、首相就任へ ネタニヤフ長期政権に幕",
+      "link": "https://www.jiji.com/jc/article?k=20261210049689a&g=afp&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T14:22:48.180906+00:00"
+    },
+    {
+      "title": "侵攻「主導権はロシアに」　ＪＴ原状回復に条件―プーチン氏、モスクワで会見、記者拘束触れず",
+      "link": "https://www.jiji.com/jc/article?k=2026121000783&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T14:22:48.180869+00:00"
+    },
+    {
+      "title": "全国銀行協会、12万人分の個人情報漏洩か　借り入れ情報8千人分も",
+      "link": "https://www.asahi.com/articles/ASVDB4PQYVDBULFA027M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-10T14:22:47.674324+00:00"
+    },
+    {
+      "title": "A White Christmas Is the Last Thing Europe Needs",
+      "link": "https://www.wsj.com/finance/commodities-futures/a-white-christmas-is-the-last-thing-europe-needs-29c2496d?mod=rss_markets_main",
+      "summary": "Plus: Illicit oil tankers are emerging from the shadows, an invasive weed chokes Lake Austin, and can a sawmill save the Sierra Nevada?",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T14:09:00+00:00"
     },
     {
       "title": "Treasury Yields Choppy Following Unsurprising U.S. Inflation Data",
@@ -10345,6 +10381,14 @@
       "title": "Ukraine’s postwar defence to cost up to $900bn",
       "link": "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55?syn-25a6b1a6=1",
       "summary": "Estimate covering 10 years after a truce with Russia would halve if Kyiv joined Nato, according to scenarios agreed with western partners",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-10T05:00:12+00:00"
+    },
+    {
+      "title": "How Man City executives deceived their auditors for a decade",
+      "link": "https://www.ft.com/content/42a81f0a-0201-4bad-99dc-b193827809f1?syn-25a6b1a6=1",
+      "summary": "An independent commission found fake invoices and doctored sponsorship agreements helped ‘pull the wool’ over the eyes of BDO",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-10T05:00:12+00:00"
