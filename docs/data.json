@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:36:17.206280+00:00",
+  "generated_at": "2026-12-10T10:48:01.723770+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9310,6 +9310,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9360,6 +9364,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "title": "EU、デジタルユーロ創設で合意　日米欧で初　通貨主権高める狙いも",
+      "link": "https://www.asahi.com/articles/ASVDB3C2YVDBUHBI017M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-10T10:47:56.469324+00:00"
+    },
+    {
+      "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+      "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+      "summary": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-10T10:42:00+00:00"
     },
     {
       "title": "オタフク 天かす167万個自主回収",
@@ -9418,6 +9438,14 @@
       "published": "2026-12-10T10:14:26+00:00"
     },
     {
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "summary": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/\nComments URL: https://news.ycombinator.com/item?id=50836021\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T10:10:33+00:00"
+    },
+    {
       "title": "P=NP claim (lean verified) by Nielsen, Semita [pdf]",
       "link": "https://philpapers.org/archive/NIEPND.pdf",
       "summary": "Article URL: https://philpapers.org/archive/NIEPND.pdf\nComments URL: https://news.ycombinator.com/item?id=50836008\nPoints: 9\n# Comments: 5",
@@ -9472,6 +9500,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-10T10:01:00+00:00"
+    },
+    {
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "link": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/\nComments URL: https://news.ycombinator.com/item?id=50835942\nPoints: 6\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T10:00:28+00:00"
     },
     {
       "title": "その他,北朝鮮人権侵害問題啓発週間（12月10日～12月16日）について公表しました。",
@@ -9560,6 +9596,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-10T09:28:00+00:00"
+    },
+    {
+      "title": "Ask HN: Where Is the AI Productivity?",
+      "link": "https://news.ycombinator.com/item?id=50835699",
+      "summary": "The main page is filled with negative titles like exploits and cryptography being cracked or people losing their jobs. LLMs are a massive productivity booster in my experience. Where are all the positive cases of productivity improving, things getting cheaper etc?\n\nComments URL: https://news.ycombinator.com/item?id=50835699\nPoints: 12\n# Comments: 10",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T09:25:20+00:00"
     },
     {
       "title": "ホンダ N-BOXなど1万台リコール",
