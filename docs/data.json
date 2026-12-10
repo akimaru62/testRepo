@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:08:40.956651+00:00",
+  "generated_at": "2026-12-10T08:27:46.632938+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9270,6 +9270,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9328,6 +9332,54 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "「考える人」、１２億円超で落札　ロダン代表作、遺産整理で発見―スイス",
+      "link": "https://www.jiji.com/jc/article?k=2026121000869&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T08:27:43.069817+00:00"
+    },
+    {
+      "title": "島田麻央、中井亜美、千葉百音が女子ＳＰ　男子は三浦佳生が登場―フィギュアＧＰファイナル",
+      "link": "https://www.jiji.com/jc/article?k=2026121000968&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T08:27:43.069808+00:00"
+    },
+    {
+      "title": "鶏のケージ飼育禁止へ　雄ひなの殺処分も―ＥＵ法案",
+      "link": "https://www.jiji.com/jc/article?k=2026121000964&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T08:27:43.069793+00:00"
+    },
+    {
+      "title": "新政権発足へ、信任投票実施　ネタニヤフ氏退陣の公算―イスラエル",
+      "link": "https://www.jiji.com/jc/article?k=2026121000417&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-10T08:27:43.069764+00:00"
+    },
+    {
+      "title": "「隠れ補助金」の税優遇、適用額上位10社の社名公表へ　政府・与党",
+      "link": "https://www.asahi.com/articles/ASVDB269YVDBULFA00CM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-10T08:27:42.842693+00:00"
+    },
+    {
+      "title": "Gold Could Gain Up to 20% Next Year, Industry Body Says",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-could-gain-up-to-20-next-year-industry-body-says-8590be4c?mod=rss_markets_main",
+      "summary": "The value of gold could climb if a stock-market correction and weaker U.S. economy growth lead to interest-rate cuts and a lower dollar.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T08:16:00+00:00"
     },
     {
       "title": "Profit-Taking in Euro Shorts Likely Providing Some Support After Fed Decision",
