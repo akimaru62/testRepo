@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:36:21.170199+00:00",
+  "generated_at": "2026-12-10T14:48:06.419396+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9370,6 +9370,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9420,6 +9424,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "title": "Gold Turns Lower Following Cooler CPI",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main",
+      "summary": "Gold prices turned lower after cooler U.S. CPI data.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T14:34:00+00:00"
     },
     {
       "title": "イスラエルのアイゼンコット氏、首相就任へ ネタニヤフ長期政権に幕",
