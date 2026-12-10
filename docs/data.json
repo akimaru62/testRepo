@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:44:11.236913+00:00",
+  "generated_at": "2026-12-10T08:52:53.667188+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9278,6 +9278,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9336,6 +9340,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "U.A.E. Combines Dubai, Abu Dhabi Stock Indices in New Benchmark",
+      "link": "https://www.wsj.com/finance/stocks/u-a-e-combines-dubai-abu-dhabi-stock-indices-in-new-benchmark-47de48ba?mod=rss_markets_main",
+      "summary": "The United Arab Emirates launched a national stock benchmark, combining companies from Dubai and Abu Dhab.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-10T08:43:00+00:00"
     },
     {
       "title": "飲むどん兵衛の活用法 日清も驚き",
@@ -9688,6 +9700,22 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-10T04:24:35+00:00"
+    },
+    {
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf\nComments URL: https://news.ycombinator.com/item?id=50833479\nPoints: 314\n# Comments: 197",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T04:24:35+00:00"
+    },
+    {
+      "title": "Why haven't quantum computers factored 21 yet?",
+      "link": "https://algassert.com/post/2500",
+      "summary": "Article URL: https://algassert.com/post/2500\nComments URL: https://news.ycombinator.com/item?id=50833330\nPoints: 22\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T04:03:30+00:00"
     },
     {
       "title": "エネルギー対策特別会計の借入金の入札結果（令和8年12月10日入札）",
