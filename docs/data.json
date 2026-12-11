@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:06:54.116144+00:00",
+  "generated_at": "2026-12-11T14:22:41.813950+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9762,6 +9762,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9772,6 +9776,62 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T15:00:00+00:00"
+    },
+    {
+      "title": "首相は、３１年度に新たに必要となる０．９兆円の財源について「法人課税を含め、来年末に向けて検討を行う」と述べた",
+      "link": "https://www.jiji.com/jc/article?k=2026121101469&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T14:22:37.359164+00:00"
+    },
+    {
+      "title": "講談社、懸賞品を未発送　５年間で５５００人以上",
+      "link": "https://www.jiji.com/jc/article?k=2026121101457&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T14:22:37.359156+00:00"
+    },
+    {
+      "title": "３１年度の安保費、ＧＤＰ比３％",
+      "link": "https://www.jiji.com/jc/article?k=2026121101483&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T14:22:37.359148+00:00"
+    },
+    {
+      "title": "防衛費５年６６．３兆円　高市首相表明",
+      "link": "https://www.jiji.com/jc/article?k=2026121101467&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T14:22:37.359134+00:00"
+    },
+    {
+      "title": "防衛費、５年で６６．３兆円　高市首相「法人税含め財源検討」―関連費、３１年にＧＤＰ比３％",
+      "link": "https://www.jiji.com/jc/article?k=2026121101145&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T14:22:37.359122+00:00"
+    },
+    {
+      "title": "高市首相は記者団に、２７年度から５年間の防衛費総額を６６．３兆円程度とする意向を表明した",
+      "link": "https://www.jiji.com/jc/article?k=2026121101462&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T14:22:37.359084+00:00"
+    },
+    {
+      "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
+      "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
+      "summary": "Brent and West Texas Intermediate crude prices are poised for their biggest one-day percentage drops since early November.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-11T14:11:00+00:00"
     },
     {
       "title": "A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme",
@@ -12380,6 +12440,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-10T18:21:00+00:00"
+    },
+    {
+      "title": "IPLisp: A Lisp 1.5 written in IPL-V",
+      "link": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp",
+      "summary": "Article URL: https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp\nComments URL: https://news.ycombinator.com/item?id=50841857\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-10T18:15:05+00:00"
     },
     {
       "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
