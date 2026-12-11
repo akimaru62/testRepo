@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:06:57.758204+00:00",
+  "generated_at": "2026-12-11T05:22:41.006894+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9614,6 +9614,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9632,6 +9640,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "イラン「ガザの虐殺者が敗北」　ネタニヤフ氏退陣で",
+      "link": "https://www.jiji.com/jc/article?k=2026121100764&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T05:22:36.962665+00:00"
+    },
+    {
+      "title": "声荒らげ治療不満、突然発砲か　死亡の容疑者、歯科医院長に―広島",
+      "link": "https://www.jiji.com/jc/article?k=2026121100196&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T05:22:36.962651+00:00"
+    },
+    {
+      "title": "【速報】小型機連絡取れず　男性３人乗り、大分空港発―海保",
+      "link": "https://www.jiji.com/jc/article?k=2026121100776&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T05:22:36.962640+00:00"
+    },
+    {
+      "title": "立憲民主と民主改革、再結集協議入りで合意　党首会談",
+      "link": "https://www.jiji.com/jc/article?k=2026121100181&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T05:22:36.962607+00:00"
     },
     {
       "title": "通貨及び金融の調節に関する報告書",
