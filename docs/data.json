@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:48:16.297092+00:00",
+  "generated_at": "2026-12-11T19:05:43.933318+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9842,9 +9842,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook",
+      "link": "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main",
+      "summary": "Oil prices tumbled amid a broader risk-off mood across markets and thinning year-end trading liquidity.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T18:50:00+00:00"
+    },
+    {
+      "title": "Comex Gold Ends the Week 0.95% Lower at $3720.60",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd?mod=rss_markets_main",
+      "summary": "Gold edged lower Friday, and silver fell 1.4%, with both falling for a second-consecutive session. For the week, both metals also posted losses.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T18:47:00+00:00"
+    },
     {
       "title": "TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
       "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
