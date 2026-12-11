@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:45:40.980482+00:00",
+  "generated_at": "2026-12-11T13:06:31.022266+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9738,6 +9738,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9748,6 +9752,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T15:00:00+00:00"
+    },
+    {
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I recover?",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-11T13:00:00+00:00"
+    },
+    {
+      "title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+      "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
+      "summary": "Plus, how Nvidia now plans to fight chip smuggling and when selling a losing stock can cut your tax bill.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-11T12:52:00+00:00"
+    },
+    {
+      "title": "マンション 地下DC稼働後に異変",
+      "link": "https://news.yahoo.co.jp/pickup/6605893?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-11T12:49:02+00:00"
+    },
+    {
+      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "summary": "Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants\nComments URL: https://news.ycombinator.com/item?id=50852005\nPoints: 42\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T12:28:05+00:00"
     },
     {
       "title": "【独自】楽天証券情報流出、集団訴訟へ　見舞金２０００円「低額」―東京地裁",
@@ -9782,6 +9818,14 @@
       "published": "2026-12-11T12:27:38.449782+00:00"
     },
     {
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "summary": "Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/\nComments URL: https://news.ycombinator.com/item?id=50851912\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T12:16:48+00:00"
+    },
+    {
       "title": "The Tragedy of Emmanuel Macron",
       "link": "https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/",
       "summary": "Article URL: https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/\nComments URL: https://news.ycombinator.com/item?id=50851871\nPoints: 9\n# Comments: 0",
@@ -9804,6 +9848,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-11T12:08:34.687293+00:00"
+    },
+    {
+      "title": "What are your top investment tips for 2027?",
+      "link": "https://www.ft.com/content/bb7b1eab-27f8-4f97-b85d-53c0226f832e?syn-25a6b1a6=1",
+      "summary": "You flooded my inbox with great ideas — here are my favourites",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T12:00:02+00:00"
     },
     {
       "title": "IBM Offers Investors a Business Case for Quantum Computing",
