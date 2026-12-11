@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:47:34.163626+00:00",
+  "generated_at": "2026-12-11T16:06:43.275402+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9794,9 +9794,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Ask HN: Technical Books for Learning AI?",
+      "link": "https://news.ycombinator.com/item?id=50854831",
+      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!\n\nComments URL: https://news.ycombinator.com/item?id=50854831\nPoints: 6\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T15:57:15+00:00"
+    },
+    {
+      "title": "Stop the STOP CSAM Act",
+      "link": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "summary": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/\nComments URL: https://news.ycombinator.com/item?id=50854703\nPoints: 10\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T15:49:40+00:00"
+    },
+    {
+      "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+      "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+      "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-11T15:47:00+00:00"
+    },
     {
       "title": "Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil",
       "link": "https://www.wsj.com/finance/currencies/tokenization-takes-center-stage-in-abu-dhabi-amid-crypto-turmoil-306e96a4?mod=rss_markets_main",
@@ -10068,6 +10096,14 @@
       "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-11T13:15:00+00:00"
+    },
+    {
+      "title": "A Statement from Cryptography Researchers",
+      "link": "https://cryptography-letter.ai",
+      "summary": "Article URL: https://cryptography-letter.ai\nComments URL: https://news.ycombinator.com/item?id=50852427\nPoints: 26\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T13:13:34+00:00"
     },
     {
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I recover?",
