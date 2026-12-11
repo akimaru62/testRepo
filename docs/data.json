@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:23:02.266483+00:00",
+  "generated_at": "2026-12-11T16:37:41.499254+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9802,6 +9802,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9812,6 +9816,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-11T16:08:00+00:00"
+    },
+    {
+      "title": "Donald Trump Jr’s VC firm receives $94mn loan for first real estate project",
+      "link": "https://www.ft.com/content/d31626ad-c20b-4559-a969-14f50c90600f?syn-25a6b1a6=1",
+      "summary": "Funding provided by Arkansas-based lender to help begin work on a housing development in West Palm Beach",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T16:01:42+00:00"
     },
     {
       "title": "Ask HN: Technical Books for Learning AI?",
@@ -10543,6 +10555,14 @@
     },
     {
       "title": "Stock Market Today: Stocks Rise After Thursday's Freakout",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+      "summary": "Oil slumps on weak demand",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T10:06:26+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stocks Rise After Thursday’s Freakout",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
       "summary": "Oil slumps on weak demand",
       "source": "WSJ マーケット",
