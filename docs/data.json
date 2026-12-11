@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:21:37.450939+00:00",
+  "generated_at": "2026-12-11T13:35:46.121046+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9750,6 +9750,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9760,6 +9764,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T15:00:00+00:00"
+    },
+    {
+      "title": "Stock Futures Steady as Investors Catch Breath After Thursday Selloff",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-down-as-stock-market-selloff-set-to-continue-4929e23b?mod=rss_markets_main",
+      "summary": "U.S. stock futures steadied after Thursday’s sharp equity market selloff, while traders continued to weigh concerns around the Federal Reserve raising interest rates.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T13:23:00+00:00"
+    },
+    {
+      "title": "新宿アルタ跡地 複合ビル建設へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605895?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-11T13:22:45+00:00"
     },
     {
       "title": "自動車大国、問われる共存　広がる分断、深まる依存―ＷＴＯ加盟２５年・中国",
@@ -9792,6 +9812,22 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-11T13:21:32.045675+00:00"
+    },
+    {
+      "title": "Dollar’s Strength Looks Stretched, Upcoming Fed Remarks Are Key",
+      "link": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main",
+      "summary": "The dollar fell. The currency’s appreciation on safe-haven demand and the prospect of further U.S. interest-rate hikes look stretched, Monex Europe said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T13:19:00+00:00"
+    },
+    {
+      "title": "なぜ楽天証券は「2000円相当」の支払いを決めたのか？　資産情報など271万件漏えいの代償",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/11/news093.html",
+      "summary": "不正アクセスを受け楽天証券の顧客情報の漏洩（ろうえい）が相次いだ問題で、同社の楠雄治社長は12月11日、東京都内で行った会見で、資産情報などが漏洩した271万件について、おわびとして2000円の現金相当を支払うことを明らかにした。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-11T13:15:00+00:00"
     },
     {
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I recover?",
@@ -10163,6 +10199,14 @@
     },
     {
       "title": "Stock Market News Today: U.S. Stocks Seem to Find Footing After Thursday's Freakout",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+      "summary": "Futures point to small gains",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T10:06:26+00:00"
+    },
+    {
+      "title": "Stock Market Today: U.S. Stocks Seem to Find Footing After Thursday's Freakout",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
       "summary": "Futures point to small gains",
       "source": "WSJ マーケット",
