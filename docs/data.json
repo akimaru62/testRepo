@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:25:43.478380+00:00",
+  "generated_at": "2026-12-11T08:39:05.430347+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9666,6 +9666,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9692,6 +9696,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "楽天証券が漏洩後初の会見　271万人におわび2千円「気持ちを形」",
+      "link": "https://www.asahi.com/articles/ASVDC1Q9JVDCULFA02BM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-11T08:39:01.322025+00:00"
     },
     {
       "title": "双葉町の一部避難解除、政府決定　２１日に、帰還居住区域で初",
@@ -9724,6 +9736,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-11T08:22:00+00:00"
+    },
+    {
+      "title": "Global tech sell-off deepens",
+      "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "summary": "Wall Street set to open lower as prospect of higher rates sparks further concern over the AI trade",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T08:16:26+00:00"
     },
     {
       "title": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
