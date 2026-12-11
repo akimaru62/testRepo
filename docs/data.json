@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:26:07.674237+00:00",
+  "generated_at": "2026-12-11T01:40:30.645033+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9550,6 +9550,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9560,6 +9564,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "Japan Might Tap Fed Facility to Defend Yen",
+      "link": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main",
+      "summary": "Japan could tap the Fed’s FIMA repo facility if the dollar pushes toward the mid-160s yen on stronger U.S. data or a hawkish Fed, said State Street Investment Management.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T01:36:00+00:00"
+    },
+    {
+      "title": "｢この工場はひどいですね｣と言われたマネジャーがトヨタ生産方式の達人に救いを求めたときに起きたこと | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966801?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "成功への自信を揺るがすフォードからの厳しい一言──｢この工場はひどい｣。躍進を続けていたハーレーダビッドソンの工場は､なぜ評価を覆されたのか。トヨタ式の神髄と､劇的な成長の転機に迫る実録ストーリーを…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-11T01:30:00+00:00"
+    },
+    {
+      "title": "サントリー障害 11日出荷業務停止",
+      "link": "https://news.yahoo.co.jp/pickup/6605811?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-11T01:26:45+00:00"
     },
     {
       "title": "国庫短期証券（第1425回）の入札発行",
@@ -9664,6 +9692,14 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-11T00:30:00+00:00"
+    },
+    {
+      "title": "Europe seeks to halt global US controls on AI hardware",
+      "link": "https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1",
+      "summary": "Legislation proposed in Washington could stop the Netherlands’ ASML selling its chipmaking machines to China",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T00:20:29+00:00"
     },
     {
       "title": "Nikkei Falls 3.3%, Dragged by Chip-Related Stocks",
