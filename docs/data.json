@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:19:16.022920+00:00",
+  "generated_at": "2026-12-11T19:33:35.300498+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9854,9 +9854,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
+      "link": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
+      "summary": "Principal Financial took its customer-facing systems offline after a cyberattack last week, adding to the raft of technology gaffes hitting the financial system.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T19:20:00+00:00"
+    },
     {
       "title": "副大統領にアムラン氏　プラボウォ氏、再選へ基盤強化か―インドネシア",
       "link": "https://www.jiji.com/jc/article?k=2026121101401&g=int&m=rss",
@@ -9866,12 +9878,28 @@
       "published": "2026-12-11T19:19:12.496646+00:00"
     },
     {
+      "title": "US stocks recover after sell-off",
+      "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "summary": "Wall Street indices gain as fall in oil price helps to halt tech-led decline",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T19:09:28+00:00"
+    },
+    {
       "title": "GPT-6.3 Astra",
       "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "summary": "Article URL: https://openai.com/index/introducing-gpt-6-3-astra/\nComments URL: https://news.ycombinator.com/item?id=50857431\nPoints: 101\n# Comments: 25",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-11T18:57:48+00:00"
+    },
+    {
+      "title": "Jank is being renamed to ClojureNative",
+      "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/\nComments URL: https://news.ycombinator.com/item?id=50857365\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T18:53:40+00:00"
     },
     {
       "title": "What insurance claims say about Waymo safety",
@@ -9915,6 +9943,14 @@
     },
     {
       "title": "TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
+      "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
+      "summary": "You can tiptoe into investing with just a few dollars — but eventually you need a strategy for “real wealth.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-11T18:35:00+00:00"
+    },
+    {
+      "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
       "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
       "summary": "You can tiptoe into investing with just a few dollars — but eventually you need a strategy for “real wealth.”",
       "source": "MarketWatch",
@@ -10010,6 +10046,14 @@
       "published": "2026-12-11T17:49:00+00:00"
     },
     {
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "link": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "summary": "Article URL: https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny\nComments URL: https://news.ycombinator.com/item?id=50856392\nPoints: 19\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T17:42:32+00:00"
+    },
+    {
       "title": "Secret Squares: Why Do Quadratic Forms Rule Physics? – Galileo Unbound",
       "link": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
       "summary": "Article URL: https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/\nComments URL: https://news.ycombinator.com/item?id=50856305\nPoints: 4\n# Comments: 0",
@@ -10053,6 +10097,14 @@
       "title": "Trump says Putin agreed to holiday ceasefire in Ukraine",
       "link": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
       "summary": "US president claims Russia’s leader agreed to pause fighting after a ‘productive’ phone call",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T17:19:01+00:00"
+    },
+    {
+      "title": "Trump and Putin agreed a holiday ceasefire in Ukraine",
+      "link": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+      "summary": "US president says Russian leader agreed to pause fighting after a ‘productive’ phone call",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-11T17:19:01+00:00"
