@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:36:24.116297+00:00",
+  "generated_at": "2026-12-11T07:47:40.430160+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9650,6 +9650,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9676,6 +9680,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "【更新中】楽天証券、情報漏洩後初の会見　271万人におわび2千円",
+      "link": "https://www.asahi.com/articles/ASVDC1Q9JVDCULFA02BM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-11T07:47:35.639510+00:00"
     },
     {
       "title": "【更新中】楽天証券、情報漏洩後初の会見　社長「設定に複数の穴」",
