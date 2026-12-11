@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:05:43.933318+00:00",
+  "generated_at": "2026-12-11T19:19:16.022920+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9850,9 +9850,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "副大統領にアムラン氏　プラボウォ氏、再選へ基盤強化か―インドネシア",
+      "link": "https://www.jiji.com/jc/article?k=2026121101401&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T19:19:12.496646+00:00"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "summary": "Article URL: https://openai.com/index/introducing-gpt-6-3-astra/\nComments URL: https://news.ycombinator.com/item?id=50857431\nPoints: 101\n# Comments: 25",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T18:57:48+00:00"
+    },
+    {
+      "title": "What insurance claims say about Waymo safety",
+      "link": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "summary": "Article URL: https://www.swissre.com/reinsurance/insights/waymo-safety.html\nComments URL: https://news.ycombinator.com/item?id=50857341\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T18:51:46+00:00"
+    },
     {
       "title": "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook",
       "link": "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main",
@@ -9868,6 +9896,22 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-11T18:47:00+00:00"
+    },
+    {
+      "title": "Rival buyers circle Melrose as investors hit out at £8.8bn deal",
+      "link": "https://www.ft.com/content/3b0c6efa-1eb4-4539-90a7-a3e40ffcb67e?syn-25a6b1a6=1",
+      "summary": "Apollo and CVC separately expressed early interest in buying FTSE 100 group’s airframes unit",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T18:46:49+00:00"
+    },
+    {
+      "title": "Reasons I Am Holding the Line on AI Programming",
+      "link": "https://www.boringcactus.com/2026/11/30/not-ai-programming.html",
+      "summary": "Article URL: https://www.boringcactus.com/2026/11/30/not-ai-programming.html\nComments URL: https://news.ycombinator.com/item?id=50857213\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T18:43:09+00:00"
     },
     {
       "title": "TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
@@ -9902,6 +9946,22 @@
       "published": "2026-12-11T18:24:15.817703+00:00"
     },
     {
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "link": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "summary": "Article URL: https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/\nComments URL: https://news.ycombinator.com/item?id=50856949\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T18:23:01+00:00"
+    },
+    {
+      "title": "Dark Mode for HN (Request)",
+      "link": "https://news.ycombinator.com/item?id=50856923",
+      "summary": "Can we have the dark mode for the HN\n\nComments URL: https://news.ycombinator.com/item?id=50856923\nPoints: 71\n# Comments: 35",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T18:20:53+00:00"
+    },
+    {
       "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
       "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
       "summary": "Brent and West Texas Intermediate crude prices are poised for their biggest one-day percentage drops since early November.",
@@ -9916,6 +9976,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-11T18:12:00+00:00"
+    },
+    {
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "summary": "Article URL: https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/\nComments URL: https://news.ycombinator.com/item?id=50856761\nPoints: 16\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T18:09:45+00:00"
     },
     {
       "title": "Crush v1.0.0",
