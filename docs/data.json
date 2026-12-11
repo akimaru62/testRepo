@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:06:06.391844+00:00",
+  "generated_at": "2026-12-11T11:20:56.814334+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9714,6 +9714,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9732,6 +9736,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T11:30:00+00:00"
+    },
+    {
+      "title": "２８年末までに人類の知能上回る？　ＡＩ、自己改善で―アンソロピック研究者",
+      "link": "https://www.jiji.com/jc/article?k=2026121101305&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T11:20:53.048085+00:00"
+    },
+    {
+      "title": "自民党は消費税減税法案の１１日中の緊急上程見送りを表明した",
+      "link": "https://www.jiji.com/jc/article?k=2026121101269&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T11:20:53.048061+00:00"
+    },
+    {
+      "title": "自民党は今国会の会期を延長する方針を固めた",
+      "link": "https://www.jiji.com/jc/article?k=2026121101309&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T11:20:53.048029+00:00"
+    },
+    {
+      "title": "Dollar’s Fortunes Could Abruptly Change Into Year End",
+      "link": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main",
+      "summary": "The dollar has remained well supported in the wake of ongoing economic performance.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T11:15:00+00:00"
     },
     {
       "title": "楽天証券の情報流出 集団訴訟へ",
@@ -10428,6 +10464,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-11T05:11:28+00:00"
+    },
+    {
+      "title": "Low tide approaches for indebted AI builders",
+      "link": "https://www.ft.com/content/691b8278-63bc-494b-94fd-1854e84d4357?syn-25a6b1a6=1",
+      "summary": "It’s a good moment for investors to reflect on what it would mean if an ambitious neocloud were really to come unstuck",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T05:00:30+00:00"
     },
     {
       "title": "Is your son an open source AI hacker?",
