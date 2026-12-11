@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:15:38.637314+00:00",
+  "generated_at": "2026-12-11T00:54:01.643525+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9534,9 +9534,65 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://azure.microsoft.com/ja-jp/blog/feed/",
+      "error": "503 Server Error: Service Unavailable for url: https://azure.microsoft.com/ja-jp/blog/feed/"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "日経平均、一時2000円安　米市場でのAI投資への不安が波及",
+      "link": "https://www.asahi.com/articles/ASVDC02RQVDCULFA001M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-11T00:53:50.225877+00:00"
+    },
+    {
+      "title": "ジャングリア最低でも1者買収提案",
+      "link": "https://news.yahoo.co.jp/pickup/6605804?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-11T00:38:30+00:00"
+    },
+    {
+      "title": "YouTubeで予習した人ほど…タイパ時代の｢車の買い方｣が9000人超の調査データで浮き彫りに | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966894?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "｢タイパ時代｣と呼ばれる現代､新車購入でも動画やSNSが中心的な情報源となりつつある。しかし､動画視聴者ほど実店舗を訪れ､試乗も積極的に行うという意外な実態が明らかになった。効率化と納得､両立を目指…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-11T00:30:00+00:00"
+    },
+    {
+      "title": "国債金利情報(令和8年12月10日)",
+      "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-11T00:30:00+00:00"
+    },
+    {
+      "title": "Nikkei Falls 3.3%, Dragged by Chip-Related Stocks",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?mod=rss_markets_main",
+      "summary": "Japanese stocks fell sharply after elevated U.S. consumer inflation data overnight bolstered prospects of the Fed’s further rate increases.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T00:19:00+00:00"
+    },
+    {
+      "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+      "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+      "summary": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-11T00:16:00+00:00"
+    },
     {
       "title": "北斎の作品世界を「体験」　米ニューヨークでイベント",
       "link": "https://www.jiji.com/jc/article?k=2026121100434&g=int&m=rss",
