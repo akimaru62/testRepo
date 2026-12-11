@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:22:41.006894+00:00",
+  "generated_at": "2026-12-11T05:37:11.408934+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9622,6 +9622,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9640,6 +9644,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "３人乗り訓練小型機、連絡絶つ　大分空港発、愛媛・佐田岬で",
+      "link": "https://www.jiji.com/jc/article?k=2026121100776&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T05:37:07.689237+00:00"
+    },
+    {
+      "title": "回転寿司は「2強時代」に突入か",
+      "link": "https://news.yahoo.co.jp/pickup/6605841?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-11T05:32:38+00:00"
     },
     {
       "title": "イラン「ガザの虐殺者が敗北」　ネタニヤフ氏退陣で",
@@ -9672,6 +9692,54 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-11T05:22:36.962607+00:00"
+    },
+    {
+      "title": "Japan plots tax breaks to kick-start corporate consolidation",
+      "link": "https://www.ft.com/content/26cd8f63-df47-4e14-81ea-c8e979149bd9?syn-25a6b1a6=1",
+      "summary": "Move would defer bulk of charges on disposals if those gains are used to make acquisitions",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T05:11:28+00:00"
+    },
+    {
+      "title": "Can Netanyahu make a comeback?",
+      "link": "https://www.ft.com/content/ca9240ef-d205-48e5-8bbe-20f8b644e54b?syn-25a6b1a6=1",
+      "summary": "Few expect the veteran right-winger’s ousting on Thursday to mark the end of his 30-year political career",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T05:00:20+00:00"
+    },
+    {
+      "title": "Trump’s fight for cultural capital in his new Gilded Age",
+      "link": "https://www.ft.com/content/f961dfb0-2e86-44e8-af3a-5d3ea2621481?syn-25a6b1a6=1",
+      "summary": "Whatever you think of his aesthetic, the president has changed the ‘habitus’ of America",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T05:00:20+00:00"
+    },
+    {
+      "title": "Germany to install anti-ballistic radars on Nato’s eastern flank",
+      "link": "https://www.ft.com/content/bfac82ff-51af-4fd8-85d9-4b39cae99bfa?syn-25a6b1a6=1",
+      "summary": "Berlin in talks with Polish and Romanian authorities about stationing equipment capable of detecting Russian ballistic missiles",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T05:00:20+00:00"
+    },
+    {
+      "title": "Emerging markets aren’t what you think",
+      "link": "https://www.ft.com/content/961e70ee-49ee-44bf-9d5c-062046b17938?syn-25a6b1a6=1",
+      "summary": "Just three chip stocks account for the entire return in the benchmark index this year",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T05:00:12+00:00"
+    },
+    {
+      "title": "China takes aim at Europe’s last shipbuilding stronghold",
+      "link": "https://www.ft.com/content/4c932a00-0728-4e28-9d3d-ea9b2997341f?syn-25a6b1a6=1",
+      "summary": "Large cruise liners risk becoming the ‘automotive industry 2.0’, says MSC executive",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T05:00:11+00:00"
     },
     {
       "title": "通貨及び金融の調節に関する報告書",
@@ -9925,6 +9993,14 @@
       "title": "Pretraining Data Can Play a Large Role in Misalignment",
       "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
       "summary": "Article URL: https://alignment.anthropic.com/2026/pretraining-misalignment/\nComments URL: https://news.ycombinator.com/item?id=50847451\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T01:42:06+00:00"
+    },
+    {
+      "title": "Pretraining data can play a large role in misalignment",
+      "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "summary": "Article URL: https://alignment.anthropic.com/2026/pretraining-misalignment/\nComments URL: https://news.ycombinator.com/item?id=50847451\nPoints: 102\n# Comments: 72",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-11T01:42:06+00:00"
