@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:06:31.022266+00:00",
+  "generated_at": "2026-12-11T13:21:37.450939+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9742,6 +9742,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9752,6 +9760,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T15:00:00+00:00"
+    },
+    {
+      "title": "自動車大国、問われる共存　広がる分断、深まる依存―ＷＴＯ加盟２５年・中国",
+      "link": "https://www.jiji.com/jc/article?k=2026121100911&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T13:21:32.045744+00:00"
+    },
+    {
+      "title": "米オープンＡＩ、中国本土に初の子会社　新型端末で供給網活用―報道",
+      "link": "https://www.jiji.com/jc/article?k=2026121101417&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T13:21:32.045733+00:00"
+    },
+    {
+      "title": "防衛費財源「国民負担視野に」　有識者会議が国債依拠に警鐘",
+      "link": "https://www.jiji.com/jc/article?k=2026121101345&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T13:21:32.045716+00:00"
+    },
+    {
+      "title": "防衛費６６．３兆円　「税制措置」で追加財源も―２７～３１年度総額・首相表明",
+      "link": "https://www.jiji.com/jc/article?k=2026121101145&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T13:21:32.045675+00:00"
     },
     {
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I recover?",
