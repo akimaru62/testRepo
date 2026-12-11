@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:43:47.271960+00:00",
+  "generated_at": "2026-12-11T02:52:17.073624+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9538,6 +9538,10 @@
     {
       "url": "https://azure.microsoft.com/ja-jp/blog/feed/",
       "error": "503 Server Error: Service Unavailable for url: https://azure.microsoft.com/ja-jp/blog/feed/"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     },
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
