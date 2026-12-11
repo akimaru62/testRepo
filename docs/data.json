@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:48:10.311971+00:00",
+  "generated_at": "2026-12-11T14:06:54.116144+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9758,6 +9758,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9768,6 +9772,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T15:00:00+00:00"
+    },
+    {
+      "title": "A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme",
+      "link": "https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main",
+      "summary": "Investment scams often rely on the trust salespeople build up with their neighbors.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T14:00:00+00:00"
     },
     {
       "title": "Inside Texas’ AI data center boom: 286 projects and zero customers",
@@ -10405,6 +10417,14 @@
       "title": "Anthropic claims that their internal model can improve itself",
       "link": "https://www.anthropic.com/news/risk-report-updates",
       "summary": "Article URL: https://www.anthropic.com/news/risk-report-updates\nComments URL: https://news.ycombinator.com/item?id=50850547\nPoints: 8\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T09:13:04+00:00"
+    },
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "link": "https://www.anthropic.com/news/risk-report-updates",
+      "summary": "Article URL: https://www.anthropic.com/news/risk-report-updates\nComments URL: https://news.ycombinator.com/item?id=50850547\nPoints: 92\n# Comments: 63",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-11T09:13:04+00:00"
