@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:37:11.408934+00:00",
+  "generated_at": "2026-12-11T05:48:24.703967+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9626,6 +9626,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9644,6 +9648,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "楽天証券、補償はどうなる？　相場は？　専門家「他社と同額では…」",
+      "link": "https://www.asahi.com/articles/ASVDC1P13VDCULFA021M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-11T05:48:21.027461+00:00"
     },
     {
       "title": "３人乗り訓練小型機、連絡絶つ　大分空港発、愛媛・佐田岬で",
@@ -9700,6 +9712,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-11T05:11:28+00:00"
+    },
+    {
+      "title": "Is your son an open source AI hacker?",
+      "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "summary": "Article URL: https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html\nComments URL: https://news.ycombinator.com/item?id=50848787\nPoints: 16\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T05:00:21+00:00"
     },
     {
       "title": "Can Netanyahu make a comeback?",
@@ -9977,6 +9997,14 @@
       "title": "An Anthropic AI tried to hide its thinking in a made-up language",
       "link": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
       "summary": "Article URL: https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\nComments URL: https://news.ycombinator.com/item?id=50847550\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T01:58:35+00:00"
+    },
+    {
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "link": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "summary": "https://applescoop.org/story/anthropic-model-4-gaberil-secre...\n\nComments URL: https://news.ycombinator.com/item?id=50847550\nPoints: 50\n# Comments: 47",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-11T01:58:35+00:00"
