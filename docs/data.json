@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:22:41.813950+00:00",
+  "generated_at": "2026-12-11T14:36:29.440603+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9766,6 +9766,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10301,6 +10309,14 @@
       "title": "Stock Market Today: U.S. Stocks Seem to Find Footing After Thursday's Freakout",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
       "summary": "Futures point to small gains",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T10:06:26+00:00"
+    },
+    {
+      "title": "Stock Market Today: U.S. Stocks Stabilize After Thursday's Freakout",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+      "summary": "Nasdaq edges up, Dow opens lower after selloff reverberates overseas",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-11T10:06:26+00:00"
