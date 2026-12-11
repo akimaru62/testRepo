@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:48:46.462292+00:00",
+  "generated_at": "2026-12-11T17:05:38.005833+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9810,6 +9810,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9820,6 +9824,30 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-11T16:42:00+00:00"
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+      "link": "https://twitter.com/jcenters/status/2131159012800626885",
+      "summary": "Article URL: https://twitter.com/jcenters/status/2131159012800626885\nComments URL: https://news.ycombinator.com/item?id=50855390\nPoints: 8\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T16:36:22+00:00"
+    },
+    {
+      "title": "Gumtree Data Security Incident",
+      "link": "https://www.gumtree.com/info/safety/protecting-users/",
+      "summary": "Article URL: https://www.gumtree.com/info/safety/protecting-users/\nComments URL: https://news.ycombinator.com/item?id=50855316\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T16:31:13+00:00"
+    },
+    {
+      "title": "US officials optimistic about post-Netanyahu Israel",
+      "link": "https://www.ft.com/content/eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c?syn-25a6b1a6=1",
+      "summary": "Gadi Eisenkot vows to implement Trump’s peace plan for Gaza and work with Arab citizens",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T16:23:09+00:00"
     },
     {
       "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
@@ -9838,6 +9866,14 @@
       "published": "2026-12-11T16:01:42+00:00"
     },
     {
+      "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
+      "link": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
+      "summary": "Article URL: https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/\nComments URL: https://news.ycombinator.com/item?id=50854844\nPoints: 21\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T15:58:02+00:00"
+    },
+    {
       "title": "Ask HN: Technical Books for Learning AI?",
       "link": "https://news.ycombinator.com/item?id=50854831",
       "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!\n\nComments URL: https://news.ycombinator.com/item?id=50854831\nPoints: 6\n# Comments: 2",
@@ -9852,6 +9888,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-11T15:56:55+00:00"
+    },
+    {
+      "title": "Dude, where’s my Santa rally?",
+      "link": "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1",
+      "summary": "Despite AI worries, the real damage to markets now is coming from a more prosaic source — the Fed",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T15:52:09+00:00"
     },
     {
       "title": "Stop the STOP CSAM Act",
