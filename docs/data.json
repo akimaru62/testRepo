@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:33:58.149701+00:00",
+  "generated_at": "2026-12-11T11:47:41.202109+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9722,6 +9722,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9732,6 +9736,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T15:00:00+00:00"
+    },
+    {
+      "title": "イタリア産生ハム 輸入再開合意へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605886?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-11T11:35:31+00:00"
+    },
+    {
+      "title": "The CEO Is a Total Dork. That’s Good.",
+      "link": "https://www.wsj.com/finance/investing/the-ceo-is-a-total-dork-thats-good-264a75b3?mod=rss_markets_main",
+      "summary": "Plus, investors had nowhere to hide",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T11:35:00+00:00"
+    },
+    {
+      "title": "Alarm Bells are Ringing in the AI Ecosystem",
+      "link": "https://www.wsj.com/finance/investing/alarm-bells-are-ringing-in-the-ai-ecosystem-d1746ce1?mod=rss_markets_main",
+      "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T11:33:00+00:00"
     },
     {
       "title": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
