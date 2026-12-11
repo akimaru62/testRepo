@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:52:17.073624+00:00",
+  "generated_at": "2026-12-11T03:07:57.068077+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9574,6 +9574,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9592,6 +9596,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "藤井聡太が｢広告業界｣に起こした《異例の事態》客層も協賛ビジネスも激変､食べたおやつは売り切れに…驚異の影響力 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965412?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "将棋界に旋風を巻き起こす藤井聡太。その驚異的な影響力は広告業界にも波及し､客層やスポンサー戦略を一変させました。藤井聡太はなぜこれほどまでに企業や社会を動かすのでしょうか。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-11T03:00:00+00:00"
+    },
+    {
+      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+      "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241\nComments URL: https://news.ycombinator.com/item?id=50847856\nPoints: 11\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T02:39:54+00:00"
     },
     {
       "title": "Asian Markets Slide as Tech Selloff, Fed Concerns Weigh",
