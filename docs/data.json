@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:35:15.650767+00:00",
+  "generated_at": "2026-12-11T10:47:57.431796+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9706,6 +9706,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9724,6 +9728,46 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T11:30:00+00:00"
+    },
+    {
+      "title": "防衛費７０兆円弱で最終調整　高市首相、財源検討指示へ―２７～３１年度、増税当面見送り",
+      "link": "https://www.jiji.com/jc/article?k=2026121101145&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T10:47:52.692605+00:00"
+    },
+    {
+      "title": "パート労働者の多くは支援金の対象外の可能性　片山財務相が認める",
+      "link": "https://www.asahi.com/articles/ASVDC3587VDCULFA01NM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-11T10:47:52.345640+00:00"
+    },
+    {
+      "title": "漏洩情報の悪用を防ごうとした人がまた被害？　全銀協が会見・謝罪",
+      "link": "https://www.asahi.com/articles/ASVDC3CM8VDCULFA00QM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-11T10:47:52.345616+00:00"
+    },
+    {
+      "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "summary": "Principal Financial has disclosed a security incident that is disrupting access for a 401(k) holders at a growing list of companies.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-11T10:47:00+00:00"
+    },
+    {
+      "title": "「転生」でヒットに グラスや菓子",
+      "link": "https://news.yahoo.co.jp/pickup/6605872?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-11T10:43:40+00:00"
     },
     {
       "title": "与党、国会会期延長へ　消費減税、参院特別委で採決",
@@ -9998,6 +10042,14 @@
       "published": "2026-12-11T09:06:37.430569+00:00"
     },
     {
+      "title": "Tech stocks stabilise after sharp sell-off",
+      "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "summary": "Wall Street set for steady open after prospect of higher rates sparks latest bout of concern over AI trade",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T09:06:16+00:00"
+    },
+    {
       "title": "Gold Headed for Weekly Loss on Hawkish Interest-Rate Outlook",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd?mod=rss_markets_main",
       "summary": "Gold prices fell as a hawkish Federal Reserve rate outlook and a sticky inflation print weighed on precious metals.",
@@ -10052,6 +10104,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-11T08:22:00+00:00"
+    },
+    {
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "summary": "Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/\nComments URL: https://news.ycombinator.com/item?id=50850084\nPoints: 12\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T08:17:03+00:00"
     },
     {
       "title": "Global tech sell-off deepens",
