@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:39:05.430347+00:00",
+  "generated_at": "2026-12-11T08:49:17.950022+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9670,6 +9670,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9696,6 +9700,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月11日(金曜日))",
+      "link": "https://www.mof.go.jp/public_relations/conference/my20261211.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-11T08:40:00+00:00"
     },
     {
       "title": "楽天証券が漏洩後初の会見　271万人におわび2千円「気持ちを形」",
