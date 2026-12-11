@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:06:42.354791+00:00",
+  "generated_at": "2026-12-11T09:23:02.127938+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9682,6 +9682,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9708,6 +9712,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "防衛費７０兆円弱で最終調整　首相、財源検討指示へ―２７～３１年度、増税当面見送り",
+      "link": "https://www.jiji.com/jc/article?k=2026121101145&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T09:22:56.995740+00:00"
+    },
+    {
+      "title": "改正重要土地法が成立　安保施設周辺、取得「許可制」に",
+      "link": "https://www.jiji.com/jc/article?k=2026121101099&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T09:22:56.995705+00:00"
+    },
+    {
+      "title": "知事給与減額案を否決　情報漏えい受け県提出―兵庫県議会",
+      "link": "https://www.jiji.com/jc/article?k=2026121100650&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T09:22:56.995661+00:00"
+    },
+    {
+      "title": "市長候補、銃撃で死亡　立候補予定の娘が暗殺され出馬―メキシコ",
+      "link": "https://www.jiji.com/jc/article?k=2026121100885&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T09:22:56.995615+00:00"
     },
     {
       "title": "SOMPOHD、田尻副社長が社長昇格　来年4月　奥村社長は会長に",
