@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:06:58.699265+00:00",
+  "generated_at": "2026-12-11T18:24:20.479430+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9830,9 +9830,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米、ガザ和平計画進展に期待　対イスラエル世論改善は困難",
+      "link": "https://www.jiji.com/jc/article?k=2026121101033&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T18:24:15.817732+00:00"
+    },
+    {
+      "title": "雇用保険料率、１．３５％に　前年度から据え置き―厚労省",
+      "link": "https://www.jiji.com/jc/article?k=2026121101379&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T18:24:15.817703+00:00"
+    },
+    {
+      "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
+      "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
+      "summary": "Brent and West Texas Intermediate crude prices are poised for their biggest one-day percentage drops since early November.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-11T18:15:00+00:00"
+    },
+    {
+      "title": "Icahn Enterprises Bondholders Split Into Factions Ahead of Debt Showdown",
+      "link": "https://www.wsj.com/pro/bankruptcy/icahn-enterprises-bondholders-split-into-factions-ahead-of-debt-showdown-9ef612d6?mod=rss_markets_main",
+      "summary": "Creditors of Carl Icahn’s holding company are consulting with two separate law firms as a major debt maturity approaches.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T18:12:00+00:00"
+    },
     {
       "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
       "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
@@ -9890,12 +9926,36 @@
       "published": "2026-12-11T17:19:01+00:00"
     },
     {
+      "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
+      "link": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
+      "summary": "Article URL: https://zeteo.uk/p/revealed-how-uk-police-use-phone\nComments URL: https://news.ycombinator.com/item?id=50856029\nPoints: 90\n# Comments: 27",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T17:16:55+00:00"
+    },
+    {
+      "title": "In the rough: small vendors burned by collapse of LIV golf league",
+      "link": "https://www.ft.com/content/8a3c4e3a-550d-4aa7-88e9-265d34bfdb58?syn-25a6b1a6=1",
+      "summary": "Saudi-backed venture has set aside just $30mn for unsecured creditors while paying millions to advisers",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T17:10:32+00:00"
+    },
+    {
       "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
       "link": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
       "summary": "Article URL: https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to\nComments URL: https://news.ycombinator.com/item?id=50855832\nPoints: 9\n# Comments: 0",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-11T17:03:34+00:00"
+    },
+    {
+      "title": "Takaichi to lift Japan’s defence spending to $411bn over five years",
+      "link": "https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65?syn-25a6b1a6=1",
+      "summary": "Rise in military budget comes amid rising strains with China following prime minister’s remarks on Taiwan",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T16:58:04+00:00"
     },
     {
       "title": "How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’",
@@ -10224,6 +10284,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-11T13:33:22+00:00"
+    },
+    {
+      "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
+      "link": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
+      "summary": "Article URL: https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/\nComments URL: https://news.ycombinator.com/item?id=50852616\nPoints: 11\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T13:28:31+00:00"
     },
     {
       "title": "Stock Futures Steady as Investors Catch Breath After Thursday Selloff",
