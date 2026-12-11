@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:27:42.421154+00:00",
+  "generated_at": "2026-12-11T12:45:40.980482+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9734,6 +9734,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9776,6 +9780,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-11T12:27:38.449782+00:00"
+    },
+    {
+      "title": "The Tragedy of Emmanuel Macron",
+      "link": "https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/",
+      "summary": "Article URL: https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/\nComments URL: https://news.ycombinator.com/item?id=50851871\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T12:11:22+00:00"
     },
     {
       "title": "国会、２３日まで延長　消費減税、参院委で否決",
