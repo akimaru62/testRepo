@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:49:17.950022+00:00",
+  "generated_at": "2026-12-11T09:06:42.354791+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9674,6 +9674,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://azure.microsoft.com/ja-jp/blog/feed/",
+      "error": "HTTPSConnectionPool(host='azure.microsoft.com', port=443): Read timed out. (read timeout=15)"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9700,6 +9708,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "SOMPOHD、田尻副社長が社長昇格　来年4月　奥村社長は会長に",
+      "link": "https://www.asahi.com/articles/ASVDC2Q3FVDCULFA00ZM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-11T09:06:37.430569+00:00"
+    },
+    {
+      "title": "Gold Headed for Weekly Loss on Hawkish Interest-Rate Outlook",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd?mod=rss_markets_main",
+      "summary": "Gold prices fell as a hawkish Federal Reserve rate outlook and a sticky inflation print weighed on precious metals.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T09:03:00+00:00"
     },
     {
       "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月11日(金曜日))",
