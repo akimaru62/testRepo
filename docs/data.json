@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:21:12.097007+00:00",
+  "generated_at": "2026-12-11T15:35:21.120297+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9786,9 +9786,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "summary": "“I have a $700,000 investment account.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-11T15:30:00+00:00"
+    },
     {
       "title": "翻訳家の清水真砂子さん死去",
       "link": "https://www.jiji.com/jc/article?k=2026121101416&g=soc&m=rss",
@@ -10073,6 +10085,14 @@
       "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
       "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "summary": "Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants\nComments URL: https://news.ycombinator.com/item?id=50852005\nPoints: 42\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T12:28:05+00:00"
+    },
+    {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "summary": "Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants\nComments URL: https://news.ycombinator.com/item?id=50852005\nPoints: 1137\n# Comments: 459",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-11T12:28:05+00:00"
