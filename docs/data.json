@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:37:06.752199+00:00",
+  "generated_at": "2026-12-11T09:47:57.560247+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9690,6 +9690,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9718,12 +9722,44 @@
       "published": "2026-12-11T10:00:00+00:00"
     },
     {
+      "title": "雇用保険料、1.35%に据え置きへ　月収30万円だと1500円",
+      "link": "https://www.asahi.com/articles/ASVDC324CVDCULFA012M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-11T09:47:51.881215+00:00"
+    },
+    {
+      "title": "「105円で意味あるか」　消費減税の外食支援、飲食店から疑問の声",
+      "link": "https://www.asahi.com/articles/ASVDC2FX0VDCUTIL01VM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-11T09:47:51.881186+00:00"
+    },
+    {
+      "title": "Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff",
+      "link": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main",
+      "summary": "Long-dated Treasury yields fell to two-week lows, while their German counterparts slid to multimonth lows.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T09:39:00+00:00"
+    },
+    {
       "title": "大学証明書、不正にダウンロードされたか　NTT西がサービス停止",
       "link": "https://www.asahi.com/articles/ASVDC2VD8VDCPLFA00DM.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-11T09:37:01.823432+00:00"
+    },
+    {
+      "title": "Nasdaq Futures Down as Stock Market Selloff Set to Continue",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-down-as-stock-market-selloff-set-to-continue-4929e23b?mod=rss_markets_main",
+      "summary": "Nasdaq futures led U.S. indexes lower as investors continued to ditch stocks after Thursday’s sharp selloff",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T09:35:00+00:00"
     },
     {
       "title": "Nasdaq Futures Down as Stock Market Selloff Seems Set to Continue",
