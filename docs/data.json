@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:19:53.420116+00:00",
+  "generated_at": "2026-12-11T17:34:05.046830+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9818,9 +9818,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "I’m 68 and giving my grandkids money when they turn 25 — and the rest when I die. Here’s why.",
+      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "summary": "“I finally decided on two separate brokerage accounts.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-11T17:30:00+00:00"
+    },
+    {
+      "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+      "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+      "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-11T17:24:00+00:00"
+    },
+    {
+      "title": "Millions of Anthropic shares are set to land in ‘Trump accounts,’ following SpaceX’s lead",
+      "link": "https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories",
+      "summary": "Anthropic co-founder Tom Brown said he and his wife would give some of their stock to nearly 20 million American children through the tax-deferred investment accounts.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-11T17:24:00+00:00"
+    },
+    {
+      "title": "Trump says Putin agreed to holiday ceasefire in Ukraine",
+      "link": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+      "summary": "US president claims Russia’s leader agreed to pause fighting after a ‘productive’ phone call",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T17:19:01+00:00"
+    },
+    {
+      "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+      "link": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+      "summary": "Article URL: https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to\nComments URL: https://news.ycombinator.com/item?id=50855832\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T17:03:34+00:00"
+    },
     {
       "title": "How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’",
       "link": "https://www.marketwatch.com/story/how-tesla-and-waymo-threaten-to-topple-uber-and-lyfts-rideshare-duopoly-747743d8?mod=mw_rss_topstories",
@@ -10116,6 +10160,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-11T14:00:00+00:00"
+    },
+    {
+      "title": "Postgres 19: JIT Defaults Are Flip-Flopping",
+      "link": "https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/",
+      "summary": "Article URL: https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/\nComments URL: https://news.ycombinator.com/item?id=50853105\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T13:56:48+00:00"
     },
     {
       "title": "HashiCorp hasn't updated about the breach since 44 hours",
