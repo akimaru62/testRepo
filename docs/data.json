@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:47:57.560247+00:00",
+  "generated_at": "2026-12-11T10:06:27.335808+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9694,6 +9694,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9714,12 +9718,36 @@
       "published": "2026-12-11T11:30:00+00:00"
     },
     {
+      "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
+      "link": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories",
+      "summary": "“Jurassic World” star Chris Pratt and his wife, Katherine Schwarzenegger have sold their sprawling California megamansion for $17 million—nearly $3 million under their initial asking price.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-11T10:02:00+00:00"
+    },
+    {
       "title": "その他,2027年版EDINETタクソノミについて公表しました。",
       "link": "https://www.fsa.go.jp/search/20261211.html",
       "summary": "",
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "summary": "“My wife loves it and calls it her happy place.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "Dollar Appears Overbought But Hard to Pick Peak",
+      "link": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main",
+      "summary": "The dollar fell slightly and looked overbought but will likely remain strong after the Federal Reserve raised interest rates and signaled further tightening earlier this week, ING said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T09:54:00+00:00"
     },
     {
       "title": "雇用保険料、1.35%に据え置きへ　月収30万円だと1500円",
@@ -9736,6 +9764,22 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-11T09:47:51.881186+00:00"
+    },
+    {
+      "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
+      "link": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
+      "summary": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T09:45:00+00:00"
+    },
+    {
+      "title": "Eisenkot replaces Netanyahu as Israel’s prime minister",
+      "link": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
+      "summary": "Former general will lead minority government after his coalition won late-night confidence vote in parliament",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T09:44:00+00:00"
     },
     {
       "title": "Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff",
