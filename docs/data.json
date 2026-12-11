@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:37:47.221534+00:00",
+  "generated_at": "2026-12-11T18:48:16.297092+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9838,6 +9838,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9890,6 +9894,14 @@
       "published": "2026-12-11T18:12:00+00:00"
     },
     {
+      "title": "Crush v1.0.0",
+      "link": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "summary": "Article URL: https://github.com/charmbracelet/crush/releases/tag/v1.0.0\nComments URL: https://news.ycombinator.com/item?id=50856699\nPoints: 6\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T18:05:42+00:00"
+    },
+    {
       "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
       "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
       "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
@@ -9909,6 +9921,14 @@
       "title": "Secret Squares: Why Do Quadratic Forms Rule Physics? – Galileo Unbound",
       "link": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
       "summary": "Article URL: https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/\nComments URL: https://news.ycombinator.com/item?id=50856305\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T17:36:09+00:00"
+    },
+    {
+      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "link": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+      "summary": "Article URL: https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/\nComments URL: https://news.ycombinator.com/item?id=50856305\nPoints: 20\n# Comments: 10",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-11T17:36:09+00:00"
@@ -9952,6 +9972,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-11T17:16:55+00:00"
+    },
+    {
+      "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+      "link": "https://arxiv.org/abs/2509.24372",
+      "summary": "Article URL: https://arxiv.org/abs/2509.24372\nComments URL: https://news.ycombinator.com/item?id=50855968\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T17:12:56+00:00"
     },
     {
       "title": "In the rough: small vendors burned by collapse of LIV golf league",
