@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:11:08.740470+00:00",
+  "generated_at": "2026-12-11T01:26:07.674237+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9546,6 +9546,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9556,6 +9560,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "国庫短期証券（第1425回）の入札発行",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261211.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-11T01:20:00+00:00"
     },
     {
       "title": "特殊詐欺、認知件数が過去最多　「オレオレ」半数―犯罪白書",
@@ -9604,6 +9616,14 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-11T01:00:00+00:00"
+    },
+    {
+      "title": "pi_agent_rust – Native AI coding agent CLI written in Rust",
+      "link": "https://github.com/Dicklesworthstone/pi_agent_rust",
+      "summary": "Article URL: https://github.com/Dicklesworthstone/pi_agent_rust\nComments URL: https://news.ycombinator.com/item?id=50847102\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T00:55:09+00:00"
     },
     {
       "title": "日経平均、一時2000円安　米市場でのAI投資への不安が波及",
