@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:07:22.021758+00:00",
+  "generated_at": "2026-12-11T04:24:03.042907+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9598,6 +9598,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9616,6 +9620,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "教員へ暴力暴言、７人長期休養　京都市立中で警察騒ぎも",
+      "link": "https://www.jiji.com/jc/article?k=2026121100773&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T04:23:58.329184+00:00"
+    },
+    {
+      "title": "「訓練と呼ぶに値しない」　小泉防衛相、３尉死亡で",
+      "link": "https://www.jiji.com/jc/article?k=2026121100751&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T04:23:58.329165+00:00"
+    },
+    {
+      "title": "高市首相、防衛財源で建設国債に言及　「現状で一部活用」―参院決算審議",
+      "link": "https://www.jiji.com/jc/article?k=2026121100175&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T04:23:58.329132+00:00"
+    },
+    {
+      "title": "情報漏洩の楽天証券、16時から会見へ　楠社長が出席、補償など説明",
+      "link": "https://www.asahi.com/articles/ASVDC0TYWVDCULFA029M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-11T04:23:57.897802+00:00"
     },
     {
       "title": "Asian Currencies Weaken as U.S. CPI Data Firms Rate-Hike Bets",
