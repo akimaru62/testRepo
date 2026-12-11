@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:21:32.207722+00:00",
+  "generated_at": "2026-12-11T10:35:15.650767+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9702,6 +9702,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9720,6 +9724,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T11:30:00+00:00"
+    },
+    {
+      "title": "与党、国会会期延長へ　消費減税、参院特別委で採決",
+      "link": "https://www.jiji.com/jc/article?k=2026121100174&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T10:35:10.524469+00:00"
+    },
+    {
+      "title": "マイクロソフト製品に重大な脆弱性　各地で悪用確認、日本に攻撃も",
+      "link": "https://www.asahi.com/articles/ASVDC3441VDCUTIL01MM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-11T10:35:10.204057+00:00"
+    },
+    {
+      "title": "What Past CEO Scandals Say About Nvidia’s Future",
+      "link": "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=rss_markets_main",
+      "summary": "History suggests that corporate governance changes are paramount to successful recovery.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T10:30:00+00:00"
     },
     {
       "title": "イスラエルで４年ぶり政権交代　ネタニヤフ氏退陣、アイゼンコット新首相承認",
@@ -9823,6 +9851,14 @@
       "summary": "“My wife loves it and calls it her happy place.”",
       "source": "MarketWatch",
       "category": "海外金融",
+      "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "【AI株押し目買い？2番底？】古河電工とフジクラに明暗？／不透明なAI相場のシナリオ／資金シフト先に「エンタメ」「大手製薬」ほか／割安な安川電機／大穴狙いの「防衛」／最新の株時計／年明けは不透明感解消 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967435?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "AI株は押し目買いの好機か、2番底の入り口か。セクターごとの業績の現在地を「昼」と「夜」で示す「株時計」の最新版では、AI関連が「夕方」に移った。データセンター規制の不透明感が続く中、4つのシナリオ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
       "published": "2026-12-11T10:00:00+00:00"
     },
     {
