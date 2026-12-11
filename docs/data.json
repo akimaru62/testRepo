@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:05:38.005833+00:00",
+  "generated_at": "2026-12-11T17:19:53.420116+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9814,6 +9814,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9984,6 +9988,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-11T15:21:07.663013+00:00"
+    },
+    {
+      "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
+      "link": "https://github-unwrapped.netlify.app",
+      "summary": "Article URL: https://github-unwrapped.netlify.app\nComments URL: https://news.ycombinator.com/item?id=50854266\nPoints: 5\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T15:19:34+00:00"
     },
     {
       "title": "Sterling Could Fall if BOE Refrains From Rate Hike",
@@ -10853,6 +10865,14 @@
       "title": "OpenFace – a permanent archive for open-source AI models",
       "link": "https://openface.co/",
       "summary": "Article URL: https://openface.co/\nComments URL: https://news.ycombinator.com/item?id=50850418\nPoints: 15\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T08:57:01+00:00"
+    },
+    {
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "link": "https://openface.co/",
+      "summary": "Article URL: https://openface.co/\nComments URL: https://news.ycombinator.com/item?id=50850418\nPoints: 411\n# Comments: 94",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-11T08:57:01+00:00"
