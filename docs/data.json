@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:10:43.472764+00:00",
+  "generated_at": "2026-12-11T06:32:30.067687+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9634,6 +9634,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9660,6 +9664,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "３人搭乗の小型機、連絡絶つ　大分空港発、愛媛・佐田岬で",
+      "link": "https://www.jiji.com/jc/article?k=2026121100776&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T06:32:26.457058+00:00"
+    },
+    {
+      "title": "２人目は静岡の１９歳女性　宮城２遺体、９月から不明―神奈川県警など",
+      "link": "https://www.jiji.com/jc/article?k=2026121100637&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T06:32:26.457025+00:00"
+    },
+    {
+      "title": "Asian markets and oil fall on fears of further US rate rises",
+      "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "summary": "Weakness follows sharp declines on Wall Street on Thursday",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T06:13:28+00:00"
     },
     {
       "title": "市長候補、銃撃で死亡　立候補予定の娘が暗殺され代わり出馬―メキシコ",
@@ -9929,6 +9957,14 @@
       "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
       "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241\nComments URL: https://news.ycombinator.com/item?id=50847856\nPoints: 11\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T02:39:54+00:00"
+    },
+    {
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241\nComments URL: https://news.ycombinator.com/item?id=50847856\nPoints: 379\n# Comments: 182",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-11T02:39:54+00:00"
