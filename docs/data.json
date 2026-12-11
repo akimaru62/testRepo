@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:40:12.439938+00:00",
+  "generated_at": "2026-12-11T03:51:15.135098+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9586,6 +9586,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7af61d12eba0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9660,6 +9668,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-11T03:24:54.370325+00:00"
+    },
+    {
+      "title": "Asian markets tumble on fears of further US rate rises",
+      "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "summary": "Falls follow sharp declines on Wall Street on Thursday, while yen also struggles",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T03:19:09+00:00"
     },
     {
       "title": "藤井聡太が｢広告業界｣に起こした《異例の事態》客層も協賛ビジネスも激変､食べたおやつは売り切れに…驚異の影響力 | ライフ | 東洋経済オンライン",
