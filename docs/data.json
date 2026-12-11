@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:08:39.463085+00:00",
+  "generated_at": "2026-12-11T12:27:42.421154+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9730,6 +9730,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -9740,6 +9744,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-11T15:00:00+00:00"
+    },
+    {
+      "title": "【独自】楽天証券情報流出、集団訴訟へ　見舞金２０００円「低額」―東京地裁",
+      "link": "https://www.jiji.com/jc/article?k=2026121101318&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T12:27:38.703828+00:00"
+    },
+    {
+      "title": "消費税減税法案が参院特別委員会で否決された",
+      "link": "https://www.jiji.com/jc/article?k=2026121101339&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T12:27:38.703805+00:00"
+    },
+    {
+      "title": "政府有識者会議は防衛費増額の財源が不足する場合、国民負担を視野に入れなければならないとする報告書を提出した",
+      "link": "https://www.jiji.com/jc/article?k=2026121101332&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-11T12:27:38.703781+00:00"
+    },
+    {
+      "title": "【一問一答】おわびなぜ2千円？三木谷氏は不在？　楽天証券が会見",
+      "link": "https://www.asahi.com/articles/ASVDC3WN0VDCULFA027M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-11T12:27:38.449782+00:00"
     },
     {
       "title": "国会、２３日まで延長　消費減税、参院委で否決",
@@ -10022,6 +10058,14 @@
       "published": "2026-12-11T10:06:26+00:00"
     },
     {
+      "title": "Stock Market News Today: U.S. Stocks Seem to Find Footing After Thursday's Freakout",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+      "summary": "Futures point to small gains",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-11T10:06:26+00:00"
+    },
+    {
       "title": "SOMPOホールディングスがサプライズのトップ交代､田尻副社長が来春にCEO就任､奥村氏は会長に就くも取締役は退任 | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967432?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "SOMPOホールディングスで就任からわずか3年､サプライズとなったCEO交代が発表されました。田尻克至副社長が次期トップに昇格。背景には経営の刷新と過去の反省があるようです。",
@@ -10220,6 +10264,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-11T09:03:00+00:00"
+    },
+    {
+      "title": "OpenFace – a permanent archive for open-source AI models",
+      "link": "https://openface.co/",
+      "summary": "Article URL: https://openface.co/\nComments URL: https://news.ycombinator.com/item?id=50850418\nPoints: 15\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T08:57:01+00:00"
     },
     {
       "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月11日(金曜日))",
@@ -10580,6 +10632,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-11T05:11:28+00:00"
+    },
+    {
+      "title": "Majority of proposed data centres in Texas do not have customers",
+      "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1",
+      "summary": "Revelation by state grid operator casts doubt over financial viability of projects at heart of AI boom",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-11T05:01:59+00:00"
     },
     {
       "title": "Low tide approaches for indebted AI builders",
