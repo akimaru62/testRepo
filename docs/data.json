@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:18:26.991823+00:00",
+  "generated_at": "2026-12-12T11:33:30.695078+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10110,9 +10110,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "賃上げでも生活苦 見えない負担",
+      "link": "https://news.yahoo.co.jp/pickup/6606003?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-12T11:26:50+00:00"
+    },
     {
       "title": "東京ＧＢ、強力サーブ生かす　全日本バレー",
       "link": "https://www.jiji.com/jc/article?k=2026121200515&g=spo&m=rss",
@@ -10162,12 +10174,28 @@
       "published": "2026-12-12T11:18:23.322720+00:00"
     },
     {
+      "title": "Meloni scuppers extension of EU carbon trading system",
+      "link": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1",
+      "summary": "Italian prime minister among opponents of extending the cap-and-trade system",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-12T11:14:31+00:00"
+    },
+    {
       "title": "マレーシアの一帯一路鉄道、旅客で先行開通　マラッカ迂回機能に期待",
       "link": "https://www.asahi.com/articles/ASVDD3D3FVDDUHBI01YM.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-12T11:05:25.243604+00:00"
+    },
+    {
+      "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+      "link": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+      "summary": "Companies report panic-buying and travel cancellations following weeks of computer outages",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-12T11:00:08+00:00"
     },
     {
       "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
