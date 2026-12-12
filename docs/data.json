@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:19:17.509440+00:00",
+  "generated_at": "2026-12-12T15:33:19.288545+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10182,6 +10182,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10210,6 +10214,22 @@
       "published": "2026-12-12T15:19:12.339072+00:00"
     },
     {
+      "title": "Where We Live, and Where We Don't",
+      "link": "https://wherewelive.bogachev.fr/",
+      "summary": "Article URL: https://wherewelive.bogachev.fr/\nComments URL: https://news.ycombinator.com/item?id=50866224\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T15:10:30+00:00"
+    },
+    {
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "link": "https://github.com/dadanobel/ptolemy",
+      "summary": "Article URL: https://github.com/dadanobel/ptolemy\nComments URL: https://news.ycombinator.com/item?id=50866006\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T14:46:13+00:00"
+    },
+    {
       "title": "Congress avoided a government shutdown — but get ready for new budget battles next year",
       "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
       "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
@@ -10232,6 +10252,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-12T14:19:41.720311+00:00"
+    },
+    {
+      "title": "What are your favorite niche books?",
+      "link": "https://news.ycombinator.com/item?id=50865757",
+      "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)A few that I like other than the ones above arePan by Knut Hamsun - fiction/philosohy\nEmilia Galotti - Play/fictionMain criteria is overlooked and extremely interesting.\n\nComments URL: https://news.ycombinator.com/item?id=50865757\nPoints: 17\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T14:19:14+00:00"
     },
     {
       "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
