@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:05:14.146039+00:00",
+  "generated_at": "2026-12-12T19:17:59.032769+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10254,9 +10254,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "link": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "summary": "Article URL: https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds\nComments URL: https://news.ycombinator.com/item?id=50868206\nPoints: 17\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T18:43:23+00:00"
+    },
     {
       "title": "OpenAI proves the abc conjecture [pdf]",
       "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
