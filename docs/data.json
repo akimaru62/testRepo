@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:09:09.490883+00:00",
+  "generated_at": "2026-12-12T06:29:23.190910+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10018,9 +10018,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米、イランに人道支援提案　交渉再開探るも拒否―報道",
+      "link": "https://www.jiji.com/jc/article?k=2026121200403&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-12T06:29:17.901078+00:00"
+    },
+    {
+      "title": "ガンジス川の水配分条約失効　インドとバングラデシュ、収穫影響か",
+      "link": "https://www.jiji.com/jc/article?k=2026121200409&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-12T06:29:17.901065+00:00"
+    },
+    {
+      "title": "対キューバ作戦「年内にも承認」　米、トルコ亡命を指導部に提案―報道",
+      "link": "https://www.jiji.com/jc/article?k=2026121200402&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-12T06:29:17.901025+00:00"
+    },
     {
       "title": "世界遺産の大型クレーンが稼働を停止　長崎で117年、老朽化で調査",
       "link": "https://www.asahi.com/articles/ASVDD162YVDDTOLB001M.html?ref=rss",
@@ -10030,12 +10058,28 @@
       "published": "2026-12-12T05:21:29.300923+00:00"
     },
     {
+      "title": "Notes on the TRACE Act",
+      "link": "https://neilmacintyre.com/posts/trace-act/",
+      "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/\nComments URL: https://news.ycombinator.com/item?id=50862859\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T05:16:54+00:00"
+    },
+    {
       "title": "旅行業の倒産 前年の1.4倍に増加",
       "link": "https://news.yahoo.co.jp/pickup/6605951?source=rss",
       "summary": "",
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-12T05:01:57+00:00"
+    },
+    {
+      "title": "Interoperable Context",
+      "link": "https://interoperable-context.org/en/letter",
+      "summary": "Article URL: https://interoperable-context.org/en/letter\nComments URL: https://news.ycombinator.com/item?id=50862783\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T05:00:39+00:00"
     },
     {
       "title": "How to tell whether AI is safe",
@@ -10049,6 +10093,14 @@
       "title": "Britain’s fatal laughter",
       "link": "https://www.ft.com/content/4a06e3c7-79f0-40f9-8673-9f658cc257f6?syn-25a6b1a6=1",
       "summary": "How the nation’s sense of humour has contributed to its malaise",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-12T05:00:27+00:00"
+    },
+    {
+      "title": "Early Anthropic backer accuses AI labs of putting profits over safety",
+      "link": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
+      "summary": "Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, says AI companies are walking humanity off a cliff",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-12T05:00:27+00:00"
