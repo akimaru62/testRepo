@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:50:51.231452+00:00",
+  "generated_at": "2026-12-12T13:05:47.495667+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10134,6 +10134,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10835,6 +10839,14 @@
     },
     {
       "title": "Ryanair, Jet2 and Wizz Air hit by data breaches",
+      "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+      "summary": "At least 575,000 customers affected by incidents at three European airlines",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-12T00:28:21+00:00"
+    },
+    {
+      "title": "Ryanair, Jet2 and Wizz Air suffer data breaches",
       "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
       "summary": "At least 575,000 customers affected by incidents at three European airlines",
       "source": "Financial Times",
