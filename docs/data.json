@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:33:21.473417+00:00",
+  "generated_at": "2026-12-12T19:47:50.006894+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10262,9 +10262,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "11 dead and over 1,700 injured in Serbian arms factory explosions",
+      "link": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+      "summary": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-12T19:31:01+00:00"
+    },
+    {
+      "title": "Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks",
+      "link": "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks",
+      "summary": "Article URL: https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks\nComments URL: https://news.ycombinator.com/item?id=50868625\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T19:23:53+00:00"
+    },
+    {
+      "title": "Show HN: OiaPeda, a tiny junkbox on your home WiFi",
+      "link": "https://github.com/victorcarrico/oiapeda",
+      "summary": "Just a one-prompt vibecoded script that I'm using with my wife as we work in the same room.\n\nComments URL: https://news.ycombinator.com/item?id=50868442\nPoints: 3\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T19:07:04+00:00"
+    },
+    {
+      "title": "I looked at 767 YC startups",
+      "link": "https://chrystianschutz.com/blog/yc-767-startups/",
+      "summary": "Article URL: https://chrystianschutz.com/blog/yc-767-startups/\nComments URL: https://news.ycombinator.com/item?id=50868371\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T19:00:40+00:00"
+    },
     {
       "title": "Introducing Powercore | Tesla Megapack",
       "link": "https://www.youtube.com/watch?v=ttP8a-bwyMs",
@@ -10272,6 +10308,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-12T18:53:49+00:00"
+    },
+    {
+      "title": "Using ESP32 and MicroPython for Low-Cost Industrial Sensor Prototyping",
+      "link": "https://iiotjob.com/blog/using-esp32-and-micropython-for-low-cost-industrial-sensor-prototyping",
+      "summary": "Article URL: https://iiotjob.com/blog/using-esp32-and-micropython-for-low-cost-industrial-sensor-prototyping\nComments URL: https://news.ycombinator.com/item?id=50868281\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T18:50:08+00:00"
     },
     {
       "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
@@ -10282,12 +10326,28 @@
       "published": "2026-12-12T18:43:23+00:00"
     },
     {
+      "title": "Fi.net is a P2P messenger of new gen",
+      "link": "https://github.com/ficecompany/finet",
+      "summary": "Article URL: https://github.com/ficecompany/finet\nComments URL: https://news.ycombinator.com/item?id=50868034\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T18:26:32+00:00"
+    },
+    {
       "title": "OpenAI proves the abc conjecture [pdf]",
       "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50867875\nPoints: 32\n# Comments: 7",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-12T18:11:14+00:00"
+    },
+    {
+      "title": "Show HN: Hacker News Power Tools",
+      "link": "https://veeragoni.github.io/hackernews-powertools/",
+      "summary": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey)\n dark theme\n AI Summaries using in built-browser AI or ChatPanel\n thread insights (links shared,  top commenters, top threads)\n split-view like inbox\n Graph view and hugging face type view\n keyboard shortcuts for navigation\n custom theme design - you don't like the color you make your own and save it\n custom profiles so that you can save a combination\n timeline view\n favicons\n open source\n\nComments URL: https://news.ycombinator.com/item?id=50867755\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T17:58:30+00:00"
     },
     {
       "title": "QEMU is wasting your time",
