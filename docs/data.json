@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:47:48.027796+00:00",
+  "generated_at": "2026-12-12T11:05:28.802395+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10102,9 +10102,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "マレーシアの一帯一路鉄道、旅客で先行開通　マラッカ迂回機能に期待",
+      "link": "https://www.asahi.com/articles/ASVDD3D3FVDDUHBI01YM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-12T11:05:25.243604+00:00"
+    },
+    {
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "summary": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/\nComments URL: https://news.ycombinator.com/item?id=50864368\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T10:20:18+00:00"
+    },
+    {
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "link": "https://news.ycombinator.com/item?id=50864361",
+      "summary": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired by Shikhar's Emberwick [2] except in their case it was Fable 5.2 + fal MCP + one day.Simon Willison started this with pelicans, but I thought this would be a great way to benchmark an AI model and avoid benchmaxxing. Some rules:* Bounded budget, e.g. 15 minutes* Must be purely procedural, i.e. no imagegen nor pre-defined assets* Single prompt, single shot, no follow-ups* No external libraries nor dependencies* No skills nor MCPs except the tools that the model/harness needs to test the game (these can be held fixed and specified in advance)* Some kind of a simple evaluation metric such as \"how far off from AAA title it is\"On that point I feel procedural generation of media, like games and videos has come a long way just in the past 6 months.[1] https://acatovic.github.io/wickfall/[2] https://x.com/xikhar/status/2127443467651747840\n\nComments URL: https://news.ycombinator.com/item?id=50864361\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T10:19:00+00:00"
+    },
     {
       "title": "津田塾大教授が出馬表明　愛知知事選",
       "link": "https://www.jiji.com/jc/article?k=2026121200468&g=pol&m=rss",
