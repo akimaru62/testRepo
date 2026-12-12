@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:06:45.420147+00:00",
+  "generated_at": "2026-12-12T18:22:36.648516+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10238,9 +10238,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "OpenAI proves the abc conjecture [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50867875\nPoints: 32\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T18:11:14+00:00"
+    },
+    {
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5\nComments URL: https://news.ycombinator.com/item?id=50867581\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T17:42:47+00:00"
+    },
     {
       "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
       "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
