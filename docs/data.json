@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:33:42.123984+00:00",
+  "generated_at": "2026-12-12T20:47:49.018235+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10282,9 +10282,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "『VIVANT』が暴いたテレビドラマ｢30年間の誤算｣､SNSで熱を帯びる｢面白いvs安っぽい｣論争に潜む\"不都合な真実\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967376?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "大ヒットを記録しているドラマ『VIVANT』。普段ドラマを見ない人々が熱狂し､映画も公開3日間の最高記録を塗り替えた一方､｢通｣の視聴者ほど冷ややかに受け止めるという､ねじれた現象の背景には何がある…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-12T20:30:00+00:00"
+    },
+    {
+      "title": "会社四季報｢新春号｣超先取りランキング⑥減配なし高配当利回り100､株主還元に意欲的なインカムゲイン狙いの銘柄群 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966592?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "株価の先行きに不透明感が強い現在のような局面では､配当などインカムゲインに着目した銘柄選びも重要な選択肢となります。連続12期､配当を維持する企業を抽出し､配当利回り順にランキングしました。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-12T20:30:00+00:00"
+    },
     {
       "title": "軽自動車ベースで小さいけど本格派《普段使いからアウトドアや車中泊まで便利に使える》最新＆定番の軽キャンパー3選 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966860?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -10670,6 +10690,14 @@
       "published": "2026-12-12T12:43:30+00:00"
     },
     {
+      "title": "Show HN: No Slop UI",
+      "link": "https://no-slop-ui.dev/",
+      "summary": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a comment or feedback what you think of this. Cheers! Leo.\n\nComments URL: https://news.ycombinator.com/item?id=50865101\nPoints: 21\n# Comments: 8",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T12:34:40+00:00"
+    },
+    {
       "title": "Congress avoided a government shutdown — but get ready for more budget battles next year",
       "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
       "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
@@ -10828,6 +10856,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-12T10:35:10+00:00"
+    },
+    {
+      "title": "Acorn Computers co-founder Chris Curry has died",
+      "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "summary": "Article URL: https://www.bbc.co.uk/news/articles/cw62p1pevy79o\nComments URL: https://news.ycombinator.com/item?id=50864383\nPoints: 36\n# Comments: 8",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T10:24:49+00:00"
     },
     {
       "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
