@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:33:30.695078+00:00",
+  "generated_at": "2026-12-12T11:47:41.622552+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10114,6 +10114,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10817,6 +10821,14 @@
       "title": "TensorFlow Enters Maintenance Mode",
       "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
       "summary": "Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/\nComments URL: https://news.ycombinator.com/item?id=50860741\nPoints: 17\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T23:26:07+00:00"
+    },
+    {
+      "title": "What's new in TensorFlow 2.22",
+      "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "summary": "Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/\nComments URL: https://news.ycombinator.com/item?id=50860741\nPoints: 142\n# Comments: 32",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-11T23:26:07+00:00"
