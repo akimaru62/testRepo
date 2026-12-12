@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:05:58.657173+00:00",
+  "generated_at": "2026-12-12T07:20:55.693172+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10030,9 +10030,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www.asahi.com/rss/asahi/business.rdf",
+      "error": "403 Client Error: Forbidden for url: https://www.asahi.com/rss/asahi/business.rdf"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "被爆桜、平和伝える鼓に　来年夏の完成へＣＦ―広島",
+      "link": "https://www.jiji.com/jc/article?k=2026121200154&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-12T07:20:51.552371+00:00"
+    },
+    {
+      "title": "コカイン所持容疑でＺｅｅｂｒａさん次男を逮捕　証拠隠滅図った疑いも―警視庁",
+      "link": "https://www.jiji.com/jc/article?k=2026121200431&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-12T07:20:51.552358+00:00"
+    },
+    {
+      "title": "王者神戸、黒星発進　リーグワン、６季目が開幕―ラグビー",
+      "link": "https://www.jiji.com/jc/article?k=2026121200433&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-12T07:20:51.552322+00:00"
+    },
+    {
+      "title": "日銀の運命を決めた10分間の会談､白川総裁はなぜ自民党に出向いたのか　2％物価目標への道① | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967101?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "日本銀行が2％の物価目標を掲げてから13年半､ついに目標達成が宣言されました。その原点は､2012年の安倍晋三氏と日銀総裁･白川方明氏とのわずか10分間の緊張の会談にありました。政権交代と金融政策を…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-12T07:00:00+00:00"
+    },
     {
       "title": "米政府閉鎖、土壇場で回避　つなぎ予算可決、イラン巡り難航",
       "link": "https://www.jiji.com/jc/article?k=2026121200304&g=int&m=rss",
@@ -10064,6 +10108,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-12T06:29:17.901025+00:00"
+    },
+    {
+      "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/\nComments URL: https://news.ycombinator.com/item?id=50863065\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T06:09:21+00:00"
     },
     {
       "title": "世界遺産の大型クレーンが稼働を停止　長崎で117年、老朽化で調査",
