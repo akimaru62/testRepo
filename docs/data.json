@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:34:18.871907+00:00",
+  "generated_at": "2026-12-12T07:47:47.697755+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10046,6 +10046,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10125,6 +10129,14 @@
       "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
       "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
       "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/\nComments URL: https://news.ycombinator.com/item?id=50863065\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T06:09:21+00:00"
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/\nComments URL: https://news.ycombinator.com/item?id=50863065\nPoints: 23\n# Comments: 1",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-12T06:09:21+00:00"
@@ -10224,6 +10236,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-12T04:06:24.694739+00:00"
+    },
+    {
+      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+      "link": "https://rdui.app",
+      "summary": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid sims and all kinds of solitons, waves and ripples are normal fixtures in the reaction-diffusion world. It's not a heaps serious idea, but I think it could be really fun!I've contributed to GollyGang/Ready, a VTK/OpenCL app that runs RD simulations from .vti scene files. With Claude Code, I turned a lot of my Ready scenes into a web app, so now we can play with RD on any desktop (best with a GPU) or a newish phone. It is still licensed with GPL3, same as Ready.The source is here: https://github.com/danwills/rduiAnd there's a landing-page with clips here: https://danwills.github.io/rdui/The magnifying-glass in the 'Rules' menu finds anything by name.. some of the interesting experiments are:- Saturable Schrödinger: Has some lovely oscillating solitons. The Stamp tool has a soliton maker for this rule, so you can place them and collide them.. for example in \"Schrödinger soliton collisions\" - super fun, and it genuinely improved my intuition about how waves can behave like particles when trapped in a soliton!- Sand: the series ended with some (IMO) very beautiful results.- U cavity 6 (empties its cavity sooner): run at 512px or bigger, it reliably keeps cycling through its planned events!WebGPU should work by default in Chrome and Edge on Windows, Mac and Android. Firefox works but is slower, and Safari should work from iOS/macOS 26. Chrome on Linux needs flags, so here's a command that opens it in its own profile:  google-chrome-stable --user-data-dir=$HOME/.config/chrome-webgpu --enable-unsafe-webgpu --use-angle=vulkan --enable-features=Vulkan,VulkanFromANGLE,DefaultANGLEVulkan --new-window \"https://rdui.app\"\n\n\nI'd love to hear any thoughts or ideas! And I'd also love to collaborate with anyone who's interested! (email in my profile)\n\nComments URL: https://news.ycombinator.com/item?id=50862399\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T03:38:42+00:00"
     },
     {
       "title": "成城署長ら情報提供呼び掛け　世田谷一家殺害２６年―警視庁",
