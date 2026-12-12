@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:24:21.499202+00:00",
+  "generated_at": "2026-12-12T08:37:39.277953+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10058,6 +10058,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10172,6 +10176,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-12T06:29:17.901025+00:00"
+    },
+    {
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "link": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+      "summary": "Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen.The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so it runs 24/7 on 1 GB RAM without reloading tabs). It's designed as a PWA so works full screen by \"Adding to home screen\" from Safari. Nothing too crazy but gave a 2nd life to my old iPad - I just plug it to power, mount it to the wall and open this PWA 24/7.A friend saw this and asked for a zero-setup version that connects natively to Apple Photos and Apple Calendar without self-hosting or public Google Photos links, I also built a native iPadOS 15+ app (*Solari: Always-On Display*, linked at the top of the post).\n\nComments URL: https://news.ycombinator.com/item?id=50863119\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T06:23:05+00:00"
     },
     {
       "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
