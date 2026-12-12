@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:49:11.494198+00:00",
+  "generated_at": "2026-12-12T07:05:58.657173+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -9846,6 +9846,10 @@
     {
       "url": "https://hnrss.org/frontpage",
       "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     },
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
