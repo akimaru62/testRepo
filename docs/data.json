@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:34:13.246547+00:00",
+  "generated_at": "2026-12-12T16:47:53.548808+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10206,6 +10206,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10405,6 +10409,14 @@
       "title": "Hundreds injured as Serbian arms factory rocked by explosions",
       "link": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
       "summary": "Authorities are not ruling out sabotage as incident devastates small town south-west of Belgrade",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-12T12:09:52+00:00"
+    },
+    {
+      "title": "11 dead and over 1,000 injured in Serbian arms factory explosions",
+      "link": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+      "summary": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-12T12:09:52+00:00"
