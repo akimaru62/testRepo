@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:19:45.399356+00:00",
+  "generated_at": "2026-12-12T14:33:55.724045+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10158,9 +10158,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x78c77558af90>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Congress avoided a government shutdown — but get ready for new budget battles next year",
+      "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+      "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-12T14:23:00+00:00"
+    },
     {
       "title": "島田麻央、圧巻の演技　高難度ジャンプ、完璧に―フィギュアＧＰファイナル",
       "link": "https://www.jiji.com/jc/article?k=2026121200594&g=spo&m=rss",
@@ -10184,6 +10200,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-12T14:06:00.715190+00:00"
+    },
+    {
+      "title": "Iran expands attacks to throttle Gulf oil exports",
+      "link": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
+      "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-12T14:00:06+00:00"
     },
     {
       "title": "Virgin Atlantic latest airline snared in data breach",
