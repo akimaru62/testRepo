@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:47:41.622552+00:00",
+  "generated_at": "2026-12-12T12:08:50.338205+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10118,9 +10118,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "食品クレーンゲーム 本当にお得?",
+      "link": "https://news.yahoo.co.jp/pickup/6606007?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-12T11:59:20+00:00"
+    },
     {
       "title": "賃上げでも生活苦 見えない負担",
       "link": "https://news.yahoo.co.jp/pickup/6606003?source=rss",
@@ -10200,6 +10212,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-12T11:00:08+00:00"
+    },
+    {
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "link": "https://github.com/plainprince/pwb",
+      "summary": "Article URL: https://github.com/plainprince/pwb\nComments URL: https://news.ycombinator.com/item?id=50864434\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T10:35:10+00:00"
     },
     {
       "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
