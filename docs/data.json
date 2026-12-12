@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:37:39.277953+00:00",
+  "generated_at": "2026-12-12T08:47:57.119938+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10062,6 +10062,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10104,6 +10108,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-12T07:46:51+00:00"
+    },
+    {
+      "title": "Is AI killing Advent of Code? It's half the size it used to be",
+      "link": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+      "summary": "Article URL: https://blog.peng.ly/advent-of-code-is-shrinking/\nComments URL: https://news.ycombinator.com/item?id=50863489\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T07:46:04+00:00"
     },
     {
       "title": "飲食店ドタキャン 少人数でも打撃",
