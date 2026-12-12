@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:20:05.155788+00:00",
+  "generated_at": "2026-12-12T20:33:42.123984+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10278,6 +10278,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10458,6 +10462,14 @@
       "published": "2026-12-12T17:04:55+00:00"
     },
     {
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "summary": "https://lwn.net/Articles/1113166/https://blog.trailofbits.com/2026/12/10/unpatched-critical-v...\n\nComments URL: https://news.ycombinator.com/item?id=50867211\nPoints: 49\n# Comments: 66",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T17:04:55+00:00"
+    },
+    {
       "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
       "link": "https://github.com/McFredward/TableTop-Beamer",
       "summary": "Article URL: https://github.com/McFredward/TableTop-Beamer\nComments URL: https://news.ycombinator.com/item?id=50867196\nPoints: 4\n# Comments: 0",
@@ -10469,6 +10481,14 @@
       "title": "Southern Ocean nears ominous shell-dissolving threshold",
       "link": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
       "summary": "Article URL: https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold\nComments URL: https://news.ycombinator.com/item?id=50866496\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T15:44:21+00:00"
+    },
+    {
+      "title": "Southern Ocean nears shell-dissolving threshold",
+      "link": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "summary": "Article URL: https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold\nComments URL: https://news.ycombinator.com/item?id=50866496\nPoints: 146\n# Comments: 161",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-12T15:44:21+00:00"
@@ -10501,6 +10521,14 @@
       "title": "Where We Live, and Where We Don't",
       "link": "https://wherewelive.bogachev.fr/",
       "summary": "Article URL: https://wherewelive.bogachev.fr/\nComments URL: https://news.ycombinator.com/item?id=50866224\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T15:10:30+00:00"
+    },
+    {
+      "title": "Where we live, and where we don't",
+      "link": "https://wherewelive.bogachev.fr/",
+      "summary": "Article URL: https://wherewelive.bogachev.fr/\nComments URL: https://news.ycombinator.com/item?id=50866224\nPoints: 114\n# Comments: 45",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-12T15:10:30+00:00"
@@ -10541,6 +10569,14 @@
       "title": "What are your favorite niche books?",
       "link": "https://news.ycombinator.com/item?id=50865757",
       "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)A few that I like other than the ones above arePan by Knut Hamsun - fiction/philosohy\nEmilia Galotti - Play/fictionMain criteria is overlooked and extremely interesting.\n\nComments URL: https://news.ycombinator.com/item?id=50865757\nPoints: 17\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T14:19:14+00:00"
+    },
+    {
+      "title": "Ask HN: What are your favorite niche books?",
+      "link": "https://news.ycombinator.com/item?id=50865757",
+      "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)A few that I like other than the ones above arePan by Knut Hamsun - fiction/philosohy\nEmilia Galotti - Play/fictionMain criteria is overlooked and extremely interesting.\n\nComments URL: https://news.ycombinator.com/item?id=50865757\nPoints: 71\n# Comments: 96",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-12T14:19:14+00:00"
@@ -10786,6 +10822,14 @@
       "published": "2026-12-12T10:35:10+00:00"
     },
     {
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "link": "https://github.com/plainprince/pwb",
+      "summary": "Article URL: https://github.com/plainprince/pwb\nComments URL: https://news.ycombinator.com/item?id=50864434\nPoints: 169\n# Comments: 100",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T10:35:10+00:00"
+    },
+    {
       "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
       "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
       "summary": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/\nComments URL: https://news.ycombinator.com/item?id=50864368\nPoints: 6\n# Comments: 1",
@@ -10837,6 +10881,14 @@
       "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
       "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
       "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups\nComments URL: https://news.ycombinator.com/item?id=50864336\nPoints: 6\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T10:14:16+00:00"
+    },
+    {
+      "title": "Apple Store subscription trial sign-ups",
+      "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups\nComments URL: https://news.ycombinator.com/item?id=50864336\nPoints: 446\n# Comments: 257",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-12T10:14:16+00:00"
