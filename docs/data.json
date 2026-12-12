@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:05:27.114254+00:00",
+  "generated_at": "2026-12-12T15:19:17.509440+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10174,9 +10174,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x79895d936f90>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "フィギュアＧＰファイナル・談話",
+      "link": "https://www.jiji.com/jc/article?k=2026121200591&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-12T15:19:12.339121+00:00"
+    },
+    {
+      "title": "中井、勝負強さ光る　フィギュアＧＰファイナル",
+      "link": "https://www.jiji.com/jc/article?k=2026121200603&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-12T15:19:12.339104+00:00"
+    },
+    {
+      "title": "千葉、緊張和らぐ　フィギュアＧＰファイナル",
+      "link": "https://www.jiji.com/jc/article?k=2026121200609&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-12T15:19:12.339072+00:00"
+    },
     {
       "title": "Congress avoided a government shutdown — but get ready for new budget battles next year",
       "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
