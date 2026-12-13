@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:33:26.273672+00:00",
+  "generated_at": "2026-12-13T19:47:53.574185+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10666,6 +10666,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10708,6 +10712,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-13T18:56:23+00:00"
+    },
+    {
+      "title": "Consider the Lobster [pdf]",
+      "link": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+      "summary": "Article URL: https://www.columbia.edu/~col8/lobsterarticle.pdf\nComments URL: https://news.ycombinator.com/item?id=50879699\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T18:50:14+00:00"
     },
     {
       "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
