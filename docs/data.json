@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:47:44.144822+00:00",
+  "generated_at": "2026-12-13T19:04:33.874983+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10654,9 +10654,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
+      "link": "https://news.ycombinator.com/item?id=50879332",
+      "summary": "this has been happening to me for a long time now, but I'm curious if others are dealing with the sense of being out ran by your own work, and never being able to stay afloat. I've felt like I can do too much and then every two or so weeks I like... cognitively molt and need to reset by taking a beat and cataloging everything I've done, seeing if I left anything behind by accident, figuring out what I need to refocus on, etc. \nthe work itself can be mentally exhausting, too, since all I'm doing is designing or reviewing new systems, making decisions and judgements, etc. all the easy shit is done already, leaving me with cognitively demanding work exclusively.\nI just went through this experience using the new Muse Ember 1.1 model since it's free till this Thursday, with frontier models leading Ember. after reviewing everything after only 3 or so days of use, it's kind of fuckin nuts how much we can do in such a short window of time.anyway, does anyone else experience this sorta thing? if so, how are you managing it?\n\nComments URL: https://news.ycombinator.com/item?id=50879332\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T18:11:13+00:00"
+    },
     {
       "title": "Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market",
       "link": "https://www.wsj.com/finance/hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-78d2393b?mod=rss_markets_main",
