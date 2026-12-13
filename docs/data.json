@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:48:27.590931+00:00",
+  "generated_at": "2026-12-13T09:05:59.411995+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10478,9 +10478,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www.asahi.com/rss/asahi/business.rdf",
+      "error": "403 Client Error: Forbidden for url: https://www.asahi.com/rss/asahi/business.rdf"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "香港ファンド 永守重信氏らを提訴",
+      "link": "https://news.yahoo.co.jp/pickup/6606101?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-13T08:48:15+00:00"
+    },
     {
       "title": "無得点で分ける　Ｊリーグ・岡山０―０柏",
       "link": "https://www.jiji.com/jc/article?k=2026121300315&g=spo&m=rss",
