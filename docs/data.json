@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:37:15.313031+00:00",
+  "generated_at": "2026-12-13T18:47:44.144822+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10650,6 +10650,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10692,6 +10696,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-13T16:50:11+00:00"
+    },
+    {
+      "title": "Rust Needs to Decentralize",
+      "link": "https://jyn.dev/rust-needs-to-decentralize/",
+      "summary": "Article URL: https://jyn.dev/rust-needs-to-decentralize/\nComments URL: https://news.ycombinator.com/item?id=50877748\nPoints: 13\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T15:46:35+00:00"
     },
     {
       "title": "ＰＦＵ、最終セットで勢い　全日本バレー",
