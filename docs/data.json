@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:05:59.411995+00:00",
+  "generated_at": "2026-12-13T09:21:26.141866+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10486,9 +10486,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x75cdf2502f90>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "シニア、８年ぶりＶ　ＭＶＰは宮本勝昌―ゴルフ３ツアーズ",
+      "link": "https://www.jiji.com/jc/article?k=2026121300349&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-13T09:21:23.013091+00:00"
+    },
+    {
+      "title": "再結集「統一選後までに結論」　小川民改代表",
+      "link": "https://www.jiji.com/jc/article?k=2026121300333&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-13T09:21:23.013080+00:00"
+    },
+    {
+      "title": "プーチン氏、Ｇ２０に遠隔参加",
+      "link": "https://www.jiji.com/jc/article?k=2026121300335&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-13T09:21:23.013043+00:00"
+    },
     {
       "title": "香港ファンド 永守重信氏らを提訴",
       "link": "https://news.yahoo.co.jp/pickup/6606101?source=rss",
