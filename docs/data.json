@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:07:00.171336+00:00",
+  "generated_at": "2026-12-13T04:23:45.446459+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10394,9 +10394,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x75971f69ef90>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "防衛費「財源が曖昧」　民改・後藤氏",
+      "link": "https://www.jiji.com/jc/article?k=2026121300248&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-13T04:23:39.810632+00:00"
+    },
+    {
+      "title": "山梨で豚熱、選択的殺処分へ　子豚６５０頭など、全国６例目",
+      "link": "https://www.jiji.com/jc/article?k=2026121300254&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-13T04:23:39.810613+00:00"
+    },
+    {
+      "title": "ヘルナンデス投手を獲得　プロ野球・ＤｅＮＡ",
+      "link": "https://www.jiji.com/jc/article?k=2026121300255&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-13T04:23:39.810574+00:00"
+    },
     {
       "title": "女性遺体に刺し傷など１１カ所　死亡の３０代男性が関与か―東京・足立区",
       "link": "https://www.jiji.com/jc/article?k=2026121300242&g=soc&m=rss",
