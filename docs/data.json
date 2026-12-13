@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:49:04.290562+00:00",
+  "generated_at": "2026-12-13T05:06:17.506278+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10410,9 +10410,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "財源なき減税で大混乱に陥った英国「信頼失うのは一瞬」日本への教訓",
+      "link": "https://www.asahi.com/articles/ASVDC5SJ1VDCUHBI00LM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-13T05:06:12.416941+00:00"
+    },
     {
       "title": "カニや和牛が格安 ワケは賞味期限",
       "link": "https://news.yahoo.co.jp/pickup/6606074?source=rss",
@@ -10420,6 +10432,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-13T04:44:43+00:00"
+    },
+    {
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md\nComments URL: https://news.ycombinator.com/item?id=50872883\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T04:34:55+00:00"
     },
     {
       "title": "防衛費「財源が曖昧」　民改・後藤氏",
@@ -10476,6 +10496,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-13T03:24:36.057057+00:00"
+    },
+    {
+      "title": "SSH-only operating system for the Macintosh SE",
+      "link": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+      "summary": "Article URL: https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/\nComments URL: https://news.ycombinator.com/item?id=50872481\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T03:11:46+00:00"
     },
     {
       "title": "Unblockable Communication with Gravity [pdf]",
