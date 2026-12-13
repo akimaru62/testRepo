@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:17:58.386165+00:00",
+  "generated_at": "2026-12-13T19:33:26.273672+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10662,9 +10662,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "安さが売りの高速バス｢翌朝着の新幹線｣はライバルか　課題は運転手不足､｢切り札｣は外国人材の活用 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967348?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "ピンク色の車体で知られる高速バス｢ウィラーエクスプレス｣。新幹線に登場した｢夜発･翌朝着｣の列車は脅威になるのでしょうか。そして業界の課題である運転手不足への対応は？同社の社長が語りました。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-13T19:30:00+00:00"
+    },
     {
       "title": "京都新聞、１月から第２土曜夕刊休止",
       "link": "https://www.jiji.com/jc/article?k=2026121300340&g=soc&m=rss",
@@ -10680,6 +10692,22 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-13T19:17:39.496493+00:00"
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text\nComments URL: https://news.ycombinator.com/item?id=50879862\nPoints: 13\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T19:06:06+00:00"
+    },
+    {
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "summary": "Article URL: https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/\nComments URL: https://news.ycombinator.com/item?id=50879762\nPoints: 12\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T18:56:23+00:00"
     },
     {
       "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
