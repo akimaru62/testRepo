@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:24:36.639697+00:00",
+  "generated_at": "2026-12-13T08:37:56.317911+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10470,6 +10470,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11101,6 +11105,14 @@
       "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
       "link": "https://math.mit.edu/~drew/erh/",
       "summary": "Article URL: https://math.mit.edu/~drew/erh/\nComments URL: https://news.ycombinator.com/item?id=50870672\nPoints: 19\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-12T22:48:46+00:00"
+    },
+    {
+      "title": "The extended Riemann hypothesis",
+      "link": "https://math.mit.edu/~drew/erh/",
+      "summary": "Article URL: https://math.mit.edu/~drew/erh/\nComments URL: https://news.ycombinator.com/item?id=50870672\nPoints: 346\n# Comments: 178",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-12T22:48:46+00:00"
