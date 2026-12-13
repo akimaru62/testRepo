@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:33:49.721655+00:00",
+  "generated_at": "2026-12-13T11:48:02.665634+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10530,6 +10530,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www.asahi.com/rss/asahi/business.rdf",
+      "error": "403 Client Error: Forbidden for url: https://www.asahi.com/rss/asahi/business.rdf"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10572,6 +10580,22 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-13T11:07:46+00:00"
+    },
+    {
+      "title": "All-uncensored-AI: Your own uncensored AI on your computer or phone. One",
+      "link": "https://github.com/51bodila/all-uncensored-ai",
+      "summary": "Article URL: https://github.com/51bodila/all-uncensored-ai\nComments URL: https://news.ycombinator.com/item?id=50874821\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T10:42:29+00:00"
+    },
+    {
+      "title": "Disappearing White Christmas",
+      "link": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/\nComments URL: https://news.ycombinator.com/item?id=50874752\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T10:33:27+00:00"
     },
     {
       "title": "One Company Has Cracked the Code to Selling Luxury Online",
