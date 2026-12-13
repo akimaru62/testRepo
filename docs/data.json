@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:21:26.141866+00:00",
+  "generated_at": "2026-12-13T09:34:44.363970+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10494,6 +10494,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10520,6 +10524,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-13T09:21:23.013043+00:00"
+    },
+    {
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "summary": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html\nComments URL: https://news.ycombinator.com/item?id=50874099\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T08:54:24+00:00"
     },
     {
       "title": "香港ファンド 永守重信氏らを提訴",
@@ -10760,6 +10772,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-13T04:45:55+00:00"
+    },
+    {
+      "title": "RScode: A VSCode Clone in Rust",
+      "link": "https://github.com/rokartur/rscode",
+      "summary": "Article URL: https://github.com/rokartur/rscode\nComments URL: https://news.ycombinator.com/item?id=50872936\nPoints: 15\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T04:45:00+00:00"
     },
     {
       "title": "カニや和牛が格安 ワケは賞味期限",
