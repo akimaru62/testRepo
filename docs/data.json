@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:19:02.725658+00:00",
+  "generated_at": "2026-12-13T22:33:41.499107+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10710,6 +10710,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10734,6 +10738,30 @@
       "link": "https://toyokeizai.net/articles/-/966914?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "ギャップ炸裂!! ポンコツ見守りコメディ!!「顔だけは、デキる男なんです……」凛々しい顔立ちで“デキる男”オーラ満載の会社員・多田野は、メールも電話もミスだらけ。ついには「氷の帝王」と恐れられる氷鷹…",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-13T22:00:00+00:00"
+    },
+    {
+      "title": "経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/14/news017.html",
+      "summary": "AI時代、日本の競争力をどう伸ばせばよいのか。経産省の担当者が「5年、10年後の競争力を決める」「競争力の大きな差になる」と語ったものとは。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-13T22:00:00+00:00"
+    },
+    {
+      "title": "仕様書だけが降ってきた――「自治体システム標準化」で現場の混乱を招いた“完成図なき改革”",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/14/news006.html",
+      "summary": "「自治体システム標準化」と「ガバメントクラウド移行」を巡り、自治体の現場では人手不足、想定外のコスト増、移行遅延、責任の所在の不明確さ――といった深刻な混乱が広がっている。CIO補佐官として、現場で取り組みに関わってきた筆者が「マネジメントの視点」から事業について考える。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-13T22:00:00+00:00"
+    },
+    {
+      "title": "DXの専門家が、あえて「この自治体、デジタル化はまだはやい」と判断したワケ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/14/news004.html",
+      "summary": "筆者が実施した、とある自治体への研修で見えたのは、職員の9割が前向きなのにDXに動けない現実だった。足りないのは予算や人手ではない――DXの前に、まず始めるべきこととは。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-13T22:00:00+00:00"
     },
