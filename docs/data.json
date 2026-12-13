@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:34:51.148728+00:00",
+  "generated_at": "2026-12-13T05:47:54.597286+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10422,6 +10422,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10552,6 +10556,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-13T04:23:39.810574+00:00"
+    },
+    {
+      "title": "Ask HN: What Are You Optimistic About?",
+      "link": "https://news.ycombinator.com/item?id=50872798",
+      "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)\n\nComments URL: https://news.ycombinator.com/item?id=50872798\nPoints: 8\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T04:16:47+00:00"
     },
     {
       "title": "女性遺体に刺し傷など１１カ所　死亡の３０代男性が関与か―東京・足立区",
