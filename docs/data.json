@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:04:33.874983+00:00",
+  "generated_at": "2026-12-13T19:17:58.386165+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10658,9 +10658,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "京都新聞、１月から第２土曜夕刊休止",
+      "link": "https://www.jiji.com/jc/article?k=2026121300340&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-13T19:17:39.496528+00:00"
+    },
+    {
+      "title": "環境政党、急進左派候補を支持　右派急伸に警戒感―来春の仏大統領選",
+      "link": "https://www.jiji.com/jc/article?k=2026121300450&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-13T19:17:39.496493+00:00"
+    },
+    {
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "link": "https://www.air.security/blog-posts/ai-hulud",
+      "summary": "Article URL: https://www.air.security/blog-posts/ai-hulud\nComments URL: https://news.ycombinator.com/item?id=50879674\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T18:47:49+00:00"
+    },
     {
       "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
       "link": "https://news.ycombinator.com/item?id=50879332",
