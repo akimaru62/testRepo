@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:05:40.818819+00:00",
+  "generated_at": "2026-12-13T22:19:02.725658+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10706,9 +10706,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ベルギーやフランスに迫る「破滅のループ」　債務多い日本にもリスク",
+      "link": "https://www.asahi.com/articles/ASVDC5VD4VDCUHBI00FM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-13T22:18:58.586465+00:00"
+    },
+    {
+      "title": "マクドナルド 鬼滅の刃とコラボ",
+      "link": "https://news.yahoo.co.jp/pickup/6606144?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-13T22:08:03+00:00"
+    },
     {
       "title": "クッキーの主人公が放火犯で服役…着ぐるみで熱演\"重すぎる裏設定\"に見た悪夢 漫画｢クールなふたりは見かけによらない｣ | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966914?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -11353,6 +11373,14 @@
       "title": "Apple's password reset is offline with error 503",
       "link": "https://iforgot.apple.com/",
       "summary": "Article URL: https://iforgot.apple.com/\nComments URL: https://news.ycombinator.com/item?id=50875702\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T12:37:27+00:00"
+    },
+    {
+      "title": "Apple's password reset was offline with error 503",
+      "link": "https://iforgot.apple.com/",
+      "summary": "Article URL: https://iforgot.apple.com/\nComments URL: https://news.ycombinator.com/item?id=50875702\nPoints: 354\n# Comments: 202",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-13T12:37:27+00:00"
