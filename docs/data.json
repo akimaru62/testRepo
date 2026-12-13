@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:23:45.446459+00:00",
+  "generated_at": "2026-12-13T04:38:24.039024+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10402,6 +10402,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10460,6 +10464,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-13T03:24:36.057057+00:00"
+    },
+    {
+      "title": "Unblockable Communication with Gravity [pdf]",
+      "link": "https://arxiv.org/abs/2511.16710",
+      "summary": "Article URL: https://arxiv.org/abs/2511.16710\nComments URL: https://news.ycombinator.com/item?id=50872467\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T03:09:09+00:00"
     },
     {
       "title": "110番に電話をかけて｢少林寺じゃー！｣と叫ぶだけ…大人には意味不明な《迷惑動画》が中学生を駆り立てるワケ | ライフ | 東洋経済オンライン",
