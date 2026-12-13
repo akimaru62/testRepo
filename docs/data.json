@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:05:57.280829+00:00",
+  "generated_at": "2026-12-13T20:20:25.285861+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10674,6 +10674,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10684,6 +10688,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-13T20:00:00+00:00"
+    },
+    {
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "link": "https://gravitylinux.org/blog/m4-release/",
+      "summary": "Article URL: https://gravitylinux.org/blog/m4-release/\nComments URL: https://news.ycombinator.com/item?id=50880229\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T19:39:58+00:00"
     },
     {
       "title": "安さが売りの高速バス｢翌朝着の新幹線｣はライバルか　課題は運転手不足､｢切り札｣は外国人材の活用 | ビジネス | 東洋経済オンライン",
@@ -10729,6 +10741,14 @@
       "title": "Consider the Lobster [pdf]",
       "link": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
       "summary": "Article URL: https://www.columbia.edu/~col8/lobsterarticle.pdf\nComments URL: https://news.ycombinator.com/item?id=50879699\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T18:50:14+00:00"
+    },
+    {
+      "title": "Consider the Lobster (2004) [pdf]",
+      "link": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+      "summary": "Article URL: https://www.columbia.edu/~col8/lobsterarticle.pdf\nComments URL: https://news.ycombinator.com/item?id=50879699\nPoints: 29\n# Comments: 7",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-13T18:50:14+00:00"
@@ -10833,6 +10853,14 @@
       "title": "First Steps on a New Server",
       "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
       "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/\nComments URL: https://news.ycombinator.com/item?id=50876802\nPoints: 16\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T14:28:14+00:00"
+    },
+    {
+      "title": "First steps on a new server",
+      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/\nComments URL: https://news.ycombinator.com/item?id=50876802\nPoints: 251\n# Comments: 129",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-13T14:28:14+00:00"
