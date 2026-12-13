@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:33:42.905034+00:00",
+  "generated_at": "2026-12-13T15:47:49.888783+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10602,6 +10602,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10620,6 +10624,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-13T15:00:00+00:00"
+    },
+    {
+      "title": "Netanyahu says bid to return to power has ‘only just begun’",
+      "link": "https://www.ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff?syn-25a6b1a6=1",
+      "summary": "Thousands of rightwing Israelis answered now former premier’s call to rally in Tel Aviv on Saturday night",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-13T14:59:10+00:00"
     },
     {
       "title": "Judge blocks Trump’s attempt to redesign historic public golf course",
@@ -11081,6 +11093,14 @@
       "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
       "link": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1",
       "summary": "Addition of obesity treatment Imcivree would boost UK drugmaker’s efforts to increase revenues",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-13T05:00:17+00:00"
+    },
+    {
+      "title": "Gadi Eisenkot expected to take more ‘strategic’ approach to Iran",
+      "link": "https://www.ft.com/content/85ddf31e-8496-4bab-ad63-5db2f6920cba?syn-25a6b1a6=1",
+      "summary": "The new Israeli prime minister will focus on preventing Iran from acquiring nuclear capability",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-13T05:00:17+00:00"
