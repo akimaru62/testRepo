@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:19:39.957988+00:00",
+  "generated_at": "2026-12-13T14:33:20.185365+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10578,6 +10578,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10596,6 +10600,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-13T14:19:35.646433+00:00"
+    },
+    {
+      "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+      "link": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
+      "summary": "Rules from Washington on access to chips and Nvidia scandal are complicating talks",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-13T14:00:07+00:00"
     },
     {
       "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
