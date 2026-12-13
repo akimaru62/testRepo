@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:09:22.778527+00:00",
+  "generated_at": "2026-12-13T06:29:16.520555+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10430,9 +10430,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "有識者会議、存在感薄く　防衛費巡り「蚊帳の外」不満も―安保３文書改定",
+      "link": "https://www.jiji.com/jc/article?k=2026121200408&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-13T06:29:11.952485+00:00"
+    },
     {
       "title": "ANAが会員サービス一時停止、不正アクセス試み検知で予防的措置",
       "link": "https://www.asahi.com/articles/ASVDF1P50VDFOXIE007M.html?ref=rss",
@@ -10600,6 +10612,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-13T04:16:47+00:00"
+    },
+    {
+      "title": "An Agreement with André, and What's Next",
+      "link": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+      "summary": "Article URL: https://rubycentral.org/news/an-agreement-and-whats-next/\nComments URL: https://news.ycombinator.com/item?id=50872758\nPoints: 10\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T04:10:39+00:00"
     },
     {
       "title": "女性遺体に刺し傷など１１カ所　死亡の３０代男性が関与か―東京・足立区",
