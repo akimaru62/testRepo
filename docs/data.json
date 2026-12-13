@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:33:20.185365+00:00",
+  "generated_at": "2026-12-13T14:48:05.035071+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10582,9 +10582,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "First Steps on a New Server",
+      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/\nComments URL: https://news.ycombinator.com/item?id=50876802\nPoints: 16\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T14:28:14+00:00"
+    },
+    {
+      "title": "Has anyone written a complex software system with Claude?",
+      "link": "https://news.ycombinator.com/item?id=50876719",
+      "summary": "has anyone written a complex software system with Claude? does it work? how do you know the output is correct? Claude has (in my opinion) fallen off a cliff since that IPO - the hallucinations are becoming endemic and catastrophic - the only ai danger is its sheer incompetence and inability to do anything correctly\n\nComments URL: https://news.ycombinator.com/item?id=50876719\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T14:22:07+00:00"
+    },
     {
       "title": "高原宜希は３１位　Ｗ杯スノーボードクロス",
       "link": "https://www.jiji.com/jc/article?k=2026121300461&g=spo&m=rss",
@@ -10600,6 +10620,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-13T14:19:35.646433+00:00"
+    },
+    {
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/\nComments URL: https://news.ycombinator.com/item?id=50876644\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T14:14:38+00:00"
     },
     {
       "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
