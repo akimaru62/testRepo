@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:25:54.948107+00:00",
+  "generated_at": "2026-12-14T04:42:31.521722+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10802,6 +10802,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10828,6 +10832,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-14T04:25:46.419700+00:00"
+    },
+    {
+      "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
+      "link": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
+      "summary": "Asian equities are in positive territory and Wall Street is poised to gain at start of last full trading week of 2026",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T04:16:25+00:00"
     },
     {
       "title": "積水ハウス、9年ぶり社長交代　苦戦が続く米国事業の浮上が課題",
