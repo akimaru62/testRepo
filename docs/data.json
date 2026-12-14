@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:47:38.484067+00:00",
+  "generated_at": "2026-12-14T00:16:20.461164+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10738,14 +10738,90 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米イスラエル、来週首脳会談か　イラン情勢など議論",
+      "link": "https://www.jiji.com/jc/article?k=2026121400206&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T00:16:16.209518+00:00"
+    },
+    {
+      "title": "小林陵侑が今季初勝利　女子の伊藤有希は２位―Ｗ杯ジャンプ",
+      "link": "https://www.jiji.com/jc/article?k=2026121400229&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T00:16:16.209488+00:00"
+    },
+    {
+      "title": "日銀短観、大企業・製造業DIが35年半ぶり高水準　7期連続で改善",
+      "link": "https://www.asahi.com/articles/ASVDC4SXCVDCULFA00MM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-14T00:16:15.953241+00:00"
+    },
+    {
+      "title": "大企業製造業 景況感7期連続改善",
+      "link": "https://news.yahoo.co.jp/pickup/6606159?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-14T00:12:54+00:00"
+    },
+    {
+      "title": "東大合格者に共通する《完璧主義を捨てる》思考…鉄緑会が教える､｢膨大なタスク｣の中で優先順位をつける能力 | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966804?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "受験勉強を\"6年間の長距離走\"と捉え､精神論に頼らず目的意識や反復学習で着実に力をつける方法とは？",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "title": "短観（12月）＜概要、要旨＞",
+      "link": "http://www.boj.or.jp/statistics/tk/tankan12a.htm",
+      "summary": "",
+      "source": "日本銀行",
+      "category": "公的機関",
+      "published": "2026-12-13T23:50:00+00:00"
+    },
+    {
+      "title": "Why I Am Leaving Canonical",
+      "link": "https://vurt.org/articles/leaving-canonical/",
+      "summary": "Article URL: https://vurt.org/articles/leaving-canonical/\nComments URL: https://news.ycombinator.com/item?id=50882876\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T23:31:19+00:00"
+    },
     {
       "title": "なぜ､良かれと思った｢業務効率化｣が雑務を増やすのか？ 優秀なマネジャーが最初に決める\"最重要投資先\" | キャリア・教育 | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/964825?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "｢もう一人自分がいれば…｣と感じるプレイングマネジャー必見。忙しさに追われ本当にやりたいことが後回しになっていませんか？時間管理術を磨けば､最高のチームづくりも夢ではありません。限られた時間をどう活…",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-13T23:30:00+00:00"
+    },
+    {
+      "title": "SHIFTが「年収600万円以下」の採用をやめたワケ　年収に「300万円上乗せ」して採用したい人材は",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/14/news015.html",
+      "summary": "ソフトウェアテストを祖業とするSHIFTは年収600万円以下のエンジニアの中途採用を止めた。なぜか。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-13T23:30:00+00:00"
+    },
+    {
+      "title": "多重下請けはもう必要ない　人月商売をやめたSHIFT、AI駆動開発で「プログラマー不要」と言い切る理由",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/14/news014.html",
+      "summary": "IT業界の課題であった「多重下請け構造」から脱却し、AI駆動開発でさらなる成長を目指すSHIFT。AIによる開発が進み、現場はすっかり変わったという。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-13T23:30:00+00:00"
     },
