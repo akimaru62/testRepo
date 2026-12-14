@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:44:34.961379+00:00",
+  "generated_at": "2026-12-14T07:56:11.768648+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10842,6 +10842,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10852,6 +10856,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-14T11:00:00+00:00"
+    },
+    {
+      "title": "Gold Slips on Rate-Hike Bets, With Focus on PPI Data",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main",
+      "summary": "Gold prices fell as expectations of further Fed interest-rate hikes clouded the near-term outlook.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T07:55:00+00:00"
+    },
+    {
+      "title": "Euro Unlikely to Sustain Gains on Upcoming ECB Decision",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main",
+      "summary": "The euro was steady against the dollar. Commerzbank said it could prove difficult for the euro to draw sustained support from this week’s ECB meeting.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T07:53:00+00:00"
     },
     {
       "title": "Dollar Stays Firm on U.S. Rate-Rise Expectations",
