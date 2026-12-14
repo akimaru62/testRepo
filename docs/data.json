@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:18:56.295034+00:00",
+  "generated_at": "2026-12-14T21:33:25.539902+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11074,9 +11074,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "欧州からロシア批判相次ぐ　ウクライナ、中心議題に―Ｇ２０サミット初日討議",
+      "link": "https://www.jiji.com/jc/article?k=2026121500203&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T21:33:19.443442+00:00"
+    },
+    {
+      "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+      "link": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+      "summary": "New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-14T21:30:00+00:00"
+    },
+    {
+      "title": "Tech Leads Stocks Lower",
+      "link": "https://www.wsj.com/finance/stocks/tech-leads-stocks-lower-b3b3d9a2?mod=rss_markets_main",
+      "summary": "Plus, world leaders gather and Anthropic rises.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T21:29:00+00:00"
+    },
+    {
+      "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?mod=rss_markets_main",
+      "summary": "U.S. stocks ended broadly lower on continued worries over the AI trade and the hawkish shift by monetary policy officials.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T21:24:00+00:00"
+    },
     {
       "title": "米大統領、中国主席と石油精製で合意期待",
       "link": "https://www.jiji.com/jc/article?k=2026121500209&g=int&m=rss",
@@ -11270,6 +11306,14 @@
       "published": "2026-12-14T21:00:00+00:00"
     },
     {
+      "title": "PqSniff – find TLS and SSH connections on your network that are post-quantum",
+      "link": "https://github.com/xydac/pqsniff",
+      "summary": "Article URL: https://github.com/xydac/pqsniff\nComments URL: https://news.ycombinator.com/item?id=50897024\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T20:59:53+00:00"
+    },
+    {
       "title": "Persian Gulf Risks Put Brakes on Oil Price Slide",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-futures-edge-higher-on-likely-technical-recovery-a4a2f82e?mod=rss_markets_main",
       "summary": "Crude futures settled little changed, halting Friday’s slide as continuing skirmishes in the Middle East counter the outlook for an oversupplied market.",
@@ -11292,6 +11336,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-14T20:43:21+00:00"
+    },
+    {
+      "title": "Show HN: SVG that boots Linux",
+      "link": "https://svglinux.pages.dev",
+      "summary": "Article URL: https://svglinux.pages.dev\nComments URL: https://news.ycombinator.com/item?id=50896787\nPoints: 3\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T20:42:31+00:00"
     },
     {
       "title": "〈金利編〉2027年マーケットはどう動く？ 3人の専門家が予想する長期金利｢3％｣は新常態か | ビジネス | 東洋経済オンライン",
