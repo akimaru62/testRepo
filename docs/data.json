@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:23:55.340761+00:00",
+  "generated_at": "2026-12-14T14:38:11.991959+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10962,9 +10962,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "U.S. Treasury Yields Lower to Start Week of Key Inflation Data",
+      "link": "https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555?mod=rss_markets_main",
+      "summary": "Treasury yields were lower to kick off a week that includes key inflation data and a speech from New York Fed President John Williams.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T14:24:00+00:00"
+    },
     {
       "title": "野党「私的訓練」で審議要求　「文民統制の重大事案」",
       "link": "https://www.jiji.com/jc/article?k=2026121400990&g=pol&m=rss",
@@ -11505,6 +11517,14 @@
       "title": "Stock Market Today: Fragile Rebound Set to Extend",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
       "summary": "Stock futures tick up as week gets off to quiet start",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T09:54:23+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stocks Extend Tentative Rebound",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
+      "summary": "Nasdaq opens higher; Anthropic stock falls ahead of lockup expiration",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-14T09:54:23+00:00"
@@ -17004,6 +17024,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-11T15:47:00+00:00"
+    },
+    {
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "link": "https://lasergrid.app/?from=rd-hn2",
+      "summary": "The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more.The game has an added element of finding the solution that gets every star, which requires using all pieces on the board, and there’s only one such solution per level.If the introduction levels are too slow for you, you can give the daily puzzles a try. The daily puzzles come with 3 modes:- Standard: a puzzle like the chapter levels, but with all mechanics allowed (excluding linked grids)- Speed: a challenge to see how fast you can solve the puzzle. Only a solution with every star stops the timer. See how you compare to other players that day- Hardcore: the laser device starts out disabled, but other pieces can still be rotated. The positions of the lasers are known, but you don’t know which of the four possible directions they're pointing. Only one direction is the correct one and will solve the puzzle with every star. Can you find it?Each chapter takes place in a different world, with its own artwork and music. As you play, you collect runes that will open a portal to the next world, with the goal of returning to your home world.Game development:\nThe levels are created procedurally with a generator and filtered by a set of rules and conditions, the levels are picked by an agent judge panel and then finally reviewed by me before being put into the game. This was honestly the most challenging part. AI doesn’t understand well what “fun” and “challenging” means to a human, and these concepts are also hard to put into concrete metrics that you can measure. It took a lot of playtesting and iterations to get right.I’m still working on improving the game, so any feedback is appreciated!AI disclosure: the code is written with Claude Code, and I’ve used ChatGPT’s image generator for artwork. The sounds are created on Elevenlabs and the music with Google Flow Music.\n\nComments URL: https://news.ycombinator.com/item?id=50854572\nPoints: 144\n# Comments: 88",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-11T15:41:03+00:00"
     },
     {
       "title": "Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil",
