@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:21:38.893243+00:00",
+  "generated_at": "2026-12-14T01:39:54.288967+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10754,9 +10754,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ボーナスに不満で退職 どう防ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6606167?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-14T01:30:24+00:00"
+    },
     {
       "title": "高市首相、国際秩序の維持訴え　Ｇ２０出席へ米国入り",
       "link": "https://www.jiji.com/jc/article?k=2026121300271&g=pol&m=rss",
@@ -10852,6 +10864,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-14T00:39:10+00:00"
+    },
+    {
+      "title": "Blood: A memory-safe systems language",
+      "link": "https://blood-lang.org/",
+      "summary": "Article URL: https://blood-lang.org/\nComments URL: https://news.ycombinator.com/item?id=50883381\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T00:34:02+00:00"
     },
     {
       "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
