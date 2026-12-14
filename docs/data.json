@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:12:30.188830+00:00",
+  "generated_at": "2026-12-14T08:30:57.176576+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10850,6 +10850,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10860,6 +10864,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-14T11:00:00+00:00"
+    },
+    {
+      "title": "Eurozone Bond Yields Little Changed in Directionless Trade",
+      "link": "https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555?mod=rss_markets_main",
+      "summary": "The 10-year German Bund yield edged up and Eurozone government bond yields struggled for direction as investors focus on the ECB meeting on Thursday.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T08:26:00+00:00"
+    },
+    {
+      "title": "European Gas Prices Fall on Easing Supply Fears",
+      "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-easing-supply-fears-64cedc44?mod=rss_markets_main",
+      "summary": "European natural-gas prices fell in early trading after recording their fourth straight weekly decline amid easing concerns over supply shortages during winter.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T08:15:00+00:00"
     },
     {
       "title": "市町村の負担軽減へ協議体　「特別市」に懸念―地制調・中間報告案",
@@ -10910,12 +10930,28 @@
       "published": "2026-12-14T08:12:24.225510+00:00"
     },
     {
+      "title": "Carlsberg Launches IPO of India Business",
+      "link": "https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93?mod=rss_markets_main",
+      "summary": "Carlsberg is listing its India business, offering up to 86.4 million shares in an initial public offering.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T08:12:00+00:00"
+    },
+    {
       "title": "Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year",
       "link": "https://www.wsj.com/business/rio-tinto-expects-higher-output-of-iron-ore-copper-in-2027-343bd5ec?mod=rss_markets_main",
       "summary": "The ramp-up of a big iron-ore project in Guinea and an underground copper operation in Mongolia are set to increase production.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-14T08:03:00+00:00"
+    },
+    {
+      "title": "片山大臣と国際金融公社（IFC）のディオップ長官との面会（令和8年12月14日）",
+      "link": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261113.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-14T08:00:00+00:00"
     },
     {
       "title": "Gold Slips on Rate-Hike Bets, With Focus on PPI Data",
@@ -11292,6 +11328,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-14T05:00:10+00:00"
+    },
+    {
+      "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
+      "link": "https://github.com/JustDashboard/Just-Dashboard",
+      "summary": "Article URL: https://github.com/JustDashboard/Just-Dashboard\nComments URL: https://news.ycombinator.com/item?id=50885345\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T04:45:40+00:00"
     },
     {
       "title": "政府は安保３文書改定で、非核三原則の例外明記を見送る方向で検討に入った",
