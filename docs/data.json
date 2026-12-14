@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:22:49.714148+00:00",
+  "generated_at": "2026-12-14T15:36:00.872825+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10978,9 +10978,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Euro Could Remain Weak Versus Dollar Due to Political Uncertainty",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main",
+      "summary": "The dollar strengthened and the euro could struggle against it due to high political uncertainty in the eurozone, Societe Generale said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T15:24:00+00:00"
+    },
     {
       "title": "トランプ氏、次期国連大使に娘のイヴァンカ氏を提案 本人は辞退",
       "link": "https://www.jiji.com/jc/article?k=20261214049701a&g=afp&m=rss",
@@ -10996,6 +11008,30 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-14T15:22:45.665402+00:00"
+    },
+    {
+      "title": "Algorithmic Wage Experiments Destabilize Nursing",
+      "link": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+      "summary": "Article URL: https://ainowinstitute.org/publications/research/same-gig-different-pay\nComments URL: https://news.ycombinator.com/item?id=50891230\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T15:22:01+00:00"
+    },
+    {
+      "title": "Service Degradation on Microsoft 365",
+      "link": "https://status.cloud.microsoft/#2026-12-14",
+      "summary": "Article URL: https://status.cloud.microsoft/#2026-12-14\nComments URL: https://news.ycombinator.com/item?id=50891222\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T15:21:29+00:00"
+    },
+    {
+      "title": "If Lisp and C made a super-baby",
+      "link": "https://x2c-lang.dev/",
+      "summary": "Article URL: https://x2c-lang.dev/\nComments URL: https://news.ycombinator.com/item?id=50891104\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T15:14:48+00:00"
     },
     {
       "title": "Stocks Extend Tentative Rebound",
@@ -11020,6 +11056,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-14T14:55:00+00:00"
+    },
+    {
+      "title": "Show HN: P3dK – a 3D-printing workbench that runs in the browser",
+      "link": "https://p3dk.com/",
+      "summary": "Article URL: https://p3dk.com/\nComments URL: https://news.ycombinator.com/item?id=50890802\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T14:54:06+00:00"
     },
     {
       "title": "Sterling to Fall Against Euro if Bank of England Dampens Rate-Rise Bets",
@@ -11078,12 +11122,52 @@
       "published": "2026-12-14T14:20:00+00:00"
     },
     {
+      "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+      "link": "https://github.com/gnawbit/tabretake",
+      "summary": "TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike common screen-recording and editing tools, it replays in a real browser, and exports landscape 16:9 and portrait 9:16 GIFs, MP4s and posters from a single timeline. It runs purely locally, is open source and free, and needs no sign-up. Recording currently only supports web apps; existing screen recordings can also be marked up and re-edited, and I will consider more platforms later. To try it: npm i -g @gnawbit/tabretake, then tabretake demo (Node 22 or 24 recommended). Project repo: https://github.com/gnawbit/tabretake\n\nComments URL: https://news.ycombinator.com/item?id=50890206\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T14:10:09+00:00"
+    },
+    {
+      "title": "Bash/POSIX-compatible shell implemented in Rust",
+      "link": "https://brush.sh/",
+      "summary": "Article URL: https://brush.sh/\nComments URL: https://news.ycombinator.com/item?id=50890188\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T14:08:57+00:00"
+    },
+    {
       "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
       "link": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main",
       "summary": "Treasury yields turned lower in European midday trade, while the two- to 10-year yield spread remained near the two-year low reached earlier in the session.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-14T14:06:00+00:00"
+    },
+    {
+      "title": "GPUI Kit 1.0",
+      "link": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "summary": "Article URL: https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0\nComments URL: https://news.ycombinator.com/item?id=50890140\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T14:04:36+00:00"
+    },
+    {
+      "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+      "link": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
+      "summary": "Article URL: https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md\nComments URL: https://news.ycombinator.com/item?id=50890109\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T14:02:47+00:00"
+    },
+    {
+      "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+      "link": "https://github.com/rafaelfranca/rails-formal",
+      "summary": "Article URL: https://github.com/rafaelfranca/rails-formal\nComments URL: https://news.ycombinator.com/item?id=50890071\nPoints: 5\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T14:00:42+00:00"
     },
     {
       "title": "Falsehoods programmers believe about fonts (2018)",
@@ -11100,6 +11184,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-14T13:42:00+00:00"
+    },
+    {
+      "title": "Has the tech industry just gone mad?",
+      "link": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+      "summary": "Article URL: https://slissner.com/posts/has-the-tech-industry-just-gone-mad/\nComments URL: https://news.ycombinator.com/item?id=50889591\nPoints: 17\n# Comments: 11",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T13:26:22+00:00"
     },
     {
       "title": "野党「逆転可決」を批判　減税効果も疑問視―消費税",
