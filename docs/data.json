@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:08:47.565240+00:00",
+  "generated_at": "2026-12-14T02:28:22.479023+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10766,9 +10766,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "金谷拓実２１位、出場権獲得ならず　石川遼は４２位―米男子ゴルフ予選会",
+      "link": "https://www.jiji.com/jc/article?k=2026121400312&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T02:28:17.740186+00:00"
+    },
+    {
+      "title": "１４人死亡、１７００人超負傷　破壊工作情報なし―セルビア工場爆発",
+      "link": "https://www.jiji.com/jc/article?k=2026121300184&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T02:28:17.740173+00:00"
+    },
+    {
+      "title": "マーティン元カナダ首相死去　８８歳、Ｇ２０発足の立役者",
+      "link": "https://www.jiji.com/jc/article?k=2026121400319&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T02:28:17.740134+00:00"
+    },
+    {
+      "title": "捨てられる食材 ビールに次々変身",
+      "link": "https://news.yahoo.co.jp/pickup/6606170?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-14T02:13:06+00:00"
+    },
     {
       "title": "Americans Headed Into Retirement Are Loaded With Stocks—and Rethinking the Risks",
       "link": "https://www.wsj.com/finance/investing/americans-headed-into-retirement-are-loaded-with-stocksand-rethinking-the-risks-dcaf3f5c?mod=rss_markets_main",
@@ -10784,6 +10820,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-14T01:59:40+00:00"
+    },
+    {
+      "title": "Young viewers are rapidly losing interest in AI-made content",
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "summary": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/\nComments URL: https://news.ycombinator.com/item?id=50883914\nPoints: 9\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T01:37:28+00:00"
     },
     {
       "title": "ボーナスに不満で退職 どう防ぐ",
@@ -10816,6 +10860,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-14T01:21:34.180699+00:00"
+    },
+    {
+      "title": "At 17, Hannah Cairo Solved a Major Math Mystery",
+      "link": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/",
+      "summary": "Article URL: https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/\nComments URL: https://news.ycombinator.com/item?id=50883757\nPoints: 10\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T01:18:15+00:00"
     },
     {
       "title": "Yen Consolidates, But May Strengthen Amid Forex Intervention Risks",
@@ -10896,6 +10948,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-14T00:34:02+00:00"
+    },
+    {
+      "title": "Be sure to clean up your SPF records when moving hosts",
+      "link": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+      "summary": "Article URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/\nComments URL: https://news.ycombinator.com/item?id=50883376\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T00:33:06+00:00"
     },
     {
       "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
