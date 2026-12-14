@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:16:20.461164+00:00",
+  "generated_at": "2026-12-14T00:58:50.768545+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10742,9 +10742,57 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www.mof.go.jp/news.rss",
+      "error": "HTTPSConnectionPool(host='www.mof.go.jp', port=443): Read timed out. (read timeout=15)"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「ボーナス後退職」会社どう防ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6606162?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-14T00:52:13+00:00"
+    },
+    {
+      "title": "大企業製造業 景況感35年ぶり水準",
+      "link": "https://news.yahoo.co.jp/pickup/6606160?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-14T00:39:10+00:00"
+    },
+    {
+      "title": "無理に\"アクティブなシニア\"を目指す必要なんてない! 年老いてからの｢心の不調｣を整える《地に足のついた筋道》 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965383?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "｢アクティブシニア｣という理想像にとらわれない､自分に合った生き方や心のケアはどうあるべきなのでしょうか。無理に活動的でいる必要はなく､小さなつながりや身近な支援が心を支える力になります。年老いてか…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-14T00:30:00+00:00"
+    },
+    {
+      "title": "Nikkei Rises 2.0%; Tech Stocks Advance",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-2-0-tech-stocks-advance-843d0509?mod=rss_markets_main",
+      "summary": "The Nikkei Stock Average rose 2.0% after Friday’s declines in crude oil prices and U.S. Treasury yields likely bolstered risk appetite.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T00:30:00+00:00"
+    },
+    {
+      "title": "MIT CADR Lisp Machine Emulator in the Browser",
+      "link": "https://stass.github.io/webcadr/",
+      "summary": "Article URL: https://stass.github.io/webcadr/\nComments URL: https://news.ycombinator.com/item?id=50883325\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T00:25:12+00:00"
+    },
     {
       "title": "米イスラエル、来週首脳会談か　イラン情勢など議論",
       "link": "https://www.jiji.com/jc/article?k=2026121400206&g=int&m=rss",
