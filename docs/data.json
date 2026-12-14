@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:06:46.956106+00:00",
+  "generated_at": "2026-12-14T18:22:35.700338+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11022,9 +11022,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "オープンAI、パソコン向け新機能　話しかけて操作、口述でメールも",
+      "link": "https://www.asahi.com/articles/ASVDG1FRMVDGUHBI00HM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-14T18:22:30.128423+00:00"
+    },
     {
       "title": "Risk of Correction in Dollar Seems to Be Growing",
       "link": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main",
@@ -11032,6 +11044,22 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-14T18:02:00+00:00"
+    },
+    {
+      "title": "New version of Monica, the personal CRM",
+      "link": "https://www.monicahq.com/en/blog/open-to-everyone/",
+      "summary": "Article URL: https://www.monicahq.com/en/blog/open-to-everyone/\nComments URL: https://news.ycombinator.com/item?id=50893978\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T18:01:20+00:00"
+    },
+    {
+      "title": "Trump Media group’s merger with nuclear fusion company approved",
+      "link": "https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70?syn-25a6b1a6=1",
+      "summary": "Lossmaking companies to merge in bid to commercialise reaction that powers the Sun in latest pivot for the entity behind Truth Social",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T17:52:19+00:00"
     },
     {
       "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
@@ -11080,6 +11108,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-14T17:15:00+00:00"
+    },
+    {
+      "title": "Gemini Agent",
+      "link": "https://gemini.google/overview/agent/",
+      "summary": "Article URL: https://gemini.google/overview/agent/\nComments URL: https://news.ycombinator.com/item?id=50893169\nPoints: 9\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T17:12:31+00:00"
     },
     {
       "title": "Selected design of future euro banknotes",
@@ -12027,6 +12063,14 @@
     },
     {
       "title": "Stock Market Today: Dow Leads Stocks Lower",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
+      "summary": "Oracle earnings due after the bell",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T09:54:23+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stocks Slip to Start the Week",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
       "summary": "Oracle earnings due after the bell",
       "source": "WSJ マーケット",
