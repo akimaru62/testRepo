@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:48:05.597534+00:00",
+  "generated_at": "2026-12-14T13:06:50.157012+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10926,9 +10926,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x76bfad44f8c0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "U.S. Futures Rise Ahead of Busy Week for Central Bank Rate Decisions",
+      "link": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38?mod=rss_markets_main",
+      "summary": "Stock futures were up slightly ahead of a busy week for central bank decisions, U.S. inflation data and some major earnings.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T13:01:00+00:00"
+    },
     {
       "title": "【独自】ＥＵは鉄鋼製品への高関税措置で、日本製品への無関税枠を段階的に拡大する方針を固めた",
       "link": "https://www.jiji.com/jc/article?k=2026121401169&g=flash&m=rss",
@@ -355895,6 +355911,14 @@
       "source": "ロイター",
       "category": "報道機関",
       "published": "2023-09-08T09:01:01+00:00"
+    },
+    {
+      "title": "6645.T - | Stock Price & Latest News - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdzRHVEVRaWNJdXUzYjlFS0x2d2RMZ0ZvQmdhSTk2dHVpZUlQeEFqa0ZvWlp6QU45TDRyX0h0d1dxYV9VTEVhSXZUcmV1blFrNjBzeGVEU1JVc0hiNTd2aTB5RDZUYjE4UXBEYVdPRlFSOG1NV2dmLUI2cWJ6YXQ1SA?oc=5",
+      "summary": "6645.T - | Stock Price & Latest News&nbsp;&nbsp;Reuters",
+      "source": "ロイター",
+      "category": "報道機関",
+      "published": "2023-09-08T07:17:06+00:00"
     },
     {
       "title": "1447.T - | Stock Price & Latest News - Reuters",
