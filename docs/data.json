@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:08:10.947502+00:00",
+  "generated_at": "2026-12-14T04:25:54.948107+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10794,9 +10794,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "政府は安保３文書改定で、非核三原則の例外明記を見送る方向で検討に入った",
+      "link": "https://www.jiji.com/jc/article?k=2026121400557&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T04:25:46.419750+00:00"
+    },
+    {
+      "title": "巨人の松井秀喜監督、織田翔希投手と面談　「責任持ってサポート」―プロ野球・入団交渉",
+      "link": "https://www.jiji.com/jc/article?k=2026121400570&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T04:25:46.419737+00:00"
+    },
+    {
+      "title": "非核三原則の例外明記見送り　安保３文書改定巡り、政府検討",
+      "link": "https://www.jiji.com/jc/article?k=2026121400562&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T04:25:46.419700+00:00"
+    },
     {
       "title": "積水ハウス、9年ぶり社長交代　苦戦が続く米国事業の浮上が課題",
       "link": "https://www.asahi.com/articles/ASVDG0FQTVDGPLFA001M.html?ref=rss",
@@ -10804,6 +10836,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-14T04:08:01.752983+00:00"
+    },
+    {
+      "title": "China’s Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
+      "link": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1",
+      "summary": "Comments include rare acknowledgment of Beijing’s trade ‘imbalances’ with bloc",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T03:57:25+00:00"
     },
     {
       "title": "村瀬心椛、開幕３連勝　五輪金の深田茉莉は２位―スノーボードＷ杯",
