@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:47:48.600609+00:00",
+  "generated_at": "2026-12-14T18:06:46.956106+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11018,9 +11018,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Risk of Correction in Dollar Seems to Be Growing",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main",
+      "summary": "The dollar embarked on its eighth consecutive weekly gain; however, the risk of a correction seems to be growing, analysts at Scotiabank wrote.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T18:02:00+00:00"
+    },
     {
       "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
       "link": "https://www.lighthousereports.com/investigation/hidden-exploits/",
@@ -11036,6 +11048,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-14T17:25:06+00:00"
+    },
+    {
+      "title": "3M open-weight models, and what's inside one",
+      "link": "https://ngrok.com/blog/open-weight-models",
+      "summary": "Article URL: https://ngrok.com/blog/open-weight-models\nComments URL: https://news.ycombinator.com/item?id=50893372\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T17:23:32+00:00"
     },
     {
       "title": "Putin takes aim at sanctions and Ukraine’s leadership in G20 address",
