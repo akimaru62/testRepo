@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:38:11.991959+00:00",
+  "generated_at": "2026-12-14T14:49:22.355628+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10966,6 +10966,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11064,6 +11068,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-14T13:11:00+00:00"
+    },
+    {
+      "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+      "link": "https://github.com/skillland-io/skill-validator",
+      "summary": "Agent skills (SKILL.md for Claude Code, Codex, Cursor) have a loose format and nothing checks them. This is an MIT linter with 61 rules, and each one quotes the spec or vendor docs it's based on. Try it: npx -p @skillland/validator skillland check ./my-skill. I ran it on 4k+ popular skills: 1k+ never say when to use them, and 100+ pipe a download into a shell. Which rules look wrong to you?\n\nComments URL: https://news.ycombinator.com/item?id=50889337\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T13:06:50+00:00"
     },
     {
       "title": "U.S. Futures Rise Ahead of Busy Week for Central Bank Rate Decisions",
@@ -11525,6 +11537,14 @@
       "title": "Stock Market Today: Stocks Extend Tentative Rebound",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
       "summary": "Nasdaq opens higher; Anthropic stock falls ahead of lockup expiration",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T09:54:23+00:00"
+    },
+    {
+      "title": "Stock Market Today: Nasdaq Jumps as Stocks Extend Rebound",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
+      "summary": "Anthropic stock slips ahead of lockup expiration",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-14T09:54:23+00:00"
