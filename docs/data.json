@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:09:08.249775+00:00",
+  "generated_at": "2026-12-14T12:29:45.497034+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10914,9 +10914,77 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "【独自】ＥＵは鉄鋼製品への高関税措置で、日本製品への無関税枠を段階的に拡大する方針を固めた",
+      "link": "https://www.jiji.com/jc/article?k=2026121401169&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T12:29:38.845161+00:00"
+    },
+    {
+      "title": "３等陸尉の私的訓練で、小泉防衛相は第一報が「格闘技イベントに参加し、死亡した」との内容だったと明らかにした",
+      "link": "https://www.jiji.com/jc/article?k=2026121401159&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T12:29:38.845144+00:00"
+    },
+    {
+      "title": "第一報は「格闘技イベントへの参加」　３等陸尉死亡で小泉防衛相",
+      "link": "https://www.jiji.com/jc/article?k=2026121401164&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T12:29:38.845112+00:00"
+    },
+    {
+      "title": "AI・半導体、ブーム過熱に警戒感　来年の利上げペースにも影響か",
+      "link": "https://www.asahi.com/articles/ASVDG3SLTVDGULFA00LM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-14T12:29:38.475563+00:00"
+    },
+    {
+      "title": "「賃上げ促進税制」廃止見送りへ",
+      "link": "https://news.yahoo.co.jp/pickup/6606255?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-14T12:18:56+00:00"
+    },
+    {
+      "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
+      "link": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
+      "summary": "Plus, Micron could take Nvidia’s profit-growth crown, and Wall Street wonders whether Netflix’s World Cup bet will pay off.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-14T12:15:00+00:00"
+    },
+    {
+      "title": "タマホームに報告徴求命令 金融庁",
+      "link": "https://news.yahoo.co.jp/pickup/6606254?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-14T12:14:06+00:00"
+    },
+    {
+      "title": "物価高のXmas「真っ白ケーキ」も",
+      "link": "https://news.yahoo.co.jp/pickup/6606253?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-14T12:12:09+00:00"
+    },
     {
       "title": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
       "link": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
@@ -10940,6 +11008,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-14T11:58:57+00:00"
+    },
+    {
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/\nComments URL: https://news.ycombinator.com/item?id=50888574\nPoints: 82\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T11:52:31+00:00"
     },
     {
       "title": "Shipping Giant Hapag-Lloyd Revises Offer for Israeli Carrier Zim",
@@ -11076,6 +11152,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-14T10:53:00+00:00"
+    },
+    {
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641\nComments URL: https://news.ycombinator.com/item?id=50888073\nPoints: 59\n# Comments: 22",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T10:40:24+00:00"
     },
     {
       "title": "消費税、導入から39年目で初「減税」　政権の命運、左右した半世紀",
