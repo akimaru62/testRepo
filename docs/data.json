@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:33:56.828544+00:00",
+  "generated_at": "2026-12-14T23:47:50.794891+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11110,9 +11110,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Oracle says it completed OpenAI project early, boosting investor outlook",
+      "link": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
+      "summary": "Database group reports better than expected revenue in the latest quarter",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T23:34:33+00:00"
+    },
     {
       "title": "高市首相、習主席と握手　Ｇ２０討議開始直前",
       "link": "https://www.jiji.com/jc/article?k=2026121500188&g=pol&m=rss",
@@ -11120,6 +11132,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-14T23:33:52.295810+00:00"
+    },
+    {
+      "title": "孫に100万円渡しただけなのに｢贈与税｣が…2027年開始｢こどもNISA｣で祖父母が知っておきたい落とし穴 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966930?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "｢孫の未来のために､どんな資産づくりができるのか？｣2026年に従来の教育資金贈与の非課税制度が終了し､新たに注目されているのが｢こどもNISA｣です。贈与税や名義預金の注意点､口座開設や資金運用の…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-14T23:30:00+00:00"
     },
     {
       "title": "ガザ統治機関、イスラエル新政権と協議へ　和平進展目指す",
@@ -12216,6 +12236,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-14T16:22:40.604657+00:00"
+    },
+    {
+      "title": "LLM Memory Calculator",
+      "link": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "summary": "Article URL: https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/\nComments URL: https://news.ycombinator.com/item?id=50891904\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T16:01:18+00:00"
     },
     {
       "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
