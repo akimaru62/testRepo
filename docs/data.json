@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:47:57.741032+00:00",
+  "generated_at": "2026-12-14T17:06:01.836185+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11002,9 +11002,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets",
+      "link": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "summary": "Article URL: https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/\nComments URL: https://news.ycombinator.com/item?id=50892628\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T16:45:03+00:00"
+    },
+    {
+      "title": "Why birth rates are falling",
+      "link": "https://www.publicnotice.co/p/birth-rates-trump-katie-miller",
+      "summary": "Article URL: https://www.publicnotice.co/p/birth-rates-trump-katie-miller\nComments URL: https://news.ycombinator.com/item?id=50892425\nPoints: 16\n# Comments: 13",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T16:33:46+00:00"
+    },
     {
       "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
       "link": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
@@ -11079,6 +11099,14 @@
     },
     {
       "title": "Trump addresses world leaders at G20 in Miami",
+      "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+      "summary": "Range of issues from AI regulation and cyber security to trade tensions and wars will be discussed at US president’s golf resort",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T15:34:53+00:00"
+    },
+    {
+      "title": "Trump pitches deal to refine US oil in China as G20 opens",
       "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
       "summary": "Range of issues from AI regulation and cyber security to trade tensions and wars will be discussed at US president’s golf resort",
       "source": "Financial Times",
@@ -11881,6 +11909,14 @@
       "title": "Stock Market Today: Nasdaq Jumps as Stocks Extend Rebound",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
       "summary": "Anthropic stock slips ahead of lockup expiration",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T09:54:23+00:00"
+    },
+    {
+      "title": "Stock Market Today: Dow Leads Stocks Lower",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
+      "summary": "Oracle earnings due after the bell",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-14T09:54:23+00:00"
