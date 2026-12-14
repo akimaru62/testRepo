@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:22:45.450453+00:00",
+  "generated_at": "2026-12-14T16:35:47.755095+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10994,9 +10994,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+      "link": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+      "summary": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
+      "source": "AWS ブログ (AWS)",
+      "category": "テクノロジー",
+      "published": "2026-12-14T16:30:02+00:00"
+    },
     {
       "title": "「助かる」「説明不十分」　消費税１％に賛否、懸念も―東京・大阪・沖縄の消費者ら",
       "link": "https://www.jiji.com/jc/article?k=2026121401026&g=soc&m=rss",
@@ -11060,6 +11072,22 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-14T15:34:53+00:00"
+    },
+    {
+      "title": "Trump addresses world leaders at G20 in Miami",
+      "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+      "summary": "Range of issues from AI regulation and cyber security to trade tensions and wars will be discussed at US president’s golf resort",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T15:34:53+00:00"
+    },
+    {
+      "title": "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
+      "link": "https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/",
+      "summary": "Article URL: https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/\nComments URL: https://news.ycombinator.com/item?id=50891433\nPoints: 20\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T15:32:14+00:00"
     },
     {
       "title": "Euro Could Remain Weak Versus Dollar Due to Political Uncertainty",
