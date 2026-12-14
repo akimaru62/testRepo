@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:53:52.115528+00:00",
+  "generated_at": "2026-12-14T03:08:33.216032+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10778,9 +10778,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Japan Inc reports most bullish sentiment in three decades",
+      "link": "https://www.ft.com/content/2b3bebcf-c6f1-499e-a272-aef47725c4e0?syn-25a6b1a6=1",
+      "summary": "Bank of Japan’s quarterly Tankan survey of business confidence boosted by global AI investment boom",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T02:50:56+00:00"
+    },
     {
       "title": "Baker Hughes to Sell Subsea and Flexibles Business to Expro in $3.5 Billion Deal",
       "link": "https://www.wsj.com/business/energy-oil/baker-hughes-to-sell-subsea-and-flexibles-business-to-expro-in-3-5-billion-deal-ceb051a3?mod=rss_markets_main",
@@ -10865,6 +10877,14 @@
       "title": "Young viewers are rapidly losing interest in AI-made content",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "summary": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/\nComments URL: https://news.ycombinator.com/item?id=50883914\nPoints: 9\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T01:37:28+00:00"
+    },
+    {
+      "title": "Young viewers are losing interest in AI-made content",
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "summary": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/\nComments URL: https://news.ycombinator.com/item?id=50883914\nPoints: 53\n# Comments: 63",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-14T01:37:28+00:00"
@@ -11105,6 +11125,14 @@
       "title": "Why I Am Leaving Canonical",
       "link": "https://vurt.org/articles/leaving-canonical/",
       "summary": "Article URL: https://vurt.org/articles/leaving-canonical/\nComments URL: https://news.ycombinator.com/item?id=50882876\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T23:31:19+00:00"
+    },
+    {
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "link": "https://vurt.org/articles/leaving-canonical/",
+      "summary": "Article URL: https://vurt.org/articles/leaving-canonical/\nComments URL: https://news.ycombinator.com/item?id=50882876\nPoints: 179\n# Comments: 40",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-13T23:31:19+00:00"
