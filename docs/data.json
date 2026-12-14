@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:50:32.471566+00:00",
+  "generated_at": "2026-12-14T19:05:49.041681+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11034,6 +11034,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11076,6 +11080,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-14T18:28:49+00:00"
+    },
+    {
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "link": "https://twitter.com/paulg/status/2132515722815316160",
+      "summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160\nComments URL: https://news.ycombinator.com/item?id=50894420\nPoints: 11\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T18:25:33+00:00"
     },
     {
       "title": "オープンAI、パソコン向け新機能　話しかけて操作、口述でメールも",
