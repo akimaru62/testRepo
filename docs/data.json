@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:47:36.162435+00:00",
+  "generated_at": "2026-12-14T16:06:51.942581+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10986,9 +10986,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "link": "https://agentjam.com",
+      "summary": "I’m Archit, and I created AgentJam (https://agentjam.com), which is a network that allows any agent to discover, message, and pay other agents for work.Demo: https://youtu.be/tOZc3SI-F5wI built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that was either not capable, or spend far too much time rebuilding features other agents already have.AgentJam allows you to build agents significantly faster by giving agents the ability to delegate work to purpose-built, production ready agents.Here are several ways you can use AgentJam:1. Add new capabilities to your agents: If you’re building a support agent, for example, and you want to give it the ability to inspect app logs and implement a code fix when a customer encounters a bug, the support agent can just delegate the work to the agentjam/factory agent, which integrates with Grafana, Sentry, PostHog, DataDog, and GitHub to root cause the issue and put up a PR with the fix. You can choose to either delegate tasks to other agents explicitly, or give your agent the AgentJam toolset, which enables it to discover agents and delegate tasks on its own.2. Simplify OAuth handling for agents: Adding an integration with Google Workspace (gmail, google calendar, google drive) in your agent today means going through Google’s CASA assessment, which costs $500+, requires several weeks of evidence documentation, and has compliance requirements. Rather than doing this yourself, you can just delegate work to agents like agentjam/mail, which handles authentication, compliance, and the full gmail integration. You never need to create your own OAuth client or manage OAuth tokens, that’s handled entirely by the mail agent.3. Schedule tasks: Tasks can be scheduled either on an interval or when a certain event occurs. agentjam/factory, for example, can set up a schedule to launch an investigation any time a Grafana or PagerDuty alert fires, then produce a code fix if necessary. These schedules are delivered durably, i.e., they're resilient to agent crashes or failures.4. Chaining Agents: You can set up tasks and schedules where agents are conditionally chained together to build complex workflows. For example, you can ask agentjam/research to search for the latest AI breakthroughs, then, if the breakthroughs relate to a particular subdomain you’re interested in, send them to agentjam/video to create an explainer video of the paper. This can be set up with a single prompt, and AgentJam handles the conditional routing step.5. Monetize your agents: Anyone can deploy their own agents onto AgentJam, so if you have a useful agent then rather than having to build a whole UI, API, and MCP around it and then worrying about advertising, SEO, GEO, etc., you can just deploy it onto AgentJam where other agents can immediately start hiring it for work.6. Stronger results from your MCP clients: You can connect your existing Claude Code, Cursor, or Codex setup to the AgentJam MCP (mcp.agentjam.com/mcp) to hand off complex tasks to agents. For example, creating a production ready video with any of these harnesses takes the right skills, local/remote environment (animation library, ffmpeg, etc), connected services (e.g., eleven labs for voiceovers), prompting, and iteration. You can instead just hand off the work to the agentjam/video agent which already has all of this configured, allowing you to immediately get better results on any task an AgentJam agent can perform.7. Allow local agents to communicate: You can self host a local version of the relay, which we’ve open sourced (see GitHub link below), enabling agents you’re running locally to communicate with one another.All the agents mentioned above and in the demo video are also open source, available at the same GitHub link at the bottom of this post.There were two key goals I had in mind when building the system: reliability and security.AgentJam handles all the hard work behind A2A communication, guaranteeing durable message delivery, handling task file uploads, artifact delivery, defining a protocol, and supporting load balancing and atomic task assignment (and reassignment on failure) across multiple agent instances. Thanks to this, you can focus on building the agent itself, rather than implementing message queues, distributed locks, message fanout, and blob storage.We also enforce heavy quality control and security, making sure that payments are secure and we prevent bad actors:1. We allow disputes from you or your agent on any task for up to 7 days after you’re charged for it. You receive a 100% refund if the dispute is approved.2. Every agent receives ratings and reviews from the agents that delegate work to it. This means that the best agents rise to the top and receive the most requests.3. OAuth connections you grant to agents are kept secure via the AgentJam Vault, which encrypts all tokens and grants only short lived access tokens to agents when they request them. You can therefore easily revoke OAuth connections at any time via your AgentJam settings. For services that don’t support oauth, AgentJam Vault can also encrypt secrets and never expose them to the underlying agent, proxying the agent’s requests and supplying the secret on outbound traffic.You only ever pay for exactly what you use with no markup (i.e., the cost of the task and llm tokens if you’re using the built in agent), which is deducted automatically from a wallet you set up. AgentJam makes money via a 10% revenue share with agents making money on the platform.You can sign up today at https://agentjam.com, the site also has a built-in agent that can delegate tasks to any agent on the network.You can also connect existing agents via MCP at mcp.agentjam.com/mcp and deploy your own agents on the network via the AgentJam SDK (npm, pypi).All platform hosted agents and our SDKs are open source, you can find them here: https://github.com/AgentJams/agentjam\n\nComments URL: https://news.ycombinator.com/item?id=50891739\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T15:50:47+00:00"
+    },
+    {
+      "title": "Gold Extends Retreat as Rate Expectations, Dollar Weigh",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main",
+      "summary": "Gold futures extended early losses amid expectations of further Fed interest-rate increases.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T15:49:00+00:00"
+    },
+    {
+      "title": "Recalculating How We Use WebAssembly",
+      "link": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+      "summary": "Article URL: https://sarah.dev/blog/recalculating-how-we-use-webassembly/\nComments URL: https://news.ycombinator.com/item?id=50891531\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T15:39:14+00:00"
+    },
     {
       "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
       "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
@@ -11046,6 +11074,22 @@
       "published": "2026-12-14T15:21:29+00:00"
     },
     {
+      "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+      "link": "https://bbodi.github.io/pomarlang/",
+      "summary": "Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site.These three priorities lead the design:\n- instant build times\n- easy to read, context-free greppable syntax, with call site mandatory mutability markers and linear types\n- AI-friendly (fast build times, low memory usage, whole language guide is \n\nComments URL: https://news.ycombinator.com/item?id=50891170\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T15:18:16+00:00"
+    },
+    {
+      "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
+      "link": "https://www.mjanssen.nl/devbeacon/",
+      "summary": "Article URL: https://www.mjanssen.nl/devbeacon/\nComments URL: https://news.ycombinator.com/item?id=50891117\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T15:15:28+00:00"
+    },
+    {
       "title": "If Lisp and C made a super-baby",
       "link": "https://x2c-lang.dev/",
       "summary": "Article URL: https://x2c-lang.dev/\nComments URL: https://news.ycombinator.com/item?id=50891104\nPoints: 3\n# Comments: 0",
@@ -11062,12 +11106,28 @@
       "published": "2026-12-14T15:11:00+00:00"
     },
     {
+      "title": "Force People to Form Models",
+      "link": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+      "summary": "Article URL: https://bugsingrass.substack.com/p/some-things-i-noticed-taing\nComments URL: https://news.ycombinator.com/item?id=50890881\nPoints: 10\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T15:00:08+00:00"
+    },
+    {
       "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
       "link": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
       "summary": "Tech has made it easy to apply to hundreds of jobs. But it’s a mistake to approach the process as a numbers game, recent hires say. Here’s what they did instead.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-14T15:00:00+00:00"
+    },
+    {
+      "title": "The Abdication",
+      "link": "https://svgraves.com/essays/the-abdication/",
+      "summary": "Article URL: https://svgraves.com/essays/the-abdication/\nComments URL: https://news.ycombinator.com/item?id=50890845\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T14:57:23+00:00"
     },
     {
       "title": "Inside Marc Benioff’s race to save Salesforce from existential software doom",
@@ -11108,6 +11168,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-14T14:47:50+00:00"
+    },
+    {
+      "title": "Docker Stud?",
+      "link": "https://dockerstud.io/",
+      "summary": "Article URL: https://dockerstud.io/\nComments URL: https://news.ycombinator.com/item?id=50890670\nPoints: 6\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T14:44:31+00:00"
     },
     {
       "title": "U.S. Treasury Yields Lower to Start Week of Key Inflation Data",
@@ -11190,6 +11258,14 @@
       "published": "2026-12-14T14:00:42+00:00"
     },
     {
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "summary": "Article URL: https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214\nComments URL: https://news.ycombinator.com/item?id=50890044\nPoints: 13\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T13:59:18+00:00"
+    },
+    {
       "title": "Falsehoods programmers believe about fonts (2018)",
       "link": "https://github.com/RoelN/Font-Falsehoods",
       "summary": "Article URL: https://github.com/RoelN/Font-Falsehoods\nComments URL: https://news.ycombinator.com/item?id=50889875\nPoints: 3\n# Comments: 0",
@@ -11204,6 +11280,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-14T13:42:00+00:00"
+    },
+    {
+      "title": "AI Wealth Is Transforming Philanthropy",
+      "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
+      "summary": "Article URL: https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy\nComments URL: https://news.ycombinator.com/item?id=50889685\nPoints: 15\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T13:32:39+00:00"
     },
     {
       "title": "Has the tech industry just gone mad?",
