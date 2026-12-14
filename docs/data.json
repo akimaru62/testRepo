@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:22:21.970602+00:00",
+  "generated_at": "2026-12-14T10:35:36.332069+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10886,6 +10886,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10896,6 +10900,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-14T11:00:00+00:00"
+    },
+    {
+      "title": "消費税、導入から39年目で初「減税」　政権の命運、左右した半世紀",
+      "link": "https://www.asahi.com/articles/ASVDG25S8VDGUEFT00WM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-14T10:35:32.566921+00:00"
+    },
+    {
+      "title": "消費減税「副作用」の不安　外食やコンビニ「支援は受けられるのか」",
+      "link": "https://www.asahi.com/articles/ASVDG36QSVDGULFA01KM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-14T10:35:32.566870+00:00"
+    },
+    {
+      "title": "Real Estate Investors Have Found a Neat New Way to Offset Tax: Buy a Carwash",
+      "link": "https://www.wsj.com/finance/investing/real-estate-investors-have-found-a-neat-new-way-to-offset-tax-buy-a-carwash-299b4e3c?mod=rss_markets_main",
+      "summary": "Property owners are buying carwash businesses because their favorable tax treatment under Trump’s tax law helps offset capital gains.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T10:30:00+00:00"
+    },
+    {
+      "title": "2027 Will Be the Year of the Chip-Backed Bond",
+      "link": "https://www.wsj.com/finance/investing/2027-will-be-the-year-of-the-chip-backed-bond-4de4a291?mod=rss_markets_main",
+      "summary": "Shorter-term financing backed by chips could help the market adjust.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T10:30:00+00:00"
     },
     {
       "title": "姿勢正し、前見据え　死刑判決に渡辺被告―全国連続強盗「ルフィ」事件・東京地裁",
