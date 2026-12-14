@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:20:03.482040+00:00",
+  "generated_at": "2026-12-14T17:33:42.357600+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11010,9 +11010,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Putin takes aim at sanctions and Ukraine’s leadership in G20 address",
+      "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+      "summary": "Range of issues from AI regulation and cyber security to trade tensions and wars will be discussed at US president’s golf resort",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T17:20:19+00:00"
+    },
     {
       "title": "ＡＩやエネルギー供給を議論　議長国・米国、経済成長に重点―Ｇ２０サミット開幕",
       "link": "https://www.jiji.com/jc/article?k=2026121400964&g=pol&m=rss",
@@ -11030,12 +11042,28 @@
       "published": "2026-12-14T17:15:00+00:00"
     },
     {
+      "title": "Selected design of future euro banknotes",
+      "link": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+      "summary": "Article URL: https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html\nComments URL: https://news.ycombinator.com/item?id=50892901\nPoints: 10\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T16:57:57+00:00"
+    },
+    {
       "title": "Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets",
       "link": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
       "summary": "Article URL: https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/\nComments URL: https://news.ycombinator.com/item?id=50892628\nPoints: 3\n# Comments: 0",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-14T16:45:03+00:00"
+    },
+    {
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "summary": "Article URL: https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/\nComments URL: https://news.ycombinator.com/item?id=50892557\nPoints: 13\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T16:41:25+00:00"
     },
     {
       "title": "Why birth rates are falling",
