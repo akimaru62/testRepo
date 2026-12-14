@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:20:10.879596+00:00",
+  "generated_at": "2026-12-14T22:34:03.462595+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11090,9 +11090,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "The WSJ Dollar Index Rises 0.34% to 100.30",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main",
+      "summary": "The WSJ Dollar Index rose 0.3%, up two of the past three trading days.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T22:30:00+00:00"
+    },
+    {
+      "title": "Oracle says it has completed major OpenAI data centre early",
+      "link": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
+      "summary": "Database group reports better than expected revenue in the latest quarter",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T22:27:44+00:00"
+    },
     {
       "title": "戦闘機開発の推進確認　日英首脳「関係を高みに」",
       "link": "https://www.jiji.com/jc/article?k=2026121500215&g=pol&m=rss",
@@ -11154,6 +11174,14 @@
       "link": "https://toyokeizai.net/articles/-/967503?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "過去の失態は､SNSで何度も\"現在\"として再燃する時代。カジサックの泥酔騒動が2年以上経て再炎上し､謝罪の必要性が問われています。繰り返される過去への批判に､私たちはどう向き合うべきなのでしょうか。",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-14T22:00:00+00:00"
+    },
+    {
+      "title": "「どこが逆風なのか全く分からない」──なぜ、レゾナック社長はAI半導体の“減速“を心配しないのか？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/15/news011.html",
+      "summary": "AIブームを追い風に業績を伸ばすレゾナックの半導体・電子材料事業。市場の減速懸念や国内外の企業との関係など、業界の行方について、高橋秀仁社長が考えを語った。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-14T22:00:00+00:00"
     },
