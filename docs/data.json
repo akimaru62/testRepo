@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:56:11.768648+00:00",
+  "generated_at": "2026-12-14T08:12:30.188830+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10846,6 +10846,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10856,6 +10860,62 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-14T11:00:00+00:00"
+    },
+    {
+      "title": "市町村の負担軽減へ協議体　「特別市」に懸念―地制調・中間報告案",
+      "link": "https://www.jiji.com/jc/article?k=2026121400882&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T08:12:24.603502+00:00"
+    },
+    {
+      "title": "「ルフィ」渡辺被告に死刑　「前代未聞、卑劣かつ重大」―強盗致死罪で異例・東京地裁",
+      "link": "https://www.jiji.com/jc/article?k=2026121400758&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T08:12:24.603472+00:00"
+    },
+    {
+      "title": "世界都市力ランキング、東京は2位　GDP成長率など経済分野に課題",
+      "link": "https://www.asahi.com/articles/ASVDG2BWDVDGULFA024M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-14T08:12:24.225560+00:00"
+    },
+    {
+      "title": "政権揺るがした消費税、初の｢減税｣　食品は本当に7%分下がるのか",
+      "link": "https://www.asahi.com/articles/ASVDG25S8VDGUEFT00WM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-14T08:12:24.225552+00:00"
+    },
+    {
+      "title": "GMOアリーナさいたま　社会的信用失墜なら「契約解除」と埼玉知事",
+      "link": "https://www.asahi.com/articles/ASVDG25R3VDGUTNB00JM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-14T08:12:24.225542+00:00"
+    },
+    {
+      "title": "日産が新型スカイライン発表　13年以来の刷新、開発期間は半分に",
+      "link": "https://www.asahi.com/articles/ASVDG0DFBVDGULFA004M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-14T08:12:24.225510+00:00"
+    },
+    {
+      "title": "Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year",
+      "link": "https://www.wsj.com/business/rio-tinto-expects-higher-output-of-iron-ore-copper-in-2027-343bd5ec?mod=rss_markets_main",
+      "summary": "The ramp-up of a big iron-ore project in Guinea and an underground copper operation in Mongolia are set to increase production.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T08:03:00+00:00"
     },
     {
       "title": "Gold Slips on Rate-Hike Bets, With Focus on PPI Data",
