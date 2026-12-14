@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:17:41.972584+00:00",
+  "generated_at": "2026-12-14T07:44:34.961379+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10838,6 +10838,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10848,6 +10852,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-14T11:00:00+00:00"
+    },
+    {
+      "title": "Dollar Stays Firm on U.S. Rate-Rise Expectations",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main",
+      "summary": "The dollar was steady, and stayed close to the 21-month high reached last week, supported by expectations for further Fed interest-rate hikes.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T07:31:00+00:00"
+    },
+    {
+      "title": "賃金伸びない日本 労使交渉の現状",
+      "link": "https://news.yahoo.co.jp/pickup/6606217?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-14T07:30:01+00:00"
+    },
+    {
+      "title": "楽天証券漏えい 2月にも集団提訴",
+      "link": "https://news.yahoo.co.jp/pickup/6606208?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-14T07:22:47+00:00"
+    },
+    {
+      "title": "帰国のアステラス社員 心から安堵",
+      "link": "https://news.yahoo.co.jp/pickup/6606212?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-14T07:21:03+00:00"
     },
     {
       "title": "消費減税「必ず評価される」　高市首相、財源確保に自信",
@@ -10936,6 +10972,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-14T07:03:00+00:00"
+    },
+    {
+      "title": "Russian spies attacked UK energy sector this summer, says Burnham",
+      "link": "https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31?syn-25a6b1a6=1",
+      "summary": "Cyber operation linked to Russia’s FSB security service marks a rise in Moscow’s hybrid warfare campaign against Britain",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T07:00:08+00:00"
     },
     {
       "title": "社内研修の｢賞味期限｣をいかに延ばすか…新事業創出につながりにくい現状を打破するカギは受講者の欲求を刺激すること | 政治・経済・投資 | 東洋経済オンライン",
@@ -11037,6 +11081,14 @@
       "title": "Global regulators intensify scrutiny of hedge fund trading in government bonds",
       "link": "https://www.ft.com/content/00792056-c554-4dae-8ec5-12309e6fc409?syn-25a6b1a6=1",
       "summary": "Financial Stability Board presents plan to collect data on leveraged trades seen as key risk to financial system",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T06:00:10+00:00"
+    },
+    {
+      "title": "Hyperscaler valuations are not OK",
+      "link": "https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff",
+      "summary": "The depreciation illusion that suppresses big-tech’s PE ratios",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-14T06:00:10+00:00"
@@ -11147,6 +11199,14 @@
     },
     {
       "title": "The part-time lawmakers reining in AI",
+      "link": "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e?syn-25a6b1a6=1",
+      "summary": "Trump opposes robust regulation. Statehouses are stepping it up",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T05:00:10+00:00"
+    },
+    {
+      "title": "The people who really write the rules on AI",
       "link": "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e?syn-25a6b1a6=1",
       "summary": "Trump opposes robust regulation. Statehouses are stepping it up",
       "source": "Financial Times",
@@ -11544,6 +11604,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-14T00:12:54+00:00"
+    },
+    {
+      "title": "Putin ‘highly likely’ to intensify Ukraine attacks, says UK military chief",
+      "link": "https://www.ft.com/content/030c23f5-0a5e-46db-85ee-fc7304444635?syn-25a6b1a6=1",
+      "summary": "Top commander sounds alarm over rising Russian threat, including escalation of hybrid warfare against Nato countries",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T00:01:07+00:00"
     },
     {
       "title": "東大合格者に共通する《完璧主義を捨てる》思考…鉄緑会が教える､｢膨大なタスク｣の中で優先順位をつける能力 | キャリア・教育 | 東洋経済オンライン",
