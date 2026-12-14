@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:06:25.622814+00:00",
+  "generated_at": "2026-12-14T15:22:49.714148+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10974,9 +10974,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "トランプ氏、次期国連大使に娘のイヴァンカ氏を提案 本人は辞退",
+      "link": "https://www.jiji.com/jc/article?k=20261214049701a&g=afp&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T15:22:45.665433+00:00"
+    },
+    {
+      "title": "英国、エネルギー部門へのサイバー攻撃でロシア非難 制裁発表",
+      "link": "https://www.jiji.com/jc/article?k=20261214049702a&g=afp&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T15:22:45.665402+00:00"
+    },
+    {
+      "title": "Stocks Extend Tentative Rebound",
+      "link": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38?mod=rss_markets_main",
+      "summary": "Stocks kicked off the last full trading week of the year with gains, on track to build on Friday’s rebound.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T15:11:00+00:00"
+    },
     {
       "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
       "link": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
@@ -11000,6 +11028,22 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-14T14:53:00+00:00"
+    },
+    {
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "link": "https://news.ycombinator.com/item?id=50890747",
+      "summary": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models become much and much better.\nIt feels awful since I feel like there's nothing I can do about it. \nWhite collar jobs? Done. Blue collar and supposedly other \"safe\" ones? Overcrowded soon, apocalypse too since white collars won't be able to pay them and ultimately automated. \nI absolutely hate to be stuck in this dooming state but my rational side always brings it back, it's been severely affecting my mental health and motivation to do anything. It feels like nothing is worth doing anymore, aside from engaging with friends and family but that won't put food in the table long term. I've become an empty husk going to work while seeing the writing on the wall and it's terrible.\n\nComments URL: https://news.ycombinator.com/item?id=50890747\nPoints: 27\n# Comments: 35",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T14:50:12+00:00"
+    },
+    {
+      "title": "An O(N) implicit representation for the Koch Snowflake",
+      "link": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+      "summary": "Article URL: https://www.mattkeeter.com/blog/2026-11-23-snowflake/\nComments URL: https://news.ycombinator.com/item?id=50890715\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T14:47:50+00:00"
     },
     {
       "title": "U.S. Treasury Yields Lower to Start Week of Key Inflation Data",
