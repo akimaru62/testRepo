@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:48:13.193719+00:00",
+  "generated_at": "2026-12-14T20:06:31.102907+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11050,9 +11050,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Buffett’s Will Leaves Millions to Friends, Family—and a CNBC Anchor",
+      "link": "https://www.wsj.com/business/buffetts-will-leaves-millions-to-friends-familyand-a-cnbc-anchor-f26b9bc1?mod=rss_markets_main",
+      "summary": "Some of the biggest individual gifts will be given to his wife and children as well as select Berkshire colleagues.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T19:51:00+00:00"
+    },
     {
       "title": "Yen’s 160 Level May No Longer Be Line in the Sand for Intervention",
       "link": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main",
@@ -11393,6 +11405,14 @@
       "title": "Tell Congress: No ID Checks for Open Models – OSAI Defense",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "summary": "Article URL: https://osaidefense.org/campaigns/stop-the-trace-act/\nComments URL: https://news.ycombinator.com/item?id=50892409\nPoints: 34\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T16:32:17+00:00"
+    },
+    {
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "summary": "Article URL: https://osaidefense.org/campaigns/stop-the-trace-act/\nComments URL: https://news.ycombinator.com/item?id=50892409\nPoints: 172\n# Comments: 20",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-14T16:32:17+00:00"
