@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:30:57.176576+00:00",
+  "generated_at": "2026-12-14T08:50:29.249365+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10854,6 +10854,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10864,6 +10868,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-14T11:00:00+00:00"
+    },
+    {
+      "title": "関電、核燃料の搬出計画をまた修正へ　地元は不満「なし崩しになる」",
+      "link": "https://www.asahi.com/articles/ASVDG2PPZVDGPLFA001M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-14T08:50:22.649020+00:00"
+    },
+    {
+      "title": "4年生の7月から内定解禁へ 懸念は",
+      "link": "https://news.yahoo.co.jp/pickup/6606227?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-14T08:45:51+00:00"
+    },
+    {
+      "title": "European Indexes Start Busy Central Bank Rate Decision Week Mostly Higher",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-2-0-tech-stocks-advance-843d0509?mod=rss_markets_main",
+      "summary": "Europe’s main indexes were mostly in the green at open—with London’s FTSE 100 the outlier—down 0.1%, led lower by the the mining sector.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T08:35:00+00:00"
+    },
+    {
+      "title": "日産 新型スカイラインを先行公開",
+      "link": "https://news.yahoo.co.jp/pickup/6606231?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-14T08:32:01+00:00"
     },
     {
       "title": "Eurozone Bond Yields Little Changed in Directionless Trade",
@@ -11221,6 +11257,14 @@
       "title": "High Disruption WhatsApp Business API",
       "link": "https://metastatus.com/whatsapp-business-api",
       "summary": "Article URL: https://metastatus.com/whatsapp-business-api\nComments URL: https://news.ycombinator.com/item?id=50885734\nPoints: 13\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T05:34:22+00:00"
+    },
+    {
+      "title": "Disruptions on Instagram, WhatsApp, Muse – Resolved",
+      "link": "https://metastatus.com/",
+      "summary": "https://www.reuters.com/technology/metas-instagram-facebook-...\n\nComments URL: https://news.ycombinator.com/item?id=50885734\nPoints: 49\n# Comments: 33",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-14T05:34:22+00:00"
