@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:42:15.385557+00:00",
+  "generated_at": "2026-12-14T09:51:27.064863+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10870,6 +10870,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10880,6 +10888,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-14T11:00:00+00:00"
+    },
+    {
+      "title": "常陸宮さま、脳梗塞で入院　意識あり、会話可能―宮内庁",
+      "link": "https://www.jiji.com/jc/article?k=2026121400706&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T09:51:21.942543+00:00"
+    },
+    {
+      "title": "成田空港の滑走路新設の土地収用を国に申請　NAA、競争力向上狙い",
+      "link": "https://www.asahi.com/articles/ASVDG2GPWVDGUDCB007M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-14T09:51:21.637270+00:00"
+    },
+    {
+      "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
+      "link": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+      "summary": "All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-14T09:49:00+00:00"
     },
     {
       "title": "ANAの国際線燃油サーチャージ、再び過去最高水準に　7～8月以来",
@@ -11032,6 +11064,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-14T08:26:00+00:00"
+    },
+    {
+      "title": "An Update from Woolworths Group",
+      "link": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
+      "summary": "Article URL: https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html\nComments URL: https://news.ycombinator.com/item?id=50887013\nPoints: 10\n# Comments: 8",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-14T08:18:11+00:00"
     },
     {
       "title": "European Gas Prices Fall on Easing Supply Fears",
