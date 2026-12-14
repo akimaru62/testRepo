@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:27:07.906795+00:00",
+  "generated_at": "2026-12-14T09:42:15.385557+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10866,6 +10866,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10876,6 +10880,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-14T11:00:00+00:00"
+    },
+    {
+      "title": "ANAの国際線燃油サーチャージ、再び過去最高水準に　7～8月以来",
+      "link": "https://www.asahi.com/articles/ASVDG31LFVDGULFA01QM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-14T09:42:08.944475+00:00"
+    },
+    {
+      "title": "関東財務局がタマホームに報告徴求命令、火災保険金の不正請求問題で",
+      "link": "https://www.asahi.com/articles/ASVDG2VHHVDGULFA01FM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-14T09:42:08.944443+00:00"
+    },
+    {
+      "title": "Sterling Could Gain if BOE Raises Interest Rates",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main",
+      "summary": "Sterling fell to a 20-month low against the dollar. Convera said the pound could benefit if Sterling could benefit if the BOE increases rates at Thursday’s policy meeting.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T09:36:00+00:00"
+    },
+    {
+      "title": "U.S. Futures Rise Ahead of Busy Week For Central Bank Rate Decisions",
+      "link": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38?mod=rss_markets_main",
+      "summary": "Stock futures were up ahead of a busy week for central bank decisions, U.S. inflation data and some major earnings.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T09:28:00+00:00"
     },
     {
       "title": "次期防衛費、後払い３３兆円　将来圧迫を自民懸念",
@@ -10908,6 +10944,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-14T09:27:02.767326+00:00"
+    },
+    {
+      "title": "Morgan Stanley Revises Japanese Government Bond Yield Forecasts",
+      "link": "https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555?mod=rss_markets_main",
+      "summary": "Morgan Stanley lowered its forecast for Japanese government bond yields and also expects the JGB curve to flatten out to 10 years and steepen beyond it in 2027.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T09:24:00+00:00"
     },
     {
       "title": "Yen Falls to Four-Month Low Vs. Dollar",
