@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:06:42.282388+00:00",
+  "generated_at": "2026-12-14T14:23:55.340761+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10958,9 +10958,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "野党「私的訓練」で審議要求　「文民統制の重大事案」",
+      "link": "https://www.jiji.com/jc/article?k=2026121400990&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T14:23:51.129061+00:00"
+    },
+    {
+      "title": "小泉防衛相は３等陸尉の死亡公表に時間を要したことについて「隠ぺいでは全くない」と述べた",
+      "link": "https://www.jiji.com/jc/article?k=2026121401187&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T14:23:51.129002+00:00"
+    },
+    {
+      "title": "Oil Futures Pick Up on Lingering Geopolitical Risk",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-futures-edge-higher-on-likely-technical-recovery-a4a2f82e?mod=rss_markets_main",
+      "summary": "Oil futures picked up moderately from last week’s losses with Houthi attacks on Saudi Arabia and shipping risks in the Strait of Hormuz keeping some risk premium in the price.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T14:20:00+00:00"
+    },
+    {
+      "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+      "link": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main",
+      "summary": "Treasury yields turned lower in European midday trade, while the two- to 10-year yield spread remained near the two-year low reached earlier in the session.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T14:06:00+00:00"
+    },
     {
       "title": "Falsehoods programmers believe about fonts (2018)",
       "link": "https://github.com/RoelN/Font-Falsehoods",
