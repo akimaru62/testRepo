@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:08:27.684225+00:00",
+  "generated_at": "2026-12-14T09:27:07.906795+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -10862,6 +10862,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -10874,12 +10878,68 @@
       "published": "2026-12-14T11:00:00+00:00"
     },
     {
+      "title": "次期防衛費、後払い３３兆円　将来圧迫を自民懸念",
+      "link": "https://www.jiji.com/jc/article?k=2026121400940&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T09:27:03.078423+00:00"
+    },
+    {
+      "title": "米ホワイトハウスは、米中首脳会談が日本時間１６日午前７時半から行われると発表した",
+      "link": "https://www.jiji.com/jc/article?k=2026121400732&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T09:27:03.078412+00:00"
+    },
+    {
+      "title": "無所属議員４人が賛成　消費減税、みらい会派１人も",
+      "link": "https://www.jiji.com/jc/article?k=2026121400954&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-14T09:27:03.078377+00:00"
+    },
+    {
+      "title": "禍根残した消費減税法、2年後の「実質7%増税」へ課せられた宿題",
+      "link": "https://www.asahi.com/articles/ASVDG26L5VDGULFA002M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-14T09:27:02.767326+00:00"
+    },
+    {
+      "title": "Yen Falls to Four-Month Low Vs. Dollar",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main",
+      "summary": "The Japanese yen fell to a four-month low against the dollar as lofty expectations for further U.S. interest-rate increases overrode the prospect of the BOJ raising rates on Friday.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-14T09:13:00+00:00"
+    },
+    {
+      "title": "Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
+      "link": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1",
+      "summary": "Chinese president’s comments include rare acknowledgment of Beijing’s trade ‘imbalances’ with bloc",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T09:10:31+00:00"
+    },
+    {
       "title": "成田空港会社「土地収用」を申請",
       "link": "https://news.yahoo.co.jp/pickup/6606235?source=rss",
       "summary": "",
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-14T09:03:57+00:00"
+    },
+    {
+      "title": "Japan’s Takaichi pushes through controversial food tax cut",
+      "link": "https://www.ft.com/content/f7bce820-9e60-411b-8f6e-0ca9701b7d8d?syn-25a6b1a6=1",
+      "summary": "Bill aimed at easing inflationary burden on households draws concerns over how it will be funded",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T08:59:00+00:00"
     },
     {
       "title": "Dollar Likely to Remain Strong, While Commodity, EM Currencies Stay Weak",
@@ -13136,6 +13196,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-13T04:06:55.394628+00:00"
+    },
+    {
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "link": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "summary": "Article URL: https://ajaychavda.com/blog/turn-off-superpowers-frontier-models\nComments URL: https://news.ycombinator.com/item?id=50872677\nPoints: 206\n# Comments: 144",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-13T03:53:26+00:00"
     },
     {
       "title": "１１人死亡、１７００人超負傷　破壊工作情報なし―セルビア工場爆発",
