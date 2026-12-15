@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:38:00.444876+00:00",
+  "generated_at": "2026-12-15T07:48:58.193741+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11222,9 +11222,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "円下落、一時1ドル162円台　約4カ月ぶり　米利上げ観測強まる",
+      "link": "https://www.asahi.com/articles/ASVDH2DYBVDHULFA008M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-15T07:48:54.708504+00:00"
+    },
+    {
+      "title": "U.S. Treasury Yields Trade Mixed, Investors Wary of Recession Signals",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4?mod=rss_markets_main",
+      "summary": "Treasury yields struggled for direction on Tuesday as investors continued to match the inflation outlook with its economic-growth impact.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T07:42:00+00:00"
+    },
+    {
+      "title": "Bleu Bleuet 会社更生法適用申請",
+      "link": "https://news.yahoo.co.jp/pickup/6606331?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-15T07:38:06+00:00"
+    },
     {
       "title": "新潟のトキエアが民事再生法の適用を申請　就航約3年、負債93億円",
       "link": "https://www.asahi.com/articles/ASVDH1RC0VDHUOHB00FM.html?ref=rss",
@@ -11288,6 +11316,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-15T07:17:26.442694+00:00"
+    },
+    {
+      "title": "Open 486",
+      "link": "https://open486.com/",
+      "summary": "Article URL: https://open486.com/\nComments URL: https://news.ycombinator.com/item?id=50901877\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T07:16:05+00:00"
     },
     {
       "title": "AstraZeneca  to Buy Rhythm for Up to $11.2 Billion",
