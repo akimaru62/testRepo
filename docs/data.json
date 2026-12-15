@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:34:31.183458+00:00",
+  "generated_at": "2026-12-15T11:47:49.434259+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11286,6 +11286,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11360,6 +11364,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "title": "Principles of Loop Engineering",
+      "link": "https://jonathannen.com/principles-of-loop-engineering/",
+      "summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/\nComments URL: https://news.ycombinator.com/item?id=50903585\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T11:35:41+00:00"
     },
     {
       "title": "定数削減、審議入りで合意　日程未定、政治資金を先行―自立",
