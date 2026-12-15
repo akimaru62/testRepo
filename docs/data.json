@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:22:12.636832+00:00",
+  "generated_at": "2026-12-15T15:35:42.850488+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11342,6 +11342,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11394,6 +11398,14 @@
       "published": "2026-12-15T17:00:00+00:00"
     },
     {
+      "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+      "link": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
+      "summary": "Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T15:28:00+00:00"
+    },
+    {
       "title": "ファンブロンクホルスト監督が辞任　渡辺所属のフェイエノールト―欧州サッカー",
       "link": "https://www.jiji.com/jc/article?k=2026121501338&g=spo&m=rss",
       "summary": "",
@@ -11434,12 +11446,28 @@
       "published": "2026-12-15T15:22:07.435156+00:00"
     },
     {
+      "title": "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom",
+      "link": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
+      "summary": "The chip giant gave Amazon 364 days to pay for deliveries of its graphics processing units, according to a published report.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T15:22:00+00:00"
+    },
+    {
       "title": "ローソン アバター接客を大幅増へ",
       "link": "https://news.yahoo.co.jp/pickup/6606387?source=rss",
       "summary": "",
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-15T15:20:00+00:00"
+    },
+    {
+      "title": "Perplexity: The Browser in the Agent API",
+      "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api\nComments URL: https://news.ycombinator.com/item?id=50905922\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T15:13:59+00:00"
     },
     {
       "title": "How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise",
@@ -11539,6 +11567,14 @@
     },
     {
       "title": "BP pledges to cut costs and borrowing in strategy overhaul",
+      "link": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
+      "summary": "Meg O’Neill unveils ‘lasting’ performance plan at capital markets day in New York",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T13:38:04+00:00"
+    },
+    {
+      "title": "BP shrinks oil output in CEO’s strategy overhaul",
       "link": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
       "summary": "Meg O’Neill unveils ‘lasting’ performance plan at capital markets day in New York",
       "source": "Financial Times",
@@ -11987,6 +12023,14 @@
     },
     {
       "title": "Stock Market Today: Oracle Earnings Give Nasdaq a Lift",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
+      "summary": "Wholesale price pressures ease, but investors worry inflation i's still too hot for the Fed's liking",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T09:54:37+00:00"
+    },
+    {
+      "title": "Stock Market Today: Dow Slips; Oracle Shares Rally After Earnings",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
       "summary": "Wholesale price pressures ease, but investors worry inflation i's still too hot for the Fed's liking",
       "source": "WSJ マーケット",
