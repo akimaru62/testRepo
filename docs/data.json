@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:46:20.076419+00:00",
+  "generated_at": "2026-12-15T13:06:13.606419+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11302,6 +11302,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11368,6 +11372,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-15T15:00:00+00:00"
+    },
+    {
+      "title": "LME Tightens Aluminum Trading Restrictions to Ease Squeeze",
+      "link": "https://www.wsj.com/finance/commodities-futures/lme-tightens-aluminum-trading-restrictions-to-ease-squeeze-9f07dffc?mod=rss_markets_main",
+      "summary": "The London Metal Exchange—the world’s oldest and largest marketplace for industrial metals—has tightened trading restrictions in an effort to ease a historic supply squeeze and maintain orderly trading.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T13:04:00+00:00"
+    },
+    {
+      "title": "Brent Expected to Remain Near Current Levels by End-2027: BofA Survey",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-treads-water-as-supply-expectations-vie-with-war-risk-ce2c8c28?mod=rss_markets_main",
+      "summary": "Oil edged lower. Investors forecast Brent oil prices to end 2027 only slightly below current levels, Bank of America said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T12:48:00+00:00"
     },
     {
       "title": "3COINS新作ボードゲーム発売中止",
