@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:05:05.480805+00:00",
+  "generated_at": "2026-12-15T19:18:01.200087+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11402,9 +11402,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Gold Futures Gain as Yields, U.S. Dollar Slip",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-edges-higher-despite-dollar-pressure-7923f411?mod=rss_markets_main",
+      "summary": "Gold futures snapped a three-session losing streak as yields and the dollar eased following U.S. producer price inflation data.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T19:06:00+00:00"
+    },
     {
       "title": "高市首相、習主席と立ち話　Ｇ２０討議開始前に１分半",
       "link": "https://www.jiji.com/jc/article?k=2026121600067&g=pol&m=rss",
@@ -11412,6 +11424,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-15T19:05:01.691537+00:00"
+    },
+    {
+      "title": "LA Lakers’ cable-TV brawl mixes sport with high drama",
+      "link": "https://www.ft.com/content/d416e7fc-2f2e-4ec0-b7d1-2f726cb066a6?syn-25a6b1a6=1",
+      "summary": "Charter Communications, under pressure from mobile video and streaming services, threatens to pull plug on broadcast deal",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T18:39:10+00:00"
     },
     {
       "title": "Ask HN: Are you using your co-workers vibecoded tools?",
@@ -12265,6 +12285,14 @@
       "title": "US bank stocks slide as high rates and cyber risks threaten ‘Goldilocks’ era",
       "link": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1",
       "summary": "Leading benchmark of US lenders slides 22% since August peak as concerns grow that rising borrowing costs will cool economy",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T11:00:07+00:00"
+    },
+    {
+      "title": "BlackRock-backed US utility seeks 18% rate rise after price freeze expires",
+      "link": "https://www.ft.com/content/86456843-6a53-4517-b295-d653ebf0b906?syn-25a6b1a6=1",
+      "summary": "Minnesota Power filed request day after expiry of moratorium imposed as a condition of its $6.2bn takeover",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-15T11:00:07+00:00"
