@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:39:41.968240+00:00",
+  "generated_at": "2026-12-15T04:50:38.841664+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11182,9 +11182,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Yen Edges Higher Against Dollar as Intervention Risks Loom",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
+      "summary": "The yen strengthened slightly against the dollar amid risks of FX intervention by Japanese authorities.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T04:38:00+00:00"
+    },
     {
       "title": "ふるさと納税手数料、３％に　３年間で段階的引き下げ―政府・与党",
       "link": "https://www.jiji.com/jc/article?k=2026121500572&g=pol&m=rss",
@@ -11224,6 +11236,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-15T04:15:18+00:00"
+    },
+    {
+      "title": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合を開催（令和8年12月15日）",
+      "link": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261214223437.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-15T04:00:00+00:00"
     },
     {
       "title": "流動性供給(第467回)入札結果",
@@ -11456,6 +11476,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-15T01:24:28.787591+00:00"
+    },
+    {
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "link": "https://nu-mcp.nubank.com.br/?lang=en",
+      "summary": "Article URL: https://nu-mcp.nubank.com.br/?lang=en\nComments URL: https://news.ycombinator.com/item?id=50899739\nPoints: 12\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T01:24:02+00:00"
     },
     {
       "title": "Gold Edges Higher Despite Dollar Pressure",
