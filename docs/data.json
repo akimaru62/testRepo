@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:05:59.218879+00:00",
+  "generated_at": "2026-12-15T11:20:31.149478+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11278,6 +11278,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11352,6 +11356,54 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "title": "副大統領弾劾、１７日評決　フィリピン、全土で厳戒",
+      "link": "https://www.jiji.com/jc/article?k=2026121501155&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T11:20:26.042668+00:00"
+    },
+    {
+      "title": "原潜導入「検討し結論」明記へ　新型潜水艦に１．３兆円―安保３文書",
+      "link": "https://www.jiji.com/jc/article?k=2026121501162&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T11:20:26.042616+00:00"
+    },
+    {
+      "title": "消費減税の財源候補3千億円確保へ　政府・与党、税優遇の縮小調整",
+      "link": "https://www.asahi.com/articles/ASVDH3GQTVDHULFA01SM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-15T11:20:25.700116+00:00"
+    },
+    {
+      "title": "日本製紙が旭川で新聞用紙を代替生産　熊本地震の被災で4年半ぶり",
+      "link": "https://www.asahi.com/articles/ASVDH3K1KVDHULFA015M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-15T11:20:25.700085+00:00"
+    },
+    {
+      "title": "Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
+      "link": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+      "summary": "Tesla’s stock got a boost in premarket trading on Tuesday after a European Union vote to allow assisted driving on the Continent.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T11:17:00+00:00"
+    },
+    {
+      "title": "Winning streak for US banks fades as threats to lenders’ profits mount",
+      "link": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1",
+      "summary": "KBW Bank Index slides 22% since August peak as fears rise over higher interest rates and cyber risks",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T11:00:07+00:00"
     },
     {
       "title": "ユーロ新紙幣デザイン「川と鳥」",
