@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:22:20.203588+00:00",
+  "generated_at": "2026-12-15T10:35:27.321006+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11266,6 +11266,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11342,6 +11346,30 @@
       "published": "2026-12-15T12:00:00+00:00"
     },
     {
+      "title": "かすんだ支援金の理想「ここまで対象広げなければ」悔やむ自民幹部",
+      "link": "https://www.asahi.com/articles/ASVDH35C1VDHULFA007M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-15T10:35:23.553016+00:00"
+    },
+    {
+      "title": "Risky Loans to Software Companies Are Getting Battered",
+      "link": "https://www.wsj.com/finance/investing/risky-loans-to-software-companies-are-getting-battered-7298fdf0?mod=rss_markets_main",
+      "summary": "Write-downs on IT company debt hit a six-year high as AI tools proliferate.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T10:30:00+00:00"
+    },
+    {
+      "title": "Oracle Sits on an AI Knife-Edge",
+      "link": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc?mod=rss_markets_main",
+      "summary": "The period between now and when Oracle starts generating cash from its AI-computing business looks more uncertain than it did several months ago.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T10:30:00+00:00"
+    },
+    {
       "title": "安保３文書改定は「狂気」　中国国防省",
       "link": "https://www.jiji.com/jc/article?k=2026121501084&g=int&m=rss",
       "summary": "",
@@ -11388,6 +11416,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-15T10:15:00+00:00"
+    },
+    {
+      "title": "【2027年予算どうなる？】利上げと積極財政は矛盾？／円安は副作用？／リフレ政策は終了／消費減税でも財源確保できる？／防衛予算､大丈夫？／最悪シナリオはAIバブル？／国債残高が膨らんでも問題ない？ | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967696?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "リフレ政策は金利上昇や円安、積極財政の議論にどうつながっていたのか。これまでの経緯を振り返り、2027年予算や今後の論点を整理する。日銀の金融政策や17分野投資、防衛予算・消費減税の財源は今後どうな…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-15T10:00:00+00:00"
     },
     {
       "title": "Stock Market Today: Oracle Earnings Give Stock Futures a Lift",
