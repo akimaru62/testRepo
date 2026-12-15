@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:25:03.643473+00:00",
+  "generated_at": "2026-12-15T03:40:31.858271+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11162,9 +11162,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "流動性供給(第467回)入札結果",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261215.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-15T03:35:00+00:00"
+    },
     {
       "title": "「行政上の課題でもあるのでは」　３等陸尉死亡、報告巡り小泉防衛相",
       "link": "https://www.jiji.com/jc/article?k=2026121500544&g=soc&m=rss",
@@ -11647,6 +11659,14 @@
     },
     {
       "title": "Leaders arrive at Trump’s Mar-a-Lago resort for dinner",
+      "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+      "summary": "UK PM warns world ‘possibly weeks away’ from dangerous AI incident",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-14T23:05:51+00:00"
+    },
+    {
+      "title": "Trump hosts G20 leaders at Mar-a-Lago banquet",
       "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
       "summary": "UK PM warns world ‘possibly weeks away’ from dangerous AI incident",
       "source": "Financial Times",
