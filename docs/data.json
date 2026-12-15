@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:52:09.440274+00:00",
+  "generated_at": "2026-12-15T09:06:44.749011+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11242,6 +11242,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11318,6 +11322,30 @@
       "published": "2026-12-15T12:00:00+00:00"
     },
     {
+      "title": "非核三原則「堅持」に維新異論　与党、原潜導入でも温度差",
+      "link": "https://www.jiji.com/jc/article?k=2026121500920&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T09:06:38.014314+00:00"
+    },
+    {
+      "title": "円下落、一時1ドル162円台　約4カ月半ぶり　米利上げ観測強まる",
+      "link": "https://www.asahi.com/articles/ASVDH2DYBVDHULFA008M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-15T09:06:37.663136+00:00"
+    },
+    {
+      "title": "データセンターに大量の重油保管　建設予定地住民らが国に規制を要請",
+      "link": "https://www.asahi.com/articles/ASVDH2H9VVDHOXIE00YM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-15T09:06:37.663107+00:00"
+    },
+    {
       "title": "大量の重油保管「規制を」　データセンター建設予定地住民が国に要請",
       "link": "https://www.asahi.com/articles/ASVDH2H9VVDHOXIE00YM.html?ref=rss",
       "summary": "",
@@ -11340,6 +11368,22 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-15T08:52:03.675878+00:00"
+    },
+    {
+      "title": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
+      "link": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories",
+      "summary": "This fund manager will avoid sectors whose revenues are determined by externalities — and bet against the stocks his firm has researched on the long side.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T08:51:00+00:00"
+    },
+    {
+      "title": "European Gas Prices Down 10% on Week Amid Ample LNG Supplies",
+      "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-down-10-on-week-amid-ample-lng-supplies-096f30cd?mod=rss_markets_main",
+      "summary": "European natural-gas prices rose but were on track for a steep weekly loss. Treaders were increasingly confident that ample LNG supplies from the U.S. and other regions will offset low storage levels this winter.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T08:50:00+00:00"
     },
     {
       "title": "ルネサス SHARP亀山第2工場買収",
@@ -11380,6 +11424,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-15T08:38:00+00:00"
+    },
+    {
+      "title": "Beal's Conjecture Solved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50902382\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T08:37:12+00:00"
     },
     {
       "title": "Gold Rises Ahead of U.S. Inflation Data",
