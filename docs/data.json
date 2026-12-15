@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:22:27.842562+00:00",
+  "generated_at": "2026-12-15T13:35:47.740863+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11310,6 +11310,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11402,12 +11406,28 @@
       "published": "2026-12-15T13:22:22.676654+00:00"
     },
     {
+      "title": "Trump to meet Xi at G20 in Miami",
+      "link": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af",
+      "summary": "Dinner will be the fourth meeting between the two presidents this year",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T13:19:15+00:00"
+    },
+    {
       "title": "12月は卵1パック314円 最高値更新",
       "link": "https://news.yahoo.co.jp/pickup/6606372?source=rss",
       "summary": "",
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-15T13:14:55+00:00"
+    },
+    {
+      "title": "BP pledges to cut costs and borrowing under strategy overhaul",
+      "link": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
+      "summary": "Meg O’Neill unveils ‘lasting’ performance plan at capital markets day in New York",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T13:07:39+00:00"
     },
     {
       "title": "LME Tightens Aluminum Trading Restrictions to Ease Squeeze",
@@ -11632,6 +11652,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-15T11:17:00+00:00"
+    },
+    {
+      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+      "link": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/\nComments URL: https://news.ycombinator.com/item?id=50903429\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T11:12:29+00:00"
     },
     {
       "title": "Winning streak for US banks fades as threats to lenders’ profits mount",
