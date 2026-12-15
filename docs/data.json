@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:25:35.220746+00:00",
+  "generated_at": "2026-12-15T18:40:58.760153+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11390,6 +11390,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12293,6 +12297,14 @@
       "title": "Oracle Sits on an AI Knife-Edge",
       "link": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc?mod=rss_markets_main",
       "summary": "The period between now and when Oracle starts generating cash from its AI-computing business looks more uncertain than it did several months ago.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T10:30:00+00:00"
+    },
+    {
+      "title": "The Pros and Cons of Claiming Social Security Earlier",
+      "link": "https://www.wsj.com/personal-finance/retirement/the-pros-and-cons-of-claiming-social-security-earlier-5f9f6a12?mod=rss_markets_main",
+      "summary": "Many financial advisers have long recommended holding off on withdrawing benefits, but some are pointing to the advantages of earlier claims.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-15T10:30:00+00:00"
