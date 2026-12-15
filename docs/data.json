@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:06:17.677923+00:00",
+  "generated_at": "2026-12-15T14:22:54.029414+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11322,6 +11322,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11390,6 +11394,14 @@
       "published": "2026-12-15T15:00:00+00:00"
     },
     {
+      "title": "U.S. Natural Gas Futures Edge Down in Early Trading",
+      "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-down-10-on-week-amid-ample-lng-supplies-096f30cd?mod=rss_markets_main",
+      "summary": "U.S. natural gas futures were treading water with support from winter weather offset by ample storage levels.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T14:19:00+00:00"
+    },
+    {
       "title": "BP pledges to cut costs and borrowing in strategy overhaul",
       "link": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
       "summary": "Meg O’Neill unveils ‘lasting’ performance plan at capital markets day in New York",
@@ -11401,6 +11413,14 @@
       "title": "Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better",
       "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
       "summary": "Producer price index points to persistent price pressures",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T13:35:00+00:00"
+    },
+    {
+      "title": "AI boom adds to stubborn U.S. inflation, wholesale price report shows",
+      "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+      "summary": "Wholesale costs fell in November thanks to cheaper oil, but price pressures in the guts of the economy signaled the persistence of elevated  inflation, especially in equipment tied to artificial intelligence",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-15T13:35:00+00:00"
