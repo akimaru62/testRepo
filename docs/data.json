@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:06:10.368880+00:00",
+  "generated_at": "2026-12-15T10:22:20.203588+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11262,6 +11262,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11336,6 +11340,54 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "title": "安保３文書改定は「狂気」　中国国防省",
+      "link": "https://www.jiji.com/jc/article?k=2026121501084&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T10:22:16.299049+00:00"
+    },
+    {
+      "title": "参院政治改革委、１６日から審議　定数削減法案は日程決まらず",
+      "link": "https://www.jiji.com/jc/article?k=2026121501096&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T10:22:16.299025+00:00"
+    },
+    {
+      "title": "コーセー、肌診断利用者の顔画像2958人分が流出　不正アクセスで",
+      "link": "https://www.asahi.com/articles/ASVDH32RKVDHULFA01RM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-15T10:22:15.996755+00:00"
+    },
+    {
+      "title": "大規模DC事業者公募を一時停止　茨城県つくば市、住民の声踏まえ",
+      "link": "https://www.asahi.com/articles/ASVDH1TK9VDHUJHB003M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-15T10:22:15.996724+00:00"
+    },
+    {
+      "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+      "link": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
+      "summary": "The year hasn’t even ended and the first of the big Wall Street investment banks’ S&amp;P 500 target prices for 2027 are starting to buckle already.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T10:16:00+00:00"
+    },
+    {
+      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "summary": "“My career was in finance, so I am savvier than many about money.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T10:15:00+00:00"
     },
     {
       "title": "Stock Market Today: Oracle Earnings Give Stock Futures a Lift",
