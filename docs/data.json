@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:37:50.251104+00:00",
+  "generated_at": "2026-12-15T01:50:49.303088+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11134,6 +11134,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11272,6 +11276,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-15T00:47:00+00:00"
+    },
+    {
+      "title": "Vaught's Conjecture Is False",
+      "link": "https://hexagonmath.org/2612.01919v1",
+      "summary": "Article URL: https://hexagonmath.org/2612.01919v1\nComments URL: https://news.ycombinator.com/item?id=50899414\nPoints: 9\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T00:42:17+00:00"
     },
     {
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
