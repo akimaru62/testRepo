@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:33:46.908887+00:00",
+  "generated_at": "2026-12-15T19:47:57.027924+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11410,6 +11410,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11436,6 +11440,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-15T19:23:00+00:00"
+    },
+    {
+      "title": "OpenPilot 1.0",
+      "link": "https://blog.comma.ai/openpilot1.0/",
+      "summary": "Article URL: https://blog.comma.ai/openpilot1.0/\nComments URL: https://news.ycombinator.com/item?id=50909348\nPoints: 39\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T19:14:36+00:00"
     },
     {
       "title": "Gold Futures Gain as Yields, U.S. Dollar Slip",
@@ -11468,6 +11480,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-15T18:39:10+00:00"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\nComments URL: https://news.ycombinator.com/item?id=50908817\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T18:36:08+00:00"
     },
     {
       "title": "Ask HN: Are you using your co-workers vibecoded tools?",
@@ -12481,6 +12501,14 @@
       "title": "Stock Market Today: Dow Slips; Oracle Shares Rally After Earnings",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
       "summary": "Wholesale price pressures ease, but investors worry inflation i's still too hot for the Fed's liking",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T09:54:37+00:00"
+    },
+    {
+      "title": "Stock Market Today: Dow Drifts Into Red for Year; Oracle Shares Rally",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
+      "summary": "Wholesale price pressures ease, but investors worry inflation's still too hot for the Fed's liking",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-15T09:54:37+00:00"
