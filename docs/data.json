@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:36:27.069641+00:00",
+  "generated_at": "2026-12-15T14:48:14.736201+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11330,6 +11330,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11396,6 +11400,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-15T15:00:00+00:00"
+    },
+    {
+      "title": "森永製菓 おっとっとなど値上げへ",
+      "link": "https://news.yahoo.co.jp/pickup/6606383?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-15T14:45:46+00:00"
+    },
+    {
+      "title": "Oil Futures Back in the Red on Oversupply Concerns",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-treads-water-as-supply-expectations-vie-with-war-risk-ce2c8c28?mod=rss_markets_main",
+      "summary": "Oil futures resumed their downward track following yesterday’s half-hearted attempt at a rebound.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T14:42:00+00:00"
+    },
+    {
+      "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+      "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+      "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T14:38:00+00:00"
     },
     {
       "title": "Euro Could Fall Below $1.07 if Dollar Rises Further",
