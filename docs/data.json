@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:47:57.258646+00:00",
+  "generated_at": "2026-12-15T14:06:17.677923+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11318,6 +11318,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11813,6 +11817,14 @@
       "title": "Stock Market Today: Oracle Earnings Give Stock Futures a Lift",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
       "summary": "Results reassured on AI compute demand from Big Tech",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T09:54:37+00:00"
+    },
+    {
+      "title": "Stock Market Today: Oracle Earnings Give Tech Stocks a Lift",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
+      "summary": "Stock futures pare gains after wholesale inflation eases, but remains hot",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-15T09:54:37+00:00"
