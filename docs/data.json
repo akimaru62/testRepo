@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:06:47.797996+00:00",
+  "generated_at": "2026-12-15T16:23:45.066710+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11354,6 +11354,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11406,6 +11410,38 @@
       "published": "2026-12-15T17:00:00+00:00"
     },
     {
+      "title": "ＩＣＣにサハロフ賞授与　自由剥奪「傍観しない」―欧州議会",
+      "link": "https://www.jiji.com/jc/article?k=2026121500817&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T16:23:40.186033+00:00"
+    },
+    {
+      "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+      "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+      "summary": "The final tally of his estate reads much like his investment decisions.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T16:16:00+00:00"
+    },
+    {
+      "title": "Trump-Xi bonhomie conceals deep US-China tensions",
+      "link": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
+      "summary": "Historic four meetings in 12 months produce plenty of pomp but little substance",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T16:04:23+00:00"
+    },
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "link": "https://github.com/lostfnm/hotd0g",
+      "summary": "Article URL: https://github.com/lostfnm/hotd0g\nComments URL: https://news.ycombinator.com/item?id=50906571\nPoints: 88\n# Comments: 11",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T16:03:32+00:00"
+    },
+    {
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
       "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
       "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nThe post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
@@ -11428,6 +11464,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-15T15:47:00+00:00"
+    },
+    {
+      "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+      "link": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+      "summary": "Article URL: https://twitter.com/ProtonVPN/status/2132843995231666445\nComments URL: https://news.ycombinator.com/item?id=50906352\nPoints: 10\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T15:46:38+00:00"
     },
     {
       "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
