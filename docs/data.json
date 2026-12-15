@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:08:36.753983+00:00",
+  "generated_at": "2026-12-15T12:28:28.954033+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11294,6 +11294,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11360,6 +11364,46 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-15T15:00:00+00:00"
+    },
+    {
+      "title": "蓮池透さん死去、７１歳　薫さん兄、元拉致家族会事務局長",
+      "link": "https://www.jiji.com/jc/article?k=2026121501202&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T12:28:25.167003+00:00"
+    },
+    {
+      "title": "東大出身議員が「赤門会」　国会",
+      "link": "https://www.jiji.com/jc/article?k=2026121501177&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T12:28:25.166991+00:00"
+    },
+    {
+      "title": "安保３文書「機動的に見直し」　与党の「拙速」懸念踏まえ",
+      "link": "https://www.jiji.com/jc/article?k=2026121501223&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T12:28:25.166975+00:00"
+    },
+    {
+      "title": "３等陸尉が私的訓練で死亡した事件で、小泉防衛相は「シビリアンコントロール上、課題があったのかもしれない」と述べた。",
+      "link": "https://www.jiji.com/jc/article?k=2026121500487&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T12:28:25.166935+00:00"
+    },
+    {
+      "title": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom",
+      "link": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
+      "summary": "The chip giant gave Amazon 364 days to pay for deliveries of its graphics processing units, according to a published report.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T12:18:00+00:00"
     },
     {
       "title": "民事再生申請のトキエア社長「経営能力が欠けていた」　当面は続投",
