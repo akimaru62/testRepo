@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:22:54.029414+00:00",
+  "generated_at": "2026-12-15T14:36:27.069641+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11326,6 +11326,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11392,6 +11396,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-15T15:00:00+00:00"
+    },
+    {
+      "title": "Euro Could Fall Below $1.07 if Dollar Rises Further",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
+      "summary": "The euro was steady against the dollar but it could be at risk of falling below $1.0700.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T14:22:00+00:00"
     },
     {
       "title": "U.S. Natural Gas Futures Edge Down in Early Trading",
@@ -11845,6 +11857,14 @@
       "title": "Stock Market Today: Oracle Earnings Give Tech Stocks a Lift",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
       "summary": "Stock futures pare gains after wholesale inflation eases, but remains hot",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T09:54:37+00:00"
+    },
+    {
+      "title": "Stock Market Today: Oracle Earnings Give Nasdaq a Lift",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
+      "summary": "Wholesale price pressures ease, but investors worry inflation i's still too hot for the Fed's liking",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-15T09:54:37+00:00"
