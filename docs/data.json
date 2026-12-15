@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:06:44.749011+00:00",
+  "generated_at": "2026-12-15T09:23:41.674775+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11246,6 +11246,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11320,6 +11324,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "title": "トランプ氏、高市氏に執務室を案内　予定外、同行筋「特別な関係」強調",
+      "link": "https://www.jiji.com/jc/article?k=2026121500388&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T09:23:38.022407+00:00"
+    },
+    {
+      "title": "「ルフィ」渡辺被告、控訴へ　広域強盗、死刑判決に不服",
+      "link": "https://www.jiji.com/jc/article?k=2026121500998&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T09:23:38.022388+00:00"
+    },
+    {
+      "title": "自衛隊私的訓練の詳細について、陸幕長は防衛相に対し、報道後に報告したと明らかにした",
+      "link": "https://www.jiji.com/jc/article?k=2026121501009&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T09:23:38.022353+00:00"
     },
     {
       "title": "非核三原則「堅持」に維新異論　与党、原潜導入でも温度差",
