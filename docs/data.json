@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:35:47.740863+00:00",
+  "generated_at": "2026-12-15T13:47:57.258646+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11314,6 +11314,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11382,6 +11386,22 @@
       "published": "2026-12-15T15:00:00+00:00"
     },
     {
+      "title": "BP pledges to cut costs and borrowing in strategy overhaul",
+      "link": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
+      "summary": "Meg O’Neill unveils ‘lasting’ performance plan at capital markets day in New York",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T13:38:04+00:00"
+    },
+    {
+      "title": "Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better",
+      "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+      "summary": "Producer price index points to persistent price pressures",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T13:35:00+00:00"
+    },
+    {
       "title": "自民歴史的大勝が国内１位　時事通信社が選ぶ２６年十大ニュース【国内】",
       "link": "https://www.jiji.com/jc/article?k=2026121500791&g=soc&m=rss",
       "summary": "",
@@ -11412,6 +11432,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-15T13:19:15+00:00"
+    },
+    {
+      "title": "REO reveals three different trucks under $29,000",
+      "link": "https://reotrucks.com/#lineup",
+      "summary": "Article URL: https://reotrucks.com/#lineup\nComments URL: https://news.ycombinator.com/item?id=50904434\nPoints: 17\n# Comments: 20",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T13:15:48+00:00"
     },
     {
       "title": "12月は卵1パック314円 最高値更新",
