@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:48:59.788041+00:00",
+  "generated_at": "2026-12-15T10:06:10.368880+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11258,6 +11258,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11334,12 +11338,28 @@
       "published": "2026-12-15T12:00:00+00:00"
     },
     {
+      "title": "Stock Market Today: Oracle Earnings Give Stock Futures a Lift",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
+      "summary": "Results reassured on AI compute demand from Big Tech",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T09:54:37+00:00"
+    },
+    {
       "title": "U.S. Futures Rise Ahead of Inflation Data",
       "link": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
       "summary": "Nasdaq futures were up after closing the prior session lower on continued AI trade fears, and as investors look ahead to U.S. inflation data later Tuesday.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-15T09:48:00+00:00"
+    },
+    {
+      "title": "楽天証券｢見舞金2000円｣に広がる強い不満…GMOより無難に見えた記者会見の裏で進む《集団訴訟9.7万人超》の深刻度 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967616?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "大規模な情報漏洩問題を受けて､楽天証券が行なった記者会見や対応方針に対し､多くの批判が集まっています。｢楽天経済圏｣全体への信頼低下も懸念される中､企業が果たすべき責任や今後の再発防止策とは何でしょ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-15T09:40:00+00:00"
     },
     {
       "title": "サイバー対策、官民連携会議「企業全体で取り組むカルチャー」訴え",
