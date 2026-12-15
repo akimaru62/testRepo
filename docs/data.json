@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:04:28.953684+00:00",
+  "generated_at": "2026-12-15T17:19:28.360126+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11370,9 +11370,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "高市首相、習主席と立ち話",
+      "link": "https://www.jiji.com/jc/article?k=2026121600067&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T17:19:23.583474+00:00"
+    },
+    {
+      "title": "BOJ Looks Unlikely to Intervene to Support Yen",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
+      "summary": "The Bank of Japan may find it difficult to justify a currency intervention even as the yen weakened against the dollar to its lowest level in more than four months, XM said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T17:06:00+00:00"
+    },
     {
       "title": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/20261215/20261215.html",
@@ -11420,6 +11440,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-15T17:00:00+00:00"
+    },
+    {
+      "title": "BP to shrink oil output in chief Meg O’Neill’s strategy overhaul",
+      "link": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
+      "summary": "CEO lays out plans for restoring investor confidence in UK oil major",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T16:54:25+00:00"
     },
     {
       "title": "Amazon is stealing your voice",
