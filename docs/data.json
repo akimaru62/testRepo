@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:19:28.360126+00:00",
+  "generated_at": "2026-12-15T17:34:04.551944+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11374,6 +11374,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11450,6 +11454,22 @@
       "published": "2026-12-15T16:54:25+00:00"
     },
     {
+      "title": "Sprites 2",
+      "link": "https://docs.fly.io/sprites/sprites-2/overview",
+      "summary": "Article URL: https://docs.fly.io/sprites/sprites-2/overview\nComments URL: https://news.ycombinator.com/item?id=50906969\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T16:32:53+00:00"
+    },
+    {
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "summary": "Article URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes\nComments URL: https://news.ycombinator.com/item?id=50906936\nPoints: 21\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T16:30:49+00:00"
+    },
+    {
       "title": "Amazon is stealing your voice",
       "link": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
       "summary": "Article URL: https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/\nComments URL: https://news.ycombinator.com/item?id=50906896\nPoints: 4\n# Comments: 0",
@@ -11472,6 +11492,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-15T16:23:40.186033+00:00"
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "summary": "Article URL: https://jo3-l.dev/posts/chonky-sdk/\nComments URL: https://news.ycombinator.com/item?id=50906767\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T16:19:24+00:00"
     },
     {
       "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
@@ -11698,6 +11726,14 @@
       "published": "2026-12-15T14:53:59+00:00"
     },
     {
+      "title": "Go Contributions in the LLM Era",
+      "link": "https://go.dev/blog/llm-era",
+      "summary": "Article URL: https://go.dev/blog/llm-era\nComments URL: https://news.ycombinator.com/item?id=50905666\nPoints: 20\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T14:53:47+00:00"
+    },
+    {
       "title": "U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data",
       "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4?mod=rss_markets_main",
       "summary": "The two-year Treasury yield remained  flat while the 10-year yield was higher after mixed U.S. economic data. European government bond yields mostly fell.",
@@ -11811,6 +11847,14 @@
     },
     {
       "title": "Trump says he will discuss AI ‘guardrails’ with China’s Xi",
+      "link": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
+      "summary": "US president signals readiness to impose ‘some regulation’ on artificial intelligence industry in remarks at G20 summit",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T13:19:15+00:00"
+    },
+    {
+      "title": "G20: Trump says he will discuss AI ‘guardrails’ with China’s Xi",
       "link": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
       "summary": "US president signals readiness to impose ‘some regulation’ on artificial intelligence industry in remarks at G20 summit",
       "source": "Financial Times",
