@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:47:49.434259+00:00",
+  "generated_at": "2026-12-15T12:08:36.753983+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11290,6 +11290,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11358,12 +11362,36 @@
       "published": "2026-12-15T15:00:00+00:00"
     },
     {
+      "title": "民事再生申請のトキエア社長「経営能力が欠けていた」　当面は続投",
+      "link": "https://www.asahi.com/articles/ASVDH3V66VDHUOHB00GM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-15T12:08:31.572249+00:00"
+    },
+    {
+      "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+      "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+      "summary": "The drug company expects lower-than-expected sales next year as it grapples with top-selling therapies losing patent protection.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T12:02:00+00:00"
+    },
+    {
       "title": "令和８年犯収法改正に係る規則（案）に対するパブリックコメントの実施について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/sonota/20261215/20261215.html",
       "summary": "",
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "title": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
+      "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
+      "summary": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half.  If the Fed isn’t, this could spell trouble.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T11:53:00+00:00"
     },
     {
       "title": "Principles of Loop Engineering",
