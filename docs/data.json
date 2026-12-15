@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:24:46.909836+00:00",
+  "generated_at": "2026-12-15T04:39:41.968240+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11178,6 +11178,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11212,6 +11216,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-15T04:24:42.276179+00:00"
+    },
+    {
+      "title": "China’s economic activity falters in November",
+      "link": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
+      "summary": "Slowing industrial growth and worsening investment slump point to signs of strain in export-led model",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T04:15:18+00:00"
     },
     {
       "title": "流動性供給(第467回)入札結果",
@@ -12675,6 +12687,14 @@
       "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
       "source": "MarketWatch",
       "category": "海外金融",
+      "published": "2026-12-14T17:00:00+00:00"
+    },
+    {
+      "title": "The path from AI spend to AI value runs through your infrastructure",
+      "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+      "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment.\nThe post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog.",
+      "source": "Azure ブログ",
+      "category": "テクノロジー",
       "published": "2026-12-14T17:00:00+00:00"
     },
     {
