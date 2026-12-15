@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:47:59.930592+00:00",
+  "generated_at": "2026-12-15T16:06:47.797996+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11350,6 +11350,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11402,12 +11406,44 @@
       "published": "2026-12-15T17:00:00+00:00"
     },
     {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nThe post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "category": "開発者向け",
+      "published": "2026-12-15T16:00:00+00:00"
+    },
+    {
+      "title": "The Wild Bets Feeding the Stock-Market Frenzy",
+      "link": "https://www.wsj.com/finance/investing/the-wild-bets-feeding-the-stock-market-frenzy-96c0685c?mod=rss_markets_main",
+      "summary": "Plus, remembering Warren Buffett, and a Ponzi schemer goes to prison",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T16:00:00+00:00"
+    },
+    {
+      "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+      "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+      "summary": "Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T15:47:00+00:00"
+    },
+    {
       "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
       "link": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
       "summary": "Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-15T15:28:00+00:00"
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "link": "https://news.ycombinator.com/item?id=50906074",
+      "summary": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information\n\nComments URL: https://news.ycombinator.com/item?id=50906074\nPoints: 18\n# Comments: 12",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T15:26:14+00:00"
     },
     {
       "title": "ファンブロンクホルスト監督が辞任　渡辺所属のフェイエノールト―欧州サッカー",
@@ -11520,6 +11556,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-15T14:57:19+00:00"
+    },
+    {
+      "title": "This Weight Does Not Spark Joy",
+      "link": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "summary": "Article URL: https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/\nComments URL: https://news.ycombinator.com/item?id=50905672\nPoints: 14\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T14:54:02+00:00"
     },
     {
       "title": "U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data",
