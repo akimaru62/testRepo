@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:47:52.100476+00:00",
+  "generated_at": "2026-12-15T23:05:44.280850+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11462,9 +11462,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "502 Server Error: Bad Gateway for url: https://hnrss.org/frontpage"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "｢来年は昇進！｣｢資格取得！｣と意気込み\"人生の質を下げる40代\"の致命的な盲点､まず確認したい《目標の正しい立て方》 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966959?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "年末年始は自分を見つめ直し､新たな目標を描く貴重な時間でもあります。しかし､ただ短期的なタスクを設定して闇雲に頑張るだけでは､\"人生のクオリティー\"が下がりかねないと筆者は言います。効果的な目標設定…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-15T23:00:00+00:00"
+    },
+    {
+      "title": "Warren Buffett’s will: Radical transparency or TMI?",
+      "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+      "summary": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T22:48:00+00:00"
+    },
+    {
+      "title": "朝ドラ《ブラッサム》人妻だった宇野千代が｢2年以下の懲役｣のリスクを冒してまで走った《禁断の恋》 | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967137?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "朝ドラ｢ブラッサム｣では葉野珠と西尾一路の禁断の恋が描かれました。西尾のモデルとなった尾崎士郎との出会いはどのようなものだったのでしょうか？",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-15T22:45:00+00:00"
+    },
     {
       "title": "Opinion | Time to Grab Putin’s Assets",
       "link": "https://www.wsj.com/opinion/russian-assets-europe-vladimir-putin-g-20-f835fb54?mod=rss_markets_main",
@@ -12757,6 +12789,14 @@
       "title": "G20: Trump holds press conference",
       "link": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
       "summary": "US president signals readiness to impose ‘some regulation’ on artificial intelligence industry in remarks at G20 summit",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T13:19:15+00:00"
+    },
+    {
+      "title": "G20: Trump says Zelenskyy should resign to secure peace in Ukraine",
+      "link": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
+      "summary": "US president set to discuss AI guardrails with Xi Jinping as summit concludes",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-15T13:19:15+00:00"
