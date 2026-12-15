@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:23:41.674775+00:00",
+  "generated_at": "2026-12-15T09:38:00.465160+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11250,6 +11250,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11324,6 +11328,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "title": "サイバー対策、官民連携会議「企業全体で取り組むカルチャー」訴え",
+      "link": "https://www.asahi.com/articles/ASVDH32CQVDHULFA01GM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-15T09:37:56.299199+00:00"
+    },
+    {
+      "title": "Energy Shock, Fed’s Hawkish Policy Shift Fuel Dollar Strength",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
+      "summary": "The DXY dollar index rose 0.1% to 105.969 after hitting a 21-month high of 106.077 earlier. MUFG said this year’s dollar rally was initially triggered by the energy shock and has since been reinforced by the Fed’s hawkish policy shift.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T09:32:00+00:00"
+    },
+    {
+      "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
+      "link": "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818?mod=rss_markets_main",
+      "summary": "Cryptocurrencies slid past support levels again on Tuesday as investors rotated out of risk assets.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T09:29:00+00:00"
     },
     {
       "title": "トランプ氏、高市氏に執務室を案内　予定外、同行筋「特別な関係」強調",
