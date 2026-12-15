@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:38:07.072732+00:00",
+  "generated_at": "2026-12-15T05:49:44.895797+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11198,9 +11198,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "新潟のトキエアが民事再生法の適用申請　就航約3年、負債90億円か",
+      "link": "https://www.asahi.com/articles/ASVDH1RC0VDHUOHB00FM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-15T05:49:39.553975+00:00"
+    },
     {
       "title": "Ｇ２０首脳「トランプ流」でもてなし　豪華邸宅で異例の夕食会",
       "link": "https://www.jiji.com/jc/article?k=2026121500329&g=int&m=rss",
@@ -11282,6 +11294,14 @@
       "published": "2026-12-15T05:00:10+00:00"
     },
     {
+      "title": "Dubai investment group failures leave thousands chasing their savings",
+      "link": "https://www.ft.com/content/9ecaf4ca-432a-4f4b-8de2-4b258274cc6e?syn-25a6b1a6=1",
+      "summary": "Halted payouts from firms that promised extraordinary returns undermine emirate’s emergence as a wealth hub",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T05:00:09+00:00"
+    },
+    {
       "title": "Four takeaways from Miami G20",
       "link": "https://www.ft.com/content/9af440e4-dd3f-4926-b934-1978ac7f4a6c",
       "summary": "US President Donald Trump is hosting world leaders at Mar-a-Lago",
@@ -11304,6 +11324,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-15T04:38:00+00:00"
+    },
+    {
+      "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+      "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "summary": "Article URL: https://blog.cloudflare.com/programmable-flow-protection-ga/\nComments URL: https://news.ycombinator.com/item?id=50900996\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T04:34:04+00:00"
     },
     {
       "title": "ふるさと納税手数料、３％に　３年間で段階的引き下げ―政府・与党",
