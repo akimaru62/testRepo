@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:38:00.465160+00:00",
+  "generated_at": "2026-12-15T09:48:59.788041+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11254,6 +11254,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11328,6 +11332,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "title": "U.S. Futures Rise Ahead of Inflation Data",
+      "link": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
+      "summary": "Nasdaq futures were up after closing the prior session lower on continued AI trade fears, and as investors look ahead to U.S. inflation data later Tuesday.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T09:48:00+00:00"
     },
     {
       "title": "サイバー対策、官民連携会議「企業全体で取り組むカルチャー」訴え",
