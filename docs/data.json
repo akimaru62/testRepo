@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:53:23.536768+00:00",
+  "generated_at": "2026-12-15T01:10:25.301633+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11122,9 +11122,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Gold Edges Higher Despite Dollar Pressure",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-edges-higher-despite-dollar-pressure-7923f411?mod=rss_markets_main",
+      "summary": "Gold started off higher in Asia, despite continued pressure from a dollar strengthened by expectations for more interest-rate increases.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T01:07:00+00:00"
+    },
+    {
+      "title": "ツクルバ 新卒33人内定取り消しへ",
+      "link": "https://news.yahoo.co.jp/pickup/6606295?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-15T01:04:07+00:00"
+    },
+    {
+      "title": "AIを\"効率化の道具\"で終わらせない経営とは　AI変革の第一人者マイケル･リューリック氏に聞く（前編） | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966871?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "AI導入が進む中､多くの企業が業務効率化にとどまっています。しかし本当の変革には､問いの設計や組織の再構築が不可欠です。AIをチームの一員として生かすために､リーダーと人間に求められる新たな役割やス…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-15T01:00:00+00:00"
+    },
     {
       "title": "米高関税政策で対立鮮明　トランプ氏は成果強調―Ｇ２０サミット",
       "link": "https://www.jiji.com/jc/article?k=2026121500200&g=int&m=rss",
@@ -11156,6 +11184,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-15T00:47:00+00:00"
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "summary": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\nComments URL: https://news.ycombinator.com/item?id=50899404\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T00:41:50+00:00"
     },
     {
       "title": "Nikkei Falls 0.6%, Tracking Wall Street’s Losses",
