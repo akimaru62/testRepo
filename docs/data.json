@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:06:13.606419+00:00",
+  "generated_at": "2026-12-15T13:22:27.842562+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11306,6 +11306,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11372,6 +11376,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-15T15:00:00+00:00"
+    },
+    {
+      "title": "自民歴史的大勝が国内１位　時事通信社が選ぶ２６年十大ニュース【国内】",
+      "link": "https://www.jiji.com/jc/article?k=2026121500791&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T13:22:22.676707+00:00"
+    },
+    {
+      "title": "米中首脳、１６日に会談　貿易休戦延長など議題",
+      "link": "https://www.jiji.com/jc/article?k=2026121500958&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T13:22:22.676695+00:00"
+    },
+    {
+      "title": "米政府許可の半導体を出荷停止　中国顧客に、エヌビディア―報道",
+      "link": "https://www.jiji.com/jc/article?k=2026121501271&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T13:22:22.676654+00:00"
+    },
+    {
+      "title": "12月は卵1パック314円 最高値更新",
+      "link": "https://news.yahoo.co.jp/pickup/6606372?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-15T13:14:55+00:00"
     },
     {
       "title": "LME Tightens Aluminum Trading Restrictions to Ease Squeeze",
@@ -11495,6 +11531,14 @@
     },
     {
       "title": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
+      "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
+      "summary": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half.  If the Fed isn’t, this could spell trouble.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T11:53:00+00:00"
+    },
+    {
+      "title": "Despite the stock-market selloff, fund managers are bullish. And that’s why Bank of America is still bearish.",
       "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
       "summary": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half.  If the Fed isn’t, this could spell trouble.",
       "source": "MarketWatch",
