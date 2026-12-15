@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:48:00.109477+00:00",
+  "generated_at": "2026-12-15T18:07:29.441376+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11382,9 +11382,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin’s Slide Brings Some Buyers Back to Gold",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-edges-higher-despite-dollar-pressure-7923f411?mod=rss_markets_main",
+      "summary": "Gold prices rose as the slide in crypto currencies enticed buyers back to a traditional store of wealth, said EverBank.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T17:58:00+00:00"
+    },
+    {
+      "title": "Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+      "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+      "summary": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-15T17:52:00+00:00"
+    },
+    {
+      "title": "U.S. Stocks Fall Despite Oracle Rally",
+      "link": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
+      "summary": "U.S. stocks fell as a strong report card from Oracle failed to deliver a miracle for the broader market.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-15T17:50:00+00:00"
+    },
     {
       "title": "Fibmalloc, the new fastest general-purpose memory allocator",
       "link": "https://github.com/rfgplk/fibmalloc",
@@ -11394,12 +11422,36 @@
       "published": "2026-12-15T17:26:23+00:00"
     },
     {
+      "title": "Stellantis to Pause Production at Nine North American Plants",
+      "link": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
+      "summary": "Article URL: https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html\nComments URL: https://news.ycombinator.com/item?id=50907738\nPoints: 11\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T17:23:50+00:00"
+    },
+    {
       "title": "高市首相、習主席と立ち話",
       "link": "https://www.jiji.com/jc/article?k=2026121600067&g=pol&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-15T17:19:23.583474+00:00"
+    },
+    {
+      "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+      "link": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+      "summary": "Article URL: https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/\nComments URL: https://news.ycombinator.com/item?id=50907564\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T17:11:48+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
+      "link": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1",
+      "summary": "US maker of Marlboro cigarettes and Japanese partner prepare to sweeten offer before December 24 deadline",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T17:11:47+00:00"
     },
     {
       "title": "BOJ Looks Unlikely to Intervene to Support Yen",
@@ -11472,6 +11524,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-15T16:54:25+00:00"
+    },
+    {
+      "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+      "link": "https://kybersql.com/whitepaper",
+      "summary": "Article URL: https://kybersql.com/whitepaper\nComments URL: https://news.ycombinator.com/item?id=50907117\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T16:42:00+00:00"
     },
     {
       "title": "Sprites 2",
@@ -11552,6 +11612,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-15T16:03:32+00:00"
+    },
+    {
+      "title": "Nvidia’s weak governance should act as a warning",
+      "link": "https://www.ft.com/content/0310604e-8473-45c9-a5a6-9ad4ee3adf57",
+      "summary": "If tech founders were sensible, they would give up controlling shares and urge regulators to protect companies from themselves",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-15T16:00:03+00:00"
     },
     {
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
