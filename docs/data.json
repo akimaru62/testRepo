@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:06:26.435314+00:00",
+  "generated_at": "2026-12-15T20:20:53.167349+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11418,9 +11418,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米イスラエルがイラン攻撃、ハメネイ師殺害が海外１位　時事通信社が選ぶ２６年十大ニュース【海外】",
+      "link": "https://www.jiji.com/jc/article?k=2026121500792&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-15T20:20:49.254028+00:00"
+    },
     {
       "title": "｢交通事故が多い自治体｣ランキングTOP500……上位10市のうち9市を占めた2県はどこか？ | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967594?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -11900,6 +11912,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-15T15:13:59+00:00"
+    },
+    {
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "link": "https://news.ycombinator.com/item?id=50905886",
+      "summary": "When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things.No root access? Fine, I'll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can't even write a file outside /tmp? Come on! And keeping that file around until tomorrow takes a VPC, a security group and a mount target? There's gotta be an easier way...So I went back to EC2. A real computer, finally. But it's a fixed size, and scaling up requires a PhD in distributed systems. I was told to use an Auto Scaling Group (which, it turns out, scales by adding more machines, not by growing the one I have). So I learned ECS, where I got less control for more money. Boooo... Then Fargate. WTF is a Fargate?? Then EKS. Do I really need fucking Kubernetes for a weekend project?? Then Elastic Beanstalk. Am I in Jack and the Beanstalk now? Fee-fi-fo-fum.Scaling down is a research project. The disk is either instance storage, which is fixed and dies with the box, or an EBS volume, which comes with ALLLL the pain of yet another AWS service and its weird rules. It grows, but only once every six hours, and then I still have to resize the filesystem by hand. I learned that one the hard way when my production database needed to auto-resize twice in under six hours and couldn't. The managing team told me to kick rocks, and production was bricked for hours over something that should have been a cloud primitive from the get-go.And the disk never shrinks. To shrink your disk, you have to make a NEW smaller volume, copy every byte over and swap the disks. I pay for every GB I provisioned, not every GB I use. Well, until two weeks ago, when AWS launched Adaptive Volumes that bill for what's actually stored. But only if my OS sends TRIM. And only on big volumes, because under 250 GB they cost more. And the free baseline IOPS are gone, so now I pay for those separately. And the full savings need a detach and reattach, which for a boot disk means stopping the instance. And they can't be Multi-AZ, which launched the same day. WTF!?So I gave up and kept my one little EC2 box. I could turn it off at night, but now I need to wait for it to boot every morning. I just checked before writing this to remind myself: it's not usable until TWO FUCKING MINUTES after I make the API call.Dozens of seconds for each new box is not gonna cut it for my quadrillion agents. So I left my EC2 box on, but every month that dastardly AWS bill makes me wanna cry.What I actually wanted was a computer that acts like Lambda when nothing is running on it and like EC2 when something is.When I'm not using it, it should cost nothing. When I'm using it, especially for serious workloads, it should be a real Linux box with root access. And properly virtualized, with its own kernel. And a disk that's still there tomorrow. Or in ten years. And a disk that automatically grows when it fills up, without me having to babysit it. And if the disk can resize, might as well resize the CPU and RAM too! This should all happen live, and ideally instantly, without needing to reboot, and without me incidentally getting an AWS certification.We're in the cloud for cryin' out loud. Whatever happened to the virtualization I used to know and love!? The E in EC2 literally stands for Elastic.Surprisingly, this primitive I wanted didn't exist. So I built it.I'm calling it a Dedalus Machine, or a DM for short. It sleeps when idle and wakes in milliseconds with all of your files still there. CPU, RAM and storage resize live, no reboot. And it's a real VM with its own kernel, root, Docker and /dev/kvm, so yes, DMs inside your DM.Here's how it works...I took inspiration from the database folks and disaggregated the compute layer from the storage layer. This was actually non-trivial to realize, so I will save you the months of deep thinking.\nSun Micro used to say \"The network is the computer\" (Cloudflare owns that trademark now, lol). Actually, it turns out that the disk is the computer. Writes land in a local journal at local-disk speed before they get checkpointed off the host (WAL blocks over S3 pattern).To make this all work, my team and I (invented and) use dedalusfs, a 100% POSIX-compliant filesystem backed by object storage with no disk underneath it at all. DMs run either dedalusfs or a plain block device (ext4, xfs, btrfs, APFS, your pick). The compute can come and go while your files stay put, safe and sound in S3’s 11 nines of durability. Btw, we learned the hard way not to use FUSE (if you use FUSE, I pray for you). Engineering all of this is a story for another day and deserves a separate post in its own right.When a DM is idle, it goes to sleep and stops using CPU and RAM. When something pokes it, the DM will wake up in milliseconds with all of your files still there. Independent of disk size! This is because the disk isn't welded to the box. In fact, this box can live in a different AZ, region, or even cloud, and can migrate to and from each. But that's yet again another story for another day.Because everything is separated, CPU, RAM and storage can all resize while the DM is running, without a reboot, with storage holding up to however much S3 will let me put in it (read: infinite). And if the host dies, the DM automatically comes back on a new host at its last committed filesystem state, which was safely stored in object storage.Under the hood, the compute engine is powered by a real VM with its own kernel, root, Docker, Docker-in-Docker and /dev/kvm, so yes, you can run VMs inside your VM. Or, might I say, DMs inside your DM.I got 99 problems, but the E ain't one. Now my only problem is agents sliding into my DMs (this is partially why we called it Dedalus Machines, for the comedic relief).Take one for a spin at https://dedaluslabs.ai. Docs at https://docs.dedaluslabs.ai.Let me know what you think!\n\nComments URL: https://news.ycombinator.com/item?id=50905886\nPoints: 7\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T15:10:39+00:00"
     },
     {
       "title": "How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise",
