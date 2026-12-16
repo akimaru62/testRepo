@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:47:33.253931+00:00",
+  "generated_at": "2026-12-16T21:04:28.194990+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11842,9 +11842,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "OpenCode – Degraded Performance",
+      "link": "https://opencode.ai/status/",
+      "summary": "Article URL: https://opencode.ai/status/\nComments URL: https://news.ycombinator.com/item?id=50926021\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T20:58:30+00:00"
+    },
+    {
+      "title": "Crude Futures Rebound on Middle East Risks, U.S. Inventory Draw",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main",
+      "summary": "Oil futures settled higher as shipping risks in the Persian Gulf kept a level of risk premium in the market despite continued flows out of the Persian Gulf and expectations of a global oversupply.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T20:55:00+00:00"
+    },
+    {
+      "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+      "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+      "summary": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-16T20:52:00+00:00"
+    },
+    {
+      "title": "Opinion | Lowering the Fiduciary Bar",
+      "link": "https://www.wsj.com/opinion/lowering-the-fiduciary-bar-b10caa0e?mod=rss_markets_main",
+      "summary": "A checklist is useful, but it isn’t the same as accountability.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T20:47:00+00:00"
+    },
+    {
+      "title": "Uber Is Planning to Launch a Credit Card for Loyal Members Again",
+      "link": "https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?mod=rss_markets_main",
+      "summary": "Uber envisions the new card would be for members of Uber One and offer rich cashback rewards in the form of Uber Cash.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T20:46:00+00:00"
+    },
     {
       "title": "コナカ｢ワイドパンツスーツ｣が計画比2倍　若者に選ばれ成人式向けでも人気《スーツ離れを止める\"新たな一手\"になるか》 | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967688?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -11866,6 +11910,30 @@
       "link": "https://toyokeizai.net/articles/-/967450?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "AIの進化がサイバー攻撃や暗号解読にも及び､2026年は企業への被害やSNSでの｢安全な暗号が突破された｣といった報道が相次いだ。しかし､事実関係を冷静に見極めず｢AIのせい｣と思考停止に陥る危うさ…",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-16T20:30:00+00:00"
+    },
+    {
+      "title": "「部下の本音が分からないからAIに聞こう」　その後の“ある行動”を省くとトラブルが3.4倍に、防ぐには？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/17/news015.html",
+      "summary": "仕事や職場の人間関係をAIに相談するビジネスパーソンが増えている。アイディール・リーダーズの調査では、AIに聞いた後に、本人への確認を省く人は、そうでない人に比べて問題が大きくなった経験が約3.4倍に上った。AIで人間関係を悪化させないためのポイントを解説する。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-16T20:30:00+00:00"
+    },
+    {
+      "title": "セガやカルビー、自治体も参入する「ロブロックス」　いったい何が魅力的なのか？【幹部が語る】",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/17/news013.html",
+      "summary": "小中学生を中心に1日平均1億3800万人が遊ぶ「Roblox」。近年はセガや講談社、バンダイナムコなど日本企業の参入も相次ぎ、日本国内のユーザー数も急成長している。なぜ今、日本企業がRobloxに注目するのか。日本統括責任者のアリ・ステイマン氏に聞いた。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-16T20:30:00+00:00"
+    },
+    {
+      "title": "NEC、AIで働き方が“激変”　長田CHROが語る「人的資本経営」の現在地",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/17/news034.html",
+      "summary": "12月16日、NECは人的資本経営に関する説明会を開催した。長田志織CHROが登壇し、5万4000人に拡大したジョブ型雇用の現状や、知財・人事部門でのAI活用による大幅な業務削減、2028年度に向けた人員計画など、AI時代の組織戦略について語った。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-16T20:30:00+00:00"
     },
@@ -12039,6 +12107,14 @@
     },
     {
       "title": "US charges two former WHSmith executives with fraud",
+      "link": "https://www.ft.com/content/c4ccbdbe-a84f-413b-8675-b0ecddb9ab9a?syn-25a6b1a6=1",
+      "summary": "Justice department declines to charge UK retailer itself after it self-disclosed accounting irregularities",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-16T18:55:49+00:00"
+    },
+    {
+      "title": "Prosecutors charge two former WHSmith executives with fraud",
       "link": "https://www.ft.com/content/c4ccbdbe-a84f-413b-8675-b0ecddb9ab9a?syn-25a6b1a6=1",
       "summary": "Justice department declines to charge UK retailer itself after it self-disclosed accounting irregularities",
       "source": "Financial Times",
