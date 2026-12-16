@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:17:36.306010+00:00",
+  "generated_at": "2026-12-16T20:33:01.702381+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11834,9 +11834,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
+      "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+      "summary": "When I needed care, I felt gaslit in the exam room. Here’s what I’ll do next time.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-16T20:23:00+00:00"
+    },
     {
       "title": "希土類泥、３１年商用利用目指す　高市首相がＸで表明",
       "link": "https://www.jiji.com/jc/article?k=2026121700125&g=pol&m=rss",
@@ -11854,6 +11866,14 @@
       "published": "2026-12-16T20:15:00+00:00"
     },
     {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\nComments URL: https://news.ycombinator.com/item?id=50925298\nPoints: 22\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T20:07:25+00:00"
+    },
+    {
       "title": "｢年間ボーナス｣ランキングTOP100社　1位は20.9カ月分で1059万円！平均年収も2000万円超　｢3位電通､2位朝日工業…｣ | キャリア・教育 | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967498?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "年末に向けて話題となる｢冬のボーナス｣。民間主要企業の平均妥結額は過去最高を更新し､業界トップ企業では1000万円超の年間ボーナスも実現しています。志望先選びに必須の最新ランキングから､企業のリアル…",
@@ -11868,6 +11888,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-16T19:58:25+00:00"
+    },
+    {
+      "title": "Xorg-Server 26.1.0",
+      "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "summary": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html\nComments URL: https://news.ycombinator.com/item?id=50925118\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T19:55:58+00:00"
     },
     {
       "title": "Real-time dreamy Cloudscapes with Volumetric Raymarching",
