@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:33:06.212078+00:00",
+  "generated_at": "2026-12-16T16:47:40.113500+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11770,9 +11770,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+      "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+      "summary": "The policy cannot act on the supply factors — military conflicts, trade wars, resource shortages — behind inflationary pressures.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-16T16:42:00+00:00"
+    },
+    {
+      "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+      "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+      "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-16T16:41:00+00:00"
+    },
+    {
+      "title": "U.S. Crude Oil Stockpiles Post Weekly Decline",
+      "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-weekly-decline-e03bec8c?mod=rss_markets_main",
+      "summary": "Commercial crude oil stocks fell by 2.1 million barrels last week. Analysts had expected crude stocks to rise by 1.2 million barrels.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T16:35:00+00:00"
+    },
     {
       "title": "U.S. Treasury Yields Mixed After U.S. Economic Data; Eurozone Yields Fall",
       "link": "https://www.wsj.com/finance/commodities-futures/u-s-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail-378b41de?mod=rss_markets_main",
@@ -11780,6 +11808,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-16T16:28:00+00:00"
+    },
+    {
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html\nComments URL: https://news.ycombinator.com/item?id=50921838\nPoints: 5\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T16:24:50+00:00"
     },
     {
       "title": "Your doctor is probably distracted. How to make them listen to you anyway.",
