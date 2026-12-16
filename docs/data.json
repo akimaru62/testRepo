@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:17:30.721889+00:00",
+  "generated_at": "2026-12-16T17:32:40.262360+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11782,9 +11782,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Stocks Waver in Midday Trading",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2?mod=rss_markets_main",
+      "summary": "Tech stocks pared early gains, with the Nasdaq composite recently trading up about 0.5%.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T17:17:00+00:00"
+    },
     {
       "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
       "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
@@ -11808,6 +11820,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-16T16:54:00+00:00"
+    },
+    {
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "summary": "Article URL: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark\nComments URL: https://news.ycombinator.com/item?id=50922254\nPoints: 15\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T16:53:55+00:00"
     },
     {
       "title": "‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
@@ -11872,6 +11892,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-16T16:24:50+00:00"
+    },
+    {
+      "title": "AI Undermines Decades of Research on Effective Problem Solving",
+      "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/\nComments URL: https://news.ycombinator.com/item?id=50921804\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T16:23:17+00:00"
     },
     {
       "title": "Your doctor is probably distracted. How to make them listen to you anyway.",
