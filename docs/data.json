@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:05:10.603142+00:00",
+  "generated_at": "2026-12-16T07:18:07.168455+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11602,9 +11602,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米中、半導体で「協力」　トランプ氏「台湾の行動支持せず」―日本、朝鮮半島も議論",
+      "link": "https://www.jiji.com/jc/article?k=2026121600270&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-16T07:18:02.956074+00:00"
+    },
+    {
+      "title": "ＪＦＫ空港で旅客機衝突、３人負傷　霧の中、ゲートから後退―ＮＹ",
+      "link": "https://www.jiji.com/jc/article?k=2026121600838&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-16T07:18:02.956038+00:00"
+    },
+    {
+      "title": "麻生コンクリート不正、天神の別の再開発ビルも主要構造部で使用判明",
+      "link": "https://www.asahi.com/articles/ASVDJ16DNVDJTIPE01XM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-16T07:18:02.826220+00:00"
+    },
     {
       "title": "米中、半導体で「協力」　トランプ氏「台湾の行動支持せず」―日本、朝鮮半島も議論・新華社",
       "link": "https://www.jiji.com/jc/article?k=2026121600270&g=int&m=rss",
