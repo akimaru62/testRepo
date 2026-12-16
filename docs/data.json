@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:47:04.874317+00:00",
+  "generated_at": "2026-12-16T07:05:10.603142+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11598,9 +11598,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米中、半導体で「協力」　トランプ氏「台湾の行動支持せず」―日本、朝鮮半島も議論・新華社",
+      "link": "https://www.jiji.com/jc/article?k=2026121600270&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-16T07:05:06.941487+00:00"
+    },
+    {
+      "title": "事業売却益の最大8割、課税繰り延べへ 企業の事業再編を後押し",
+      "link": "https://www.asahi.com/articles/ASVDJ1W58VDJULFA00QM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-16T07:05:06.764082+00:00"
+    },
+    {
+      "title": "住宅ローン「5年ルール」使うか選べるように　関西みらい銀行が検討",
+      "link": "https://www.asahi.com/articles/ASVDJ0HRJVDJPLFA003M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-16T07:05:06.764062+00:00"
+    },
+    {
+      "title": "「租税回避スキーム」指南役もペナルティー？　政府税調で規制案浮上",
+      "link": "https://www.asahi.com/articles/ASVCT268QVCTUTIL01GM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-16T07:05:06.763998+00:00"
+    },
+    {
+      "title": "Euro Could Bounce Against Dollar if ECB Hints at Rate Hike Beyond This Week",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-against-dollar-but-may-strengthen-before-boj-meeting-b2d92e42?mod=rss_markets_main",
+      "summary": "The euro was lower against the dollar and Marex FX said any indication that the ECB could raise interest rates again at the February meeting would prompt a bounce in the euro against the dollar.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T06:49:00+00:00"
+    },
     {
       "title": "三菱重工に下請法違反で勧告、取引先に器具を無償保管　違法性認識も",
       "link": "https://www.asahi.com/articles/ASVDJ0CL2VDJUTIL01ZM.html?ref=rss",
@@ -11627,6 +11671,14 @@
     },
     {
       "title": "Guggenheim, Walter Insurers Are Told They Are No Longer Target, Subject in Criminal Probe",
+      "link": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main",
+      "summary": "The companies, including Delaware Life and Clear Spring Life & Annuity, recently received letters from the U.S. Attorney’s Office in Manhattan updating their status.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T06:39:00+00:00"
+    },
+    {
+      "title": "Guggenheim, Walter Insurers Told They Are No Longer Target, Subject in Criminal Probe",
       "link": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main",
       "summary": "The companies, including Delaware Life and Clear Spring Life & Annuity, recently received letters from the U.S. Attorney’s Office in Manhattan updating their status.",
       "source": "WSJ マーケット",
@@ -11789,6 +11841,14 @@
       "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
       "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
       "summary": "Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved\nComments URL: https://news.ycombinator.com/item?id=50915069\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T04:54:00+00:00"
+    },
+    {
+      "title": "I don't want to brag but I solved cell phones in the classroom",
+      "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "summary": "Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved\nComments URL: https://news.ycombinator.com/item?id=50915069\nPoints: 93\n# Comments: 39",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-16T04:54:00+00:00"
@@ -12125,6 +12185,14 @@
       "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "summary": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/\nComments URL: https://news.ycombinator.com/item?id=50913292\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T01:02:34+00:00"
+    },
+    {
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "summary": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/\nComments URL: https://news.ycombinator.com/item?id=50913292\nPoints: 49\n# Comments: 45",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-16T01:02:34+00:00"
