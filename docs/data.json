@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:47:20.907695+00:00",
+  "generated_at": "2026-12-16T11:05:06.879031+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11674,9 +11674,49 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7567c5aa01a0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "IHI、福島の工場で不適切行為　3工場で一時生産停止",
+      "link": "https://www.asahi.com/articles/ASVDJ3F4WVDJULFA02GM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-16T11:05:01.765143+00:00"
+    },
+    {
+      "title": "情報漏洩のタイムズカーに行政指導　｢4年前に弱点把握も対応せず｣",
+      "link": "https://www.asahi.com/articles/ASVDJ3GF9VDJULFA02BM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-16T11:05:01.765107+00:00"
+    },
+    {
+      "title": "China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans",
+      "link": "https://www.wsj.com/world/chinas-military-orders-nvidia-ai-chips-for-robots-and-drones-despite-u-s-bans-96a692e6?mod=rss_markets_main",
+      "summary": "Plus, the age of the tenured professor is ending, and second dinner is driving parents to despair.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T10:50:00+00:00"
+    },
+    {
+      "title": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
+      "link": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
+      "summary": "Todd Combs, former one-time Berkshire Hathaway heir appointee, reflects on what he learned from Warren Buffett.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-16T10:49:00+00:00"
+    },
     {
       "title": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
       "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
