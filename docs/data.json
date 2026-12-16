@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:32:40.262360+00:00",
+  "generated_at": "2026-12-16T17:47:34.360360+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11786,9 +11786,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
+      "link": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
+      "summary": "Oracle, Snowflake and Twilio are among the software companies that don’t get enough credit from investors, according to Mizuho analysts.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-16T17:35:00+00:00"
+    },
+    {
+      "title": "A $10 Billion Bet on the Shale Boom’s Plumbing Is Paying Off Big Time",
+      "link": "https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531?mod=rss_markets_main",
+      "summary": "Pipemaker Tenaris is raising its wager on the U.S. oil industry and made-in-America metal.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T17:35:00+00:00"
+    },
+    {
+      "title": "Imperial Brands receives new £28.5bn takeover offer",
+      "link": "https://www.ft.com/content/2e267d3d-3db7-41cc-80b6-24e12e50a836?syn-25a6b1a6=1",
+      "summary": "Altria and Japan Tobacco submit third bid for London-listed group",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-16T17:32:24+00:00"
+    },
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day.\nThe post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "category": "開発者向け",
+      "published": "2026-12-16T17:31:44+00:00"
+    },
+    {
+      "title": "Nvidia executive takes on duties of employee Huang had affair with",
+      "link": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436?syn-25a6b1a6=1",
+      "summary": "Chip group temporarily shifts responsibilities of Kimberly Powell, with whom the CEO had an affair and who is now on leave",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-16T17:23:10+00:00"
+    },
     {
       "title": "Stocks Waver in Midday Trading",
       "link": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2?mod=rss_markets_main",
@@ -11804,6 +11848,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-16T17:16:00+00:00"
+    },
+    {
+      "title": "Why is there such glee for AI subsuming humanity?",
+      "link": "https://news.ycombinator.com/item?id=50922488",
+      "summary": "I ask this here, because I see it here so often.  HN seems to be biased in favor of AI, possibly through bots, or possibly authentically.  I don't have enough information to differentiate.  For some topics, it's obviously bots - see Waymo.I also feel glee- at the prospect of all of the tech companies that have used their monopolistic techniques to force us into a state of shared vendor lock in - maybe we can finally break their grip - I just want to control my own devices.But I feel no glee at AI companies training on stolen art to replace the animators, the artists, the musicians..  I feel no glee at mathematics becoming a product of money, rather than thought.But the internet definitely does.\nIt feels like people don't value an original contribution, or the work required to arrive at an original contribution.All I feel is sadness, and maybe betrayal.What is so great about an AI being able to do an animation in the style of some famous animator?  If you feel glee for this- why?\n\nComments URL: https://news.ycombinator.com/item?id=50922488\nPoints: 7\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T17:10:35+00:00"
     },
     {
       "title": "Statular (YC S23) Is Hiring a Founding Engineer",
