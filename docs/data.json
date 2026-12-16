@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:33:12.925711+00:00",
+  "generated_at": "2026-12-16T05:47:26.870393+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11578,6 +11578,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11705,6 +11709,14 @@
       "title": "Xi and Takaichi dialogue raises hopes for China-Japan thaw",
       "link": "https://www.ft.com/content/331546c7-c924-4aed-a231-062578d433e4?syn-25a6b1a6=1",
       "summary": "A 90-second encounter on G20 sidelines was the leaders’ longest since row broke out a year ago",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-16T04:21:44+00:00"
+    },
+    {
+      "title": "Xi and Takaichi’s 90-second chat is longest encounter in a year",
+      "link": "https://www.ft.com/content/331546c7-c924-4aed-a231-062578d433e4?syn-25a6b1a6=1",
+      "summary": "A 90-second encounter on the G20 sidelines was the leaders’ longest since a row erupted last year",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-16T04:21:44+00:00"
