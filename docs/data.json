@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:33:02.832403+00:00",
+  "generated_at": "2026-12-16T03:47:33.723551+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11542,6 +11542,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11560,6 +11564,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-16T03:29:14+00:00"
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/\nComments URL: https://news.ycombinator.com/item?id=50914441\nPoints: 12\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T03:26:39+00:00"
     },
     {
       "title": "星乃珈琲店の炎上に｢私も嫌な思いをした｣の声が続々…一方でコメダ珈琲店に称賛が集まった《令和の残酷な構造》 | ライフ | 東洋経済オンライン",
