@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:04:41.024595+00:00",
+  "generated_at": "2026-12-16T16:17:08.055531+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11762,9 +11762,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "高市首相、米中首脳へ接触懸命　大国はざま、頭越し警戒",
+      "link": "https://www.jiji.com/jc/article?k=2026121600989&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-16T16:17:04.370084+00:00"
+    },
+    {
+      "title": "Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it",
+      "link": "https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories",
+      "summary": "Google’s latest cybersecurity model is capable of finding software vulnerabilities much faster than its other Gemini offerings, the company says.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-16T16:04:00+00:00"
+    },
+    {
+      "title": "Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\nComments URL: https://news.ycombinator.com/item?id=50921547\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T16:03:28+00:00"
+    },
     {
       "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
       "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
@@ -11772,6 +11800,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-16T15:55:00+00:00"
+    },
+    {
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/\nComments URL: https://news.ycombinator.com/item?id=50921426\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T15:54:59+00:00"
     },
     {
       "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
@@ -12449,6 +12485,14 @@
       "title": "Stock Market Today: Nasdaq Jumps on Chip Hopes",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main",
       "summary": "S&amp;P 500 and Nasdaq rose Wednesday, partially reversing losses from the past two days.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T09:58:07+00:00"
+    },
+    {
+      "title": "Stock Market Today: Nasdaq Slips Further Into the Red for 2026",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main",
+      "summary": "Tech-heavy index rose Wednesday, partially reversing losses from the past two days",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-16T09:58:07+00:00"
