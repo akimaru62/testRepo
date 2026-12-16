@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:22:41.497983+00:00",
+  "generated_at": "2026-12-16T08:34:30.254037+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11626,9 +11626,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www3.nhk.or.jp/rss/news/cat5.xml",
+      "error": "403 Client Error: Forbidden for url: https://www3.nhk.or.jp/rss/news/cat5.xml"
+    },
+    {
+      "url": "https://www.asahi.com/rss/asahi/business.rdf",
+      "error": "403 Client Error: Forbidden for url: https://www.asahi.com/rss/asahi/business.rdf"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Gold Down More Than 1% on Strong Dollar, Fed Rate-Hike Bets",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main",
+      "summary": "Gold prices fell more than 1% as a stronger dollar and expectations of further U.S. rate hikes weighed on the outlook.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T08:29:00+00:00"
+    },
+    {
+      "title": "European Indexes Decline, Following U.S., Asia",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1?mod=rss_markets_main",
+      "summary": "European indexes were down in early trade, following U.S. and Asia markets on the back of concerns regarding AI trade and expected interest-rate hikes.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T08:27:00+00:00"
+    },
+    {
+      "title": "韓国訪日客 初の年間1千万人超え",
+      "link": "https://news.yahoo.co.jp/pickup/6606465?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-16T08:24:28+00:00"
+    },
     {
       "title": "ニデックの監査法人は、中間連結財務諸表が適正かどうかの判断を示さなかった",
       "link": "https://www.jiji.com/jc/article?k=2026121600988&g=flash&m=rss",
