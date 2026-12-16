@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:34:27.353138+00:00",
+  "generated_at": "2026-12-16T19:47:17.293705+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11822,6 +11822,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11832,6 +11836,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-16T19:22:42+00:00"
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/\nComments URL: https://news.ycombinator.com/item?id=50924548\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T19:19:40+00:00"
     },
     {
       "title": "U.S. Stocks Rise as Tech Bounces Back",
@@ -11888,6 +11900,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-16T19:04:00+00:00"
+    },
+    {
+      "title": "Show HN: A relief map you can pour water on",
+      "link": "https://tactile.earth/cloudburst/",
+      "summary": "Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM\n\nComments URL: https://news.ycombinator.com/item?id=50924255\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T19:01:09+00:00"
     },
     {
       "title": "The End of Anna's Archive",
