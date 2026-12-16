@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:34:21.434878+00:00",
+  "generated_at": "2026-12-16T12:47:58.036098+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11706,9 +11706,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ニデック、財務報告の正常化遠く　識者「監査法人の交代以外道なし」",
+      "link": "https://www.asahi.com/articles/ASVDJ42G6VDJPLFA007M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-16T12:47:54.520937+00:00"
+    },
+    {
+      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "summary": "Article URL: https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b\nComments URL: https://news.ycombinator.com/item?id=50918608\nPoints: 27\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T12:26:54+00:00"
+    },
     {
       "title": "情報漏えい パーク24に行政指導",
       "link": "https://news.yahoo.co.jp/pickup/6606490?source=rss",
@@ -11756,6 +11776,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-16T12:05:00+00:00"
+    },
+    {
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "link": "https://blog.ui.com/article/introducing-unifi-remote",
+      "summary": "Article URL: https://blog.ui.com/article/introducing-unifi-remote\nComments URL: https://news.ycombinator.com/item?id=50918356\nPoints: 11\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T12:02:30+00:00"
     },
     {
       "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
