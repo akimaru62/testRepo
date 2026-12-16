@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:17:54.020291+00:00",
+  "generated_at": "2026-12-16T14:33:11.899257+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11734,9 +11734,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-16T14:18:00+00:00"
+    },
     {
       "title": "軍民両用品市場、１３兆円に　防衛産業戦略の概要判明",
       "link": "https://www.jiji.com/jc/article?k=2026121601341&g=pol&m=rss",
@@ -11760,6 +11772,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-16T14:16:00+00:00"
+    },
+    {
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "link": "https://arxiv.org/abs/2612.23815",
+      "summary": "Article URL: https://arxiv.org/abs/2612.23815\nComments URL: https://news.ycombinator.com/item?id=50919789\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T14:01:47+00:00"
     },
     {
       "title": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
