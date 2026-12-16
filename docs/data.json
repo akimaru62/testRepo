@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:34:30.254037+00:00",
+  "generated_at": "2026-12-16T08:47:28.282759+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11638,6 +11638,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12120,6 +12124,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-16T04:43:43+00:00"
+    },
+    {
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+      "link": "https://github.com/yazinsai/localgpt",
+      "summary": "Article URL: https://github.com/yazinsai/localgpt\nComments URL: https://news.ycombinator.com/item?id=50914919\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T04:35:52+00:00"
     },
     {
       "title": "Xi and Takaichi dialogue raises hopes for China-Japan thaw",
