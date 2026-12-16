@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:18:45.867017+00:00",
+  "generated_at": "2026-12-16T04:32:50.189853+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11558,6 +11558,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11592,6 +11596,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-16T03:53:00+00:00"
+    },
+    {
+      "title": "MacKenzie Scott donates $1B to Feeding America",
+      "link": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+      "summary": "Article URL: https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756\nComments URL: https://news.ycombinator.com/item?id=50914597\nPoints: 11\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T03:48:44+00:00"
     },
     {
       "title": "‘The pure Trump show’: US rebuffs  Ukraine in fractious G20 summit",
