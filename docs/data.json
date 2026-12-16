@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:32:56.368895+00:00",
+  "generated_at": "2026-12-16T09:47:30.950931+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11654,9 +11654,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「根室の方で水揚げ」のズワイカニ、実は外国産　札幌2社に停止命令",
+      "link": "https://www.asahi.com/articles/ASVDJ2TDXVDJUTFL00LM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-16T09:47:25.305781+00:00"
+    },
     {
       "title": "六花亭のカード情報流出、4897件と判明　「検知の仕組み不十分」",
       "link": "https://www.asahi.com/articles/ASVDJ2JXSVDJIIPE00PM.html?ref=rss",
@@ -11696,6 +11708,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-16T09:17:55.832401+00:00"
+    },
+    {
+      "title": "Artificial Analysis DeepSeek score goes from 41 to 49 due to different harness",
+      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "summary": "Article URL: https://twitter.com/ArtificialAnlys/status/2133008110524805444\nComments URL: https://news.ycombinator.com/item?id=50916885\nPoints: 6\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T09:15:56+00:00"
     },
     {
       "title": "North Korea behind 83% of global crypto theft in 2026, report says",
@@ -12125,6 +12145,14 @@
       "title": "Far-right German regional premier moves to dismantle public broadcasters",
       "link": "https://www.ft.com/content/03b48fc7-873f-4b03-886c-a5555da04d9c?syn-25a6b1a6=1",
       "summary": "AfD leader of Saxony-Anhalt accuses public service media of being ‘woke, anti-German and manipulative’",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-16T05:00:25+00:00"
+    },
+    {
+      "title": "What should Europe do about China?",
+      "link": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1",
+      "summary": "The EU response to the flexing of Chinese economic muscle cannot be purely defensive",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-16T05:00:25+00:00"
