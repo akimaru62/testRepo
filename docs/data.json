@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:18:03.384243+00:00",
+  "generated_at": "2026-12-16T01:34:05.918185+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11502,9 +11502,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "日米首脳「揺るがぬ同盟」確認　高市氏、安保戦略改定を伝達―道新記者釈放へ協力要請",
+      "link": "https://www.jiji.com/jc/article?k=2026121600312&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-16T01:34:00.544610+00:00"
+    },
+    {
+      "title": "国庫短期証券（第1426回）の入札発行",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261216.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-16T01:20:00+00:00"
+    },
+    {
+      "title": "中小企業税優遇 年3千億円削減へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606413?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-16T01:18:13+00:00"
+    },
+    {
+      "title": "Oil Steady as Market Hopes for Gradual Supply Normalization",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main",
+      "summary": "Oil prices hovered around four-month lows after settling lower as optimism about a gradual normalization of supply countered continued Middle East hostilities.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T01:18:00+00:00"
+    },
     {
       "title": "ＮＹタイムズ、ＡＩ向け記事を提供　米グーグルと合意",
       "link": "https://www.jiji.com/jc/article?k=2026121600394&g=int&m=rss",
@@ -11512,6 +11548,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-16T01:17:59.326075+00:00"
+    },
+    {
+      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "summary": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/\nComments URL: https://news.ycombinator.com/item?id=50913292\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T01:02:34+00:00"
     },
     {
       "title": "AI変革を始めるために｢デザイン思考｣が重要な理由　AI変革の第一人者マイケル･リューリック氏に聞く（後編） | ビジネス | 東洋経済オンライン",
@@ -12221,6 +12265,14 @@
       "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
       "link": "https://www.health100.com/phr_privacy_policy",
       "summary": "Article URL: https://www.health100.com/phr_privacy_policy\nComments URL: https://news.ycombinator.com/item?id=50910525\nPoints: 44\n# Comments: 19",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-15T20:48:44+00:00"
+    },
+    {
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "link": "https://www.health100.com/phr_privacy_policy",
+      "summary": "Article URL: https://www.health100.com/phr_privacy_policy\nComments URL: https://news.ycombinator.com/item?id=50910525\nPoints: 331\n# Comments: 98",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-15T20:48:44+00:00"
