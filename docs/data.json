@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:04:33.976249+00:00",
+  "generated_at": "2026-12-16T05:17:41.299218+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11570,9 +11570,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "政府・与党は、重さに応じた電気自動車（ＥＶ）に対する新税について、最大年９４００円とする方針を固めた",
+      "link": "https://www.jiji.com/jc/article?k=2026121600627&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-16T05:17:37.302125+00:00"
+    },
+    {
+      "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
+      "link": "http://www.boj.or.jp/about/release_2026/rel261216a.htm",
+      "summary": "",
+      "source": "日本銀行",
+      "category": "公的機関",
+      "published": "2026-12-16T05:05:00+00:00"
+    },
     {
       "title": "米中首脳、今年４回目の会談　トランプ氏、台湾政策は不変―日本・朝鮮半島も協議",
       "link": "https://www.jiji.com/jc/article?k=2026121600270&g=int&m=rss",
@@ -11580,6 +11600,46 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-16T05:04:29.562338+00:00"
+    },
+    {
+      "title": "How should Europe deal with a mercantilist China?",
+      "link": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1",
+      "summary": "The EU response to the flexing of Chinese economic muscle cannot be purely defensive",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-16T05:00:25+00:00"
+    },
+    {
+      "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
+      "link": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
+      "summary": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-16T05:00:14+00:00"
+    },
+    {
+      "title": "The battle to end Eurostar’s monopoly",
+      "link": "https://www.ft.com/content/513c8b39-6c0e-442c-a5d4-6e01cd4d4078?syn-25a6b1a6=1",
+      "summary": "New entrants promise more routes and better services. But the incumbent is digging in",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-16T05:00:06+00:00"
+    },
+    {
+      "title": "What climate change can teach us about AI",
+      "link": "https://www.ft.com/content/165754ca-e984-49ea-9f7e-f99f14c8575c?syn-25a6b1a6=1",
+      "summary": "Authorities have failed to rein in the threat posed by one human creation and show no signs of changing their stance for the second",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-16T05:00:06+00:00"
+    },
+    {
+      "title": "Bootleggers sell access to Anthropic’s Claude in China",
+      "link": "https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53?syn-25a6b1a6=1",
+      "summary": "AI group bans the use of its models in the country to prevent exploitation of its capabilities, but a new workaround has been identified",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-16T05:00:06+00:00"
     },
     {
       "title": "マック×鬼滅 抽選販売にした理由",
@@ -11598,12 +11658,28 @@
       "published": "2026-12-16T04:54:18+00:00"
     },
     {
+      "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
+      "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "summary": "Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved\nComments URL: https://news.ycombinator.com/item?id=50915069\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T04:54:00+00:00"
+    },
+    {
       "title": "宝HD、臨時株主総会で社外取1人の解任可決　米ファンドが株主提案",
       "link": "https://www.asahi.com/articles/ASVDJ1DR9VDJPLFA001M.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-16T04:47:10.246693+00:00"
+    },
+    {
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "link": "https://sparkyniner.github.io/undertone/",
+      "summary": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time since transfer of information is slow. I have gotten a max range of 20 metres outdoors. it is fully open source. https://github.com/sparkyniner/undertone\n\nComments URL: https://news.ycombinator.com/item?id=50914988\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T04:43:43+00:00"
     },
     {
       "title": "Xi and Takaichi dialogue raises hopes for China-Japan thaw",
