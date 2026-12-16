@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:17:55.643809+00:00",
+  "generated_at": "2026-12-16T11:32:51.022771+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11686,6 +11686,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11754,6 +11758,14 @@
       "published": "2026-12-16T11:13:00+00:00"
     },
     {
+      "title": "Trillion Dollar Companies Will Be Mediocre Investments",
+      "link": "https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?mod=rss_markets_main",
+      "summary": "Plus, the year’s stock gains evaporate",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T11:13:00+00:00"
+    },
+    {
       "title": "IHI、福島の工場で不適切行為　3工場で一時生産停止",
       "link": "https://www.asahi.com/articles/ASVDJ3F4WVDJULFA02GM.html?ref=rss",
       "summary": "",
@@ -11768,6 +11780,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-16T11:05:01.765107+00:00"
+    },
+    {
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/\nComments URL: https://news.ycombinator.com/item?id=50917761\nPoints: 44\n# Comments: 12",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T11:02:32+00:00"
     },
     {
       "title": "China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans",
