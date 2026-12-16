@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:34:05.918185+00:00",
+  "generated_at": "2026-12-16T01:47:30.000421+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11506,9 +11506,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+      "link": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
+      "summary": "Group says ‘certain pre-payments’ will be returned following abandonment of deals",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-16T01:34:12+00:00"
+    },
     {
       "title": "日米首脳「揺るがぬ同盟」確認　高市氏、安保戦略改定を伝達―道新記者釈放へ協力要請",
       "link": "https://www.jiji.com/jc/article?k=2026121600312&g=pol&m=rss",
@@ -11548,6 +11560,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-16T01:17:59.326075+00:00"
+    },
+    {
+      "title": "A Word on Generative AI",
+      "link": "https://lowendmac.com/2026/a-word-on-generative-ai/",
+      "summary": "Article URL: https://lowendmac.com/2026/a-word-on-generative-ai/\nComments URL: https://news.ycombinator.com/item?id=50913309\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T01:04:42+00:00"
     },
     {
       "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
@@ -11617,6 +11637,14 @@
       "title": "Protect Open Models. Protect Free Speech. Protect American Innovation",
       "link": "https://openintelligence.foundation/protect-open-models/",
       "summary": "Article URL: https://openintelligence.foundation/protect-open-models/\nComments URL: https://news.ycombinator.com/item?id=50913048\nPoints: 22\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T00:36:57+00:00"
+    },
+    {
+      "title": "An Open Letter and Public Petition to the United States Congress",
+      "link": "https://openintelligence.foundation/protect-open-models/",
+      "summary": "Article URL: https://openintelligence.foundation/protect-open-models/\nComments URL: https://news.ycombinator.com/item?id=50913048\nPoints: 181\n# Comments: 50",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-16T00:36:57+00:00"
