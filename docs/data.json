@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:05:45.590237+00:00",
+  "generated_at": "2026-12-16T03:18:13.802569+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11530,9 +11530,57 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7bf0dd4c4050>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "トランプ氏「ゼレンスキー氏は和平望まず」　大統領選要求、プーチン氏擁護",
+      "link": "https://www.jiji.com/jc/article?k=2026121600560&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-16T03:18:08.906057+00:00"
+    },
+    {
+      "title": "立民の羽田（はた）参院議員ら５人が離党届を提出する方針を固めた",
+      "link": "https://www.jiji.com/jc/article?k=2026121600565&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-16T03:18:08.906047+00:00"
+    },
+    {
+      "title": "政治資金見直し、審議入り　立公提出、与党は定数削減急ぐ―参院委",
+      "link": "https://www.jiji.com/jc/article?k=2026121600203&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-16T03:18:08.906029+00:00"
+    },
+    {
+      "title": "３尉死亡事件「厳正に対処」　防衛省に「反省」要求―高市首相記者会見",
+      "link": "https://www.jiji.com/jc/article?k=2026121600407&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-16T03:18:08.906012+00:00"
+    },
+    {
+      "title": "小沢系５議員、立民離党へ　年内の新党結成を調整",
+      "link": "https://www.jiji.com/jc/article?k=2026121600608&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-16T03:18:08.905979+00:00"
+    },
     {
       "title": "アメリカ政府はどうやってエヌビディアにジェンスン･フアンを復帰させたのか　初めて明らかになった｢電話協議｣ | 政治・経済・投資 | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967690?utm_source=rss&utm_medium=http&utm_campaign=link_back",
