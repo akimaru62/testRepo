@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:47:34.360360+00:00",
+  "generated_at": "2026-12-16T18:05:39.761519+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11790,9 +11790,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "The Dollar Is On an AI-Fueled Bull Run",
+      "link": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
+      "summary": "The U.S. currency is at its highest level in almost two years. Call it the ‘”chipdollar.”",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T17:55:00+00:00"
+    },
     {
       "title": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
       "link": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
@@ -11824,6 +11836,14 @@
       "source": "GitHub Blog",
       "category": "開発者向け",
       "published": "2026-12-16T17:31:44+00:00"
+    },
+    {
+      "title": "I Believe Anthropic Is Not Trustworthy",
+      "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "summary": "Article URL: https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy\nComments URL: https://news.ycombinator.com/item?id=50922761\nPoints: 34\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T17:29:10+00:00"
     },
     {
       "title": "Nvidia executive takes on duties of employee Huang had affair with",
@@ -12016,6 +12036,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-16T16:03:02+00:00"
+    },
+    {
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "summary": "Article URL: https://www.anthropic.com/news/model-hardware-standard-arm\nComments URL: https://news.ycombinator.com/item?id=50921499\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T16:00:13+00:00"
     },
     {
       "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
