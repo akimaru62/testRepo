@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:19:23.979882+00:00",
+  "generated_at": "2026-12-16T02:32:45.209395+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11518,6 +11518,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11568,6 +11572,22 @@
       "source": "日本銀行",
       "category": "公的機関",
       "published": "2026-12-16T02:00:00+00:00"
+    },
+    {
+      "title": "クレディセゾン「推し活課」創設　100億円を投じて100万人のファンを狙う理由",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/16/news051.html",
+      "summary": "市場規模4.1兆円へ拡大する「推し活」に、クレディセゾンが本腰を入れる。他部署と兼務する8人の「推し活課」を創設し、5カ年で100億円を投じて100IP・100万会員の獲得を目指す。若者の消費がステータスから「遠征や限定グッズなどの体験・特典」へ移るなか、旧セゾングループから受け継ぐ「文化を売る」DNAと、巨大経済圏を持たない独立系ならではの機動力で勝負する同社の勝ち筋を、キーマンの宮川健太課長に聞いた。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-16T02:00:00+00:00"
+    },
+    {
+      "title": "Way faster lossless compression with LLMs",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "summary": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/\nComments URL: https://news.ycombinator.com/item?id=50913660\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T01:42:12+00:00"
     },
     {
       "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
