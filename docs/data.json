@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:33:10.091555+00:00",
+  "generated_at": "2026-12-16T10:47:20.907695+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11670,6 +11670,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11682,12 +11686,28 @@
       "published": "2026-12-16T10:30:00+00:00"
     },
     {
+      "title": "Landlords Are Offering Deals to New Tenants. Their Neighbors May Soon Wise Up.",
+      "link": "https://www.wsj.com/real-estate/landlords-are-offering-deals-to-new-tenants-their-neighbors-may-soon-wise-up-d58592b4?mod=rss_markets_main",
+      "summary": "Low rental mobility has been a support to owners in an otherwise tough market.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T10:30:00+00:00"
+    },
+    {
       "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
       "link": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
       "summary": "Traders’ worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-16T10:28:00+00:00"
+    },
+    {
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "link": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "summary": "Article URL: https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/\nComments URL: https://news.ycombinator.com/item?id=50917420\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T10:19:51+00:00"
     },
     {
       "title": "蔵内前議長ら、韓国でマッサージ代を公費負担か　福岡県議会",
@@ -11736,6 +11756,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-16T10:17:09.659371+00:00"
+    },
+    {
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "link": "https://cloud-lab-lovis.vercel.app",
+      "summary": "Article URL: https://cloud-lab-lovis.vercel.app\nComments URL: https://news.ycombinator.com/item?id=50917360\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T10:14:21+00:00"
     },
     {
       "title": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
@@ -11904,6 +11932,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-16T09:05:17.292519+00:00"
+    },
+    {
+      "title": "Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show",
+      "link": "https://television.wiki/",
+      "summary": "Hi HN, I'm Alberto, one of the cofounders of Reactor. I made WikiTV with Tom Krcha, founder of pen.dev.Both Tom and I have been spending quite a bit of time thinking about world models and real-time video, and what you can actually build once you can generate video as fast as you can watch it.We thought it'd be fun to try this simple idea: what if every Wikipedia article had a Watch button?So we built WikiTV as an experiment using Reactor. You open a Wikipedia article, click Watch, and it writes an episode based on the article and generates the video live as you're watching it.One of the things I particularly like about Wikipedia is that you can start reading about something and half an hour later find yourself reading about an incredibly obscure subject that you had no idea existed. I think there's something quite interesting about being able to do the same with video, especially for subjects that nobody would ever bother making a TV show about.It's still very much an experiment. I'm particularly curious to see what articles people end up watching, and whether there's anything you'd actually come back to watch once the novelty wears off.We'd love to hear what you think\n\nComments URL: https://news.ycombinator.com/item?id=50916764\nPoints: 4\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T08:57:42+00:00"
     },
     {
       "title": "Ten-Year Bund Yield Pulls Lower, Euro Hits 21-Month Low Vs Dollar After German PMI Data",
