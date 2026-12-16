@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:17:27.197262+00:00",
+  "generated_at": "2026-12-16T23:32:55.340167+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11882,9 +11882,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://azure.microsoft.com/updates/feed/",
+      "error": "403 Client Error: Forbidden for url: https://azure.microsoft.com/en-us/updates?id=feed"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+      "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+      "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-16T23:27:00+00:00"
+    },
     {
       "title": "ＩＣＣ参加拡大へ日本に期待　アジアに働き掛けを―アイタラ副所長",
       "link": "https://www.jiji.com/jc/article?k=2026121600845&g=int&m=rss",
