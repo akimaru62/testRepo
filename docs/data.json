@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:24:01.872650+00:00",
+  "generated_at": "2026-12-16T06:37:22.517695+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11590,9 +11590,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Asian Stocks Mixed as Investors Weigh Fed’s Next Move",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-on-ai-jitters-inflation-worries-5add05fb?mod=rss_markets_main",
+      "summary": "Investors weighed the prospect of further Federal Reserve tightening that would increase borrowing costs for the AI build-out.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T06:28:00+00:00"
+    },
     {
       "title": "新華社によると、米大統領は「台湾地区指導者の考えや行動を支持しない」と表明した",
       "link": "https://www.jiji.com/jc/article?k=2026121600766&g=flash&m=rss",
@@ -11608,6 +11620,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-16T06:23:57.302728+00:00"
+    },
+    {
+      "title": "ByteDance runs Seedance 2.6 video inference on $30 retired search chips",
+      "link": "https://aivideowatch.com/guides/seedance-2-6-pricing-vs-seedance-2-5-and-happywan",
+      "summary": "Article URL: https://aivideowatch.com/guides/seedance-2-6-pricing-vs-seedance-2-5-and-happywan\nComments URL: https://news.ycombinator.com/item?id=50915655\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T06:18:59+00:00"
     },
     {
       "title": "「農地集約に政治の決断を」農業多角化・DX化進める若手社長の思い",
