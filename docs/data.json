@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:17:38.690286+00:00",
+  "generated_at": "2026-12-16T19:34:27.353138+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11818,9 +11818,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Missouri governor declares state of emergency over escalating cyber threats",
+      "link": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
+      "summary": "Article URL: https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further\nComments URL: https://news.ycombinator.com/item?id=50924605\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T19:22:42+00:00"
+    },
+    {
+      "title": "U.S. Stocks Rise as Tech Bounces Back",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2?mod=rss_markets_main",
+      "summary": "All three major U.S. stock indexes rose, led by the Nasdaq composite, as tech stocks bounced back.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-16T19:19:00+00:00"
+    },
     {
       "title": "ロシア・ウクライナが捕虜交換　過去最大規模の計２００４人",
       "link": "https://www.jiji.com/jc/article?k=2026121600241&g=int&m=rss",
@@ -11828,6 +11848,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-16T19:17:33.045538+00:00"
+    },
+    {
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html\nComments URL: https://news.ycombinator.com/item?id=50924467\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T19:15:05+00:00"
     },
     {
       "title": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up",
@@ -11846,6 +11874,14 @@
       "published": "2026-12-16T19:12:00+00:00"
     },
     {
+      "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+      "link": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
+      "summary": "Deal would be the first part of an agreement Jensen Huang inked with Apollo Global, Blackstone, Goldman Sachs and others",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-16T19:06:40+00:00"
+    },
+    {
       "title": "Here’s how to get your spark back at work",
       "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
       "summary": "U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011.",
@@ -11854,12 +11890,28 @@
       "published": "2026-12-16T19:04:00+00:00"
     },
     {
+      "title": "The End of Anna's Archive",
+      "link": "https://annas-archive.gl/",
+      "summary": "Article URL: https://annas-archive.gl/\nComments URL: https://news.ycombinator.com/item?id=50924202\nPoints: 109\n# Comments: 18",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T18:58:40+00:00"
+    },
+    {
       "title": "Bond-market warnings about an economic slowdown are growing louder by the day",
       "link": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
       "summary": "Credit spreads are pushing higher, as pain in markets spreads beyond stocks.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-16T18:49:00+00:00"
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "summary": "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/\nComments URL: https://news.ycombinator.com/item?id=50923985\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T18:45:47+00:00"
     },
     {
       "title": "Comex Gold Settles 2.65% Lower at $3617.80",
@@ -11913,6 +11965,14 @@
       "title": "Anthropic Economic Index Undercurrents",
       "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
       "summary": "Article URL: https://www.anthropic.com/research/economic-index-december-2026-report\nComments URL: https://news.ycombinator.com/item?id=50923471\nPoints: 5\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T18:13:35+00:00"
+    },
+    {
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "summary": "Article URL: https://www.anthropic.com/research/economic-index-december-2026-report\nComments URL: https://news.ycombinator.com/item?id=50923471\nPoints: 11\n# Comments: 6",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-16T18:13:35+00:00"
