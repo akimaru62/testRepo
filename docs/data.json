@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:32:47.825181+00:00",
+  "generated_at": "2026-12-16T15:47:39.358032+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11754,9 +11754,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+      "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
+      "summary": "The European Central Bank, Bank of England and Bank of Japan are all expected to raise interest rates this week.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-16T15:41:00+00:00"
+    },
     {
       "title": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
       "link": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
@@ -11764,6 +11776,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-16T15:28:00+00:00"
+    },
+    {
+      "title": "Opensky – The best open-source alternative to OpenAI Skydive",
+      "link": "https://github.com/saadkamal/opensky",
+      "summary": "Article URL: https://github.com/saadkamal/opensky\nComments URL: https://news.ycombinator.com/item?id=50920909\nPoints: 10\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T15:19:06+00:00"
     },
     {
       "title": "ＮＹ中国人移民殺害、アジア系への暴力の長い歴史を想起「いいカモだと思われている」",
@@ -12012,6 +12032,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-16T13:10:00+00:00"
+    },
+    {
+      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "summary": "Article URL: https://openai.com/index/dynamic-weird-machine-programming/\nComments URL: https://news.ycombinator.com/item?id=50919046\nPoints: 5\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T13:05:07+00:00"
     },
     {
       "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
