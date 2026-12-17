@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:47:48.205493+00:00",
+  "generated_at": "2026-12-17T20:04:47.901741+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12242,6 +12242,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12377,6 +12381,14 @@
       "title": "1Password Autofill Leaked Name, Email and Card Digits",
       "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak\nComments URL: https://news.ycombinator.com/item?id=50939439\nPoints: 19\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T17:43:42+00:00"
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak\nComments URL: https://news.ycombinator.com/item?id=50939439\nPoints: 103\n# Comments: 57",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-17T17:43:42+00:00"
@@ -12657,6 +12669,14 @@
       "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
       "link": "https://opencode.ai/changelog/v2.6.0",
       "summary": "Article URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 10\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T15:01:06+00:00"
+    },
+    {
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "link": "https://opencode.ai/changelog/v2.6.0",
+      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 625\n# Comments: 331",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-17T15:01:06+00:00"
@@ -12996,6 +13016,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-17T12:12:19+00:00"
+    },
+    {
+      "title": "UK House of Lords to be replaced with elected Senate",
+      "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt\nComments URL: https://news.ycombinator.com/item?id=50934614\nPoints: 55\n# Comments: 36",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T12:12:01+00:00"
     },
     {
       "title": "12.4万人分の情報漏洩の可能性、全銀協会長が謝罪「深くおわび」",
@@ -13374,6 +13402,14 @@
       "published": "2026-12-17T09:48:10+00:00"
     },
     {
+      "title": "Stock Market Today: Nasdaq Jumps 4% on Tech Optimism",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
+      "summary": "Dow, S&amp;P 500 also rise after flurry of chip deals restore some optimism in the tech sector",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T09:48:10+00:00"
+    },
+    {
       "title": "データセンターの騒音・排熱対策で地域共生　政府、27年に新指針",
       "link": "https://www.asahi.com/articles/ASVDK32N8VDKULFA027M.html?ref=rss",
       "summary": "",
@@ -13684,6 +13720,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-17T07:22:09+00:00"
+    },
+    {
+      "title": "Bumbition – An alternative route to success in life",
+      "link": "https://www.noahpinion.blog/p/bumbition",
+      "summary": "Article URL: https://www.noahpinion.blog/p/bumbition\nComments URL: https://news.ycombinator.com/item?id=50932152\nPoints: 50\n# Comments: 26",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T07:21:02+00:00"
     },
     {
       "title": "ボビー・オロゴン被告に拘禁刑５年求刑　知人女性に性的暴行―千葉地裁",
