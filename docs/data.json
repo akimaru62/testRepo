@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:47:08.489804+00:00",
+  "generated_at": "2026-12-17T23:04:38.103190+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12290,9 +12290,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ＦＲＢ議長に失望　利下げ圧力強める―トランプ米大統領",
+      "link": "https://www.jiji.com/jc/article?k=2026121800235&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T23:04:28.741565+00:00"
+    },
+    {
+      "title": "WSJ Dollar Index Falls 0.39% to 100.47",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
+      "summary": "The WSJ Dollar Index fell 0.4%, snapping a three-trading-day winning streak.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T22:53:00+00:00"
+    },
     {
       "title": "NYダウ1000ドル超上昇、エヌビディア11％高　AI関連に買い",
       "link": "https://www.asahi.com/articles/ASVDK7G86VDKUHBI006M.html?ref=rss",
@@ -12300,6 +12324,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-17T22:47:03.725719+00:00"
+    },
+    {
+      "title": "クリスマスの定番｢ショートケーキ｣は\"日の丸\"をイメージ…カステラから生まれた理由と老舗コロンバン100年秘話 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967280?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "12月の街を彩るクリスマスケーキ。その中でも日本独自の進化を遂げた｢苺のショートケーキ｣は､なぜ国民的スイーツとなったのでしょうか。コロンバン創業者の挑戦と､時代を超えて続く伝統の舞台裏に迫ります。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-17T22:45:00+00:00"
     },
     {
       "title": "玩具商戦「キダルト」層に存在感",
@@ -12330,6 +12362,14 @@
       "link": "https://toyokeizai.net/articles/-/967585?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "TBS金曜ドラマ『LOST10』がついに最終回。物語の世界観を深く印象づけてきたロケ地選びの巧みさについて語ります。",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-17T22:30:00+00:00"
+    },
+    {
+      "title": "ミズノの「枕」が年間目標の“倍以上“売れたワケ　短期間で「約300本」のショート動画を作成、手応えは？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news027.html",
+      "summary": "スポーツ用品大手・ミズノが発売した「深呼吸まくら O2」が、ヒットを記録している。快進撃の裏には、確かな商品力だけでなく、約300本もの「ショート動画」を活用したユニークなSNS戦略がある。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-17T22:30:00+00:00"
     },
@@ -12729,6 +12769,14 @@
       "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
       "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "summary": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-127227\nComments URL: https://news.ycombinator.com/item?id=50942394\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T20:44:55+00:00"
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)",
+      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "summary": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-127227\nComments URL: https://news.ycombinator.com/item?id=50942394\nPoints: 174\n# Comments: 39",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-17T20:44:55+00:00"
