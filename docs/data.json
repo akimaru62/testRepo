@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:04:58.371428+00:00",
+  "generated_at": "2026-12-17T18:17:37.336427+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12210,9 +12210,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Mistral 5 Flash",
+      "link": "https://docs.mistral.ai/models/mistral-5-flash",
+      "summary": "Article URL: https://docs.mistral.ai/models/mistral-5-flash\nComments URL: https://news.ycombinator.com/item?id=50939643\nPoints: 16\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T17:56:25+00:00"
+    },
+    {
+      "title": "1Password Autofill Leaked Name, Email and Card Digits",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak\nComments URL: https://news.ycombinator.com/item?id=50939439\nPoints: 19\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T17:43:42+00:00"
+    },
+    {
+      "title": "1Password incident fake interview to production in 21 minutes",
+      "link": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "summary": "Article URL: https://1password.com/blog/security-incident-technical-analysis-nov-2026\nComments URL: https://news.ycombinator.com/item?id=50939388\nPoints: 39\n# Comments: 18",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T17:40:40+00:00"
+    },
     {
       "title": "Go 1.28 Release Candidate is released",
       "link": "https://go.dev/doc/go1.28",
@@ -12316,6 +12344,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-17T16:18:32.888957+00:00"
+    },
+    {
+      "title": "Is it time to build a new Vulkan runtime?",
+      "link": "https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/",
+      "summary": "Article URL: https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/\nComments URL: https://news.ycombinator.com/item?id=50938087\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T16:17:13+00:00"
     },
     {
       "title": "Mistral 5 Flash and Nano",
