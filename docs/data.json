@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:47:31.209398+00:00",
+  "generated_at": "2026-12-17T07:04:53.640406+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12010,6 +12010,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12028,6 +12032,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-17T10:00:00+00:00"
+    },
+    {
+      "title": "イオンPB、年末年始に5～31%値下げ　ナゲットや餅など34品",
+      "link": "https://www.asahi.com/articles/ASVDK223VVDKULFA00GM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-17T07:04:49.974983+00:00"
+    },
+    {
+      "title": "個人金融資産 2522兆円で過去最高",
+      "link": "https://news.yahoo.co.jp/pickup/6606572?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-17T06:54:57+00:00"
     },
     {
       "title": "公取委、4478社に注意喚起　値上げ要請できない企業も",
@@ -12084,6 +12104,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-17T06:09:20+00:00"
+    },
+    {
+      "title": "Reflections on Xkcd's \"Internet Friends\"",
+      "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "summary": "Article URL: https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/\nComments URL: https://news.ycombinator.com/item?id=50931374\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T05:55:27+00:00"
     },
     {
       "title": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
