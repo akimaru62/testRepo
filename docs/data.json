@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:04:27.052416+00:00",
+  "generated_at": "2026-12-17T17:17:15.528285+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12190,6 +12190,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12200,6 +12204,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-17T17:02:00+00:00"
+    },
+    {
+      "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+      "link": "https://tasklet.ai/careers/customer-success-engineer",
+      "summary": "Article URL: https://tasklet.ai/careers/customer-success-engineer\nComments URL: https://news.ycombinator.com/item?id=50938786\nPoints: 0\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T17:00:14+00:00"
     },
     {
       "title": "Canada’s Bank Regulator Maintains Capital Buffer for Country’s Big Banks",
@@ -12397,6 +12409,14 @@
       "title": "Micron to Invest $25B in Advanced Packing Site in New York",
       "link": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149?mod=rss_markets_main",
       "summary": "The Marcy, N.Y. site will include new cleanroom space for advanced packaging research and development and high-volume manufacturing, Micron said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T14:57:00+00:00"
+    },
+    {
+      "title": "Micron to Invest $25 Billion in Advanced Packing Site in New York",
+      "link": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149?mod=rss_markets_main",
+      "summary": "The Marcy, N.Y. , site will include new cleanroom space for advanced packaging research and development and high-volume manufacturing.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-17T14:57:00+00:00"
