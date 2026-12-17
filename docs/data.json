@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:24:39.548635+00:00",
+  "generated_at": "2026-12-17T06:38:03.244766+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11998,6 +11998,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12018,12 +12022,52 @@
       "published": "2026-12-17T10:00:00+00:00"
     },
     {
+      "title": "都の税収、４８００億円を再配分　偏在是正、首相・都知事が合意―与党税制大綱、１８日決定",
+      "link": "https://www.jiji.com/jc/article?k=2026121700605&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T06:37:59.330125+00:00"
+    },
+    {
+      "title": "トヨタ、箱根駅伝の選手伴走車をEVに　前回大会よりCO2を半減",
+      "link": "https://www.asahi.com/articles/ASVDK1V11VDKULFA010M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-17T06:37:59.026485+00:00"
+    },
+    {
+      "title": "イオンPB、年末年始に5～31％値下げ　ナゲットや餅など34品",
+      "link": "https://www.asahi.com/articles/ASVDK223VVDKULFA00GM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-17T06:37:59.026454+00:00"
+    },
+    {
+      "title": "明治 来年2月から100品値上げへ",
+      "link": "https://news.yahoo.co.jp/pickup/6606566?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-17T06:23:07+00:00"
+    },
+    {
       "title": "20年利付国債（第198回）の第II非価格競争入札結果（令和8年12月17日入札）",
       "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217a.htm",
       "summary": "",
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-17T06:15:00+00:00"
+    },
+    {
+      "title": "Donald Trump vetoes bill to release more Epstein files",
+      "link": "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1",
+      "summary": "US president says legislation would not ‘result in additional public transparency’",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-17T06:09:20+00:00"
     },
     {
       "title": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
