@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:17:26.855628+00:00",
+  "generated_at": "2026-12-17T19:33:26.108284+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12230,6 +12230,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12248,6 +12252,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-17T19:04:06+00:00"
+    },
+    {
+      "title": "Mojo v1.3.0 Release",
+      "link": "https://mojolang.org/releases/v1.3.0/",
+      "summary": "Article URL: https://mojolang.org/releases/v1.3.0/\nComments URL: https://news.ycombinator.com/item?id=50940786\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T19:02:31+00:00"
     },
     {
       "title": "Gold Futures Bounce Back As U.S. Dollar Relents",
@@ -12384,6 +12396,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-17T17:00:14+00:00"
+    },
+    {
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design.\nThe post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
+      "source": "Azure ブログ",
+      "category": "テクノロジー",
+      "published": "2026-12-17T17:00:00+00:00"
     },
     {
       "title": "Canada’s Bank Regulator Maintains Capital Buffer for Country’s Big Banks",
