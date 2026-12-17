@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:17:42.890991+00:00",
+  "generated_at": "2026-12-17T09:33:01.251371+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12054,6 +12054,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12120,6 +12124,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-17T09:17:38.420865+00:00"
+    },
+    {
+      "title": "Gold Rebounds But Remains Below $3,700 an Ounce",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
+      "summary": "Gold prices rose after hitting a two-week low in the previous session, when a strong dollar and rising Treasury yields weighed on prices.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T09:16:00+00:00"
     },
     {
       "title": "三菱ケミ、27年末までに石化事業を分社化　三井化学は28年4月に",
@@ -12232,6 +12244,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-17T08:09:41+00:00"
+    },
+    {
+      "title": "Show HN: Math 3.0 – Math textbooks with Lean",
+      "link": "https://math3.tamnd.com/",
+      "summary": "Article URL: https://math3.tamnd.com/\nComments URL: https://news.ycombinator.com/item?id=50932503\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T08:01:56+00:00"
     },
     {
       "title": "自衛官｢拷問訓練｣で高市政権\"最大の危機\"のはずが… 動きたくても動けない野党｢小沢新党ショック｣の深刻すぎる波紋 | 政治・経済・投資 | 東洋経済オンライン",
