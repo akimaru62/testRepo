@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:32:52.689509+00:00",
+  "generated_at": "2026-12-17T02:47:36.739147+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11934,6 +11934,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11952,6 +11956,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-17T10:00:00+00:00"
+    },
+    {
+      "title": "隣国にできた「シン・大韓航空」　強敵にJALやANAはどう対応？",
+      "link": "https://www.asahi.com/articles/ASVDJ42L2VDJULFA008M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-17T02:47:33.082672+00:00"
+    },
+    {
+      "title": "Asian Stocks Mostly Higher as Investors Weigh Tech Deals, Fed Outlook",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c?mod=rss_markets_main",
+      "summary": "Investors weighed developments in the tech sector against the prospects of more interest-rate increases by the Federal Reserve.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T02:38:00+00:00"
     },
     {
       "title": "小池都知事が高市首相と面会へ　「税の偏在是正」に反発、直接訴え",
