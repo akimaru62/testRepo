@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:17:35.855874+00:00",
+  "generated_at": "2026-12-17T03:32:40.975898+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11946,6 +11946,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11964,6 +11968,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-17T10:00:00+00:00"
+    },
+    {
+      "title": "私的訓練で３尉死亡、陸自ＯＢ逮捕　傷害容疑、現役４人も―長野県警など",
+      "link": "https://www.jiji.com/jc/article?k=2026121700248&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T03:32:34.901168+00:00"
+    },
+    {
+      "title": "小池都知事、「偏在是正」受け入れ表明　「都の要望かなえて頂いた」",
+      "link": "https://www.asahi.com/articles/ASVDH4S0SVDHOXIE04DM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-17T03:32:34.583443+00:00"
+    },
+    {
+      "title": "国庫短期証券（第1427回）の入札結果",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261217.htm",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-17T03:30:00+00:00"
     },
     {
       "title": "小泉防衛相は、３等陸尉の死亡事件に関し、「責任を逃れるつもりはない」と述べた",
@@ -12116,6 +12144,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-17T02:00:00+00:00"
+    },
+    {
+      "title": "A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts",
+      "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635\nComments URL: https://news.ycombinator.com/item?id=50929378\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T01:49:38+00:00"
     },
     {
       "title": "JT、米たばこ大手と英インペリアル買収検討 　5.9兆円規模か",
