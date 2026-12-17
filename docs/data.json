@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:19:58.556787+00:00",
+  "generated_at": "2026-12-17T13:32:34.498695+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12126,6 +12126,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12160,6 +12164,22 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-17T13:00:00+00:00"
+    },
+    {
+      "title": "RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business",
+      "link": "https://www.ft.com/content/50a3e220-fad2-4be0-b352-70d637bb9e20?syn-25a6b1a6=1",
+      "summary": "Canadian bank is launching a US prime brokerage and has poached senior bankers from rivals",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-17T13:00:00+00:00"
+    },
+    {
+      "title": "EU prosecutors raid headquarters of Spain’s far-right Vox in fraud probe",
+      "link": "https://www.ft.com/content/dcc14dd8-9463-4a51-ac23-97449b39a261?syn-25a6b1a6=1",
+      "summary": "EPPO searches anti-immigrant party’s offices on day of key coalition talks",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-17T12:57:30+00:00"
     },
     {
       "title": "Sterling Falls After BOE Leaves Rates Steady",
@@ -13077,6 +13097,14 @@
       "title": "Trump steps up pressure campaign on Cuba",
       "link": "https://www.ft.com/content/33eb6ca4-d230-4c15-bc47-e25d391b43e2?syn-25a6b1a6=1",
       "summary": "The US president has suggested there could be military action in Cuba, but there are no signs of a military build-up",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-17T05:00:17+00:00"
+    },
+    {
+      "title": "Merz’s coalition gridlocked by infighting after far-right win",
+      "link": "https://www.ft.com/content/be832267-3437-45e5-989a-a3804206a05c?syn-25a6b1a6=1",
+      "summary": "Rising coalition tensions plague landmark pension and job market reforms",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-17T05:00:17+00:00"
