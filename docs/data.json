@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:47:17.580520+00:00",
+  "generated_at": "2026-12-17T22:04:23.744582+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12274,9 +12274,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Census data flashes a warning for Social Security and healthcare",
+      "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+      "summary": "Why an aging America faces a double threat from the first net drop in migration since the 1930s",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-17T21:47:00+00:00"
+    },
+    {
+      "title": "｢1億2000万円でも一括払い｣の《無人島》は､一体どんな人が買う？ 約30年\"島を売ってきた男\"が明かす､驚きの実態 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967508?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "約1万4000もの無人島が点在する日本。どんな島に買い手がつき､どのような目的で購入されるのでしょうか？",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-17T21:45:00+00:00"
+    },
     {
       "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
       "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
@@ -12292,6 +12312,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-17T21:44:00+00:00"
+    },
+    {
+      "title": "AI companies said the quiet part out loud",
+      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud\nComments URL: https://news.ycombinator.com/item?id=50943084\nPoints: 36\n# Comments: 24",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T21:33:07+00:00"
     },
     {
       "title": "欧州中銀、０．２５％利上げ　今年３回目、インフレ長期化警戒",
@@ -12598,6 +12626,14 @@
       "published": "2026-12-17T20:32:40.183627+00:00"
     },
     {
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "link": "https://blog.magnolia-ca.eu/hello/",
+      "summary": "Article URL: https://blog.magnolia-ca.eu/hello/\nComments URL: https://news.ycombinator.com/item?id=50942178\nPoints: 35\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T20:30:57+00:00"
+    },
+    {
       "title": "｢身代金は払わない｣で会社は守れるのか…約80億円の脅迫を拒否したGMOに待ち受けていた経営責任 | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967452?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "国内でも深刻化するサイバー脅迫。身代金の支払いを拒否すれば事態は収束するのか？ GMOインターネットグループの巨額脅迫事件を例に､経営陣が直面した苦渋の選択と損失補償､そして企業に求められる本当の備…",
@@ -12660,6 +12696,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-17T19:42:00+00:00"
+    },
+    {
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "link": "https://whiteboard.build/",
+      "summary": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: https://whiteboard.build.We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto's \"whiteboard test\": could you sit down, whiteboard out your system, and defend its design decisions [2]?To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker's changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.Instead of a vanilla 'git push', your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a sessionDevelopers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don't scale (in our experience). Here are some examples:1. connecting user impact to code: you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from frontend to backend [4]2. process contributions from non-technical teammates: as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.3. stay on top of changes to your codebase as it evolves quickly: some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that's changed in their codebase since they last lookedTry it out! It's a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you're used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn't yet.To get it working on your own repo, start at our website (https://whiteboard.build) or quickstart (https://docs.whiteboard.build/quick-start). Looking forward to your comments and thoughts![1] https://www.anthropic.com/research/redesigning-source-contro... (specifically 'Antique')[2] https://x.com/mitchellh/status/2100249348345057389?a=nbbrCAg...[3] https://news.ycombinator.com/item?id=49833867 + https://github.com/devdotfast/whiteboard[4] https://whiteboard.build/#features/verification\n\nComments URL: https://news.ycombinator.com/item?id=50941287\nPoints: 11\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T19:35:30+00:00"
     },
     {
       "title": "macOS Binaries for FFmpeg",
