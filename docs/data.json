@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:17:12.611467+00:00",
+  "generated_at": "2026-12-17T15:32:52.140224+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12162,9 +12162,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI",
+      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+      "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-17T15:30:00+00:00"
+    },
+    {
+      "title": "Nvidia’s stock is on track for its biggest gain since the day of Jensen Huang’s return",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+      "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-17T15:30:00+00:00"
+    },
+    {
+      "title": "Euro Firms as ECB Hikes Rates, Raises Inflation Forecasts",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
+      "summary": "The euro rose as the European Central Bank raised interest rates, as expected.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T15:27:00+00:00"
+    },
     {
       "title": "飯塚栄一さん死去　サイボー社長",
       "link": "https://www.jiji.com/jc/article?k=2026121701176&g=obt&m=rss",
@@ -12190,12 +12218,28 @@
       "published": "2026-12-17T15:08:00+00:00"
     },
     {
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "link": "https://opencode.ai/changelog/v2.6.0",
+      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 10\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T15:01:06+00:00"
+    },
+    {
       "title": "Micron to Invest $25B in Advanced Packing Site in New York",
       "link": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149?mod=rss_markets_main",
       "summary": "The Marcy, N.Y. site will include new cleanroom space for advanced packaging research and development and high-volume manufacturing, Micron said.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-17T14:57:00+00:00"
+    },
+    {
+      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+      "link": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+      "summary": "Article URL: https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/\nComments URL: https://news.ycombinator.com/item?id=50936494\nPoints: 13\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T14:45:10+00:00"
     },
     {
       "title": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
@@ -12364,6 +12408,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-17T13:42:07+00:00"
+    },
+    {
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day\nComments URL: https://news.ycombinator.com/item?id=50935626\nPoints: 12\n# Comments: 19",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T13:40:46+00:00"
     },
     {
       "title": "日本製ＥＶ除外で交渉入り承認　「欧州製」優遇法案―欧州議会",
