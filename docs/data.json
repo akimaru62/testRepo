@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:33:00.570622+00:00",
+  "generated_at": "2026-12-17T07:47:29.532516+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12022,6 +12022,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12042,6 +12046,14 @@
       "published": "2026-12-17T10:00:00+00:00"
     },
     {
+      "title": "都の税収、４８００億円を再配分　偏在是正、高市首相・小池知事が合意―与党税制大綱、１８日決定",
+      "link": "https://www.jiji.com/jc/article?k=2026121700605&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T07:47:25.558296+00:00"
+    },
+    {
       "title": "ドコモ、11月に相次いだ通信障害　ソフトの不具合と判断ミス重なる",
       "link": "https://www.asahi.com/articles/ASVDK2D1GVDKULFA012M.html?ref=rss",
       "summary": "",
@@ -12056,6 +12068,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-17T07:25:00+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects £28.8bn bid from rivals",
+      "link": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0",
+      "summary": "London-listed cigarette maker says approach from Altria and Japan Tobacco undervalues the company",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-17T07:22:09+00:00"
     },
     {
       "title": "ボビー・オロゴン被告に拘禁刑５年求刑　知人女性に性的暴行―千葉地裁",
