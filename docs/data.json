@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:17:37.336427+00:00",
+  "generated_at": "2026-12-17T18:32:59.538805+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12214,9 +12214,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars",
+      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+      "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-17T18:26:00+00:00"
+    },
     {
       "title": "Mistral 5 Flash",
       "link": "https://docs.mistral.ai/models/mistral-5-flash",
@@ -12224,6 +12236,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-17T17:56:25+00:00"
+    },
+    {
+      "title": "A newly discovered material superconducts at a record-breaking 0°C",
+      "link": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+      "summary": "Article URL: https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c\nComments URL: https://news.ycombinator.com/item?id=50939470\nPoints: 10\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T17:45:38+00:00"
     },
     {
       "title": "1Password Autofill Leaked Name, Email and Card Digits",
