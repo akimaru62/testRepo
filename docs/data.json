@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:04:53.640406+00:00",
+  "generated_at": "2026-12-17T07:18:01.219685+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12014,6 +12014,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12032,6 +12036,46 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-17T10:00:00+00:00"
+    },
+    {
+      "title": "ボビー・オロゴン被告に拘禁刑５年求刑　知人女性に性的暴行―千葉地裁",
+      "link": "https://www.jiji.com/jc/article?k=2026121700173&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T07:17:56.721498+00:00"
+    },
+    {
+      "title": "新「大韓航空」が発足　アシアナ、３８年の歴史に幕―韓国",
+      "link": "https://www.jiji.com/jc/article?k=2026121700746&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T07:17:56.721483+00:00"
+    },
+    {
+      "title": "消費税減税「効果なし」５４％　過半数が文科相辞任要求―内閣支持横ばい・時事世論調査",
+      "link": "https://www.jiji.com/jc/article?k=2026121700769&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T07:17:56.721441+00:00"
+    },
+    {
+      "title": "Dollar Could Weaken Against Peers in 2027",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
+      "summary": "The dollar fell. The dollar could depreciate in 2027 as its upward drivers fade, Capital Economics said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T07:13:00+00:00"
+    },
+    {
+      "title": "U.S. Treasury Yields Rise; Europe Focuses on German Funding Plans, BOE and ECB Meetings",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
+      "summary": "​Treasury yields rose as equity sentiment improved, while in Europe, investors turned their attention to Germany’s 2027 borrowing plans and central-bank meetings.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T07:10:00+00:00"
     },
     {
       "title": "イオンPB、年末年始に5～31%値下げ　ナゲットや餅など34品",
