@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:47:33.564408+00:00",
+  "generated_at": "2026-12-17T17:04:27.052416+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12186,9 +12186,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Gold Futures Gain as U.S. Dollar Pulls Back",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
+      "summary": "Gold futures rose with the U.S. dollar easing from Wednesday’s 21-month high settlement.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T17:02:00+00:00"
+    },
+    {
+      "title": "Canada’s Bank Regulator Maintains Capital Buffer for Country’s Big Banks",
+      "link": "https://www.wsj.com/finance/banking/canadas-bank-regulator-maintains-capital-buffer-for-countrys-big-banks-7804ca48?mod=rss_markets_main",
+      "summary": "Canada’s banking regulator won’t require the country’s largest banks to set aside more capital, arguing they still maintain ample capacity to absorb losses and to continue lending during times of stress.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T16:53:00+00:00"
+    },
+    {
+      "title": "WebKit Features for Safari 27.3",
+      "link": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+      "summary": "Article URL: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/\nComments URL: https://news.ycombinator.com/item?id=50938459\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T16:40:27+00:00"
+    },
+    {
+      "title": "I Miss My Humans",
+      "link": "https://www.parand.com/i-miss-my-humans.html",
+      "summary": "Article URL: https://www.parand.com/i-miss-my-humans.html\nComments URL: https://news.ycombinator.com/item?id=50938432\nPoints: 8\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T16:38:20+00:00"
+    },
+    {
+      "title": "Cloudflare warrant cannary **RSS FEED** last updated 2024",
+      "link": "https://www.cloudflare.com/transparency/rss.xml",
+      "summary": "Article URL: https://www.cloudflare.com/transparency/rss.xml\nComments URL: https://news.ycombinator.com/item?id=50938426\nPoints: 20\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T16:38:05+00:00"
+    },
     {
       "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
       "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
