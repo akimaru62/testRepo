@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:47:25.056277+00:00",
+  "generated_at": "2026-12-17T10:04:31.247617+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12062,6 +12062,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12082,12 +12086,28 @@
       "published": "2026-12-17T10:00:00+00:00"
     },
     {
+      "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+      "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+      "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-17T09:51:00+00:00"
+    },
+    {
       "title": "データセンターの騒音・排熱対策で地域共生　政府、27年に新指針",
       "link": "https://www.asahi.com/articles/ASVDK32N8VDKULFA027M.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-17T09:47:21.189749+00:00"
+    },
+    {
+      "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
+      "summary": "U.S. Treasury and European government bond yields rose on Thursday as improved equity sentiment damped demand for safe havens.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T09:46:00+00:00"
     },
     {
       "title": "Oil Prices to Trend Lower as Supplies Grow",
