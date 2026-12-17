@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:47:25.117030+00:00",
+  "generated_at": "2026-12-17T04:06:00.770097+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11954,6 +11954,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www3.nhk.or.jp/rss/news/cat5.xml",
+      "error": "403 Client Error: Forbidden for url: https://www3.nhk.or.jp/rss/news/cat5.xml"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12019,6 +12027,14 @@
       "summary": "",
       "source": "財務省",
       "category": "公的機関",
+      "published": "2026-12-17T03:30:00+00:00"
+    },
+    {
+      "title": "三井不動産が「おせっかいな大家」を自認するワケ　植田俊社長が語ったこと",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/17/news041.html",
+      "summary": "三井不動産が“脱・不動産デベロッパー”の道を歩んでる。目指す姿について、同社の植田俊社長は「おせっかいな大家」と表現する。直近では半導体産業にも参入した。同社はどこに向かおうとしているのか。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
       "published": "2026-12-17T03:30:00+00:00"
     },
     {
@@ -12177,6 +12193,14 @@
       "title": "A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts",
       "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
       "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635\nComments URL: https://news.ycombinator.com/item?id=50929378\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T01:49:38+00:00"
+    },
+    {
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635\nComments URL: https://news.ycombinator.com/item?id=50929378\nPoints: 14\n# Comments: 2",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-17T01:49:38+00:00"
