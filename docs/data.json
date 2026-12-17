@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:17:15.528285+00:00",
+  "generated_at": "2026-12-17T17:32:57.067937+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12194,9 +12194,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Go 1.28 Release Candidate is released",
+      "link": "https://go.dev/doc/go1.28",
+      "summary": "Article URL: https://go.dev/doc/go1.28\nComments URL: https://news.ycombinator.com/item?id=50938897\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T17:08:18+00:00"
+    },
+    {
+      "title": "Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
+      "summary": "Article URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 16\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T17:05:34+00:00"
+    },
+    {
+      "title": "The Shrinking Half-Life of an Inference Advantage",
+      "link": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+      "summary": "Article URL: https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage\nComments URL: https://news.ycombinator.com/item?id=50938821\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T17:02:18+00:00"
+    },
     {
       "title": "Gold Futures Gain as U.S. Dollar Pulls Back",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
@@ -12222,6 +12250,14 @@
       "published": "2026-12-17T16:53:00+00:00"
     },
     {
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "summary": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project\nComments URL: https://news.ycombinator.com/item?id=50938539\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T16:45:43+00:00"
+    },
+    {
       "title": "WebKit Features for Safari 27.3",
       "link": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
       "summary": "Article URL: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/\nComments URL: https://news.ycombinator.com/item?id=50938459\nPoints: 6\n# Comments: 0",
@@ -12244,6 +12280,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-17T16:38:05+00:00"
+    },
+    {
+      "title": "US population sees sharp decline in growth as more leave country than enter",
+      "link": "https://www.bbc.com/news/articles/cq4gnn299rddo",
+      "summary": "Article URL: https://www.bbc.com/news/articles/cq4gnn299rddo\nComments URL: https://news.ycombinator.com/item?id=50938286\nPoints: 27\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T16:29:24+00:00"
     },
     {
       "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
@@ -12607,6 +12651,14 @@
     },
     {
       "title": "Lutnick says Megaspeed’s Alice Huang to be indicted ‘very soon’",
+      "link": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
+      "summary": "Official is testifying before Congress over how sophisticated AI chips fell into hands of Chinese companies",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-17T13:42:07+00:00"
+    },
+    {
+      "title": "Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal",
       "link": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
       "summary": "Official is testifying before Congress over how sophisticated AI chips fell into hands of Chinese companies",
       "source": "Financial Times",
@@ -13657,6 +13709,14 @@
       "title": "The ghosts of corrections past",
       "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
       "summary": "If things get worse for stocks, the Fed won’t be able to save us",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-17T05:00:16+00:00"
+    },
+    {
+      "title": "Can Nvidia remain the central bank of AI?",
+      "link": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
+      "summary": "Capital-intensive neoclouds fostered by Jensen Huang are hitting setbacks and testing the chipmaker’s support for the wider industry",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-17T05:00:16+00:00"
