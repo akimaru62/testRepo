@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:47:12.605253+00:00",
+  "generated_at": "2026-12-17T19:04:06.935128+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12222,9 +12222,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Gold Futures Bounce Back As U.S. Dollar Relents",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
+      "summary": "Gold futures recovered from the previous session’s losses, looking past higher yields as the U.S. dollar eased.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T19:00:00+00:00"
+    },
     {
       "title": "Comex Gold Settles 2.67% Higher at $3714.30",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
@@ -12240,6 +12252,14 @@
       "source": "AWS ブログ (アーキテクチャ)",
       "category": "開発者向け",
       "published": "2026-12-17T18:37:53+00:00"
+    },
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "summary": "Article URL: https://mistral.ai/news/mistral-5/\nComments URL: https://news.ycombinator.com/item?id=50940325\nPoints: 66\n# Comments: 93",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T18:33:57+00:00"
     },
     {
       "title": "We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars",
@@ -12285,6 +12305,14 @@
       "title": "1Password incident fake interview to production in 21 minutes",
       "link": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
       "summary": "Article URL: https://1password.com/blog/security-incident-technical-analysis-nov-2026\nComments URL: https://news.ycombinator.com/item?id=50939388\nPoints: 39\n# Comments: 18",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T17:40:40+00:00"
+    },
+    {
+      "title": "Technical analysis of the November 2026 security incident",
+      "link": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "summary": "Article URL: https://1password.com/blog/security-incident-technical-analysis-nov-2026\nComments URL: https://news.ycombinator.com/item?id=50939388\nPoints: 102\n# Comments: 63",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-17T17:40:40+00:00"
