@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:47:12.978707+00:00",
+  "generated_at": "2026-12-17T02:06:20.044880+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11922,6 +11922,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11940,6 +11944,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-17T10:00:00+00:00"
+    },
+    {
+      "title": "台湾ヤクザと中国､生成AIが結託した｢選挙介入｣の衝撃…巧妙化しつつも詰めが甘いデジタル工作に日本も無関係でない | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967705?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "台湾地方選挙を舞台に､中国と裏社会が生成AIを駆使し､SNS上で偽情報やフェイクアカウントを大量投入。認知戦は深化し､今や自動化･動画･偽ニュース･インフルエンサー工作まで多角的に展開されています。…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-17T02:00:00+00:00"
+    },
+    {
+      "title": "新グレード｢トレイルスポーツ｣追加､｢RS｣にS+シフトを設定…ホンダ｢ヴェゼル｣一部改良でわかるホンダの新戦略 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967357?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "ホンダの人気SUV｢ヴェゼル｣に､アウトドア志向の新グレード｢e:HEVトレイルスポーツ｣が追加され､スポーティ･グレードの｢e:HEV RS｣も一部改良された。SUV初採用の｢ホンダS+シフト｣も…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-17T02:00:00+00:00"
     },
     {
       "title": "JT、米たばこ大手と英インペリアル買収検討 　5.9兆円規模か",
@@ -12028,6 +12048,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-17T01:15:00+00:00"
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x\nComments URL: https://news.ycombinator.com/item?id=50928992\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T01:12:08+00:00"
     },
     {
       "title": "朝一番にメールをチェックしているのに…いつも仕事が《予定倒れ》に終わってしまう人が知るべき｢根本的な勘違い｣ | ライフ | 東洋経済オンライン",
