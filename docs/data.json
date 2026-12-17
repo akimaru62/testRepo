@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:33:55.264101+00:00",
+  "generated_at": "2026-12-17T12:47:09.973048+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12110,9 +12110,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Sterling Falls After BOE Leaves Rates Steady",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
+      "summary": "Sterling fell to a 20-month low against the dollar and a two-month low against the euro after the Bank of England left rates steady.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T12:42:00+00:00"
+    },
     {
       "title": "グーグル、学校で使う検索｢AIなし｣選択可能に　子どもの安全配慮",
       "link": "https://www.asahi.com/articles/ASVDK3PX5VDKUHBI01TM.html?ref=rss",
@@ -12208,6 +12224,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-17T11:45:00+00:00"
+    },
+    {
+      "title": "Do you notice any change in the quality of software around you?",
+      "link": "https://news.ycombinator.com/item?id=50934336",
+      "summary": "With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the demand for the software and start resolve longstanding issues with average quality of software around us, do you notice any substantial improvement in 2026?Like your banking, insurance company, government portals, software inside your car, enterprise software, etc. becomes substantially better and “pain free” to use?\n\nComments URL: https://news.ycombinator.com/item?id=50934336\nPoints: 8\n# Comments: 8",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T11:44:23+00:00"
     },
     {
       "title": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
