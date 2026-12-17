@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:32:52.140224+00:00",
+  "generated_at": "2026-12-17T15:47:19.166900+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12166,9 +12166,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+      "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-17T15:35:00+00:00"
+    },
     {
       "title": "We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI",
       "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
@@ -12280,6 +12292,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-17T14:30:00+00:00"
+    },
+    {
+      "title": "JavaScript: Designing a Language in 10 Days",
+      "link": "https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA",
+      "summary": "Article URL: https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA\nComments URL: https://news.ycombinator.com/item?id=50936201\nPoints: 4\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T14:26:09+00:00"
     },
     {
       "title": "Bill C-22's passage is a generational mistake",
