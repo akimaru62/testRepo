@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:33:26.108284+00:00",
+  "generated_at": "2026-12-17T19:47:48.205493+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12234,9 +12234,49 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fd162650830>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "インスタ、15分ごと休憩促す｢依存｣対策機能　米国の18歳未満に",
+      "link": "https://www.asahi.com/articles/ASVDK5304VDKSFVU28FM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-17T19:47:41.814642+00:00"
+    },
+    {
+      "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
+      "link": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
+      "summary": "The next batch of software earnings come with a “real risk of disappointment” — but Microsoft could be a standout in the gloomy sector, according to analysts.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-17T19:42:00+00:00"
+    },
+    {
+      "title": "Congress overrides Trump’s Epstein bill veto",
+      "link": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
+      "summary": "Republican-controlled House and Senate overwhelmingly back legislation to force the release of more files",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-17T19:30:26+00:00"
+    },
+    {
+      "title": "相鉄｢電車が走る線路の下｣で進む大工事の今後　姿は見えない｢巨大シールドマシン｣が地中を掘削 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967577?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "相鉄本線の鶴ケ峰駅付近で進む連続立体交差事業。地下化される区間の大部分は｢シールドマシン｣が現在の線路のほぼ真下を掘り進んでいきます。通常は見られないシールドマシンや建設工事現場の貴重な写真は､本文…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-17T19:30:00+00:00"
+    },
     {
       "title": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks",
       "link": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
