@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:20:39.826573+00:00",
+  "generated_at": "2026-12-17T08:32:36.643832+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12034,6 +12034,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12052,6 +12056,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-17T10:00:00+00:00"
+    },
+    {
+      "title": "私的訓練で３尉死亡、指導役逮捕　陸自ＯＢと現役４人―傷害容疑・長野県警など",
+      "link": "https://www.jiji.com/jc/article?k=2026121700248&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T08:32:31.477407+00:00"
+    },
+    {
+      "title": "新型パジェロ発売 7000台超を受注",
+      "link": "https://news.yahoo.co.jp/pickup/6606588?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-17T08:29:04+00:00"
     },
     {
       "title": "河合郁人さんの契約解除　事務所「重大なコンプラ違反」",
@@ -12122,6 +12142,14 @@
       "link": "https://toyokeizai.net/articles/-/967899?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "自衛官死亡事件は高市政権にとって政権を揺るがす大ピンチ。しかし､それを追及する立場の野党の動きが冴えません。その背後には｢政界の壊し屋｣の影が見え隠れします。",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-17T08:00:00+00:00"
+    },
+    {
+      "title": "半導体工場の「宿泊需要」つかめるか？　地酒が無料の「スーパーホテル」、広島・熊本・北海道の出店戦略",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/17/news042.html",
+      "summary": "ビジネスホテルを展開するスーパーホテルが、広島県東広島市に新ホテルを開業した。同社は、熊本県や北海道にも相次いで出店している。狙うのは、半導体工場の「宿泊需要」だ。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-17T08:00:00+00:00"
     },
