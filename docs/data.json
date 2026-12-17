@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:33:40.246996+00:00",
+  "generated_at": "2026-12-17T14:47:23.020214+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12150,9 +12150,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
+      "link": "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34?mod=mw_rss_topstories",
+      "summary": "The European Central Bank delivered its third interest-rate increase this year to fight high inflation, warning that the energy shock from the Iran war “has proved more persistent” in recent months.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-17T14:45:00+00:00"
+    },
+    {
+      "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
+      "summary": "U.S. Treasury and European government bond yields rose on Thursday as improved equity sentiment damped demand for safe havens.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T14:34:00+00:00"
+    },
+    {
+      "title": "Canada Producer Prices Drop 2.9% in November",
+      "link": "https://www.wsj.com/economy/canada-producer-prices-drop-2-9-in-november-ed6866eb?mod=rss_markets_main",
+      "summary": "The monthly decline in Canadian manufactured goods prices was much sharper than the 0.1% decrease economists were expecting.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T14:34:00+00:00"
+    },
     {
       "title": "欧州中銀、０．２５％利上げ　今年３回目、インフレ抑制狙う",
       "link": "https://www.jiji.com/jc/article?k=2026121700847&g=int&m=rss",
@@ -12168,6 +12196,30 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-17T14:30:00+00:00"
+    },
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "summary": "Article URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake\nComments URL: https://news.ycombinator.com/item?id=50936183\nPoints: 19\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T14:24:52+00:00"
+    },
+    {
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp\nComments URL: https://news.ycombinator.com/item?id=50936130\nPoints: 18\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T14:22:02+00:00"
+    },
+    {
+      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+      "link": "https://news.ycombinator.com/item?id=50936068",
+      "summary": "https://github.com/php/php-src/releases/tag/php-8.6.1https://github.com/php/php-src/releases/tag/php-8.5.14https://github.com/php/php-src/releases/tag/php-8.4.29https://github.com/php/php-src/releases/tag/php-8.3.38https://github.com/php/php-src/releases/tag/php-8.2.37https://www.php.net/ChangeLog-8.php#PHP_8_6https://www.php.net/ChangeLog-8.php#PHP_8_5https://www.php.net/ChangeLog-8.php#PHP_8_4https://www.php.net/ChangeLog-8.php#PHP_8_3https://www.php.net/ChangeLog-8.php#PHP_8_2>CVE-2026-128988: Shell escaping bypass with legacy charsets can lead to command injectionhttps://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp>CVE-2026-150630: PHP Apache module memory corruption after an included script is abortedhttps://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r>CVE-2026-151070: MySQL string escaping bypass with the gb18030 charset can lead to SQL injectionhttps://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph>CVE-2026-150691: JIT memory corruption after a process is terminated during a compilationhttps://github.com/php/php-src/security/advisories/GHSA-72xx-jh52-448m\n\nComments URL: https://news.ycombinator.com/item?id=50936068\nPoints: 14\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T14:18:13+00:00"
     },
     {
       "title": "欧州中銀、０．２５％利上げ　今年３回目、インフレ抑制目指す",
@@ -12245,6 +12297,14 @@
       "title": "US lawmakers grill Howard Lutnick over Nvidia chip scandal",
       "link": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
       "summary": "Trump administration official to be questioned by Senate banking committee over how sophisticated AI chips fell into hands of Chinese companies",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-17T13:42:07+00:00"
+    },
+    {
+      "title": "Lutnick says Megaspeed’s Alice Huang to be indicted ‘very soon’",
+      "link": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
+      "summary": "Official is testifying before Congress over how sophisticated AI chips fell into hands of Chinese companies",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-17T13:42:07+00:00"
