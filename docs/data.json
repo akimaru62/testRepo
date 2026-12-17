@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:04:46.550965+00:00",
+  "generated_at": "2026-12-17T14:17:45.464214+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12138,9 +12138,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "欧州中銀、０．２５％利上げ　今年３回目、インフレ抑制目指す",
+      "link": "https://www.jiji.com/jc/article?k=2026121700847&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T14:17:36.021323+00:00"
+    },
+    {
+      "title": "Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules",
+      "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+      "summary": "The Senate Banking Committee’s hearing began at 9 a.m. Eastern.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-17T14:03:00+00:00"
+    },
     {
       "title": "U.S. Import Prices Increased in November",
       "link": "https://www.wsj.com/economy/u-s-import-prices-increased-in-november-c95cd72d?mod=rss_markets_main",
@@ -12156,6 +12180,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-17T13:46:01+00:00"
+    },
+    {
+      "title": "Thailand to charge $13 entry fee",
+      "link": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
+      "summary": "Article URL: https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists\nComments URL: https://news.ycombinator.com/item?id=50935665\nPoints: 10\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T13:44:38+00:00"
     },
     {
       "title": "The soup aisle is getting a makeover thanks to America’s unyielding quest for protein",
