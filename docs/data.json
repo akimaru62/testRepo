@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:04:25.119999+00:00",
+  "generated_at": "2026-12-17T15:17:12.611467+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12158,9 +12158,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "飯塚栄一さん死去　サイボー社長",
+      "link": "https://www.jiji.com/jc/article?k=2026121701176&g=obt&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T15:17:08.133015+00:00"
+    },
+    {
+      "title": "トランプ氏、エプスタイン・ファイル追加公開法案に拒否権行使 成立まであと数分の土壇場で",
+      "link": "https://www.jiji.com/jc/article?k=20261217049720a&g=afp&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T15:17:08.132980+00:00"
+    },
+    {
+      "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+      "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+      "summary": "It’s an early signal that the personalized vaccine may work in other types of cancer besides melanoma.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-17T15:08:00+00:00"
+    },
     {
       "title": "Micron to Invest $25B in Advanced Packing Site in New York",
       "link": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149?mod=rss_markets_main",
@@ -12218,6 +12246,14 @@
       "published": "2026-12-17T14:24:52+00:00"
     },
     {
+      "title": "Gmail is still locking accounts out of the blue",
+      "link": "https://news.ycombinator.com/item?id=50936177",
+      "summary": "Hey,Long time lurker here.I simply don't know where to ask for advice.\nMy company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can't cancel some very expensive subscription and can't receive any bills per mail.This account was subscribed to Gemini (google one or whatever they call it).Words can't describe in how difficult of a spot I'm now in. There are multiple accounts I can't reach, with subscriptions that keep charging me, I'm not seeing customers mails, etc. etc.Does anyone have any advice? I'm honestly baffled that this is even possible and that this is still happening even after the recent high profile case on XIs google taking any measures to prevent this from happening to people? Why is it linked to Gemini accounts?Edit: before you ask me why I used a standart account for business; I was broke when I started this. I have workspace accounts for everything else now, but kept this out of handyness\n\nComments URL: https://news.ycombinator.com/item?id=50936177\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T14:24:41+00:00"
+    },
+    {
       "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
       "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
       "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp\nComments URL: https://news.ycombinator.com/item?id=50936130\nPoints: 18\n# Comments: 0",
@@ -12240,6 +12276,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-17T14:17:36.021323+00:00"
+    },
+    {
+      "title": "The campaign to push Northstar web browser into Linux distributions",
+      "link": "https://lwn.net/Articles/1102738/",
+      "summary": "Article URL: https://lwn.net/Articles/1102738/\nComments URL: https://news.ycombinator.com/item?id=50935927\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T14:06:34+00:00"
     },
     {
       "title": "Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules",
