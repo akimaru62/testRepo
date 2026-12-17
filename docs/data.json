@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:06:16.271046+00:00",
+  "generated_at": "2026-12-17T12:20:39.215131+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12098,9 +12098,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7082d2e482f0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "小池都知事、自民都連「参与」に就任へ　「まちづくりを担当」",
+      "link": "https://www.jiji.com/jc/article?k=2026121701209&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T12:20:31.665206+00:00"
+    },
+    {
+      "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+      "link": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+      "summary": "What did Washington tell Nvidia before it cut off a chip customer in Singapore? Plus, why Wall Street is jittery about Micron’s earnings and the retirement mistake costing Americans more than a billion a year.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-17T12:15:00+00:00"
+    },
     {
       "title": "12.4万人分の情報漏洩の可能性、全銀協会長が謝罪「深くおわび」",
       "link": "https://www.asahi.com/articles/ASVDK3JLLVDKULFA00BM.html?ref=rss",
@@ -12110,9 +12134,25 @@
       "published": "2026-12-17T12:06:11.551279+00:00"
     },
     {
+      "title": "Bank of England holds rates steady at 4%",
+      "link": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+      "summary": "Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-17T12:05:21+00:00"
+    },
+    {
       "title": "CGI Agrees to Buy French IT Services Firm Aubay in Roughly €1 Billion",
       "link": "https://www.wsj.com/business/deals/cgi-agrees-to-buy-french-it-services-firm-aubay-in-roughly-1-billion-4905bab4?mod=rss_markets_main",
       "summary": "Shares of Aubay rose 40% after the Montreal-based IT and business consulting company said it would offer a 42.6% premium to Aubay’s closing price on Wednesday.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T12:02:00+00:00"
+    },
+    {
+      "title": "CGI Agrees to Buy French IT Services Firm Aubay in $1 Billion Deal",
+      "link": "https://www.wsj.com/business/deals/cgi-agrees-to-buy-french-it-services-firm-aubay-in-roughly-1-billion-4905bab4?mod=rss_markets_main",
+      "summary": "Aubay stock rose 40% after the Montreal-based IT and business consulting company offered a 42.6% premium to Aubay’s closing price on Wednesday.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-17T12:02:00+00:00"
