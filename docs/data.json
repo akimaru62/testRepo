@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:06:20.044880+00:00",
+  "generated_at": "2026-12-17T02:21:15.540097+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -11926,6 +11926,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -11944,6 +11948,62 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-17T10:00:00+00:00"
+    },
+    {
+      "title": "国家公務員総合職の秋試験、４２６人合格　人事院",
+      "link": "https://www.jiji.com/jc/article?k=2026121700294&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T02:21:11.883049+00:00"
+    },
+    {
+      "title": "日韓製ＥＶ部品を一転除外　「欧州製」優遇巡るＥＵ議長国案―報道",
+      "link": "https://www.jiji.com/jc/article?k=2026121700327&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T02:21:11.883037+00:00"
+    },
+    {
+      "title": "ドイツ東部の州議会、公共放送の見直し決議　「偽情報を流している」　敵視の極右政党ＡｆＤが主導",
+      "link": "https://www.jiji.com/jc/article?k=2026121700322&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T02:21:11.883026+00:00"
+    },
+    {
+      "title": "私的訓練で３尉死亡、陸自ＯＢ逮捕　傷害容疑、現役４人も―長野県警",
+      "link": "https://www.jiji.com/jc/article?k=2026121700248&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T02:21:11.883014+00:00"
+    },
+    {
+      "title": "秋篠宮ご夫妻が帰国",
+      "link": "https://www.jiji.com/jc/article?k=2026121700174&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-17T02:21:11.882991+00:00"
+    },
+    {
+      "title": "「この木なんの木♪」歌声も木も消える　日立CM、半世紀超の転機",
+      "link": "https://www.asahi.com/articles/ASVDJ0DLVVDJULFA01LM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-17T02:21:11.494341+00:00"
+    },
+    {
+      "title": "羽田事故 一部乗客に指示伝わらず",
+      "link": "https://news.yahoo.co.jp/pickup/6606533?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-17T02:11:41+00:00"
     },
     {
       "title": "台湾ヤクザと中国､生成AIが結託した｢選挙介入｣の衝撃…巧妙化しつつも詰めが甘いデジタル工作に日本も無関係でない | 政治・経済・投資 | 東洋経済オンライン",
@@ -12197,6 +12257,14 @@
       "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
       "link": "https://news.ycombinator.com/item?id=50927980",
       "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.The bill was opposed by all opposing parties in Canada’s legislature.https://ccla.org/take-action/civil-liberties-alerts/bill-c-22-lawful-access-threatens-your-privacy-and-security/https://windscribe.com/blog/windscribe-is-leaving-canada/\n\nComments URL: https://news.ycombinator.com/item?id=50927980\nPoints: 36\n# Comments: 8",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T23:44:46+00:00"
+    },
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "link": "https://news.ycombinator.com/item?id=50927980",
+      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.The bill was opposed by all opposing parties in Canada’s legislature.https://ccla.org/take-action/civil-liberties-alerts/bill-c-2...https://windscribe.com/blog/windscribe-is-leaving-canada/\n\nComments URL: https://news.ycombinator.com/item?id=50927980\nPoints: 293\n# Comments: 116",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-16T23:44:46+00:00"
@@ -12829,6 +12897,14 @@
       "title": "Own Your Phone Initiative",
       "link": "https://www.ownyourphone.org/",
       "summary": "Article URL: https://www.ownyourphone.org/\nComments URL: https://news.ycombinator.com/item?id=50925154\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-16T19:58:25+00:00"
+    },
+    {
+      "title": "Own Your Phone",
+      "link": "https://www.ownyourphone.org/",
+      "summary": "Article URL: https://www.ownyourphone.org/\nComments URL: https://news.ycombinator.com/item?id=50925154\nPoints: 707\n# Comments: 230",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-16T19:58:25+00:00"
