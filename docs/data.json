@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:18:38.667631+00:00",
+  "generated_at": "2026-12-17T16:32:52.166543+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12178,9 +12178,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
+      "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
+      "summary": "Broadcom has an opportunity to reverse its severe underperformance, according to an analyst.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-17T16:28:00+00:00"
+    },
     {
       "title": "ＴｉｋＴｏｋに制裁金３３００億円　デジタル法で過去最大、「中毒性」問題視―ＥＵ",
       "link": "https://www.jiji.com/jc/article?k=2026121701239&g=int&m=rss",
@@ -12188,6 +12200,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-17T16:18:32.888957+00:00"
+    },
+    {
+      "title": "Mistral 5 Flash and Nano",
+      "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "summary": "Article URL: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7\nComments URL: https://news.ycombinator.com/item?id=50937919\nPoints: 30\n# Comments: 10",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T16:05:10+00:00"
     },
     {
       "title": "House votes to override Trump’s veto of Epstein bill",
@@ -12985,6 +13005,14 @@
       "title": "Stock Market Today: Nasdaq Jumps on Tech Optimism",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
       "summary": "Dow, S&amp;P 500 and Nasdaq rise after a flurry of chip deals restore some optimism in the tech sector",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T09:48:10+00:00"
+    },
+    {
+      "title": "Stock Market Today: Nasdaq Jumps More Than 3% on Tech Optimism",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
+      "summary": "Dow, S&amp;P 500 also rise after flurry of chip deals restore some optimism in the tech sector",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-17T09:48:10+00:00"
