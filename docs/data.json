@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:17:23.338474+00:00",
+  "generated_at": "2026-12-17T20:32:45.578791+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12250,9 +12250,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "核ごみ調査、説明会の質疑公開求める請願採択　茨城・常陸大宮市議会",
+      "link": "https://www.asahi.com/articles/ASVDK2VDMVDKUJHB008M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-17T20:32:40.183627+00:00"
+    },
     {
       "title": "米商務長官は、スパイ疑惑のあるアリス・フアン氏が近く訴追されるとの見通しを語った",
       "link": "https://www.jiji.com/jc/article?k=2026121800180&g=flash&m=rss",
@@ -12396,6 +12408,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-17T18:19:59+00:00"
+    },
+    {
+      "title": "Ask HN: How should I securely shred documents now?",
+      "link": "https://news.ycombinator.com/item?id=50939678",
+      "summary": "Is there a straightforward way to shred or destroy documents at home now?\n\nComments URL: https://news.ycombinator.com/item?id=50939678\nPoints: 15\n# Comments: 26",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T17:58:11+00:00"
     },
     {
       "title": "Mistral 5 Flash",
@@ -12694,6 +12714,14 @@
       "published": "2026-12-17T15:17:08.132980+00:00"
     },
     {
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "link": "https://www.impulselabs.ai/",
+      "summary": "Hi HN,I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, Codex, or any agent that can use MCP.Coding agents are great at writing the training code part. But we found that if you don't have ML experience it's not easy to figure out which models to try, train and evaluate them, make sure the data is cleaned and prepped properly, ensure there's no data leakage, and validation is happening correctly among other things.We tested it on MLE-bench, a benchmark by OpenAI with 75 different ML tasks. On High, the 15 hardest tasks, we medaled on 10 of 15 (66.7%), vs 46.7% for the best agent on the leaderboard. On Lite we medaled on 19 of 22 (86.4%), vs 80.3%. For comparison, Claude Code alone got 14 of 22 and Codex 13 of 22 on Lite in our tests on a fresh run.Please try it and offer feedback! You can get started for free without having to put a credit card.Github link if you want to reproduce: https://github.com/impulse-ai/mlebench-medalsMLE-bench interactive demo: https://mlebench.impulselabs.ai/#open/1- Disclaimer 1: We topped MLE-bench after OpenAI closed submissions so we're not on the official leaderboard- Disclaimer 2: Many people will say the improvement in the models between April and October will be the big difference. In our case, the model improvements didn't improve our medal rate. We ran Claude Code with Fable 5.1 and Codex with Sol 6, and they did worse than agents on the leaderboard with Gemini 3, as well as worse than we did with Gemini 3.1 Pro.- Disclaimer 3: Even though we topped MLE-bench High, which is mostly deep learning, our product doesn't support it yet. Deep learning is coming soon :)\n\nComments URL: https://news.ycombinator.com/item?id=50936869\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T15:08:05+00:00"
+    },
+    {
       "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
       "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
       "summary": "It’s an early signal that the personalized vaccine may work in other types of cancer besides melanoma.",
@@ -12774,6 +12802,14 @@
       "published": "2026-12-17T14:33:35.484771+00:00"
     },
     {
+      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "link": "https://openii.gs/",
+      "summary": "This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren't documented or even intended to be used as ROM entry points. The general estimation is that you'd need about a million 1984 dollars, a dozen humans, and two years to get a highly compatible clone. Licensing BASIC from Microsoft (as VTech/Laser did) gave you a leg up on the effort. Fortunately Microsoft 6502 BASIC is MIT-licensed as of 2025, so this effort certainly benefits from it.Anyway, this was about one week of work, with two properly siloed Claude instances (Implementor and Lab), using a couple resets. The (intentionally Clauddish) website allows you to trace the provenance of ROM bytes, and even explains how \"convergence\" (the same byte at the same position in both ROMs) emerges when you pin routines at addresses and specify timings as part of your lab measurements. The result is currently 99.7% compatible (measured by booting nearly 2000 disks in 10 minutes and comparing screenshots at a few intervals), exceeding other Apple II family members and clones by a few percentage points.The Lab accepts JSON \"tickets\" (requests for lab measurements) from the Implementor (which is on a different machine and is not permitted to see a single byte of the \"reference\" ROM, only a curated list of public documentation) and replies with the measured behavior, including any timing information requested. The Implementor then writes any necessary code or fixes and runs through its build process which includes \"packing\" all the routines and entry points into the ROM space.Because of this, you're free to publicly share your neat Apple IIe tweaked ROM (take our 'netboot' branch, for example), sell your clone on Aliexpress (kidding, but I'd buy one), or just enjoy the knowledge that emulating the IIe does not require piracy to get the ROM image. One of our goals is also to be a complete-enough specification for any LLM to generate a whole new compatible ROM in a reasonable amount of time, ideally a day or less.Github issues and PRs are always welcome.\n\nComments URL: https://news.ycombinator.com/item?id=50936289\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T14:31:16+00:00"
+    },
+    {
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
       "summary": "“He’s promised to pay me back in full by the end of March.”",
@@ -12844,6 +12880,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-17T14:06:34+00:00"
+    },
+    {
+      "title": "BX3D Engine for NES",
+      "link": "https://www.bxfoundry.com/bx3d/",
+      "summary": "https://x.com/benjedwards/status/2133306912720486587\n\nComments URL: https://news.ycombinator.com/item?id=50935913\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T14:05:39+00:00"
     },
     {
       "title": "Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules",
@@ -13513,6 +13557,14 @@
       "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
       "link": "https://news.ycombinator.com/item?id=50933107",
       "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\"it flagged due to \"Frontier AI\" and sent me to opus5\n\nComments URL: https://news.ycombinator.com/item?id=50933107\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T09:18:12+00:00"
+    },
+    {
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "link": "https://news.ycombinator.com/item?id=50933107",
+      "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\"it flagged due to \"Frontier AI\" and sent me to opus5\n\nComments URL: https://news.ycombinator.com/item?id=50933107\nPoints: 631\n# Comments: 298",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-17T09:18:12+00:00"
