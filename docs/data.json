@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:33:18.287390+00:00",
+  "generated_at": "2026-12-17T11:47:21.795194+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12090,9 +12090,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "プルデンシャル、被害は計861人、57.4億円に増加　審査は継続",
+      "link": "https://www.asahi.com/articles/ASVDK3HR1VDKULFA006M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-17T11:47:17.370995+00:00"
+    },
+    {
+      "title": "タマホーム問題、不正請求の点検・強化を要請　金融庁が損保会社に",
+      "link": "https://www.asahi.com/articles/ASVDK3FGYVDKULFA025M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-17T11:47:17.370957+00:00"
+    },
+    {
+      "title": "ECB Rate Decision Likely to Have Muted Impact on Euro",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
+      "summary": "The euros rose slightly. The European Central Bank is widely expected to increase interest rates by 25 basis points at Thursday’s rate decision.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T11:45:00+00:00"
+    },
     {
       "title": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
       "link": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
@@ -12172,6 +12200,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-17T11:04:11.613483+00:00"
+    },
+    {
+      "title": "EU fines TikTok almost €2bn for being too addictive",
+      "link": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1",
+      "summary": "Brussels levies highest digital penalty yet and orders changes to app’s infinite scroll and autoplay functions",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-17T11:00:07+00:00"
     },
     {
       "title": "The Perils of Pressuring the Fed",
