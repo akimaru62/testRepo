@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:32:58.347382+00:00",
+  "generated_at": "2026-12-18T19:47:31.366126+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12630,9 +12630,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
+      "summary": "Article URL: https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/\nComments URL: https://news.ycombinator.com/item?id=50956133\nPoints: 14\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T19:22:34+00:00"
+    },
     {
       "title": "政府、官邸連絡室を設置　北海道で震度５強",
       "link": "https://www.jiji.com/jc/article?k=2026121801315&g=soc&m=rss",
@@ -12680,6 +12692,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-18T18:34:38+00:00"
+    },
+    {
+      "title": "DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate",
+      "link": "https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/",
+      "summary": "Article URL: https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/\nComments URL: https://news.ycombinator.com/item?id=50955266\nPoints: 22\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T18:23:29+00:00"
     },
     {
       "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
@@ -12864,6 +12884,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-18T16:04:39+00:00"
+    },
+    {
+      "title": "The twisted victory of globalisation",
+      "link": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
+      "summary": "America in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-18T16:00:09+00:00"
     },
     {
       "title": "Adding custom CodeQL queries to Code Scanning",
