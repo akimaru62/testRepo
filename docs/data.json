@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:47:17.288831+00:00",
+  "generated_at": "2026-12-18T23:04:14.101629+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12690,9 +12690,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "国連総長、年内選出断念　異例の代行設置へ―安保理",
+      "link": "https://www.jiji.com/jc/article?k=2026121900192&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-18T23:04:10.140620+00:00"
+    },
+    {
+      "title": "カラスは｢神｣か｢悪魔｣か？ 太陽の使いと崇められ､死体を食べると恐れられ…人間と文明に翻弄されたイメージの歴史 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967543?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "映画『マトリックス』や各国の伝承に登場するカラスは､不吉さや神秘性を象徴する存在です。しかし､時代や文化によってカラスの意味は大きく変化してきました。なぜカラスは恐れられ､時に神の使いとされたのでし…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-18T23:00:00+00:00"
+    },
+    {
+      "title": "Luigi Mangione Sentenced in CEO Killing",
+      "link": "https://www.wsj.com/us-news/luigi-mangione-sentenced-in-ceo-killing-6966a479?mod=rss_markets_main",
+      "summary": "",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T22:52:00+00:00"
+    },
     {
       "title": "冷蔵庫部品基準値超 最大2230万台",
       "link": "https://news.yahoo.co.jp/pickup/6606756?source=rss",
@@ -12785,6 +12813,14 @@
       "title": "Immich v4.0 Release",
       "link": "https://immich.app/blog/v4.0.0-release",
       "summary": "Article URL: https://immich.app/blog/v4.0.0-release\nComments URL: https://news.ycombinator.com/item?id=50957839\nPoints: 23\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T21:51:46+00:00"
+    },
+    {
+      "title": "Immich v4.0",
+      "link": "https://immich.app/blog/v4.0.0-release",
+      "summary": "Article URL: https://immich.app/blog/v4.0.0-release\nComments URL: https://news.ycombinator.com/item?id=50957839\nPoints: 46\n# Comments: 5",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-18T21:51:46+00:00"
@@ -12990,6 +13026,14 @@
       "published": "2026-12-18T20:56:56+00:00"
     },
     {
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key\nComments URL: https://news.ycombinator.com/item?id=50957204\nPoints: 104\n# Comments: 25",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T20:56:56+00:00"
+    },
+    {
       "title": "Oil Futures End Week Higher on Stepped-Up Middle East Tensions",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
       "summary": "Crude futures ended Friday’s session mixed but posted gains for the week after increased attacks on shipping in the Middle East.",
@@ -13113,6 +13157,14 @@
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
       "link": "https://github.com/V3sr/chonk.cpp",
       "summary": "Article URL: https://github.com/V3sr/chonk.cpp\nComments URL: https://news.ycombinator.com/item?id=50956530\nPoints: 16\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T19:57:18+00:00"
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "link": "https://github.com/V3sr/chonk.cpp",
+      "summary": "Article URL: https://github.com/V3sr/chonk.cpp\nComments URL: https://news.ycombinator.com/item?id=50956530\nPoints: 143\n# Comments: 55",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-18T19:57:18+00:00"
