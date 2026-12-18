@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:47:17.322897+00:00",
+  "generated_at": "2026-12-18T12:07:01.853881+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12498,9 +12498,49 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f7ea883cad0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「死亡含め自己責任」誓約書　逮捕のＯＢ、３尉に秘密保持要求も―「私的訓練」集団暴行疑い",
+      "link": "https://www.jiji.com/jc/article?k=2026121801141&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-18T12:06:57.251899+00:00"
+    },
+    {
+      "title": "全トヨタ労連、7年ぶり要求金額提示　ベア1万5千円　来春闘方針",
+      "link": "https://www.asahi.com/articles/ASVDL3RP7VDLULFA01LM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-18T12:06:57.169062+00:00"
+    },
+    {
+      "title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
+      "link": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
+      "summary": "Equities became very oversold say Bank of America, just as a seasonal support marker kicked in. But the bounce may not be durable, strategists warn.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-18T12:00:00+00:00"
+    },
+    {
+      "title": "Man Truck & Bus Eyes $1.1 Billion Germany Investment Following Labor Deal",
+      "link": "https://www.wsj.com/business/man-truck-bus-eyes-1-1-billion-germany-investment-following-labor-deal-927c5fb0?mod=rss_markets_main",
+      "summary": "The subsidiary of Volkswagen-owned Traton, said the agreement was part of the company’s strategy which includes increased use of AI, expansion of its portfolio and services, and cost cutting.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T11:58:00+00:00"
+    },
     {
       "title": "ゲームやアニメ支援の法人を設立へ　クールジャパン機構の教訓踏まえ",
       "link": "https://www.asahi.com/articles/ASVDL3D7NVDLUCVL018M.html?ref=rss",
