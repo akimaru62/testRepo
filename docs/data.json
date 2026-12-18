@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:32:51.107740+00:00",
+  "generated_at": "2026-12-18T20:47:31.637649+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12650,9 +12650,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "利上げで続く銀行の｢我が世の春｣､3メガの純利益は合算6兆円超へ､資金需要も歴史的な高水準 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967832?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "日本銀行の利上げの恩恵は2027年度も続きそうですが､銀行業界には預金獲得競争､信用リスク､サイバー攻撃という3つの死角も潜みます。預金に頼らない資金調達を進めるみずほ銀行の加藤勝彦頭取にも､展望を…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-18T20:35:00+00:00"
+    },
+    {
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936\nComments URL: https://news.ycombinator.com/item?id=50956920\nPoints: 15\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T20:30:37+00:00"
+    },
     {
       "title": "米中勢が競うAI､2027年は企業現場で実装が加速､データセンター反対や雇用不安の摩擦拡大でも止まらぬ勢い | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967824?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -12700,6 +12720,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-18T20:00:00+00:00"
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "link": "https://github.com/V3sr/chonk.cpp",
+      "summary": "Article URL: https://github.com/V3sr/chonk.cpp\nComments URL: https://news.ycombinator.com/item?id=50956530\nPoints: 16\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T19:57:18+00:00"
     },
     {
       "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
