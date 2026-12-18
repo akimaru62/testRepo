@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:17:29.897735+00:00",
+  "generated_at": "2026-12-18T22:32:57.660158+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12682,6 +12682,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12700,6 +12704,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-18T22:17:26.415715+00:00"
+    },
+    {
+      "title": "｢荷物が残ったのは母のせいじゃない｣ 親が施設に入って1年半…実家じまいで50代姉妹が手放せなかった\"家族の記憶\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967936?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "親が施設に入り､空き家となった実家。売るか残すか迷う中､思い出の品や家族の歴史とどう向き合うべきか､決断を迫られる人は多いでしょう。実家じまいのリアルな葛藤や心の整理の仕方が､片付けの現場から見えて…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-18T22:15:00+00:00"
     },
     {
       "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
@@ -12724,6 +12736,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-18T22:00:00+00:00"
+    },
+    {
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "link": "https://portwatch-vi.xyz/",
+      "summary": "Article URL: https://portwatch-vi.xyz/\nComments URL: https://news.ycombinator.com/item?id=50957790\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T21:47:17+00:00"
     },
     {
       "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
