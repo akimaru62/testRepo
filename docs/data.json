@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:32:50.038212+00:00",
+  "generated_at": "2026-12-18T08:47:35.994302+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12446,9 +12446,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Eurozone Bond Yields Little Changed as Quiet Sessions Loom",
+      "link": "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?mod=rss_markets_main",
+      "summary": "Eurozone government bonds yields were little changed in the wake of the European Central Bank’s quarter-point interest-rate hike Thursday.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T08:41:00+00:00"
+    },
+    {
+      "title": "European Stock Markets Mixed With Techs Falling after Micron Earnings",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main",
+      "summary": "European stock markets opened mixed Friday in the final full trading week of the year.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T08:40:00+00:00"
+    },
+    {
+      "title": "US tech stocks set to slide after one-day surge",
+      "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+      "summary": "Markets extend volatile run as investors grapple with outlook for AI",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-18T08:27:29+00:00"
+    },
     {
       "title": "国交省、住宅ローンの負担軽減策実施へ　金利上昇を受け、来春から",
       "link": "https://www.jiji.com/jc/article?k=2026121800861&g=soc&m=rss",
