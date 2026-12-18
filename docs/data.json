@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:03:58.140063+00:00",
+  "generated_at": "2026-12-18T21:17:31.246104+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12658,9 +12658,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「１週間はすぐに逃げられる態勢を」　後発地震注意情報で気象庁・防災庁",
+      "link": "https://www.jiji.com/jc/article?k=2026121900178&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-18T21:17:26.018442+00:00"
+    },
+    {
+      "title": "首相動静（１２月１８日）",
+      "link": "https://www.jiji.com/jc/article?k=2026121800341&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-18T21:17:26.018406+00:00"
+    },
+    {
+      "title": "全国模試1位→東大現役合格も挫折しうつ病に…\"1位が取れなくなった\"自分に価値が見いだせない彼の苦悩 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967912?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "幼少期から圧倒的な学力を誇った相原さん。しかし東京大学進学という目標を達成した彼を待っていたのは､プレッシャーや自己価値への葛藤でした。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-18T21:05:00+00:00"
+    },
     {
       "title": "〈政策金利は1.5％へ〉日銀･植田総裁がタカ派姿勢の裏でにじませた｢AI投資失速｣への警戒感 | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968041?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -12716,6 +12744,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-18T20:59:00+00:00"
+    },
+    {
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key\nComments URL: https://news.ycombinator.com/item?id=50957204\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T20:56:56+00:00"
     },
     {
       "title": "Oil Futures End Week Higher on Stepped-Up Middle East Tensions",
@@ -12969,6 +13005,14 @@
       "title": "Ask HN: What is the point of LICENCE in AI age?",
       "link": "https://news.ycombinator.com/item?id=50954030",
       "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.From a society and legal standpoint, why should anyone respect any licence any more?\n\nComments URL: https://news.ycombinator.com/item?id=50954030\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T16:59:32+00:00"
+    },
+    {
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "link": "https://news.ycombinator.com/item?id=50954030",
+      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.From a society and legal standpoint, why should anyone respect any licence any more?\n\nComments URL: https://news.ycombinator.com/item?id=50954030\nPoints: 84\n# Comments: 129",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-18T16:59:32+00:00"
@@ -13825,6 +13869,14 @@
       "title": "Stock Market Today: Major Indexes Extend Gains",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main",
       "summary": "Dow, Nasdaq gain more than 1%; Micron falls after cautious guidance",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T09:49:04+00:00"
+    },
+    {
+      "title": "Stock Market Today: Dow, S&P 500 Extend Gains",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main",
+      "summary": "Nasdaq jumps nearly 2% despite Micron falling after cautious guidance",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-18T09:49:04+00:00"
