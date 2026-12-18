@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:33:01.160397+00:00",
+  "generated_at": "2026-12-18T03:47:49.625708+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12366,6 +12366,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12376,6 +12380,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-18T03:32:56.620702+00:00"
+    },
+    {
+      "title": "Asia’s Tech-Related Currencies to Benefit From AI-Led U.S. Equity Rebound",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
+      "summary": "Asia’s tech-related currencies, particularly the Korean won and the New Taiwan dollar, stand to benefit from the latest AI-led U.S. equity rebound, MUFG Bank said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T03:32:00+00:00"
     },
     {
       "title": "日韓製ＥＶ部品、３０年まで対象　「欧州製」優遇策で最終案―ＥＵ議長国",
@@ -12552,6 +12564,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-18T02:20:08.988160+00:00"
+    },
+    {
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "link": "https://github.com/tczajka/slow-sort",
+      "summary": "Article URL: https://github.com/tczajka/slow-sort\nComments URL: https://news.ycombinator.com/item?id=50946046\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T02:14:33+00:00"
     },
     {
       "title": "How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker",
