@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:04:29.614111+00:00",
+  "generated_at": "2026-12-18T15:17:27.325530+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12554,6 +12554,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12580,6 +12584,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-18T14:32:00+00:00"
+    },
+    {
+      "title": "The Future of Libjpeg-Turbo",
+      "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "summary": "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959\nComments URL: https://news.ycombinator.com/item?id=50951802\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T14:18:32+00:00"
     },
     {
       "title": "北海道で震度５強　津波心配なし",
@@ -12809,6 +12821,14 @@
       "title": "Show HN: Everything Is Shit Now",
       "link": "https://enshittification.peng.ly/",
       "summary": "Article URL: https://enshittification.peng.ly/\nComments URL: https://news.ycombinator.com/item?id=50950460\nPoints: 46\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T12:24:05+00:00"
+    },
+    {
+      "title": "Everything Is Shit Now",
+      "link": "https://enshittification.peng.ly/",
+      "summary": "Article URL: https://enshittification.peng.ly/\nComments URL: https://news.ycombinator.com/item?id=50950460\nPoints: 655\n# Comments: 348",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-18T12:24:05+00:00"
