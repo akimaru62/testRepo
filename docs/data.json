@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:49:11.508687+00:00",
+  "generated_at": "2026-12-18T07:05:22.306165+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12418,9 +12418,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "日銀が利上げ決定　植田総裁「緩和状態は維持」「引き続き利上げ」",
+      "link": "https://www.asahi.com/articles/ASVDK0SKXVDKULFA039M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-18T07:05:18.813526+00:00"
+    },
     {
       "title": "減税 外食は3度目の縮小局面に?",
       "link": "https://news.yahoo.co.jp/pickup/6606700?source=rss",
@@ -12617,6 +12629,14 @@
       "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
       "link": "https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1",
       "summary": "There is an ideological contest over the technology that threatens to hobble international co-operation",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-18T05:00:23+00:00"
+    },
+    {
+      "title": "The unravelling of the international order",
+      "link": "https://www.ft.com/content/76befb67-a397-42d6-925e-700a8690a5d0?syn-25a6b1a6=1",
+      "summary": "Global institutions are coming apart in the G2 age",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-18T05:00:23+00:00"
