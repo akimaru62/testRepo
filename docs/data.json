@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:17:31.814989+00:00",
+  "generated_at": "2026-12-18T23:32:40.451645+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12698,6 +12698,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12762,6 +12766,14 @@
       "link": "https://toyokeizai.net/articles/-/967543?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "映画『マトリックス』や各国の伝承に登場するカラスは､不吉さや神秘性を象徴する存在です。しかし､時代や文化によってカラスの意味は大きく変化してきました。なぜカラスは恐れられ､時に神の使いとされたのでし…",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-18T23:00:00+00:00"
+    },
+    {
+      "title": "デロイト「豊洲」新オフィスに注力も「出社回帰ではない」――では、何が目的？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/19/news006.html",
+      "summary": "デロイト トーマツがコーポレート部門を豊洲へ移転する。週2出社を維持したまま「攻めるコーポレート」へと役割を転換すべく設計した、対話と交流を生む新オフィスの工夫を紹介する。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-18T23:00:00+00:00"
     },
@@ -15532,6 +15544,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-17T23:47:20.723151+00:00"
+    },
+    {
+      "title": "JPMorgan’s Contentious Optimum Debt Deal Pays Off in Bankruptcy",
+      "link": "https://www.wsj.com/pro/bankruptcy/jpmorgans-contentious-optimum-debt-deal-pays-off-in-bankruptcy-6cea5a0c?mod=rss_markets_main",
+      "summary": "The Wall Street giant stands to recover 100% of its more than $3 billion position, while rival creditors are likely to recoup half of their claims’ face value.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-17T23:44:00+00:00"
     },
     {
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
