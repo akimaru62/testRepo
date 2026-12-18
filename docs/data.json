@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:06:13.190644+00:00",
+  "generated_at": "2026-12-18T08:19:56.524665+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12438,9 +12438,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "国交省、住宅ローンの負担軽減策実施へ　金利上昇を受け、来春から",
+      "link": "https://www.jiji.com/jc/article?k=2026121800861&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-18T08:19:53.402009+00:00"
+    },
+    {
+      "title": "スマホ新法1年、何が変わった?　アプリの手数料率下がるもなお課題",
+      "link": "https://www.asahi.com/articles/ASVDL2DMVVDLULFA00GM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-18T08:19:53.164967+00:00"
+    },
     {
       "title": "国産AI開発で初の成果　ノエトラが大規模言語モデルを公開",
       "link": "https://www.asahi.com/articles/ASVDL2FGBVDLULFA010M.html?ref=rss",
@@ -12448,6 +12468,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-18T08:06:08.085800+00:00"
+    },
+    {
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "link": "https://arxiv.org/abs/2612.28743",
+      "summary": "Article URL: https://arxiv.org/abs/2612.28743\nComments URL: https://news.ycombinator.com/item?id=50948271\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T07:55:04+00:00"
     },
     {
       "title": "総裁記者会見（12月18日）動画の配信開始",
@@ -12570,6 +12598,14 @@
       "published": "2026-12-18T07:19:06.611273+00:00"
     },
     {
+      "title": "Pgvector in Production: What Nobody Tells You",
+      "link": "https://xahidex.com/blog/pgvector-in-production",
+      "summary": "Article URL: https://xahidex.com/blog/pgvector-in-production\nComments URL: https://news.ycombinator.com/item?id=50947972\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T07:13:02+00:00"
+    },
+    {
       "title": "日銀が利上げ決定　植田総裁「緩和状態は維持」「引き続き利上げ」",
       "link": "https://www.asahi.com/articles/ASVDK0SKXVDKULFA039M.html?ref=rss",
       "summary": "",
@@ -12578,11 +12614,43 @@
       "published": "2026-12-18T07:05:18.813526+00:00"
     },
     {
+      "title": "第１回 首都圏空港物流ワーキンググループ（令和８年12月18日）　配付資料",
+      "link": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/shutokenwg/shutokenwg_index1.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-18T07:03:00+00:00"
+    },
+    {
+      "title": "第１回 航空小口貨物ワーキンググループ（令和８年12月18日）　配付資料",
+      "link": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/kokukoguchiwg/kokukoguchiwg_index1.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-18T07:02:00+00:00"
+    },
+    {
+      "title": "第１回 通関業者・保税業者ワーキンググループ（令和８年12月18日）　配付資料",
+      "link": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/tsukanhozeiwg/tsukanhozeiwg_index1.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-18T07:01:00+00:00"
+    },
+    {
       "title": "｢家康にはならない｣と父…エーザイ＜世襲4代目社長＞誕生へ向けた超入念な継承準備　38歳景介氏を待ち受ける3つの難局 | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967961?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "エーザイが､39年ぶりとなるトップ交代を発表。新社長には創業家4代目の内藤景介氏が就任します。一時は世襲の可能性が否定されていましたが､入念な継承準備がなされていました。世代交代は成功するのか？",
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
+      "published": "2026-12-18T07:00:00+00:00"
+    },
+    {
+      "title": "第１回 プラットフォーム事業者等ワーキンググループ（令和８年12月18日）　配付資料",
+      "link": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/pfwg/pfwg_index1.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
       "published": "2026-12-18T07:00:00+00:00"
     },
     {
