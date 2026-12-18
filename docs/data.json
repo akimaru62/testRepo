@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:47:33.769524+00:00",
+  "generated_at": "2026-12-18T08:06:13.190644+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12434,9 +12434,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "国産AI開発で初の成果　ノエトラが大規模言語モデルを公開",
+      "link": "https://www.asahi.com/articles/ASVDL2FGBVDLULFA010M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-18T08:06:08.085800+00:00"
+    },
+    {
+      "title": "総裁記者会見（12月18日）動画の配信開始",
+      "link": "http://www.boj.or.jp/about/release/sousaidouga.htm",
+      "summary": "",
+      "source": "日本銀行",
+      "category": "公的機関",
+      "published": "2026-12-18T07:50:00+00:00"
+    },
+    {
+      "title": "Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?mod=rss_markets_main",
+      "summary": "Investor cheer stemming from a tech-led rally in the U.S. fizzled out on Micron’s lackluster guidance.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T07:48:00+00:00"
+    },
     {
       "title": "サイバー攻撃に悪用された家庭用機器を追跡　総務省、対策強化へ",
       "link": "https://www.asahi.com/articles/ASVDL2C1TVDLULFA01TM.html?ref=rss",
@@ -12809,6 +12837,14 @@
       "title": "US retail investors’ exposure to AI stocks grows to more than a third",
       "link": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b?syn-25a6b1a6=1",
       "summary": "Concentration of holdings adds to fears that slowdown in the sector could hit American consumers and the wider economy",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-18T05:00:13+00:00"
+    },
+    {
+      "title": "FTAV’s big Xmas charts quiz",
+      "link": "https://www.ft.com/content/40a3feb8-f254-4c40-8e00-074feba654d1",
+      "summary": "Get plotto",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-18T05:00:13+00:00"
@@ -13276,6 +13312,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-18T01:12:48+00:00"
+    },
+    {
+      "title": "JGBs Fall Ahead of BOJ Meeting Outcome",
+      "link": "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?mod=rss_markets_main",
+      "summary": "JGBs fell in price terms in morning Tokyo trade, before the outcome of the Bank of Japan’s meeting due out today.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T01:10:00+00:00"
     },
     {
       "title": "Nikkei Rises 1.4%, Tracking Wall Street’s Rally",
