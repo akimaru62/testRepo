@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:04:28.923516+00:00",
+  "generated_at": "2026-12-18T22:17:29.897735+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12678,9 +12678,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ＮＹ株３日続伸、６００ドル高",
+      "link": "https://www.jiji.com/jc/article?k=2026121900209&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-18T22:17:26.415778+00:00"
+    },
+    {
+      "title": "国連安保理、次期総長の年内選出を断念",
+      "link": "https://www.jiji.com/jc/article?k=2026121900192&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-18T22:17:26.415715+00:00"
+    },
     {
       "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
       "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
@@ -12794,6 +12814,14 @@
       "published": "2026-12-18T21:24:54+00:00"
     },
     {
+      "title": "Muse Glimmer 1.5",
+      "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "summary": "Article URL: https://research.meta.ai/blog/muse-glimmer-1-5\nComments URL: https://news.ycombinator.com/item?id=50957468\nPoints: 13\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T21:21:31+00:00"
+    },
+    {
       "title": "「１週間はすぐに逃げられる態勢を」　後発地震注意情報で気象庁・防災庁",
       "link": "https://www.jiji.com/jc/article?k=2026121900178&g=soc&m=rss",
       "summary": "",
@@ -12896,6 +12924,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-18T20:52:00+00:00"
+    },
+    {
+      "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+      "link": "https://subjective.work/blog/piskuit/en.html",
+      "summary": "Article URL: https://subjective.work/blog/piskuit/en.html\nComments URL: https://news.ycombinator.com/item?id=50957129\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T20:51:03+00:00"
     },
     {
       "title": "New versions of CockroachDB are going to be closed source",
