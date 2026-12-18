@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:03:56.037789+00:00",
+  "generated_at": "2026-12-18T19:17:33.293172+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12618,9 +12618,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "政府、官邸連絡室を設置　北海道で震度５強",
+      "link": "https://www.jiji.com/jc/article?k=2026121801315&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-18T19:17:28.548548+00:00"
+    },
+    {
+      "title": "Gold Gives Back Gains as Interest Rates Weigh",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
+      "summary": "Gold futures gave back a chunk of the previous day’s gains as rising interest rates keep a lid on attempted rallies.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T19:12:00+00:00"
+    },
+    {
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive\nComments URL: https://news.ycombinator.com/item?id=50955630\nPoints: 20\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T18:48:12+00:00"
+    },
     {
       "title": "Warren Buffett’s will is full of information — but is it too much information?",
       "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
