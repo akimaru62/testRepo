@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:39:16.355670+00:00",
+  "generated_at": "2026-12-18T06:49:11.508687+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12414,6 +12414,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12496,6 +12500,14 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-18T05:45:00+00:00"
+    },
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "link": "https://github.com/jonathanmuller/NoModem",
+      "summary": "Article URL: https://github.com/jonathanmuller/NoModem\nComments URL: https://news.ycombinator.com/item?id=50947421\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T05:40:48+00:00"
     },
     {
       "title": "Asian Stocks Higher on Renewed Tech Optimism",
