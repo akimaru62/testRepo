@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:47:31.366126+00:00",
+  "generated_at": "2026-12-18T20:05:13.764925+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12634,9 +12634,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f3358ed0ad0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "2020→2025年｢人口流出｣が深刻な街ランキングTOP500…国勢調査で判明した厳しい\"日本の実態\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968012?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "東京圏への人口集中が加速する裏で､地方自治体では深刻な人口流出が続いています。総務省の最新国勢調査を基に､転出超過率が高い自治体トップ500を分析。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-18T20:00:00+00:00"
+    },
     {
       "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
       "link": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
