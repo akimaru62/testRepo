@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:17:19.763790+00:00",
+  "generated_at": "2026-12-18T13:32:45.346778+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12526,6 +12526,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12566,6 +12570,14 @@
       "link": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?mod=rss_markets_main",
       "summary": "U.S. stock futures fell on Friday after Micron’s cautious outlook sparked broader concerns that the AI driven memory boom might be reaching a peak.",
       "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T13:15:00+00:00"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+      "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-18T13:15:00+00:00"
     },
