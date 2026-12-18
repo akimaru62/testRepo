@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:32:45.346778+00:00",
+  "generated_at": "2026-12-18T13:47:08.757266+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12530,6 +12530,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12582,6 +12586,14 @@
       "published": "2026-12-18T13:15:00+00:00"
     },
     {
+      "title": "Show HN: I built a calendar where to-do list is part of the event",
+      "link": "https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874",
+      "summary": "Article URL: https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874\nComments URL: https://news.ycombinator.com/item?id=50951007\nPoints: 3\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T13:14:51+00:00"
+    },
+    {
       "title": "戦後最多7回利上げの植田総裁　物価高と闘う「ハト派」は変わったか",
       "link": "https://www.asahi.com/articles/ASVDL43DLVDLULFA02JM.html?ref=rss",
       "summary": "",
@@ -12620,6 +12632,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-18T12:53:00+00:00"
+    },
+    {
+      "title": "Publishing boss Joanna Prior: books are ‘ridiculously resilient’",
+      "link": "https://www.ft.com/content/05b34173-652d-46b3-ae29-91f6720a696d?syn-25a6b1a6=1",
+      "summary": "The Pan Macmillan chief executive on how the industry can cope in the age of AI, the fallout from celebrity scandals — and her pick of the year’s bestsellers",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-18T12:30:10+00:00"
     },
     {
       "title": "Ask HN: Should HN have its own /meet page?",
@@ -12855,6 +12875,14 @@
     },
     {
       "title": "EU targets Netflix in crackdown on British loophole",
+      "link": "https://www.ft.com/content/7b0157ce-0cc3-42ec-a57b-2dbc3b16f665?syn-25a6b1a6=1",
+      "summary": "Brussels is considering forcing streaming companies to show more European content",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-18T11:00:08+00:00"
+    },
+    {
+      "title": "EU targets Hollywood in crackdown on British loophole",
       "link": "https://www.ft.com/content/7b0157ce-0cc3-42ec-a57b-2dbc3b16f665?syn-25a6b1a6=1",
       "summary": "Brussels is considering forcing streaming companies to show more European content",
       "source": "Financial Times",
