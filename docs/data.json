@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:33:59.847087+00:00",
+  "generated_at": "2026-12-18T01:47:14.023908+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12334,9 +12334,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Oil Declines; Market Caught Between Geopolitical Risk, Rising Supply",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
+      "summary": "Oil fell in Asian trade. The oil market is likely to remain caught between geopolitical risks and improving physical supply, said Infinox.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T01:29:00+00:00"
+    },
     {
       "title": "エジプトでガザ警官養成　米主導の統治機関と覚書",
       "link": "https://www.jiji.com/jc/article?k=2026121800385&g=int&m=rss",
@@ -14085,6 +14097,14 @@
       "title": "UK House of Lords to be replaced with elected Senate",
       "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
       "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt\nComments URL: https://news.ycombinator.com/item?id=50934614\nPoints: 55\n# Comments: 36",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-17T12:12:01+00:00"
+    },
+    {
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt\nComments URL: https://news.ycombinator.com/item?id=50934614\nPoints: 271\n# Comments: 280",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-17T12:12:01+00:00"
