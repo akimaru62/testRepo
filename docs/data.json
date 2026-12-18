@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:47:37.048704+00:00",
+  "generated_at": "2026-12-18T11:04:18.655714+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12482,6 +12482,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12500,6 +12504,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-18T10:47:33.547930+00:00"
+    },
+    {
+      "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+      "link": "https://valuationvertigo.com/map",
+      "summary": "Article URL: https://valuationvertigo.com/map\nComments URL: https://news.ycombinator.com/item?id=50949528\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T10:33:35+00:00"
     },
     {
       "title": "自動車総連、来春闘のベア目安「月1万5千円以上」へ　過去最高に",
