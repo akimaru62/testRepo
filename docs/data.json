@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:17:31.246104+00:00",
+  "generated_at": "2026-12-18T21:33:15.173565+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12662,6 +12662,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www.boj.or.jp/rss/whatsnew.xml",
+      "error": "HTTPSConnectionPool(host='www.boj.or.jp', port=443): Read timed out. (read timeout=15)"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12680,6 +12688,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-18T21:17:26.018406+00:00"
+    },
+    {
+      "title": "日銀が政策金利1.5％への引き上げ決定だが…｢利上げ｣ニュースに一喜一憂する人が知らない\"市場の仕組み\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967968?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "日本銀行による約31年ぶりの政策金利引き上げは経済ニュースとして注目を集めますが､市場はしばしば事前に織り込み済みであり､大きく動かないケースも少なくありません。事実と解釈､そして予想をどう区別し読…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-18T21:15:00+00:00"
     },
     {
       "title": "全国模試1位→東大現役合格も挫折しうつ病に…\"1位が取れなくなった\"自分に価値が見いだせない彼の苦悩 | ライフ | 東洋経済オンライン",
@@ -12760,6 +12776,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-18T20:52:00+00:00"
+    },
+    {
+      "title": "New versions of CockroachDB are going to be closed source",
+      "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/\nComments URL: https://news.ycombinator.com/item?id=50957123\nPoints: 19\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T20:50:26+00:00"
     },
     {
       "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
