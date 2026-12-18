@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:17:50.083848+00:00",
+  "generated_at": "2026-12-18T16:32:47.025171+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12574,9 +12574,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Perella Weinberg shares plunge as rainmakers set to depart for rival",
+      "link": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
+      "summary": "Wall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-18T16:21:46+00:00"
+    },
     {
       "title": "高市首相、ガソリン１７５円に抑制　電気料金補助「３月まで」延長",
       "link": "https://www.jiji.com/jc/article?k=2026121801164&g=pol&m=rss",
@@ -12610,6 +12622,14 @@
       "published": "2026-12-18T16:17:45.038822+00:00"
     },
     {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/\nComments URL: https://news.ycombinator.com/item?id=50953208\nPoints: 31\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T16:04:39+00:00"
+    },
+    {
       "title": "Adding custom CodeQL queries to Code Scanning",
       "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
       "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries.\nThe post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
@@ -12626,6 +12646,14 @@
       "published": "2026-12-18T16:00:00+00:00"
     },
     {
+      "title": "US stocks extend gains after one-day surge",
+      "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+      "summary": "Wall Street reverses early losses to add to Thursday’s big rally",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-18T15:55:22+00:00"
+    },
+    {
       "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
       "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
       "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
@@ -12640,6 +12668,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-18T15:27:00+00:00"
+    },
+    {
+      "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
+      "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+      "summary": "Article URL: https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138\nComments URL: https://news.ycombinator.com/item?id=50952722\nPoints: 13\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T15:26:17+00:00"
     },
     {
       "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
@@ -12955,6 +12991,14 @@
     },
     {
       "title": "Historic aluminium squeeze on the LME drives up costs for manufacturers",
+      "link": "https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1",
+      "summary": "Industry executives say speculative traders have distorted the global pricing benchmark for the metal",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-18T12:13:35+00:00"
+    },
+    {
+      "title": "Aluminium market squeeze hits manufacturers despite global surplus",
       "link": "https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1",
       "summary": "Industry executives say speculative traders have distorted the global pricing benchmark for the metal",
       "source": "Financial Times",
@@ -13917,6 +13961,14 @@
       "title": "The unravelling of the international order",
       "link": "https://www.ft.com/content/76befb67-a397-42d6-925e-700a8690a5d0?syn-25a6b1a6=1",
       "summary": "Global institutions are coming apart in the G2 age",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-18T05:00:23+00:00"
+    },
+    {
+      "title": "Trump-linked firm sets up vehicle to invest in Bezos AI venture",
+      "link": "https://www.ft.com/content/8e04b1ac-10d7-41a6-9b7b-5a0bd1bb26e2?syn-25a6b1a6=1",
+      "summary": "Dominari-backed entity acquires $14mn interest in start-up working with US government on industrial and defence technology",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-18T05:00:23+00:00"
