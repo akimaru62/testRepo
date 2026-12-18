@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:32:40.451645+00:00",
+  "generated_at": "2026-12-18T23:47:43.694097+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12702,9 +12702,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「推し」ブドウ、一緒に開発しませんか？　若手農家が挑む10年計画",
+      "link": "https://www.asahi.com/articles/ASVDL2CPKVDLOXIE03XM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-18T23:47:34.669460+00:00"
+    },
+    {
+      "title": "幼い秀吉が｢寺を焼き払う｣と僧侶を脅迫《天下人･秀吉》の少年時代と､｢極貧｣｢放浪｣の壮絶すぎた過去 | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/966126?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "貧しい生活から天下人となった秀吉。周囲にもその出自をアピールしていたとされます。なぜなのでしょうか。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-18T23:30:00+00:00"
+    },
     {
       "title": "中国、安保３文書改定に抗議　「再軍事化阻止」",
       "link": "https://www.jiji.com/jc/article?k=2026121900215&g=int&m=rss",
@@ -12744,6 +12768,22 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-18T23:17:27.129386+00:00"
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 23\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T23:17:24+00:00"
+    },
+    {
+      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "link": "https://arxiv.org/abs/2612.14168",
+      "summary": "Article URL: https://arxiv.org/abs/2612.14168\nComments URL: https://news.ycombinator.com/item?id=50958793\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T23:14:46+00:00"
     },
     {
       "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
