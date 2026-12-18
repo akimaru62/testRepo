@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:33:06.286058+00:00",
+  "generated_at": "2026-12-18T05:47:26.473544+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12398,9 +12398,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "PHPの脆弱性対応に伴う国税庁ホームページ等の停止と再開のお知らせ",
+      "link": "https://www.mof.go.jp/public_relations/202612181445.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-18T05:45:00+00:00"
+    },
+    {
+      "title": "Asian Stocks Higher on Renewed Tech Optimism",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?mod=rss_markets_main",
+      "summary": "Stocks rose in Asia amid rekindled investor appetite for the AI trade.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T05:35:00+00:00"
+    },
     {
       "title": "ソニー生命、顧客51人・2.4億円の被害確認　調査中も一部で不正",
       "link": "https://www.asahi.com/articles/ASVDL1J4BVDLULFA006M.html?ref=rss",
@@ -12512,6 +12532,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-18T05:00:13+00:00"
+    },
+    {
+      "title": "Anthropic debates whether AI chatbot might deserve rights",
+      "link": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1",
+      "summary": "Staff have discussed whether sentient AI might one day be entitled to moral rights and welfare considerations",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-18T05:00:04+00:00"
     },
     {
       "title": "The Hacker News community in your city",
