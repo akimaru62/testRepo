@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:35:01.632721+00:00",
+  "generated_at": "2026-12-18T00:50:56.517439+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12318,9 +12318,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Rep. Ilhan Omar’s Husband Explains Overstated Wealth in Ethics Probe Interview",
+      "link": "https://www.wsj.com/politics/policy/rep-ilhan-omars-husband-explains-overstated-wealth-in-ethics-probe-interview-519bb656?mod=rss_markets_main",
+      "summary": "Tim Mynett told officials he gave what turned out to be incorrect information supplied by an accountant.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T00:35:00+00:00"
+    },
+    {
+      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-18T00:34:00+00:00"
+    },
     {
       "title": "総裁記者会見ライブ配信（12月18日15時30分予定）",
       "link": "http://www.boj.or.jp/about/release/sousailive.htm",
@@ -12344,6 +12364,14 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-18T00:30:00+00:00"
+    },
+    {
+      "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+      "link": "https://github.com/12123124/0prompt",
+      "summary": "Article URL: https://github.com/12123124/0prompt\nComments URL: https://news.ycombinator.com/item?id=50945211\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T00:26:19+00:00"
     },
     {
       "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
