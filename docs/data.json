@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:47:22.596740+00:00",
+  "generated_at": "2026-12-18T10:04:29.387179+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12466,9 +12466,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "羽田氏、自由党の結成表明　「小沢系」参加、年内発足",
+      "link": "https://www.jiji.com/jc/article?k=2026121800820&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-18T10:04:25.158959+00:00"
+    },
+    {
+      "title": "北陸新幹線「着工調整費」約6億円計上へ　延伸ルート決定を受け",
+      "link": "https://www.asahi.com/articles/ASVDL347QVDLULFA013M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-18T10:04:24.644537+00:00"
+    },
+    {
+      "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
+      "summary": "Treasury yields were little changed on Friday following Thursday’s increases as investors anticipated calmer trade around the holidays, while eurozone and U.K. government bond yields edged lower.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T09:59:00+00:00"
+    },
+    {
+      "title": "Stock Market Today: Micron Guidance Disappoints, Denting Momentum Behind Stocks",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main",
+      "summary": "Outlook revived worries AI boom may be peaking",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T09:49:04+00:00"
+    },
     {
       "title": "日銀が1.5%に利上げ　18日配信の全記事の要約とリンクはこちら",
       "link": "https://www.asahi.com/articles/ASVDK0SKXVDKULFA039M.html?ref=rss",
@@ -12566,6 +12602,14 @@
       "published": "2026-12-18T08:48:20+00:00"
     },
     {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/\nComments URL: https://news.ycombinator.com/item?id=50948647\nPoints: 19\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T08:44:07+00:00"
+    },
+    {
       "title": "Eurozone Bond Yields Little Changed as Quiet Sessions Loom",
       "link": "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?mod=rss_markets_main",
       "summary": "Eurozone government bonds yields were little changed in the wake of the European Central Bank’s quarter-point interest-rate hike Thursday.",
@@ -12580,6 +12624,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-18T08:40:00+00:00"
+    },
+    {
+      "title": "I almost got banned from Hacker News (2022)",
+      "link": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
+      "summary": "Article URL: https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/\nComments URL: https://news.ycombinator.com/item?id=50948607\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T08:39:28+00:00"
     },
     {
       "title": "US tech stocks set to slide after one-day surge",
