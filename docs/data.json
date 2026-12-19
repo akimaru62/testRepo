@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:04:30.276948+00:00",
+  "generated_at": "2026-12-19T20:17:22.129428+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13062,9 +13062,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「地震続発しやすく、備えを」　北海道東方沖―政府調査委員長",
+      "link": "https://www.jiji.com/jc/article?k=2026121900552&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-19T20:17:17.724086+00:00"
+    },
+    {
+      "title": "2026年に起きた\"静かな革命\"､多発するサイバー攻撃の一方で人類が手にした｢AIとの共同成果｣が経済構造を一変させる | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967914?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "2026年､AIはサイバー攻撃の増加という負の側面を見せた一方で､人類が長年解けなかった数学の難問｢リーマン予想｣や｢ナビエ･ストークス方程式｣に画期的な成果をもたらしました。AIによる新たな知識創…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T20:00:00+00:00"
+    },
     {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
@@ -13080,6 +13100,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-19T19:26:41+00:00"
+    },
+    {
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "link": "https://news.ycombinator.com/item?id=50968901",
+      "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view.Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a request for a service, you no longer can contact them directly and need a premium subscription to do so. All this makes sense from their POV to prevent people from bypassing a premium subscription.However, I took the bait after I had received a number of requests in the last 1 week alone, some connections looked genuinely useful and lived in my area. The second I paid for the subscription, my requests list vanished. These weren't requests from people stagnant there for days or weeks, I subscribed in like 10 minutes of that notification. My requests list was empty and LinkedIn pretended nobody had sent me a request, even. At first, I gave them the benefit of doubt and thought it was a bug. So, I researched and found out that this is not just a bug, but a known sales tactic. Premium has many offerings, and if you don't opt in for their highest premium package (which I did) it won't show you the list. I tried downgrading/upgrading different plans and it didn't change my requests list at all.Finally someone on Reddit mentioned it's the same old dating site tactic - Pretend to show you blurred faces of users that don't exist to get you to upgrade.I was extremely pissed off, so I cancelled my subscription instantly as this was just fraud. What they told me, sold me was not what I got. I never got the list I was promised.So, I tried to open a support ticket. No response. I tried their chat support. It's AI and refuses to escalate to a real human member. I tried to seek a refund, it threw an error and asked me to call customer service.\nFinally called my credit card company and told them to start the chargeback process for fraud and shared evidence with them.Eventually LinkedIn support got back and after trying to upsell a couple more times, gave up and offered me a refund.LinkedIn never used to be this scummy, just sharing as a warning for anyone who might be considering getting the premium.\n\nComments URL: https://news.ycombinator.com/item?id=50968901\nPoints: 17\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T19:18:21+00:00"
     },
     {
       "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
