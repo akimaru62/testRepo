@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:34:30.489753+00:00",
+  "generated_at": "2026-12-19T01:47:38.158824+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12738,9 +12738,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Muse Video 2",
+      "link": "https://dev.meta.ai/models/muse-video",
+      "summary": "Article URL: https://dev.meta.ai/models/muse-video\nComments URL: https://news.ycombinator.com/item?id=50960160\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T01:23:13+00:00"
+    },
     {
       "title": "日本の鉄鋼無税枠、１割超拡大　ＥＵと大筋合意、来年１月から",
       "link": "https://www.jiji.com/jc/article?k=2026121900323&g=int&m=rss",
@@ -13564,6 +13576,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-18T17:14:45+00:00"
+    },
+    {
+      "title": "Strengthening security through modernization",
+      "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+      "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all.\nThe post Strengthening security through modernization appeared first on Microsoft Azure Blog.",
+      "source": "Azure ブログ",
+      "category": "テクノロジー",
+      "published": "2026-12-18T17:00:25+00:00"
     },
     {
       "title": "Ask HN: What is the point of LICENCE in AI age?",
