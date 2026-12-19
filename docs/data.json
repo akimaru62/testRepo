@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:47:32.126752+00:00",
+  "generated_at": "2026-12-19T20:04:30.276948+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13058,6 +13058,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13070,12 +13074,28 @@
       "published": "2026-12-19T19:31:00+00:00"
     },
     {
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "summary": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/\nComments URL: https://news.ycombinator.com/item?id=50969015\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T19:26:41+00:00"
+    },
+    {
       "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
       "link": "https://www.youtube.com/watch?v=WBFmvjLVSio",
       "summary": "Article URL: https://www.youtube.com/watch?v=WBFmvjLVSio\nComments URL: https://news.ycombinator.com/item?id=50968618\nPoints: 10\n# Comments: 0",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-19T18:52:36+00:00"
+    },
+    {
+      "title": "It's Time to Declaude",
+      "link": "https://twitter.com/ylecun/status/2134295429923676256",
+      "summary": "Article URL: https://twitter.com/ylecun/status/2134295429923676256\nComments URL: https://news.ycombinator.com/item?id=50968602\nPoints: 21\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T18:51:14+00:00"
     },
     {
       "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
