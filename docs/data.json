@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:47:43.694097+00:00",
+  "generated_at": "2026-12-19T00:11:26.781073+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12710,9 +12710,73 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "イスラエル、ハマス武装解除に４カ月の期限設定　不履行ならガザ市制圧も―報道",
+      "link": "https://www.jiji.com/jc/article?k=2026121900267&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-19T00:11:21.922861+00:00"
+    },
+    {
+      "title": "逮捕ＯＢら暴行撮影・中継か　スマホ押収し動画復元―「私的訓練」陸尉死亡",
+      "link": "https://www.jiji.com/jc/article?k=2026121900177&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-19T00:11:21.922825+00:00"
+    },
+    {
+      "title": "3Dプリンター製の入れ歯、長持ちする？　2年間使った結果は",
+      "link": "https://www.asahi.com/articles/ASVDG3JQJVDGULFA00JM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-19T00:11:21.729802+00:00"
+    },
+    {
+      "title": "編集部厳選､注目の経済ニュース！【12月19日】 今週のトピックス＆来週のスケジュール | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968008?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "東洋経済オンライン有料会員の皆様に､注目のスケジュールやトピックスをお届けします。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T00:00:00+00:00"
+    },
+    {
+      "title": "｢ゼロマルピープル｣に見た2000年代のクルマを楽しむ意味―\"普通のクルマ\"を自動車史のロスジェネにしないために― | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967501?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "アテンザ､ウィッシュ､イプサム､サニー――。2026年12月初旬､令和8年も終わりを迎えようとしている中､こんな｢ちょっと昔の普通のクルマ｣が集まるイベントが開催された。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T00:00:00+00:00"
+    },
+    {
+      "title": "最新版〈本当に強い大学ランキング〉財務力上位100､入学定員倍率や経常利益率で評価､1位千葉工大､2位豊田工大 | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967434?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "18歳人口が減少し続ける今､大学選びにおいて重視すべき指標は何か――。偏差値だけでは測れない｢財務力｣に着目した最新ランキングを基に､日本の大学の\"本当の強さ\"を解き明かします。知られざる優良大学の…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T00:00:00+00:00"
+    },
+    {
+      "title": "The Risk-Loving Lehman Alums Taking London Finance by Storm",
+      "link": "https://www.wsj.com/finance/investing/the-risk-loving-lehman-alums-taking-london-finance-by-storm-3aa6df21?mod=rss_markets_main",
+      "summary": "Marex Group is diving into corners of finance that big banks won’t touch, from leveraged ETFs to crypto.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-19T00:00:00+00:00"
+    },
     {
       "title": "「推し」ブドウ、一緒に開発しませんか？　若手農家が挑む10年計画",
       "link": "https://www.asahi.com/articles/ASVDL2CPKVDLOXIE03XM.html?ref=rss",
@@ -12720,6 +12784,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-18T23:47:34.669460+00:00"
+    },
+    {
+      "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
+      "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
+      "summary": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-18T23:46:30+00:00"
     },
     {
       "title": "幼い秀吉が｢寺を焼き払う｣と僧侶を脅迫《天下人･秀吉》の少年時代と､｢極貧｣｢放浪｣の壮絶すぎた過去 | キャリア・教育 | 東洋経済オンライン",
@@ -14291,6 +14363,14 @@
     },
     {
       "title": "Stock Market Today: Dow, S&P 500 Extend Gains",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main",
+      "summary": "Nasdaq jumps nearly 2% despite Micron falling after cautious guidance",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-18T09:49:04+00:00"
+    },
+    {
+      "title": "Stock Market News, Dec. 18, 2026: Dow, S&P 500 Extend Gains",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main",
       "summary": "Nasdaq jumps nearly 2% despite Micron falling after cautious guidance",
       "source": "WSJ マーケット",
