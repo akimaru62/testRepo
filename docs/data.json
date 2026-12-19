@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:32:45.216638+00:00",
+  "generated_at": "2026-12-19T18:47:24.346223+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13038,6 +13038,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13056,6 +13060,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-19T17:58:06+00:00"
+    },
+    {
+      "title": "Are we over Electron yet?",
+      "link": "https://areweoverelectronyet.com/",
+      "summary": "Article URL: https://areweoverelectronyet.com/\nComments URL: https://news.ycombinator.com/item?id=50967898\nPoints: 17\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T17:52:01+00:00"
     },
     {
       "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
