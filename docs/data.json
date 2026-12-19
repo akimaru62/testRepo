@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:32:38.768719+00:00",
+  "generated_at": "2026-12-19T21:47:21.900825+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13098,9 +13098,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "｢事業費204億円､計画開始から60年以上｣でも開通せず…東京･国立市の｢東八道路｣がふさがれたままになっている理由 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967293?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "東京都国立市に立つ巨大な跨線橋——その姿は圧巻ながら､いまだ使われぬ｢空白の橋｣として道路計画の迷走を物語ります。東八道路の\"ミッシングリンク\"が埋まらない背景には､半世紀以上にわたる用地取得の苦闘…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T21:45:00+00:00"
+    },
+    {
+      "title": "用地取得は99％なのに｢開通未定｣｢甲州街道に出られない｣…60年前に計画された\"多摩のバイパス\"に見る都市計画の難しさ | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967292?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "60年以上の歴史を持つ東京都国立市の東八道路未開通区間。長きにわたる反対運動や用地取得の難航の結果､今も1％の用地が取得できず､開通の壁となっています。現地からリポートしました。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T21:45:00+00:00"
+    },
+    {
+      "title": "やってはダメ！ 飲み会後の入浴､スマホ持ち込み長風呂､血圧｢要再検査｣放置…命を縮める\"冬の入浴NG習慣\"【医師解説】 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967882?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "ヒートショックは高齢者の問題と思われがちですが､血圧が高めの30〜50代も他人事ではありません。何気ない冬の入浴習慣が､思わぬ事故につながることも。予防医学に詳しい医師に聞いた､まず見直したい習慣と…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T21:30:00+00:00"
+    },
     {
       "title": "首相動静（１２月１９日）",
       "link": "https://www.jiji.com/jc/article?k=2026121900305&g=pol&m=rss",
@@ -13332,6 +13360,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-19T17:41:33+00:00"
+    },
+    {
+      "title": "Precision Clock XL",
+      "link": "https://mitxela.com/projects/precision_clock_xl",
+      "summary": "Article URL: https://mitxela.com/projects/precision_clock_xl\nComments URL: https://news.ycombinator.com/item?id=50967415\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T17:15:26+00:00"
     },
     {
       "title": "Google releases an open-source tool that reduces coding agent token usage",
@@ -14374,6 +14410,14 @@
       "published": "2026-12-18T22:25:29+00:00"
     },
     {
+      "title": "Digital Watercolors Postcards",
+      "link": "https://postcards.olup.me/windward-point",
+      "summary": "Article URL: https://postcards.olup.me/windward-point\nComments URL: https://news.ycombinator.com/item?id=50958165\nPoints: 13\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T22:19:41+00:00"
+    },
+    {
       "title": "ＮＹ株３日続伸、６００ドル高",
       "link": "https://www.jiji.com/jc/article?k=2026121900209&g=int&m=rss",
       "summary": "",
@@ -14436,6 +14480,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-18T21:51:46+00:00"
+    },
+    {
+      "title": "Show HN: Assert – A new way to review software",
+      "link": "https://news.ycombinator.com/item?id=50957838",
+      "summary": "Hi HN!I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for delegating and reviewing engineering work around these ideas:1. Review the product before the code. Source code is often complex; good products are usually simple. When an agent hands you work, you should be able to interact with a preview of what it built before digging into the implementation.2. Delegate, don’t micromanage. You wouldn’t watch your coworkers as they write code. Why do that with agents? Kick off work asynchronously and treat PRs, rather than agent sessions, as the source of truth.3. Make code review more rigorous, not less. As writing code gets cheaper, understanding and verifying it becomes more important and we should raise the bar for what code is merged.You can read more here: https://assert.dev/writing/new-way-of-reviewing-software; try it out here: https://assert.dev/download.Here are a few UI previews from our own repo (would take a look on desktop, not mobile). These are branch preview of changes to Assert, in Assert:\nMove selected conversations to their new status when resolved together: https://app.assert.dev/s/rNri14Drsak (before/after video) and https://app.assert.dev/s/GRZlnVdgDVI (interactive page preview)\nKeeping video speed menu scrollable: https://app.assert.dev/s/9sZeYiNDs-4 (interactive component)\nFix with agent before the session loads: https://app.assert.dev/s/6XCfqh2wIt4 (before/after video)And here are a couple of example OSS PRs you can explore:\nt3code/#47985: https://app.assert.dev/review/github/pingdotgg/t3code/47985\nexcalidraw/#11935: https://app.assert.dev/review/github/excalidraw/excalidraw/1...Assert is available on web and desktop. You can sign in with your GitHub account with a few clicks and everything you review will be synced bidirectionally. We’re opening up access and a free trial to the first 100 users so that we can get manageable feedback.We’ve had a lot of fun building this and are excited to continue - we’d love to hear about your experience using it. Drop a comment with any features you’d want to see in the product!\n\nComments URL: https://news.ycombinator.com/item?id=50957838\nPoints: 11\n# Comments: 11",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T21:51:21+00:00"
     },
     {
       "title": "GTA VI Now Playable at 30 FPS on Linux",
