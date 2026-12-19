@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:47:43.542050+00:00",
+  "generated_at": "2026-12-19T07:04:45.317992+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12830,6 +12830,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12848,6 +12852,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-19T06:22:06.190503+00:00"
+    },
+    {
+      "title": "The internet didn't get worse, you just got old",
+      "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "summary": "Article URL: https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/\nComments URL: https://news.ycombinator.com/item?id=50962090\nPoints: 10\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T06:11:26+00:00"
     },
     {
       "title": "ファミマのプリントアプリに不正アクセス　印刷情報36万件、漏洩か",
@@ -12872,6 +12884,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-19T05:00:41+00:00"
+    },
+    {
+      "title": "Macquarie hands KCom to lenders after £500mn writedown",
+      "link": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
+      "summary": "Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-19T05:00:40+00:00"
     },
     {
       "title": "Be a Buffett of ideas",
@@ -12992,6 +13012,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-19T02:30:00+00:00"
+    },
+    {
+      "title": "Pomona College, once a great academic institution, is now run by zombies",
+      "link": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
+      "summary": "Article URL: https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/\nComments URL: https://news.ycombinator.com/item?id=50960603\nPoints: 14\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T02:24:14+00:00"
     },
     {
       "title": "５７キロ級は大森朱莉、４８キロ級は近藤美月が優勝　柔道マスターズ",
