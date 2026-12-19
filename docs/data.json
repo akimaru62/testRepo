@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:32:44.219596+00:00",
+  "generated_at": "2026-12-19T20:47:33.016160+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13070,9 +13070,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www3.nhk.or.jp/rss/news/cat5.xml",
+      "error": "403 Client Error: Forbidden for url: https://www3.nhk.or.jp/rss/news/cat5.xml"
+    },
+    {
+      "url": "https://www.asahi.com/rss/asahi/business.rdf",
+      "error": "403 Client Error: Forbidden for url: https://www.asahi.com/rss/asahi/business.rdf"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "出生率の比較ではわからない……！47都道府県･少子化ワーストランキングの\"意外な実態\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968014?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "少子化の現状を都道府県ごとに正しく比較していますか？出生率だけを指標にすると､若い女性の移動により実態を見誤るリスクがあります。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T20:45:00+00:00"
+    },
+    {
+      "title": "ゴールドマン･サックスでも再生できず…熊本の巨大ショッピングセンターが｢太陽光パネルだらけの廃墟モール｣になるまで | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967909?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "かつて大きな話題を集めた｢セキアヒルズ｣のショッピングセンターは､今や廃墟と化し､静寂が支配しています。失敗の背景には､競合店の登場や立地の悪さなど､複数の要因が浮かび上がります。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T20:30:00+00:00"
+    },
+    {
+      "title": "｢丘の上であろうと必ず来てくれる｣⋯総工費200億円､熊本の山の上に巨大ショッピングセンターを建てた社長の\"大誤算\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967908?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "かつてのにぎわいは消え､静寂に包まれる｢廃墟モール｣。なぜ栄華を極めた商業施設が人々に見放され､廃墟と化したのか。南関町の｢セキアヒルズ｣に実際に足を運び､現地の空気を感じながら､7つの要因を徹底解…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T20:30:00+00:00"
+    },
     {
       "title": "「地震続発しやすく、備えを」　北海道東方沖―政府調査委員長",
       "link": "https://www.jiji.com/jc/article?k=2026121900552&g=soc&m=rss",
@@ -13253,6 +13289,14 @@
       "title": "Semantic Versioning Is Dead",
       "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
       "summary": "Article URL: https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html\nComments URL: https://news.ycombinator.com/item?id=50966255\nPoints: 12\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T15:53:34+00:00"
+    },
+    {
+      "title": "Semantic versioning is dead?",
+      "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "summary": "Article URL: https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html\nComments URL: https://news.ycombinator.com/item?id=50966255\nPoints: 45\n# Comments: 60",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-19T15:53:34+00:00"
