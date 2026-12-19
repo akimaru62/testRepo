@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:17:10.611794+00:00",
+  "generated_at": "2026-12-19T10:32:50.225537+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12886,6 +12886,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www3.nhk.or.jp/rss/news/cat5.xml",
+      "error": "403 Client Error: Forbidden for url: https://www3.nhk.or.jp/rss/news/cat5.xml"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -12904,6 +12912,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-19T10:17:06.893877+00:00"
+    },
+    {
+      "title": "【金価格の行方】「急騰」の反動減はいつまで？／「地政学リスクで金が上がる」は過去の話に／下落局面で“超大胆”に買っている中国／反転へのカギは「利上げ一服」／AI株が「暴落」したら金価格はどう動く？ | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968051?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "金価格は年初に1トロイオンス5500ドル超という高値をつけて以降、右肩下がりの推移が続いている。2027年に向け、反転への兆しはあるのか。日本貴金属マーケット協会代表理事の池水雄一氏に聞いた。【タイ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T10:00:00+00:00"
     },
     {
       "title": "Germany’s Diehl family enters race for TK Elevator business",
@@ -12960,6 +12976,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-19T08:18:03.881534+00:00"
+    },
+    {
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "link": "https://news.ycombinator.com/item?id=50962809",
+      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).\nI filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix._Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._Has anyone resolved a similar registrar lockout issue?\n\nComments URL: https://news.ycombinator.com/item?id=50962809\nPoints: 20\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T08:04:59+00:00"
     },
     {
       "title": "Show HN: ML News – Hacker News for machine learning related content",
