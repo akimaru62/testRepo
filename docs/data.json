@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:04:06.507236+00:00",
+  "generated_at": "2026-12-19T21:17:38.217245+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13086,9 +13086,97 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fbf7e8a0ec0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "首相動静（１２月１９日）",
+      "link": "https://www.jiji.com/jc/article?k=2026121900305&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-19T21:17:33.483499+00:00"
+    },
+    {
+      "title": "関西財界、20日から訪中団を派遣　日中関係先行きの好例になるか",
+      "link": "https://www.asahi.com/articles/ASVDL15NYVDLPLFA00CM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-19T21:17:33.382630+00:00"
+    },
+    {
+      "title": "｢カロリー制限での長寿は目指さないほうがよさそう｣寿命が縮むマウスも…90年研究してもハッキリしない食事制限の効果 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967557?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "寿命を延ばす方法はあるのでしょうか。日本一おもろい生命科学者を目指してきた仲野徹さんの連載｢手遅れ御免！ あしたのために その10｣では､｢食事を減らせば長生きできる｣説の真偽に迫ります。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T21:15:00+00:00"
+    },
+    {
+      "title": "まるで雪に沈む潜水艦､｢軍艦マンション｣の建築家が作った新潟の\"斜めの家\"が築50年で迎えた《意外な現在》 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967257?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "新潟にあるちょっと変わった物件､｢斜めの家｣。いま意外な活用をされています。歴史のある建築を長く保存するための取り組みに迫りました。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T21:01:00+00:00"
+    },
+    {
+      "title": "個人投資家は損切りラインを決めてもAIに投資を任せても結局バブルにまみれてしまう…最後の最後に登場する厄介な存在 | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968050?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "｢バフェットと同じ戦略で個人投資家も成功できる｣──そんな夢物語には落とし穴がある。投資運用の主役は本当に\"自分\"だけなのか？AI時代の今､行動経済学と心理が交錯する\"頭脳と心の分離\"とは。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T21:00:00+00:00"
+    },
+    {
+      "title": "｢裏切られた大卒たち｣の怒りと不満が生んだアメリカの新たな政治勢力 大学を出ても経済的に苦しい人々が急増 | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967952?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "長年、親や雇用主、政治家たちは、現代のアメリカ経済で成功するための最も重要な助言として、こう伝えてきた。大学の学位を取れば、あとはついてくる、と。しかし、フルタイムで働く人の間では、学位を持っていて…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T21:00:00+00:00"
+    },
+    {
+      "title": "経営危機の中国不動産大手｢万科｣､社債償還の再延期に債権者が反対…デフォルト回避は筆頭株主次第 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967799?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "深刻な経営危機に瀕している中国の不動産大手､万科企業（バンカ）の債務繰り延べが難航しています。同社は償還を一度延期した社債の期限再延期を要請しましたが､債権者会議で否決されました。果たしてデフォルト…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T21:00:00+00:00"
+    },
+    {
+      "title": "先進地域･欧州も四苦八苦､一筋縄ではいかない循環経済､｢動静脈連携｣でビジネスモデルの転換急げ | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967764?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "年末の大掃除で頭を悩ます古いパソコンの処分。パソコンやスマホなど小型家電には貴金属やレアメタルなどが使われています。それらをいかに再資源化していくか。いま企業や産業界でも｢循環経済｣の推進が大きな課…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T21:00:00+00:00"
+    },
+    {
+      "title": "｢TSMCは私1人が入社しなくても困らない｣台湾の理工系超エリートがロックを選び起業もした理由､AI時代に問う創作の本質 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967736?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "AIとテクノロジーの進化が創作の現場を大きく変えつつある今､台湾のロックバンド｢Echo of Your Soul｣が日本公演に挑戦。その歩みを牽引する起業家ボーカル呉柏蒼氏の､音楽とビジネスを越境…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T21:00:00+00:00"
+    },
+    {
+      "title": "新宿｢軍艦マンション｣を手がけた\"狂気の建築家\"が新潟に建てた《斜めになっている家》の驚きの内部 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967254?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "新宿にある｢軍艦マンション｣。この建築を手がけた建築家には､もう1つふしぎな家があります。新潟にある｢斜めの家｣のフシギな内部とは？",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T21:00:00+00:00"
+    },
     {
       "title": "出生率の比較ではわからない……！47都道府県･少子化ワーストランキングの\"意外な実態\" | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968014?utm_source=rss&utm_medium=http&utm_campaign=link_back",
