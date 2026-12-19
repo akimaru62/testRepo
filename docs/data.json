@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:04:35.345251+00:00",
+  "generated_at": "2026-12-19T09:17:25.476360+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12866,9 +12866,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米政府、ソマリア難民４４００人追放対象　国務長官が認定",
+      "link": "https://www.jiji.com/jc/article?k=2026121900446&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-19T09:17:20.942300+00:00"
+    },
+    {
+      "title": "再結集「年内に結論を」　枝野氏、立民存続を要望",
+      "link": "https://www.jiji.com/jc/article?k=2026121900448&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-19T09:17:20.942253+00:00"
+    },
     {
       "title": "「ランチ忘年会」開催の動き拡大",
       "link": "https://news.yahoo.co.jp/pickup/6606837?source=rss",
@@ -12900,6 +12920,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-19T08:18:03.881534+00:00"
+    },
+    {
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "link": "https://mlnews.fyi/",
+      "summary": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).ML News (https://mlnews.fyi/) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts.It also has:* A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you what they actually evaluate - e.g. https://mlnews.fyi/?eval=vending-bench-2.* A place to quickly see OpenRouter's latest traffic + spend stats: https://mlnews.fyi/?mltab=trafficAnother fun thing I have the content research agents do is read the ML papers they find and produce very simple summaries of the underlying concepts (so you can learn something from them even if you are not a ML expert).For example, this paper:https://arxiv.org/abs/2612.09835 (Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases) - pretty complicated unless you know about this part of ML post training/evaluation.Comes with this simple explainer, which at least teaches you something basic/new: https://smalldocs.org/p/words-as-coordinates-simple-visual-e...\n\nComments URL: https://news.ycombinator.com/item?id=50962553\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T07:25:36+00:00"
     },
     {
       "title": "コインランドリー進化 楽しむ場に",
