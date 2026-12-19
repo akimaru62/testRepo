@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:17:28.520656+00:00",
+  "generated_at": "2026-12-19T18:32:45.216638+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13034,6 +13034,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13046,12 +13050,28 @@
       "published": "2026-12-19T18:17:23.368930+00:00"
     },
     {
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\nComments URL: https://news.ycombinator.com/item?id=50967977\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T17:58:06+00:00"
+    },
+    {
       "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
       "link": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
       "summary": "Article URL: https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/\nComments URL: https://news.ycombinator.com/item?id=50967791\nPoints: 9\n# Comments: 0",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-19T17:41:49+00:00"
+    },
+    {
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy\nComments URL: https://news.ycombinator.com/item?id=50967788\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T17:41:33+00:00"
     },
     {
       "title": "Google releases an open-source tool that reduces coding agent token usage",
