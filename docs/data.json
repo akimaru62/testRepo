@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:33:02.664291+00:00",
+  "generated_at": "2026-12-19T16:47:43.214652+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13006,6 +13006,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13018,12 +13022,36 @@
       "published": "2026-12-19T16:17:20.535505+00:00"
     },
     {
+      "title": "Low Tech Webring Directory",
+      "link": "https://emreed.net/LowTech_Directory",
+      "summary": "Article URL: https://emreed.net/LowTech_Directory\nComments URL: https://news.ycombinator.com/item?id=50966622\nPoints: 12\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T16:16:56+00:00"
+    },
+    {
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "link": "https://github.com/the-shop/mitnc",
+      "summary": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 102\n# Comments: 19",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T16:14:51+00:00"
+    },
+    {
       "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
       "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
       "summary": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/\nComments URL: https://news.ycombinator.com/item?id=50966333\nPoints: 9\n# Comments: 1",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-19T15:58:33+00:00"
+    },
+    {
+      "title": "Semantic Versioning Is Dead",
+      "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "summary": "Article URL: https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html\nComments URL: https://news.ycombinator.com/item?id=50966255\nPoints: 12\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T15:53:34+00:00"
     },
     {
       "title": "点取り屋、ピッチに別れ　小林「ぼろぼろまでやり切った」―Ｊリーグ・川崎",
@@ -13088,6 +13116,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-19T15:00:00+00:00"
+    },
+    {
+      "title": "FUTO",
+      "link": "https://futo.tech",
+      "summary": "Article URL: https://futo.tech\nComments URL: https://news.ycombinator.com/item?id=50965473\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T14:47:19+00:00"
     },
     {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
