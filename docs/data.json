@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:47:22.283246+00:00",
+  "generated_at": "2026-12-19T12:06:15.161822+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12914,9 +12914,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fede3f98c20>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "China pulls first screenings of ‘Dune: Part Three’",
+      "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+      "summary": "Cancellations linked to interview with costume designer who said outfits worn by the film’s protagonist were inspired by the Dalai Lama’s robes",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-19T11:39:02+00:00"
+    },
     {
       "title": "糸魚川大火１０年、教訓を次世代へ　輪島や大船渡の関係者も参加―新潟",
       "link": "https://www.jiji.com/jc/article?k=2026121900497&g=soc&m=rss",
@@ -12924,6 +12940,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-19T11:17:10.480150+00:00"
+    },
+    {
+      "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+      "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+      "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-19T11:00:00+00:00"
     },
     {
       "title": "利上げ決定 住宅購入者「想定外」",
