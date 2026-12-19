@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:47:31.539024+00:00",
+  "generated_at": "2026-12-19T09:04:35.345251+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12862,9 +12862,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「ランチ忘年会」開催の動き拡大",
+      "link": "https://news.yahoo.co.jp/pickup/6606837?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-19T08:47:56+00:00"
+    },
     {
       "title": "働き方変化 忘年会の昼開催広がる",
       "link": "https://news.yahoo.co.jp/pickup/6606831?source=rss",
@@ -12872,6 +12884,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-19T08:37:34+00:00"
+    },
+    {
+      "title": "「ウマ娘」2週間で緊急AWS移行、間に合うのか？　見えてきたシステム移行の難しさ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/19/news014.html",
+      "summary": "Cygamesが「ウマ娘」「グラブル」など5作品のシステムを、AWSに移行すると発表した。移行期間は2週間。SNSでは「本当に間に合うのか」「通信費がかさむのではないか」といった声が上がった。試算して確かめてみた。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T08:30:00+00:00"
     },
     {
       "title": "中央アジア５カ国と法相初会合　「法の支配」促進で共同宣言",
@@ -12973,6 +12993,14 @@
       "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
       "link": "https://opendingo.com/research/2026-11-popular-websites",
       "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites\nComments URL: https://news.ycombinator.com/item?id=50961743\nPoints: 20\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T05:17:10+00:00"
+    },
+    {
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "link": "https://opendingo.com/research/2026-11-popular-websites",
+      "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites\nComments URL: https://news.ycombinator.com/item?id=50961743\nPoints: 231\n# Comments: 111",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-19T05:17:10+00:00"
@@ -13651,6 +13679,14 @@
     },
     {
       "title": "How the cyber hackers stole Australian Christmas",
+      "link": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
+      "summary": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-18T21:00:09+00:00"
+    },
+    {
+      "title": "How cyber hackers stole Australia’s Christmas",
       "link": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
       "summary": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
       "source": "Financial Times",
