@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:47:22.091472+00:00",
+  "generated_at": "2026-12-19T08:05:21.521869+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12846,6 +12846,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13928,6 +13932,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-18T18:04:36+00:00"
+    },
+    {
+      "title": "It is back to basics for investors",
+      "link": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
+      "summary": "2026 shows debt matters, sober corporate governance matters, voters matter and exuberance has its limits",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-18T18:00:10+00:00"
     },
     {
       "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
