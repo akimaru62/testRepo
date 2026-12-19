@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:05:25.765434+00:00",
+  "generated_at": "2026-12-19T04:18:18.181900+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12778,9 +12778,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fee32554c20>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "福井で震度３",
+      "link": "https://www.jiji.com/jc/article?k=2026121900368&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-19T04:18:14.413770+00:00"
+    },
+    {
+      "title": "ＭＥＲＳ感染を確認　１５年以来初、１人死亡―中国",
+      "link": "https://www.jiji.com/jc/article?k=2026121900370&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-19T04:18:14.413734+00:00"
+    },
     {
       "title": "「忘年会離れ」は本当? 街の声は",
       "link": "https://news.yahoo.co.jp/pickup/6606792?source=rss",
