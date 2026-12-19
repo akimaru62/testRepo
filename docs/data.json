@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:11:26.781073+00:00",
+  "generated_at": "2026-12-19T00:32:48.799755+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -12718,9 +12718,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「私的訓練」で逮捕のＯＢら、暴行を撮影・中継か　スマホ押収し動画復元―陸尉死亡",
+      "link": "https://www.jiji.com/jc/article?k=2026121900177&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-19T00:32:44.039366+00:00"
+    },
     {
       "title": "イスラエル、ハマス武装解除に４カ月の期限設定　不履行ならガザ市制圧も―報道",
       "link": "https://www.jiji.com/jc/article?k=2026121900267&g=int&m=rss",
@@ -12912,6 +12924,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-18T22:36:00+00:00"
+    },
+    {
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "link": "https://arxiv.org/abs/2612.28930",
+      "summary": "Article URL: https://arxiv.org/abs/2612.28930\nComments URL: https://news.ycombinator.com/item?id=50958326\nPoints: 13\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T22:32:29+00:00"
     },
     {
       "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
