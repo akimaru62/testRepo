@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:17:30.269010+00:00",
+  "generated_at": "2026-12-19T23:32:55.221469+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13126,6 +13126,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f4d6a2ecec0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13222,6 +13230,14 @@
       "link": "https://toyokeizai.net/articles/-/967766?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "2024年会計検査院長となった田中弥生氏は､認知度の低さに衝撃を受け､広報改革に全力を注ぎました。メディアや国民に伝わる情報発信のため､HP刷新や資料改善､報告時期の工夫に挑戦。泥くさい広報改善の舞…",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-19T23:00:00+00:00"
+    },
+    {
+      "title": "ボーナス支給の翌日に辞める部下　「もらい逃げ」と嘆く上司――「すれ違い」のウラで企業が陥る“3つの誤解”",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/20/news002.html",
+      "summary": "ボーナス直後の社員の退職を「もらい逃げ」と嘆く前に、問うべきは会社の姿勢だ。なぜ社員は去るのか。賞与を巡る誤解を解き明かし、定着につなげる利益の使い道や評価の伝え方を解説する。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-19T23:00:00+00:00"
     },
