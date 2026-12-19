@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:47:21.900825+00:00",
+  "generated_at": "2026-12-19T22:04:03.325382+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13102,6 +13102,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13128,6 +13132,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-19T21:30:00+00:00"
+    },
+    {
+      "title": "You can't stop us all",
+      "link": "https://dumpclaude.com/",
+      "summary": "Article URL: https://dumpclaude.com/\nComments URL: https://news.ycombinator.com/item?id=50970379\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T21:29:21+00:00"
     },
     {
       "title": "首相動静（１２月１９日）",
@@ -13240,6 +13252,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-19T20:17:17.724086+00:00"
+    },
+    {
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html\nComments URL: https://news.ycombinator.com/item?id=50969462\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T20:02:01+00:00"
     },
     {
       "title": "2026年に起きた\"静かな革命\"､多発するサイバー攻撃の一方で人類が手にした｢AIとの共同成果｣が経済構造を一変させる | 政治・経済・投資 | 東洋経済オンライン",
