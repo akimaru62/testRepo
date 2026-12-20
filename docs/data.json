@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:17:08.971669+00:00",
+  "generated_at": "2026-12-20T05:33:00.905244+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13234,9 +13234,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "物価高で限界 閉店決めた洋菓子店",
+      "link": "https://news.yahoo.co.jp/pickup/6606932?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-20T05:23:58+00:00"
+    },
     {
       "title": "箱根駅伝、異次元の高速レースで１０時間３５分時代へ？　ポイントは「１区」",
       "link": "https://www.jiji.com/jc/article?k=2026122000203&g=spo&m=rss",
@@ -13244,6 +13256,46 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-20T05:17:02.324165+00:00"
+    },
+    {
+      "title": "Gratitude doesn’t have to be a platitude",
+      "link": "https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1",
+      "summary": "This is a good time of year for remembering that your ability to make the most of your life is partly in your own hands",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-20T05:00:11+00:00"
+    },
+    {
+      "title": "Foie gras, turkey and politics: France gears up for divisive Christmas",
+      "link": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
+      "summary": "Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-20T05:00:11+00:00"
+    },
+    {
+      "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
+      "link": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
+      "summary": "Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-20T05:00:11+00:00"
+    },
+    {
+      "title": "How Iran fought back",
+      "link": "https://ig.ft.com/iran-fightback?syn-25a6b1a6=1",
+      "summary": "The US and Israeli assaults have left Tehran badly damaged. But these are the reasons it is still fighting",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-20T05:00:02+00:00"
+    },
+    {
+      "title": "Year in a word: P(doom)",
+      "link": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
+      "summary": "Quasi-statistical attempt to rate humanity’s chances of surviving an AI apocalypse",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-20T05:00:02+00:00"
     },
     {
       "title": "女子は長野東が大会新で３連覇　全国高校駅伝",
