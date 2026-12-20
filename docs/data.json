@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:33:01.776737+00:00",
+  "generated_at": "2026-12-20T14:48:16.189565+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13386,6 +13386,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13396,6 +13400,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-20T14:20:05.900636+00:00"
+    },
+    {
+      "title": "Future of AI",
+      "link": "https://news.ycombinator.com/item?id=50977135",
+      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?\n\nComments URL: https://news.ycombinator.com/item?id=50977135\nPoints: 3\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T14:12:38+00:00"
     },
     {
       "title": "Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?",
@@ -13412,6 +13424,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-20T14:00:00+00:00"
+    },
+    {
+      "title": "What RLHF and human in the loop mean",
+      "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+      "summary": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean\nComments URL: https://news.ycombinator.com/item?id=50976694\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T13:27:42+00:00"
     },
     {
       "title": "A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really  Happened",
