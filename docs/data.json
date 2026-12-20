@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:47:41.093134+00:00",
+  "generated_at": "2026-12-20T20:05:05.892194+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13482,9 +13482,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+      "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+      "summary": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-20T19:36:20+00:00"
+    },
     {
       "title": "JR東､鉄道と新ラグビーチームの｢意外な共通点｣　グリーンウォリアーズ東葛､選手の｢勤務先｣は？ | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967911?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -13500,6 +13512,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-20T19:17:14.285634+00:00"
+    },
+    {
+      "title": "Spanish corporate chiefs face uncertain future under new PM",
+      "link": "https://www.ft.com/content/16bff084-e82d-4067-9b77-100f60549689?syn-25a6b1a6=1",
+      "summary": "Incoming rightwing government could replace leaders at defence group Indra, airport operator Aena and Telefónica",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-20T19:00:01+00:00"
     },
     {
       "title": "3FS: High Performance Distributed Filesystem",
