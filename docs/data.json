@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:34:04.889394+00:00",
+  "generated_at": "2026-12-20T18:49:21.348588+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13458,9 +13458,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://azure.microsoft.com/updates/feed/",
+      "error": "403 Client Error: Forbidden for url: https://azure.microsoft.com/en-us/updates?id=feed"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "3FS: High Performance Distributed Filesystem",
+      "link": "https://github.com/deepseek-ai/3fs",
+      "summary": "Article URL: https://github.com/deepseek-ai/3fs\nComments URL: https://news.ycombinator.com/item?id=50979897\nPoints: 21\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T18:22:56+00:00"
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug\nComments URL: https://news.ycombinator.com/item?id=50979750\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T18:11:16+00:00"
+    },
     {
       "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
       "link": "https://luxir.org/",
@@ -13609,6 +13633,14 @@
       "title": "Future of AI",
       "link": "https://news.ycombinator.com/item?id=50977135",
       "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?\n\nComments URL: https://news.ycombinator.com/item?id=50977135\nPoints: 3\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T14:12:38+00:00"
+    },
+    {
+      "title": "Ask HN: Future of AI?",
+      "link": "https://news.ycombinator.com/item?id=50977135",
+      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?\n\nComments URL: https://news.ycombinator.com/item?id=50977135\nPoints: 80\n# Comments: 163",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-20T14:12:38+00:00"
