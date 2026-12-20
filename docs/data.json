@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:47:21.181968+00:00",
+  "generated_at": "2026-12-20T12:06:14.938137+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13338,6 +13338,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13366,12 +13370,28 @@
       "published": "2026-12-20T11:17:04.454726+00:00"
     },
     {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg\nComments URL: https://news.ycombinator.com/item?id=50975635\nPoints: 21\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T11:13:15+00:00"
+    },
+    {
       "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
       "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
       "summary": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-20T11:00:01+00:00"
+    },
+    {
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388\nComments URL: https://news.ycombinator.com/item?id=50975457\nPoints: 12\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T10:44:11+00:00"
     },
     {
       "title": "帰省時の費用負担 親側のモヤモヤ",
@@ -13452,6 +13472,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-20T08:01:05+00:00"
+    },
+    {
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "summary": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/\nComments URL: https://news.ycombinator.com/item?id=50974465\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T07:51:46+00:00"
     },
     {
       "title": "TypeScript's new Content Mapper API is a big deal",
