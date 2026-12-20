@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:23:33.382764+00:00",
+  "generated_at": "2026-12-20T16:36:28.494878+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13422,6 +13422,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13432,6 +13436,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-20T16:23:19.437854+00:00"
+    },
+    {
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf\nComments URL: https://news.ycombinator.com/item?id=50977830\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T15:23:44+00:00"
     },
     {
       "title": "日本ハムの達は倍増超える８８００万円　プロ野球・契約更改",
