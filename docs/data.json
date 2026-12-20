@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:47:20.217452+00:00",
+  "generated_at": "2026-12-20T04:05:18.626921+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13210,6 +13210,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13268,6 +13272,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-20T02:44:21+00:00"
+    },
+    {
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "link": "https://github.com/gianklug/esp-dect",
+      "summary": "Article URL: https://github.com/gianklug/esp-dect\nComments URL: https://news.ycombinator.com/item?id=50972864\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T02:43:03+00:00"
     },
     {
       "title": "米オラクル最新決算､クラウドインフラ事業が絶好調　前倒し納入が進み､資金の手当ても完了 | 政治・経済・投資 | 東洋経済オンライン",
