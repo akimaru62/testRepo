@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:32:44.412110+00:00",
+  "generated_at": "2026-12-20T19:47:41.093134+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13478,9 +13478,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "JR東､鉄道と新ラグビーチームの｢意外な共通点｣　グリーンウォリアーズ東葛､選手の｢勤務先｣は？ | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967911?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "JR東日本が｢NECグリーンロケッツ東葛｣を引き継いで発足した新ラグビーチーム｢JR東日本グリーンウォリアーズ（GW）東葛｣の初戦が12月13日に行われました。鉄道とラグビーの｢共通点｣とは？初戦の…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-20T19:30:00+00:00"
+    },
     {
       "title": "中国主導のＡＩ機構、本格始動　加盟国へ融資、米に対抗",
       "link": "https://www.jiji.com/jc/article?k=2026122000234&g=int&m=rss",
@@ -16696,6 +16708,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-18T14:56:00+00:00"
+    },
+    {
+      "title": "Mistral 5 Architecture Notes",
+      "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html\nComments URL: https://news.ycombinator.com/item?id=50952276\nPoints: 113\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T14:51:24+00:00"
     },
     {
       "title": "Micron’s days of blowout earnings forecasts may be in the past",
