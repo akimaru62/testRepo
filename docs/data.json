@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:19:52.352235+00:00",
+  "generated_at": "2026-12-20T17:32:44.184457+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13438,6 +13438,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13445,6 +13449,14 @@
       "title": "It's (Already) Too Late",
       "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
       "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html\nComments URL: https://news.ycombinator.com/item?id=50978627\nPoints: 15\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T16:41:00+00:00"
+    },
+    {
+      "title": "It's already too late",
+      "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html\nComments URL: https://news.ycombinator.com/item?id=50978627\nPoints: 187\n# Comments: 129",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-20T16:41:00+00:00"
@@ -15408,6 +15420,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-19T02:19:32.415606+00:00"
+    },
+    {
+      "title": "The next version of Bluetooth will stream video",
+      "link": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+      "summary": "Article URL: https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/\nComments URL: https://news.ycombinator.com/item?id=50960527\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T02:13:35+00:00"
     },
     {
       "title": "Expanding our safeguards on AI research",
