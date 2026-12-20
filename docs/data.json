@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:05:05.892194+00:00",
+  "generated_at": "2026-12-20T20:20:58.660123+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13486,9 +13486,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "502 Server Error: Bad Gateway for url: https://hnrss.org/frontpage"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "文系･理系の学生が選んだ｢就職人気企業ランキング｣…《約3万票を集計》してわかった実態 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967956?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "就職活動の早期段階で学生から注目を集める企業は､文系と理系でどのような違いがあるのでしょうか。業界ごとの人気傾向や､双方で評価の高い企業とは？",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-20T20:00:00+00:00"
+    },
     {
       "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
       "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
@@ -13536,6 +13552,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-20T18:11:16+00:00"
+    },
+    {
+      "title": "Record numbers of people fly home for Christmas",
+      "link": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1",
+      "summary": "Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-20T18:00:01+00:00"
     },
     {
       "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
