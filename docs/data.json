@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:47:30.973195+00:00",
+  "generated_at": "2026-12-20T13:04:10.377537+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13354,9 +13354,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+      "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+      "summary": "Contrarian analysts continue to believe the market’s trend is down",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-20T13:00:00+00:00"
+    },
+    {
+      "title": "US intelligence points to Russia in deadly Serbian blast",
+      "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+      "summary": "Belgrade is reluctant to blame its traditional ally Moscow for explosion that killed 16 people ahead of presidential election",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-20T12:38:04+00:00"
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "link": "https://github.com/LEXUGE/robotic",
+      "summary": "Article URL: https://github.com/LEXUGE/robotic\nComments URL: https://news.ycombinator.com/item?id=50976255\nPoints: 24\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T12:37:23+00:00"
+    },
     {
       "title": "新政権に大規模抗議デモ　ネタニヤフ氏呼び掛け、４５人拘束―イスラエル",
       "link": "https://www.jiji.com/jc/article?k=2026122000374&g=int&m=rss",
