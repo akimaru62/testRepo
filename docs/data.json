@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:32:50.037071+00:00",
+  "generated_at": "2026-12-20T08:47:30.581232+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13286,6 +13286,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13312,6 +13316,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-20T08:01:05+00:00"
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "link": "https://colinhacks.com/essays/typescript-content-mappers",
+      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers\nComments URL: https://news.ycombinator.com/item?id=50974454\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T07:48:49+00:00"
     },
     {
       "title": "埼玉栄、３９年ぶりＶ　女子は長野東が３連覇―全国高校駅伝",
