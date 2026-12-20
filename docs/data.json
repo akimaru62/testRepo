@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:36:57.215867+00:00",
+  "generated_at": "2026-12-20T06:47:28.541403+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13254,6 +13254,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13272,6 +13276,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-20T05:23:58+00:00"
+    },
+    {
+      "title": "What If Friday Night Was Anthropic's Move 37?",
+      "link": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
+      "summary": "Article URL: https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy\nComments URL: https://news.ycombinator.com/item?id=50973739\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T05:22:42+00:00"
     },
     {
       "title": "箱根駅伝、異次元の高速レースで１０時間３５分時代へ？　ポイントは「１区」",
@@ -13317,6 +13329,14 @@
       "title": "Year in a word: P(doom)",
       "link": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
       "summary": "Quasi-statistical attempt to rate humanity’s chances of surviving an AI apocalypse",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-20T05:00:02+00:00"
+    },
+    {
+      "title": "Sovereign wealth funds review UK property investments ahead of new tax",
+      "link": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
+      "summary": "Major investors in real estate such as Norway’s Norges Investment Bank and Singapore’s GIC consider impact on future projects",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-20T05:00:02+00:00"
