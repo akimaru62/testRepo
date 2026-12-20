@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:18:55.222721+00:00",
+  "generated_at": "2026-12-20T08:32:50.037071+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13282,6 +13282,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13425,6 +13429,14 @@
       "title": "Sovereign wealth funds review UK property investments ahead of new tax",
       "link": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
       "summary": "Major investors in real estate such as Norway’s Norges Investment Bank and Singapore’s GIC consider impact on future projects",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-20T05:00:02+00:00"
+    },
+    {
+      "title": "Europe warned of threat to tax revenues from AI revolution",
+      "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+      "summary": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-20T05:00:02+00:00"
@@ -15716,6 +15728,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-18T18:23:29+00:00"
+    },
+    {
+      "title": "Replicas halved p99 for my vector search; shards didn't",
+      "link": "https://philipychen.com/writing/replicate-vs-shard/",
+      "summary": "Article URL: https://philipychen.com/writing/replicate-vs-shard/\nComments URL: https://news.ycombinator.com/item?id=50955262\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T18:23:16+00:00"
     },
     {
       "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
