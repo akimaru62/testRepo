@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:47:22.601744+00:00",
+  "generated_at": "2026-12-21T08:07:08.908541+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13670,9 +13670,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「住宅メーカー、新築にこだわりすぎた」大和ハウス会長に映る現状は",
+      "link": "https://www.asahi.com/articles/ASVDP2FJYVDPPLFA003M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-21T08:07:05.172994+00:00"
+    },
+    {
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月18日(金曜日))",
+      "link": "https://www.mof.go.jp/public_relations/conference/my20261218.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-21T08:05:00+00:00"
+    },
+    {
+      "title": "国債市場特別参加者会合（第122回）議事要旨",
+      "link": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-21T08:00:00+00:00"
+    },
+    {
+      "title": "Eurozone Bond Yields Little Changed",
+      "link": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
+      "summary": "Eurozone government bond yields were little changed in opening trade, similarly to Treasury peers, with trade set to slow down into the holiday season.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T08:00:00+00:00"
+    },
     {
       "title": "Euro Expected to Weaken Vs Dollar in 2027",
       "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
