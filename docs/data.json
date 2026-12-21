@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:19:31.090200+00:00",
+  "generated_at": "2026-12-21T05:33:12.738598+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13630,9 +13630,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "仮釈放中の選挙人登録、訴え却下　「利益喪失」、違憲判決破棄―最高裁",
+      "link": "https://www.jiji.com/jc/article?k=2026122100113&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-21T05:33:07.847573+00:00"
+    },
+    {
+      "title": "永野芽郁『僕の狂ったフェミ彼女』がNetflix1位の痛快…｢そんな子とは思わなかった｣を逆手にとる復帰作で\"1つの違和感\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968058?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "7年ぶりの再会で元カノはすっかり\"フェミニスト\"に――Netflix映画『僕の狂ったフェミ彼女』が話題です。主演･永野芽郁が清純派のイメージを覆した本作。そこには興味深い､さまざまな背景や意図を感じ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-21T05:30:00+00:00"
+    },
     {
       "title": "介護報酬、実質５％台で調整　２７年度改定、上げ幅過去最大―厚労省",
       "link": "https://www.jiji.com/jc/article?k=2026122100344&g=pol&m=rss",
@@ -13650,9 +13670,33 @@
       "published": "2026-12-21T05:10:00+00:00"
     },
     {
+      "title": "Act now to avoid an AI sudden stop to the economy",
+      "link": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
+      "summary": "There are as yet no credible ‘circuit breakers’ ready to deploy if crisis management becomes necessary",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-21T05:00:13+00:00"
+    },
+    {
+      "title": "EU to review free trade agreements to root out hidden barriers",
+      "link": "https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0?syn-25a6b1a6=1",
+      "summary": "Maroš Šefčovič tells FT that Brussels wants to avoid a repeat of its €1bn-a-day deficit with China with other countries",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-21T05:00:13+00:00"
+    },
+    {
       "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
       "link": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1",
       "summary": "Oligarch and former owner of Chelsea FC played crucial role in rise of A7, a money-laundering enterprise that is Russia’s main foreign payments channel",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-21T05:00:04+00:00"
+    },
+    {
+      "title": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+      "link": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
+      "summary": "Development for Anthropic in West Virginia has been held up amid financing and environmental troubles",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-21T05:00:04+00:00"
@@ -13904,6 +13948,14 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-21T02:00:00+00:00"
+    },
+    {
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "link": "https://words.filippo.io/yubikey-agent-pqc/",
+      "summary": "Article URL: https://words.filippo.io/yubikey-agent-pqc/\nComments URL: https://news.ycombinator.com/item?id=50984249\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T01:59:29+00:00"
     },
     {
       "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
