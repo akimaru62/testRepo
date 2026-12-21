@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:32:57.710635+00:00",
+  "generated_at": "2026-12-21T07:47:22.601744+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13666,6 +13666,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13676,6 +13680,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-21T07:27:00+00:00"
+    },
+    {
+      "title": "Imperial Brands receives fourth takeover offer",
+      "link": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85",
+      "summary": "Altria and Japan Tobacco submit offer of £38.50 a share in cash, up from £38 last week",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-21T07:21:44+00:00"
     },
     {
       "title": "中国ＥＶ、開発優先に転機　格納ハンドル規制、世界に波及も―来年１月",
@@ -14137,6 +14149,14 @@
       "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
       "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned\nComments URL: https://news.ycombinator.com/item?id=50984235\nPoints: 10\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T01:58:31+00:00"
+    },
+    {
+      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned\nComments URL: https://news.ycombinator.com/item?id=50984235\nPoints: 242\n# Comments: 110",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-21T01:58:31+00:00"
