@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:18:20.991351+00:00",
+  "generated_at": "2026-12-21T10:33:25.453703+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13710,9 +13710,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
+      "link": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main",
+      "summary": "Elevated yield premiums on bonds are reflecting the risk that an investment boom is turning into a bust.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T10:30:00+00:00"
+    },
+    {
+      "title": "America’s Drugmakers Can’t Quit China",
+      "link": "https://www.wsj.com/health/pharma/americas-drugmakers-cant-quit-china-98509730?mod=rss_markets_main",
+      "summary": "The industry found a cheaper, faster way to develop drugs. Washington wants to make it harder.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T10:30:00+00:00"
+    },
+    {
+      "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
+      "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
+      "summary": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-21T10:21:00+00:00"
+    },
     {
       "title": "高市首相、高水準の賃上げ継続要請　中小の環境整備を重視―政労使会議",
       "link": "https://www.jiji.com/jc/article?k=2026122100918&g=pol&m=rss",
@@ -13752,6 +13780,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-21T10:18:17.238573+00:00"
+    },
+    {
+      "title": "‘I almost blew a gasket’: I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-21T10:15:00+00:00"
     },
     {
       "title": "ファンケル、ECサイト会員67万人の情報がなりすましで不正閲覧",
@@ -13832,6 +13868,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-21T09:47:28+00:00"
+    },
+    {
+      "title": "Epic Games Prohibits AI Models to Train on Their Content",
+      "link": "https://legal.epicgames.com/epicgames/tos/preview",
+      "summary": "Article URL: https://legal.epicgames.com/epicgames/tos/preview\nComments URL: https://news.ycombinator.com/item?id=50988148\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T09:38:13+00:00"
     },
     {
       "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
