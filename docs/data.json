@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:04:31.797147+00:00",
+  "generated_at": "2026-12-21T11:17:33.566609+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13722,9 +13722,69 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www3.nhk.or.jp/rss/news/cat5.xml",
+      "error": "403 Client Error: Forbidden for url: https://www3.nhk.or.jp/rss/news/cat5.xml"
+    },
+    {
+      "url": "https://www.asahi.com/rss/asahi/business.rdf",
+      "error": "403 Client Error: Forbidden for url: https://www.asahi.com/rss/asahi/business.rdf"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「欧州製」優遇、年内合意断念　日本製ＥＶ部品巡り協議継続―ＥＵ加盟国",
+      "link": "https://www.jiji.com/jc/article?k=2026122100960&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-21T11:17:29.407273+00:00"
+    },
+    {
+      "title": "政府、１２月景気判断据え置き　企業と家計、回復ペース「乖離」",
+      "link": "https://www.jiji.com/jc/article?k=2026122100906&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-21T11:17:29.407255+00:00"
+    },
+    {
+      "title": "陸自事件、重大事案扱い　「人為的な行為」小泉氏へ報告",
+      "link": "https://www.jiji.com/jc/article?k=2026122100958&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-21T11:17:29.407220+00:00"
+    },
+    {
+      "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+      "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
+      "summary": "Slowing U.S. population growth, rising retirements and artificial-intelligence layoffs put a durable and simple investing strategy in peril, a new report warns.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-21T11:12:00+00:00"
+    },
+    {
+      "title": "Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.",
+      "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+      "summary": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-21T11:08:00+00:00"
+    },
+    {
+      "title": "Goldman Says It Is Uncertain Whether Oil Market Is in Surplus",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main",
+      "summary": "Brent crude fell. The global oil market might not be as oversupplied as widely expected, according to Goldman Sachs.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T11:07:00+00:00"
+    },
     {
       "title": "「勤務間インターバル」企業に義務づけ案　厚労省、努力義務を格上げ",
       "link": "https://www.asahi.com/articles/ASVDP3F5FVDPULFA025M.html?ref=rss",
