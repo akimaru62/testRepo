@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:05:06.335882+00:00",
+  "generated_at": "2026-12-21T16:18:17.807460+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13818,9 +13818,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+      "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+      "summary": "The House is voting on an export-controls package after the Senate gave its OK over the weekend.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-21T16:10:00+00:00"
+    },
     {
       "title": "These are the Copilot skills GitHub employees use every day",
       "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
@@ -13828,6 +13840,14 @@
       "source": "GitHub Blog",
       "category": "開発者向け",
       "published": "2026-12-21T16:00:00+00:00"
+    },
+    {
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\nComments URL: https://news.ycombinator.com/item?id=50992330\nPoints: 13\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T15:50:02+00:00"
     },
     {
       "title": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
