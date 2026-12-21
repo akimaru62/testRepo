@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:54:50.205874+00:00",
+  "generated_at": "2026-12-21T07:06:22.560321+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13650,9 +13650,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www.mof.go.jp/news.rss",
+      "error": "HTTPSConnectionPool(host='www.mof.go.jp', port=443): Read timed out. (read timeout=15)"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "｢劣化コピーじゃん｣｢リスペクトがない｣と批判殺到→企画者のポストで発売中止に⋯3COINSの｢ボドゲ炎上｣はなぜ起きたか | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968067?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "クリスマス目前､パーティ需要に応え人気を集めるはずだった3COINSのボードゲーム新商品が､突如発売中止に。SNS炎上の背景には既存ゲームとの酷似が指摘され､クリエイターへのリスペクトが問われていま…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-21T07:00:00+00:00"
+    },
+    {
+      "title": "管理職の｢罰ゲーム｣化をどう打破するか…｢管理職になりたい正社員｣の割合が過去最低になったワケ | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967751?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "近年､管理職を志望する正社員が過去最低となり､その背景には業務の高度化や精神的負担､給与面のメリット縮小が影響しています。管理職離れが進む今､企業に求められる対策や､管理職の本当の魅力とは何なのでし…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-21T07:00:00+00:00"
+    },
     {
       "title": "ドラッグストア「クリエイト」に警告　取引先延べ２万人に無償作業",
       "link": "https://www.asahi.com/articles/ASVDP0QH4VDPUTIL00KM.html?ref=rss",
@@ -13660,6 +13684,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-21T06:54:44.477002+00:00"
+    },
+    {
+      "title": "U.S. 10-Year Treasury Yield Seen Settling Between 4.50% and 5.00%",
+      "link": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
+      "summary": "Treasurys were little changed. Despite near-term volatility, UBS Global Wealth Management continues to expect 10-year Treasury yield to settle in a 4.5%-5% range.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T06:53:00+00:00"
     },
     {
       "title": "Comex Gold Futures Consolidating, Chart Shows",
