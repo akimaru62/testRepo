@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:17:24.576959+00:00",
+  "generated_at": "2026-12-21T23:32:57.384473+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13938,9 +13938,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f38fed55550>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+      "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+      "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-21T23:25:00+00:00"
+    },
     {
       "title": "国連、暫定総長にポラード次長　安保理が推薦決議",
       "link": "https://www.jiji.com/jc/article?k=2026122200182&g=int&m=rss",
@@ -13986,6 +14002,14 @@
       "link": "https://toyokeizai.net/articles/-/966157?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "頭痛や腰痛で手軽に｢ロキソニン｣を選ぶ方へ―その痛み止め､知らぬ間に腎臓を蝕んでいませんか？",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-21T23:00:00+00:00"
+    },
+    {
+      "title": "ユニクロの「自動化倉庫」がスゴイ　「人員9割減」「0歩でピッキング」──中では何が起きているのか？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/22/news015.html",
+      "summary": "ICタグを活用したDXなどの効果もあり、ユニクロを運営するファーストリテイリングが作業時間を大幅に短縮。人員も9割削減した。同社のIT戦略は、どのようなものだったのか？",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-21T23:00:00+00:00"
     },
