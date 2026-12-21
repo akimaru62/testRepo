@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:32:49.977659+00:00",
+  "generated_at": "2026-12-21T15:47:40.379961+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13802,9 +13802,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www3.nhk.or.jp/rss/news/cat5.xml",
+      "error": "403 Client Error: Forbidden for url: https://www3.nhk.or.jp/rss/news/cat5.xml"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+      "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+      "summary": "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the first time.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-21T15:33:00+00:00"
+    },
+    {
+      "title": "10-Year Treasury Yield Could Retest September Peak in Near Term, BMO Says",
+      "link": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
+      "summary": "U.S. Treasury yields were higher compared to Friday’s settle. BMO’s rates strategy team said the beginning of 2027 will likely be defined by the typical bearish seasonals.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T15:32:00+00:00"
+    },
     {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
       "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
@@ -13852,6 +13876,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-21T14:59:00+00:00"
+    },
+    {
+      "title": "The Anti-Singularity",
+      "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+      "summary": "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057\nComments URL: https://news.ycombinator.com/item?id=50991498\nPoints: 22\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T14:56:45+00:00"
     },
     {
       "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
