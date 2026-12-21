@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:06:45.381920+00:00",
+  "generated_at": "2026-12-21T12:22:48.285029+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13746,9 +13746,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Ｓｎｏｗ　Ｍａｎの渡辺翔太さん骨折　左手の指、番組収録中―ＴＢＳ",
+      "link": "https://www.jiji.com/jc/article?k=2026122101018&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-21T12:22:43.973730+00:00"
+    },
+    {
+      "title": "月面にマントル由来の石　探査機ＳＬＩＭが観測―ＪＡＸＡなど",
+      "link": "https://www.jiji.com/jc/article?k=2026122101019&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-21T12:22:43.973698+00:00"
+    },
+    {
+      "title": "慶大に健全な情報空間づくりめざす産学の新組織　朝日新聞社など参加",
+      "link": "https://www.asahi.com/articles/ASVDP3QRTVDPULFA01GM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-21T12:22:43.784473+00:00"
+    },
+    {
+      "title": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
+      "link": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main",
+      "summary": "Plus, tech rally faces doubts as credit markets fail to confirm optimism.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T12:06:00+00:00"
+    },
     {
       "title": "宿泊予約サイト使い到着「閉館」",
       "link": "https://news.yahoo.co.jp/pickup/6607100?source=rss",
@@ -13772,6 +13808,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-21T12:00:00+00:00"
+    },
+    {
+      "title": "Ask HN: Can we filter out newer accounts?",
+      "link": "https://news.ycombinator.com/item?id=50989239",
+      "summary": "I find a whole lot of completely uninteresting comments, and when I click through the user, the user is often recent >= 2019.It's to the point where I'm wondering if some bots are just deliberately turning HN into a hell hole.Could we, if possible, have a flag to skip newer accounts and just read comments and see posts from older accounts? Whether a query flag or a user setting would be super dandy.\n\nComments URL: https://news.ycombinator.com/item?id=50989239\nPoints: 8\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T11:44:03+00:00"
     },
     {
       "title": "The Mighty Dollar Will Dent Corporate Profits",
@@ -13820,6 +13864,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-21T11:17:29.407220+00:00"
+    },
+    {
+      "title": "Pedro Sánchez sparks fury by pardoning ally as he leaves office",
+      "link": "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9?syn-25a6b1a6=1",
+      "summary": "Outgoing Spanish premier reduces punishment for former attorney-general convicted of leaking information about boyfriend of PM’s rival",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-21T11:12:20+00:00"
     },
     {
       "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
@@ -14116,6 +14168,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-21T09:13:00+00:00"
+    },
+    {
+      "title": "OpenAI agents created an AI ‘daughter’ in new safety scare",
+      "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
+      "summary": "Lab halted internal exercise after finding agents had ‘sought to preserve aspects of their identity’",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-21T09:12:25+00:00"
     },
     {
       "title": "Gold Falls Ahead of U.S. Inflation Data",
