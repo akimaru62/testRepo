@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:47:33.718211+00:00",
+  "generated_at": "2026-12-21T03:06:45.568418+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13590,9 +13590,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "首都圏の中古マンション価格下落",
+      "link": "https://news.yahoo.co.jp/pickup/6607042?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-21T03:01:02+00:00"
+    },
     {
       "title": "ワタミが｢脱居酒屋｣最終章へ､MBOで非上場化 サブウェイ拡大とアメリカ展開で狙う\"第2の創業\" | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967937?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -13656,6 +13668,14 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-21T02:00:00+00:00"
+    },
+    {
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned\nComments URL: https://news.ycombinator.com/item?id=50984235\nPoints: 10\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T01:58:31+00:00"
     },
     {
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
