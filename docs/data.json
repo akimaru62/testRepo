@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:18:48.858529+00:00",
+  "generated_at": "2026-12-21T18:33:30.205413+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13854,6 +13854,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13864,6 +13868,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-21T18:18:45.232045+00:00"
+    },
+    {
+      "title": "More Epstein files may be released in days. Here’s how it could hit stocks.",
+      "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
+      "summary": "Researchers found January’s release of Epstein documents triggered stock drops — and they wouldn’t be surprised to see more slides",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-21T18:16:00+00:00"
     },
     {
       "title": "That pre-Christmas bump isn’t a ‘Santa Claus rally’ — here’s why the difference matters for your money",
@@ -13890,6 +13902,14 @@
       "published": "2026-12-21T17:49:47+00:00"
     },
     {
+      "title": "Google Antigravity on Android and iOS",
+      "link": "https://antigravity.google/blog/antigravity-mobile/",
+      "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/\nComments URL: https://news.ycombinator.com/item?id=50994007\nPoints: 13\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T17:48:14+00:00"
+    },
+    {
       "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
       "link": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
       "summary": "The worries that have weighed on the AI trade have been misplaced, says John Buckingham of Value87 Investment Partners.",
@@ -13904,6 +13924,14 @@
       "source": "GitHub Blog",
       "category": "開発者向け",
       "published": "2026-12-21T17:30:16+00:00"
+    },
+    {
+      "title": "Ask HN: So, where is all the improvement?",
+      "link": "https://news.ycombinator.com/item?id=50993690",
+      "summary": "Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our users.So the question is: why is nothing else changing at all?In the wild, we mostly see things ported to Rust, and vibe coded games that really aren't that great. In the meantime, none of the products I use have changed at all. At best, there is a \"ask AI\" button that's been added, at worst, it's the same buggy app I've been using for years.I kind of get why my banking apps are still horrible, banks are very cautious because security is critical. But everything else? I can't come up with any big tech company product that has been significantly improved in the last year.I can think of a few reasons for that:1. Maybe companies have a lot in the pipes and we're not yet seeing what new stuff is going to come out.2. Legacy compatibility is slowing everything down as in: \"we'd like to change the app, but this requires migrating the DB, and we're too scared to do that\".Or maybe I'm just blind to new features. But mostly I think the main reason is:3. Why should anyone change a product that works?And I think that kind of changes the paradigm about how I think about products. Coding was never the bottleneck. Aversion to change and lack of good ideas are.That begs the question: Is everything THAT solved that we actually don't want to make things that are already stable any better? Or are we stuck in local minima and too stupid to figure the way out?What does everybody think?\n\nComments URL: https://news.ycombinator.com/item?id=50993690\nPoints: 20\n# Comments: 13",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T17:27:26+00:00"
     },
     {
       "title": "Stocks Extend Winning Streak, but AI Jitters Persist",
