@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:32:50.265544+00:00",
+  "generated_at": "2026-12-21T09:47:38.932221+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13698,9 +13698,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "定数削減、今国会成立の公算　２２日に参院審議入り―閉会中に陸自問題集中審議",
+      "link": "https://www.jiji.com/jc/article?k=2026122100252&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-21T09:47:35.904816+00:00"
+    },
+    {
+      "title": "洋上風力「重点地域」新設、次世代太陽電池を集中導入　政府GX戦略",
+      "link": "https://www.asahi.com/articles/ASVDP32ZZVDPULFA003M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-21T09:47:35.781687+00:00"
+    },
     {
       "title": "Stock Futures Edge Higher Ahead of Holiday-Shortened Week",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main",
@@ -17708,6 +17728,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-18T20:52:00+00:00"
+    },
+    {
+      "title": "Where does one find a surviving compact X terminal?",
+      "link": "https://retrocomputing.stackexchange.com/questions/24088/small-format-x-terminal-with-el-screen",
+      "summary": "Article URL: https://retrocomputing.stackexchange.com/questions/24088/small-format-x-terminal-with-el-screen\nComments URL: https://news.ycombinator.com/item?id=50957136\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T20:51:27+00:00"
     },
     {
       "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
