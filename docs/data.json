@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:03:12.555185+00:00",
+  "generated_at": "2026-12-21T01:23:29.578767+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13562,9 +13562,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "特定帰還区域、初の避難指示解除　福島県双葉町の一部、居住可能に",
+      "link": "https://www.jiji.com/jc/article?k=2026122100109&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-21T01:23:25.783621+00:00"
+    },
+    {
+      "title": "ウォークマンから「鬼滅の刃」へ　ソニーは巨大「IP帝国」に変貌",
+      "link": "https://www.asahi.com/articles/ASVDK0PWQVDKULFA02KM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-21T01:23:25.644584+00:00"
+    },
+    {
+      "title": "Oil Rises Amid Concerns Over Supply Disruptions in Middle East",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main",
+      "summary": "Oil rose in early Asian trade amid concerns over supply disruptions in the Middle East",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T01:19:00+00:00"
+    },
+    {
+      "title": "Gold Rises on Improving Sentiment",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main",
+      "summary": "Gold gained in early Asian trade. An improvement in sentiment is likely bolstering markets.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T01:05:00+00:00"
+    },
+    {
+      "title": "Asian Currencies Consolidate, But May Be Weighed by Fed Rate-Hike Expectations",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
+      "summary": "Asian currencies consolidated against the dollar in early trade, but may be weighed by expectations of further Fed rate increases that typically enhance the allure of U.S. fixed-income assets.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T01:02:00+00:00"
+    },
     {
       "title": "たった30分の自分の時間さえ消えていく《老親の介護》にぽっかり開いた｢父さんがやっているから大丈夫｣の落とし穴 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966422?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -13572,6 +13616,30 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-21T01:00:00+00:00"
+    },
+    {
+      "title": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
+      "link": "https://www.wsj.com/finance/a-4-billion-buyout-collapsed-in-a-wrangle-over-tougher-scrutiny-of-life-insurers-ed3729ac?mod=rss_markets_main",
+      "summary": "Life insurance firms are bracing for tougher oversight in the wake of the Mark Walter probes: “The tone is definitely changing.”",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T01:00:00+00:00"
+    },
+    {
+      "title": "Nikkei Rises 1.2%, Led by Electronics, Technology Stocks",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-2-led-by-electronics-technology-stocks-038f8592?mod=rss_markets_main",
+      "summary": "Japanese stocks were higher in early trade thanks to an improvement in U.S. consumer sentiment and gains in U.S. technology shares on Friday.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T00:58:00+00:00"
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667\nComments URL: https://news.ycombinator.com/item?id=50983734\nPoints: 16\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T00:50:08+00:00"
     },
     {
       "title": "Has Australia’s economic luck finally run out?",
@@ -13590,12 +13658,28 @@
       "published": "2026-12-21T00:34:02+00:00"
     },
     {
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "link": "https://news.ycombinator.com/item?id=50983558",
+      "summary": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes.See it in action (GIF): https://i.imgur.com/lMyhlc7.gifTo trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:click click ... click click click click ... click clickClicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out \"AVI\" (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter.The video stops, then the credits scroll up over a black background with rainbow-coloured text.Tested on Windows NT 4.0 Build 1381, service pack 6.mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR/MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 / 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)To test this on your own copy:1. Locate the DLL. On an installed system, it's %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it's compressed as \\I386\\MCIAVI32.DL_ (use command \"expand MCIAVI32.DL_ mciavi32.dll\" to decompress).2. Check the resource (no disassembler needed). The credits sit in a custom resource of type \"MMSCR\", name \"MMS\", XOR-encrypted with a running key, 0x80 | (i & 0x7f). With Python and pefile (pip install pefile):   python -c \"import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)=='MMSCR'][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&127) for i,b in enumerate(d)).split(b'@')[0].decode('latin1'))\" MCIAVI32.DLL\n\n   If you don't have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c \"import sys;print(bytes(b^(128|i&127) for i,b in enumerate(open(sys.argv[1],'rb').read())).split(b'@')[0].decode('latin1'))\" MMS.bin\n\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window's procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L\"MMSCR\".If anyone has seen this before, let me know in the comments.\n\nComments URL: https://news.ycombinator.com/item?id=50983558\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T00:30:04+00:00"
+    },
+    {
       "title": "国債金利情報(令和8年12月18日)",
       "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
       "summary": "",
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-21T00:30:00+00:00"
+    },
+    {
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens\nComments URL: https://news.ycombinator.com/item?id=50983461\nPoints: 9\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T00:22:16+00:00"
     },
     {
       "title": "伊藤有希が今季初勝利　男子の二階堂蓮は３位―Ｗ杯ジャンプ",
