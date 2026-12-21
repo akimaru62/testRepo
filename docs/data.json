@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:47:18.528196+00:00",
+  "generated_at": "2026-12-21T09:06:47.241400+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13686,9 +13686,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "大坂被告、二審も懲役２０年　渋谷暴動事件、弁護側控訴棄却―東京高裁",
+      "link": "https://www.jiji.com/jc/article?k=2026122100632&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-21T09:06:42.691596+00:00"
+    },
+    {
+      "title": "JFEスチール、ベトナム一貫製鉄所事業から撤退　全持ち分を売却",
+      "link": "https://www.asahi.com/articles/ASVDP2TQCVDPULFA02BM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-21T09:06:42.544290+00:00"
+    },
+    {
+      "title": "European Indexes Start Shortened Holiday Week Mostly Higher",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-2-led-by-electronics-technology-stocks-038f8592?mod=rss_markets_main",
+      "summary": "European indexes started the shortened holiday week mostly higher, with the Europe-wide Stoxx 600 boosted by the industrials sector.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T08:51:00+00:00"
+    },
     {
       "title": "ダムで貯蔵した焼酎を初めて出荷　仕上がりは「まろやか」　鹿児島",
       "link": "https://www.asahi.com/articles/ASVDP2G8SVDPTLTB00MM.html?ref=rss",
@@ -18136,6 +18164,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "title": "Formal Methods Theater",
+      "link": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "summary": "Article URL: https://buttondown.com/hillelwayne/archive/formal-methods-theater/\nComments URL: https://news.ycombinator.com/item?id=50952351\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-18T14:58:17+00:00"
     },
     {
       "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
