@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:33:00.363446+00:00",
+  "generated_at": "2026-12-21T11:47:27.639476+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13738,9 +13738,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "The Mighty Dollar Will Dent Corporate Profits",
+      "link": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main",
+      "summary": "Plus, Santa came early for stocks",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T11:41:00+00:00"
+    },
     {
       "title": "小泉防衛相に「重大事案」報告　「人為的行為」情報も、陸幕が説明―３尉死亡、異常事態早期認識か",
       "link": "https://www.jiji.com/jc/article?k=2026122100958&g=pol&m=rss",
@@ -13791,6 +13803,14 @@
     },
     {
       "title": "Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.",
+      "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+      "summary": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-21T11:08:00+00:00"
+    },
+    {
+      "title": "Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
       "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
       "summary": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
       "source": "MarketWatch",
