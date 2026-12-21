@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:18:27.993268+00:00",
+  "generated_at": "2026-12-21T14:33:20.544224+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13782,6 +13782,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13808,6 +13812,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-21T14:18:23.550385+00:00"
+    },
+    {
+      "title": "OpenAI Voyager announced",
+      "link": "https://openai.com/index/voyager/",
+      "summary": "Article URL: https://openai.com/index/voyager/\nComments URL: https://news.ycombinator.com/item?id=50990681\nPoints: 11\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T13:58:01+00:00"
     },
     {
       "title": "European gas prices tumble as mild weather eases fears of supply crunch",
@@ -14211,6 +14223,14 @@
     },
     {
       "title": "Stock Market Today: Tech Stocks Look Poised to Extend Rally",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main",
+      "summary": "AI-related stocks rebound, but concerns about future of the technology remain in the foreground",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T10:02:57+00:00"
+    },
+    {
+      "title": "Stock Market Today: Nasdaq Jumps at Open as Stocks Extend Rally",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main",
       "summary": "AI-related stocks rebound, but concerns about future of the technology remain in the foreground",
       "source": "WSJ マーケット",
