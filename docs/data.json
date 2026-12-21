@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:18:16.607557+00:00",
+  "generated_at": "2026-12-21T13:32:44.371615+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13766,6 +13766,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -13784,6 +13788,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-21T13:18:11.517110+00:00"
+    },
+    {
+      "title": "The Voynich Manuscript: What we tried so far",
+      "link": "https://science.caseyhandmer.com/voynich/",
+      "summary": "Article URL: https://science.caseyhandmer.com/voynich/\nComments URL: https://news.ycombinator.com/item?id=50989800\nPoints: 9\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T12:41:57+00:00"
     },
     {
       "title": "Kering chief backtracks on criticism of ‘depressed’ Gucci staff",
