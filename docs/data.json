@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:17:18.882247+00:00",
+  "generated_at": "2026-12-21T21:33:15.711000+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13906,9 +13906,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Stocks Climb but Tech Is Mixed",
+      "link": "https://www.wsj.com/finance/stocks/stocks-climb-but-tech-is-mixed-5c69f012?mod=rss_markets_main",
+      "summary": "Plus, Anthropic tumbles and SpaceX shares land in Trump Accounts.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T21:24:00+00:00"
+    },
     {
       "title": "首相動静（１２月２１日）",
       "link": "https://www.jiji.com/jc/article?k=2026122100208&g=pol&m=rss",
@@ -13974,6 +13986,14 @@
       "published": "2026-12-21T21:17:13.751876+00:00"
     },
     {
+      "title": "車いすで｢通れるはずが通れない｣《段差や坂を載せた地図》が20年経っても広がらない…\"お金と責任\"をめぐる複雑な事情 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967928?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "車いすで行ける場所がわからず､外出を諦める人がいます。段差や坂を載せた地図は､配送ロボットにも欠かせません。国が旗を振って20年余り､AIの台頭で作る手間は減ったのに､なぜ広がらないのでしょうか。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-21T21:15:00+00:00"
+    },
+    {
       "title": "《フリース徹底検証》ワークマン2900円vsユニクロ2990円…価格差｢わずか90円｣の2着を着比べてわかった\"意外な違い\" | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967972?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "フリース選びで重視すべきは､機能性か使いやすさか――。ワークマンとユニクロ､わずか｢90円差｣の2大人気商品を実際に着比べ､暖かさや着心地､洗濯後の違いまで徹底検証しました。",
@@ -14028,6 +14048,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-21T20:37:00+00:00"
+    },
+    {
+      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+      "link": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+      "summary": "Article URL: https://www.youtube.com/watch?v=-x8V1sE9WLc\nComments URL: https://news.ycombinator.com/item?id=50996897\nPoints: 16\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T20:35:49+00:00"
     },
     {
       "title": "カーライル･ジャパン会長｢第2章の幕開け､案件増加は必至｣､事業切り出しや事業承継で広がるPEファンドの出番 | ビジネス | 東洋経済オンライン",
@@ -14086,6 +14114,14 @@
       "published": "2026-12-21T20:00:00+00:00"
     },
     {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "link": "https://commontraces.org/",
+      "summary": "Article URL: https://commontraces.org/\nComments URL: https://news.ycombinator.com/item?id=50996047\nPoints: 18\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T19:52:37+00:00"
+    },
+    {
       "title": "U.S. Stocks Extend Winning Streak, but AI Jitters Persist",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main",
       "summary": "U.S. stocks rose, extending a rally from the second half of last week, though Monday’s gains were relatively modest.",
@@ -14132,6 +14168,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-21T19:17:24.862749+00:00"
+    },
+    {
+      "title": "Libgit2 v2.0.0 Released",
+      "link": "https://github.com/libgit2/libgit2/releases/tag/v2.0.0",
+      "summary": "Article URL: https://github.com/libgit2/libgit2/releases/tag/v2.0.0\nComments URL: https://news.ycombinator.com/item?id=50995262\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T19:11:53+00:00"
     },
     {
       "title": "Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum",
