@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:20:47.685080+00:00",
+  "generated_at": "2026-12-21T03:34:25.480673+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13598,9 +13598,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "定数削減、２２日参院審議入り　自立合意、予算委集中も実施へ",
+      "link": "https://www.jiji.com/jc/article?k=2026122100252&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-21T03:34:21.514165+00:00"
+    },
+    {
+      "title": "Australian Dollar May Have Further Room to Weaken in 2027",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
+      "summary": "The Australian dollar may have further room to weaken against its U.S. counterpart in 2027, StoneX said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T03:31:00+00:00"
+    },
+    {
+      "title": "Japan Chip-Related Stocks May Have Been Oversold",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-2-led-by-electronics-technology-stocks-038f8592?mod=rss_markets_main",
+      "summary": "Japanese chip-related stocks were likely oversold, Rakuten Securities said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T03:28:00+00:00"
+    },
     {
       "title": "井上尚弥、来年３月に世界戦　フェザー級で５階級制覇へ―ボクシング",
       "link": "https://www.jiji.com/jc/article?k=2026122100397&g=spo&m=rss",
@@ -13616,6 +13644,22 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-21T03:20:42.938834+00:00"
+    },
+    {
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "summary": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661\nComments URL: https://news.ycombinator.com/item?id=50984976\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T03:14:44+00:00"
+    },
+    {
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "summary": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923\nComments URL: https://news.ycombinator.com/item?id=50984921\nPoints: 12\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T03:09:08+00:00"
     },
     {
       "title": "首都圏の中古マンション価格下落",
@@ -14917,6 +14961,14 @@
       "title": "No one wants to be Ukraine’s ambassador to Washington",
       "link": "https://www.ft.com/content/85828544-660c-428b-b5a5-9d38202e6a82?syn-25a6b1a6=1",
       "summary": "Trump’s behaviour means Zelenskyy is struggling to fill one of his most important diplomatic posts",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-20T05:00:02+00:00"
+    },
+    {
+      "title": "Made in China: homegrown luxury brands challenge Europe’s old guard",
+      "link": "https://www.ft.com/content/4a77ed08-2961-45e9-9da5-51ab0013adcb?syn-25a6b1a6=1",
+      "summary": "Labels win over Chinese consumers with local designs and lower prices",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-20T05:00:02+00:00"
