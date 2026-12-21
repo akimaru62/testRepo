@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:51:14.279886+00:00",
+  "generated_at": "2026-12-21T02:06:59.602266+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13574,9 +13574,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "（論文）金融研究所DPS：金融・財政の連関と意図せざる均衡",
+      "link": "http://www.boj.or.jp/research/imes/dps/dps261221b.htm",
+      "summary": "",
+      "source": "日本銀行",
+      "category": "公的機関",
+      "published": "2026-12-21T02:00:00+00:00"
+    },
+    {
+      "title": "（論文）金融研究所DPS：グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力：ネットワーク中心性の役割",
+      "link": "http://www.boj.or.jp/research/imes/dps/dps261221a.htm",
+      "summary": "",
+      "source": "日本銀行",
+      "category": "公的機関",
+      "published": "2026-12-21T02:00:00+00:00"
+    },
+    {
+      "title": "「EBPM研究会－政策分析と政策形成をどのようにつなげるか－」第２回会合を開催しました",
+      "link": "https://www.mof.go.jp/insideLink/20261218114301.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-21T02:00:00+00:00"
+    },
     {
       "title": "Asian Equities Rise Amid Improved Sentiment Toward Artificial Intelligence",
       "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd?mod=rss_markets_main",
@@ -13584,6 +13612,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-21T01:40:00+00:00"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\nComments URL: https://news.ycombinator.com/item?id=50984048\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T01:30:52+00:00"
     },
     {
       "title": "事故物件でポケカ発見 1箱900万円",
@@ -13666,6 +13702,14 @@
       "published": "2026-12-21T00:50:08+00:00"
     },
     {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails\nComments URL: https://news.ycombinator.com/item?id=50983657\nPoints: 5\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T00:41:17+00:00"
+    },
+    {
       "title": "Has Australia’s economic luck finally run out?",
       "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
       "summary": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
@@ -13720,6 +13764,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-21T00:00:00+00:00"
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "link": "https://verne.sh/goodbye-anthropic/",
+      "summary": "Article URL: https://verne.sh/goodbye-anthropic/\nComments URL: https://news.ycombinator.com/item?id=50983207\nPoints: 15\n# Comments: 11",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-20T23:50:36+00:00"
     },
     {
       "title": "｢わかりやすくまとめて｣｢早めに進めて｣が全然伝わらない！ 経験豊富な管理職ほど陥りがちな\"若手への伝え方\"の盲点 | ライフ | 東洋経済オンライン",
