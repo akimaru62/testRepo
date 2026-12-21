@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:47:29.365652+00:00",
+  "generated_at": "2026-12-21T19:04:05.042157+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13862,9 +13862,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Comex Gold Settles 1.14% Lower at $3617.30",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main",
+      "summary": "Gold settled lower for a second consecutive session.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T18:48:00+00:00"
+    },
+    {
+      "title": "Claude sabotaged latest Strata 0.2.35 release",
+      "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "summary": "Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235\nComments URL: https://news.ycombinator.com/item?id=50994725\nPoints: 56\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T18:40:23+00:00"
+    },
     {
       "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
       "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
@@ -13872,6 +13892,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-21T18:32:00+00:00"
+    },
+    {
+      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "link": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "summary": "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford\nComments URL: https://news.ycombinator.com/item?id=50994499\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T18:23:27+00:00"
     },
     {
       "title": "高市首相、政策アピールを指示　統一選踏まえ「年末年始、地元に成果を」",
