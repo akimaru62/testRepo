@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:06:59.602266+00:00",
+  "generated_at": "2026-12-21T02:22:18.256361+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13578,9 +13578,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "定数削減、審議日程を協議　自立国対委員長が会談",
+      "link": "https://www.jiji.com/jc/article?k=2026122100252&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-21T02:22:13.712490+00:00"
+    },
+    {
+      "title": "米国防権限法案、廃案の公算　６５年連続成立、イラン作戦影響",
+      "link": "https://www.jiji.com/jc/article?k=2026122100247&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-21T02:22:13.712466+00:00"
+    },
+    {
+      "title": "都心中古マンション「下落局面」　値下げ率8.5%はリーマン超え",
+      "link": "https://www.asahi.com/articles/ASVDJ25C0VDJULFA00NM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-21T02:22:13.414220+00:00"
+    },
     {
       "title": "（論文）金融研究所DPS：金融・財政の連関と意図せざる均衡",
       "link": "http://www.boj.or.jp/research/imes/dps/dps261221b.htm",
@@ -13604,6 +13632,14 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-21T02:00:00+00:00"
+    },
+    {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/\nComments URL: https://news.ycombinator.com/item?id=50984133\nPoints: 14\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T01:45:19+00:00"
     },
     {
       "title": "Asian Equities Rise Amid Improved Sentiment Toward Artificial Intelligence",
