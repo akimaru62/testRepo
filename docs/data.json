@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:18:17.807460+00:00",
+  "generated_at": "2026-12-21T16:33:11.939611+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13822,9 +13822,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Euro Could Struggle Against Dollar Due to Strong U.S. Economy",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
+      "summary": "The dollar slipped back in thin, pre-holiday trading after eight weeks of gains. The euro could face further pressure against the dollar due to stronger economic activity in the U.S., Ebury’s Enrique Diaz-Alvarez said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T16:19:00+00:00"
+    },
     {
       "title": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
       "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
