@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:17:42.367373+00:00",
+  "generated_at": "2026-12-21T15:32:49.977659+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13798,9 +13798,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-21T15:27:00+00:00"
+    },
+    {
+      "title": "Gold Futures Fall as Middle East Attacks Keep Inflation Risks High",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main",
+      "summary": "Gold futures extended losses in afternoon European trading as attacks on Middle Eastern shipping keep inflation risks high.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T15:22:00+00:00"
+    },
     {
       "title": "クリミア橋に再攻撃、ウクライナ軍「黒海の海底に沈める」",
       "link": "https://www.jiji.com/jc/article?k=20261221049730a&g=afp&m=rss",
@@ -13834,12 +13854,36 @@
       "published": "2026-12-21T14:59:00+00:00"
     },
     {
+      "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
+      "link": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
+      "summary": "Article URL: https://www.wsj.com/tech/ai/openai-model-pause-72e3149b\nComments URL: https://news.ycombinator.com/item?id=50991407\nPoints: 5\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T14:51:10+00:00"
+    },
+    {
       "title": "Nasdaq Leads the Way as Stocks Extend Winning Streak",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main",
       "summary": "U.S. stocks appear to be in Santa Claus rally mode at the start of the holiday-shortened week, with tech leading the way.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-21T14:51:00+00:00"
+    },
+    {
+      "title": "The Psychological Operation of Sentient Artificial Intelligence",
+      "link": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/",
+      "summary": "Article URL: https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/\nComments URL: https://news.ycombinator.com/item?id=50991354\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T14:47:59+00:00"
+    },
+    {
+      "title": "Anthropic Wants to End Humanity's Good Fortunes",
+      "link": "https://simmsreeve.com/blog/lucky/",
+      "summary": "Article URL: https://simmsreeve.com/blog/lucky/\nComments URL: https://news.ycombinator.com/item?id=50991352\nPoints: 34\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T14:47:45+00:00"
     },
     {
       "title": "Crude Futures Rise As Middle East Tensions Persist",
