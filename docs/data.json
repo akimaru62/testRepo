@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:47:27.292591+00:00",
+  "generated_at": "2026-12-21T13:05:21.414047+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13758,6 +13758,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14360,6 +14364,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-21T08:00:00+00:00"
+    },
+    {
+      "title": "Free the Firmware",
+      "link": "https://freethefirmware.org/",
+      "summary": "Article URL: https://freethefirmware.org/\nComments URL: https://news.ycombinator.com/item?id=50987260\nPoints: 10\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T07:45:21+00:00"
     },
     {
       "title": "Euro Expected to Weaken Vs Dollar in 2027",
@@ -17680,6 +17692,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-19T00:11:21.729802+00:00"
+    },
+    {
+      "title": "Good Rag: Typography details and meticulous typesetting",
+      "link": "https://goodrag.design/",
+      "summary": "Article URL: https://goodrag.design/\nComments URL: https://news.ycombinator.com/item?id=50959387\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-19T00:03:29+00:00"
     },
     {
       "title": "編集部厳選､注目の経済ニュース！【12月19日】 今週のトピックス＆来週のスケジュール | ビジネス | 東洋経済オンライン",
