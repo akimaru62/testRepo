@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:32:52.434887+00:00",
+  "generated_at": "2026-12-22T08:47:26.247568+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14086,9 +14086,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "財形貯蓄、加入開始年齢を55歳未満→65歳未満に拡大　非課税枠も",
+      "link": "https://www.asahi.com/articles/ASVDQ2PHGVDQULFA00TM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-22T08:47:22.280779+00:00"
+    },
+    {
+      "title": "European Stock Indexes Rise at Open",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-3-dragged-by-chip-related-stocks-66c1c548?mod=rss_markets_main",
+      "summary": "European stock indexes extended gains from the last session to rise at the open.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-22T08:33:00+00:00"
+    },
     {
       "title": "高市首相、ＳＤＧｓ指針改定指示　推進本部会合",
       "link": "https://www.jiji.com/jc/article?k=2026122200828&g=pol&m=rss",
@@ -14600,6 +14620,14 @@
       "source": "日本銀行",
       "category": "公的機関",
       "published": "2026-12-22T03:00:00+00:00"
+    },
+    {
+      "title": "A map of almost 40k places in the US that have been renamed",
+      "link": "https://www.beautifulpublicdata.com/places-renamed/",
+      "summary": "Article URL: https://www.beautifulpublicdata.com/places-renamed/\nComments URL: https://news.ycombinator.com/item?id=51001011\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T02:39:45+00:00"
     },
     {
       "title": "Singapore Dollar Consolidates Ahead of Key U.S. Data",
