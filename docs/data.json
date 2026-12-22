@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:21:30.723235+00:00",
+  "generated_at": "2026-12-22T02:33:16.563778+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13986,6 +13986,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14012,6 +14016,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-22T02:13:00+00:00"
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "summary": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash\nComments URL: https://news.ycombinator.com/item?id=51000756\nPoints: 39\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T02:10:43+00:00"
     },
     {
       "title": "「痛バ」で8万円 推し活費用調査",
@@ -15572,6 +15584,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-21T11:25:00+00:00"
+    },
+    {
+      "title": "Year in a word: Cockroaches",
+      "link": "https://www.ft.com/content/ddced099-f39e-4e15-be13-6ec3b378d46b?syn-25a6b1a6=1",
+      "summary": "A snide comment spawned a protest movement in India",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-21T11:23:48+00:00"
     },
     {
       "title": "「欧州製」優遇、年内合意断念　日本製ＥＶ部品巡り協議継続―ＥＵ加盟国",
