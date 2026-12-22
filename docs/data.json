@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:18:55.831129+00:00",
+  "generated_at": "2026-12-22T16:33:11.268963+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14218,9 +14218,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+      "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+      "summary": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-22T16:25:00+00:00"
+    },
     {
       "title": "上皇さま、９３歳に　戦争犠牲者や被災者に心寄せ",
       "link": "https://www.jiji.com/jc/article?k=2026122300002&g=soc&m=rss",
@@ -14252,6 +14264,14 @@
       "source": "GitHub Blog",
       "category": "開発者向け",
       "published": "2026-12-22T16:00:00+00:00"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "link": "https://mistral.ai/news/mistral-discovery/",
+      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/\nComments URL: https://news.ycombinator.com/item?id=51008586\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T15:58:09+00:00"
     },
     {
       "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
