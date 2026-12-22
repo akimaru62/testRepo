@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:08:24.055656+00:00",
+  "generated_at": "2026-12-22T06:25:30.949531+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14046,9 +14046,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "トランプ政権、米赤十字本部ビルを売却　自身の財団に評価額以下で",
+      "link": "https://www.jiji.com/jc/article?k=2026122200668&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-22T06:25:25.355817+00:00"
+    },
     {
       "title": "お年玉予算平均2.6万円に増 調査",
       "link": "https://news.yahoo.co.jp/pickup/6607185?source=rss",
@@ -14056,6 +14068,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-22T06:06:27+00:00"
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "summary": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27\nComments URL: https://news.ycombinator.com/item?id=51002442\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T06:05:14+00:00"
     },
     {
       "title": "中国が｢雰囲気も成果も想定以上｣と語る米中首脳会談､｢私物化されたG20｣で鮮明になったアメリカの指導力の失墜 | 政治・経済・投資 | 東洋経済オンライン",
