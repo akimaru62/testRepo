@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:32:48.327029+00:00",
+  "generated_at": "2026-12-22T21:47:43.706734+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14302,9 +14302,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "The NSF wants to fast-track PhDs",
+      "link": "https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12",
+      "summary": "Article URL: https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12\nComments URL: https://news.ycombinator.com/item?id=51014014\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T21:34:35+00:00"
+    },
     {
       "title": "S&P エヌビディアを1段階格下げ",
       "link": "https://news.yahoo.co.jp/pickup/6607258?source=rss",
@@ -14314,12 +14326,28 @@
       "published": "2026-12-22T21:30:50+00:00"
     },
     {
+      "title": "｢冷蔵庫は空､外は寒すぎ…｣買い物を諦めた夜を救う『白ごはん･de･フルコース』が潔すぎた | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968187?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "仕事や家事に毎日追われ、生活がどんどん雑になっていく――。「丁寧な生活」が美しいとされる風潮もある中、自らの「丁寧とは言えない暮らし」に、なんだか後ろめたいような、モヤモヤした思いを持つ人も少なくな…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-22T21:30:00+00:00"
+    },
+    {
       "title": "U.S. Stocks Fall as AI, War Worries Return",
       "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384?mod=rss_markets_main",
       "summary": "U.S. stocks fell as the return of artificial-intelligence and Strait of Hormuz jitters moderated recent gains.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-22T21:25:00+00:00"
+    },
+    {
+      "title": "Making AI represent knowledge more accurately using less space",
+      "link": "https://arxiv.org/abs/2612.32595",
+      "summary": "Article URL: https://arxiv.org/abs/2612.32595\nComments URL: https://news.ycombinator.com/item?id=51013783\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T21:20:14+00:00"
     },
     {
       "title": "Ｓ＆Ｐ、エヌビディア格下げ　輸出規制違反リスク",
@@ -14392,6 +14420,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-22T21:15:00+00:00"
+    },
+    {
+      "title": "BookedOS: Community Driven Android E-Ink Experience",
+      "link": "https://bookedos.dev/",
+      "summary": "Article URL: https://bookedos.dev/\nComments URL: https://news.ycombinator.com/item?id=51013634\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T21:10:59+00:00"
     },
     {
       "title": "野村不動産が所得隠し 追徴課税",
