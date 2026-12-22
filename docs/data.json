@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:32:47.054192+00:00",
+  "generated_at": "2026-12-22T23:47:26.596039+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14334,9 +14334,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Insectothopter, a tiny robot from the 70s by the CIA",
+      "link": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
+      "summary": "Article URL: https://www.cia.gov/legacy/museum/artifact/insectothopter/\nComments URL: https://news.ycombinator.com/item?id=51015578\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T23:19:13+00:00"
+    },
     {
       "title": "ウクライナ、駐英大使交代へ　ゼレンスキー大統領、ザルジニー氏に不満",
       "link": "https://www.jiji.com/jc/article?k=2026122300231&g=int&m=rss",
@@ -14400,6 +14412,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-22T23:00:00+00:00"
+    },
+    {
+      "title": "Web images leak private information",
+      "link": "https://johnaugust.com/2026/web-images-quietly-leak-private-information",
+      "summary": "Article URL: https://johnaugust.com/2026/web-images-quietly-leak-private-information\nComments URL: https://news.ycombinator.com/item?id=51015316\nPoints: 14\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T22:58:55+00:00"
     },
     {
       "title": "Reinstated My Guestbook After 20 Years",
