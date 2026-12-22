@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:21:37.839126+00:00",
+  "generated_at": "2026-12-22T12:35:07.891730+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14146,9 +14146,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Medicare Advantage’s biggest winner in 2026? Humana’s stock.",
+      "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+      "summary": "The health insurer’s stock has soared 72% so far this year. Will next year be another banner year?",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-22T12:31:00+00:00"
+    },
     {
       "title": "政府は来年度予算案の一般会計総額を１５０兆円超とする方向で調整に入った",
       "link": "https://www.jiji.com/jc/article?k=2026122201131&g=flash&m=rss",
@@ -14190,7 +14202,23 @@
       "published": "2026-12-22T12:16:00+00:00"
     },
     {
+      "title": "The genius of being human",
+      "link": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6?syn-25a6b1a6=1",
+      "summary": "AI can outcompute us, but it cannot match our moral wisdom",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-22T12:13:57+00:00"
+    },
+    {
       "title": "Investors are bullish on artificial-intelligence returns — even as 73% think spending peaks in two years",
+      "link": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
+      "summary": "A Barclays survey of about 300 investors found that 73% of respondents see the artificial-intelligence capital expenditure boom peaking by 2028.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-22T12:10:00+00:00"
+    },
+    {
+      "title": "Investors are bullish on AI returns — even as 73% think spending peaks in two years",
       "link": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
       "summary": "A Barclays survey of about 300 investors found that 73% of respondents see the artificial-intelligence capital expenditure boom peaking by 2028.",
       "source": "MarketWatch",
@@ -14220,6 +14248,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-22T11:44:16+00:00"
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "link": "https://developer.bosch-homecomfortgroup.com/",
+      "summary": "Article URL: https://developer.bosch-homecomfortgroup.com/\nComments URL: https://news.ycombinator.com/item?id=51005157\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T11:36:06+00:00"
     },
     {
       "title": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
