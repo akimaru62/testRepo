@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:17:39.110994+00:00",
+  "generated_at": "2026-12-22T19:33:01.385347+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14266,9 +14266,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Gold Futures Extend Losses to Three Sessions",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-fed-rate-hike-expectations-continue-to-weigh-7fdaf409?mod=rss_markets_main",
+      "summary": "Gold futures fell for a third straight session with the metal facing pressure from rising oil prices, the strong U.S. dollar and expectations of further Fed interest-rate increases.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-22T19:26:00+00:00"
+    },
     {
       "title": "Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.",
       "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
@@ -14284,6 +14296,30 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-22T19:00:15+00:00"
+    },
+    {
+      "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+      "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+      "summary": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-22T19:00:15+00:00"
+    },
+    {
+      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+      "link": "https://github.com/lone-lang/lone",
+      "summary": "Now capable of booting as PID 1 and initializing the system!https://github.com/lone-lang/lone/blob/master/documentation/...https://github.com/lone-lang/lone/blob/master/examples/init....https://github.com/lone-lang/lone/blob/master/examples/boot....Three years ago:https://news.ycombinator.com/item?id=38170766\n\nComments URL: https://news.ycombinator.com/item?id=51011417\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T18:58:47+00:00"
+    },
+    {
+      "title": "Forgejo repo on Codeberg potentially compromised",
+      "link": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+      "summary": "Article URL: https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047\nComments URL: https://news.ycombinator.com/item?id=51011081\nPoints: 11\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T18:36:05+00:00"
     },
     {
       "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
@@ -14334,12 +14370,28 @@
       "published": "2026-12-22T18:05:00+00:00"
     },
     {
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "link": "https://news.ycombinator.com/item?id=51010557",
+      "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders.“Claude” has become both a household and professional term, and for most of the modern era with their custom harness in Claude Code and combination of powerful models (Opus in particular, also Fable/Mythos) they’ve been dominating. While there were some grumblers when the guardrails first came out, the security and responsible AI use argument generally made sense.Fast forward nearly 6 years since the founding and they’re now the first to IPO, pulling ahead of OpenAI. They’ve also been caught this year silently sabotaging tasks for ML research (something that is incredibly hard to get back from).Now, with the expansion of guardrails in Opus 5.6 this has not helped the train of thought that A is doing this to protect their business (anti-competition) (given we know LLMs are a commodity and not a moat in themselves).Anthropic is at serious risk of losing its consumer & enterprise trust (see, $$$), and once trust is lost, it’s incredibly hard to regain.\n\nComments URL: https://news.ycombinator.com/item?id=51010557\nPoints: 14\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T18:00:00+00:00"
+    },
+    {
       "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
       "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
       "summary": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit\nComments URL: https://news.ycombinator.com/item?id=51010508\nPoints: 34\n# Comments: 6",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-22T17:56:45+00:00"
+    },
+    {
+      "title": "Show HN: Walk through Apple's first office",
+      "link": "https://www.designshippers.com/apple/#walk",
+      "summary": "Article URL: https://www.designshippers.com/apple/#walk\nComments URL: https://news.ycombinator.com/item?id=51010356\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T17:47:17+00:00"
     },
     {
       "title": "S&P Lowers Nvidia’s Credit Rating",
