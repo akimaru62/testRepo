@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:33:04.796453+00:00",
+  "generated_at": "2026-12-22T17:47:16.653543+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14238,6 +14238,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15037,6 +15041,14 @@
       "title": "Stock Market Today:  Chip Restrictions Send Tech Stocks Lower",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
       "summary": "Nvidia falls nearly 5% premarket; Nasdaq futures slide",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-22T09:56:07+00:00"
+    },
+    {
+      "title": "Stock Market Today: Nvidia Downgrade, Chip Restrictions Send Tech Stocks Lower",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
+      "summary": "Nasdaq drops more than 1.5%",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-22T09:56:07+00:00"
