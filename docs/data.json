@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:17:29.135752+00:00",
+  "generated_at": "2026-12-22T23:32:47.054192+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14330,6 +14330,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14380,6 +14384,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-22T23:17:22.995313+00:00"
+    },
+    {
+      "title": "Revisiting Windows NT circa April 1991",
+      "link": "https://www.pcjs.org/blog/2026/12/21/",
+      "summary": "Article URL: https://www.pcjs.org/blog/2026/12/21/\nComments URL: https://news.ycombinator.com/item?id=51015455\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T23:10:58+00:00"
     },
     {
       "title": "《大泉洋×鈴木京香》AIで｢俳優って､もういらなくなっちゃうのかな｣ヒット作の基準が揺らぐ時代に明かした\"戸惑い\" | ライフ | 東洋経済オンライン",
