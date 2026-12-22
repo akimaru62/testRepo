@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:17:44.754687+00:00",
+  "generated_at": "2026-12-22T22:33:14.085544+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14314,6 +14314,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14362,6 +14366,38 @@
       "link": "https://toyokeizai.net/articles/-/968168?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "SNSを舞台に過激な自己演出が加速し､\"女子アナのインフルエンサー化\"が地方局で顕著に進んでいるといいます。一方､キー局では\"安心感\"を求める潮流が。変わりゆく｢女子アナ像｣の背景を探ります。",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-22T22:00:00+00:00"
+    },
+    {
+      "title": "明暗分かれた「牛丼3社」決算　「吉野家は3割増」「松屋は3割減」――上期利益に差、なぜ？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/23/news032.html",
+      "summary": "牛丼チェーンの業績が大きく分かれている。営業利益を見ると、吉野家は3割増、すき家は倍増、松屋は3割減だった。物価高の中、各社の業績を分けたものとは。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-22T22:00:00+00:00"
+    },
+    {
+      "title": "生成AIが偽サイトへ誘導「6969件」、いったい何が起きている？　調査で分かった“巧妙な手口”",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/23/news023.html",
+      "summary": "生成AIに「この商品を売っているサイトを教えて」と質問したところ、偽のショッピングサイトが回答として表示されてしまう。こうした事例が急増していることがサイバーセキュリティー会社の調査で分かった。「ポイズニング」（汚染）と呼ばれる手法により、偽サイトが検索上位に表示されるよう操作されたとみられる。生成AIの利用が日常化する中、正規サイトと誤信して個人情報を盗み取られる被害が拡大する恐れがある。（西浦健登）",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-22T22:00:00+00:00"
+    },
+    {
+      "title": "鴻池運輸、AI導入したら「作業が36％増えた」……そこから「工数21％削減」に逆転できたワケ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/23/news007.html",
+      "summary": "システム開発へのAI導入初期に、作業時間が36％も増えてしまう経験をした鴻池運輸。わずか4カ月で21％削減に転じた、AIツールを現場に定着させ成果を出すための教訓とは。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-22T22:00:00+00:00"
+    },
+    {
+      "title": "データセンターのために「人工太陽」をつくるのか？　細田守監督と核融合ベンチャーCEOが描く、人類の次章",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/23/news017.html",
+      "summary": "生成AIの普及によって世界のデータセンター電力消費量が2030年に倍増すると予測される中「核融合」に熱い視線が注がれている。2030年代の発電実証を目指すHelical Fusionの田口昂哉CEOは「データセンターに電力を捧げるためだけなら面白くない」と話す。映画『サマーウォーズ』の細田守監督とともに、失敗を避けられるAI時代にこそ問われる経営者の決断と、産業・人類の次章を語る。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-22T22:00:00+00:00"
     },
