@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:05:34.872102+00:00",
+  "generated_at": "2026-12-22T18:19:32.321507+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14246,9 +14246,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Chip-Trade Restrictions, S&P Downgrade of Nvidia Push Tech Stocks Lower",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main",
+      "summary": "U.S. stocks, already down due to the approval of further restrictions on advanced microchip exports, declined further after S&amp;P Global Ratings downgraded Nvidia’s debt by one notch.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-22T18:07:00+00:00"
+    },
+    {
+      "title": "What ‘Trump accounts’ can teach children about investing",
+      "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
+      "summary": "Introducing investing during childhood gives young people a chance to start building wealth years before retirement planning typically begins.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-22T18:05:00+00:00"
+    },
+    {
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "summary": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit\nComments URL: https://news.ycombinator.com/item?id=51010508\nPoints: 34\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T17:56:45+00:00"
+    },
     {
       "title": "S&P Lowers Nvidia’s Credit Rating",
       "link": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54?mod=rss_markets_main",
@@ -14256,6 +14284,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-22T17:47:00+00:00"
+    },
+    {
+      "title": "Creepy AI in a Doctor's Visit",
+      "link": "https://news.ycombinator.com/item?id=51010164",
+      "summary": "Yesterday I took my wife to a doctor's appointment. While we were waiting, on one of those screens they have for information, I read a text saying that they process the conversation with your doctor with an AI assistant.I want to clarify that I am not one of those that think of those conspiracy theories that AI will kill us all, but when we leave the clinic, in one of the pages they give after the visit, she discovers that the doctor's notes say to keep taking a medication she never took before.\nI thought it was a mistake, and that comes from previous medical records, but that drug was never on her records whatsoever.We did a search on the drug, and it turns out that it is for mental health issues treatment.Besides that, the dosage for the real medicine the doctor did prescribe was wrong.I think that's very dangerous because that goes to your medical records, and in the future doctors will treat you according to that.We did the formal complaint already and demand to fix the records.I think this is very creepy. I am writing this for people to be cautious and read everything they give you after your visit. Ask if they are using AI to process the information on your visit.\n\nComments URL: https://news.ycombinator.com/item?id=51010164\nPoints: 15\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T17:35:41+00:00"
     },
     {
       "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
@@ -14525,6 +14561,14 @@
       "title": "Endometriosis: A Cancer-Like Phenomenon",
       "link": "https://www.intechopen.com/chapters/1241764",
       "summary": "Article URL: https://www.intechopen.com/chapters/1241764\nComments URL: https://news.ycombinator.com/item?id=51006911\nPoints: 42\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T14:08:25+00:00"
+    },
+    {
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "link": "https://www.intechopen.com/chapters/1241764",
+      "summary": "Article URL: https://www.intechopen.com/chapters/1241764\nComments URL: https://news.ycombinator.com/item?id=51006911\nPoints: 336\n# Comments: 93",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-22T14:08:25+00:00"
