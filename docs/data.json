@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:04:43.696699+00:00",
+  "generated_at": "2026-12-22T15:19:05.164796+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14194,9 +14194,69 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ヤクルトの高橋は４５００万円　プロ野球・契約更改",
+      "link": "https://www.jiji.com/jc/article?k=2026122200957&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-22T15:19:00.133441+00:00"
+    },
+    {
+      "title": "北の富士「恐縮」　横綱のしこ名継承―大相撲",
+      "link": "https://www.jiji.com/jc/article?k=2026122201016&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-22T15:19:00.133434+00:00"
+    },
+    {
+      "title": "織田、悩んだ末の笑顔　晴れやかに巨人入り―プロ野球",
+      "link": "https://www.jiji.com/jc/article?k=2026122201082&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-22T15:19:00.133427+00:00"
+    },
+    {
+      "title": "タイの無人島で移民２４０人発見 身代金目的で拘束か",
+      "link": "https://www.jiji.com/jc/article?k=20261222049737a&g=afp&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-22T15:19:00.133409+00:00"
+    },
+    {
+      "title": "オリックスの太田は１億２０００万円　九里は３年、森友は２年契約―プロ野球・契約更改",
+      "link": "https://www.jiji.com/jc/article?k=2026122201090&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-22T15:19:00.133402+00:00"
+    },
+    {
+      "title": "トランプ氏はもう怖くない 拒否権行使は「政治的ハラキリ」、弱まる党内支配力",
+      "link": "https://www.jiji.com/jc/article?k=20261222049738a&g=afp&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-22T15:19:00.133389+00:00"
+    },
+    {
+      "title": "本田真凜と宇野昌磨、力試し　アイスダンスで大舞台へ―全日本フィギュア",
+      "link": "https://www.jiji.com/jc/article?k=2026122200727&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-22T15:19:00.133357+00:00"
+    },
     {
       "title": "Chip Restrictions Send Tech Stocks Lower",
       "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main",
@@ -14276,6 +14336,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-22T14:08:25+00:00"
+    },
+    {
+      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+      "link": "https://apollo.rokas.dev/",
+      "summary": "Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11.Inspiration: years ago here on HN I found lofiatc.com which played lofi music with live air traffic control audio. It shut down over audio stream licensing issues. It was an interesting idea that I wanted to revive.It was difficult to find live voice streams that are calm enough not to distract and can also be licensed. I'm based in the UK where restreaming radio not meant for you can also be a legal offence. I looked at airport, police, marine and taxi radio and tried computer-generated voices before settling on NASA's recordings.During Apollo 11 NASA recorded Mission Control's internal voice channels on tapes. The University of Texas at Dallas digitised them and they're available on the Internet Archive. I took some of these recordings and cut them into short clips, using Silero VAD to find the speech and Whisper to transcribe it, both running locally on my macbook. I also removed some of the hum and buzz, dropped a tape with lots of echo and filtered out clips where someone is named.The music is generated live in your browser with just Javascript and Web Audio API without prerecorded loops and AI. There's a default ambient mode which plays long chords with the mood changing every 10-20 minutes and an experimental lofi mode with 3-5 minute tracks.\n\nComments URL: https://news.ycombinator.com/item?id=51006898\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T14:07:34+00:00"
     },
     {
       "title": "The twilight of a secretary-general — and the UN?",
