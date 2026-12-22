@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:05:21.190398+00:00",
+  "generated_at": "2026-12-22T16:18:55.831129+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14214,9 +14214,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "上皇さま、９３歳に　戦争犠牲者や被災者に心寄せ",
+      "link": "https://www.jiji.com/jc/article?k=2026122300002&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-22T16:18:51.540485+00:00"
+    },
+    {
+      "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
+      "link": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
+      "summary": "“Would allocating 1% to 5% of my portfolio to prediction markets be prudent, and could it provide a meaningful hedge against broader market risk?”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-22T16:11:00+00:00"
+    },
+    {
+      "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+      "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+      "summary": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-22T16:10:00+00:00"
+    },
     {
       "title": "What if your data analytics agent can learn in between requests?",
       "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
