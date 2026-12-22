@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:33:15.099768+00:00",
+  "generated_at": "2026-12-22T05:47:40.042052+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14038,6 +14038,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14051,6 +14055,14 @@
     },
     {
       "title": "China summons chipmakers over threat from new US export controls",
+      "link": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+      "summary": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-22T05:12:13+00:00"
+    },
+    {
+      "title": "China summons its chipmakers over threat from new US export controls",
       "link": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
       "summary": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation",
       "source": "Financial Times",
@@ -14115,6 +14127,14 @@
     },
     {
       "title": "What US controls on chip exports to China mean for Nvidia — and the world",
+      "link": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+      "summary": "Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-22T04:49:27+00:00"
+    },
+    {
+      "title": "What US chip export controls will mean for Nvidia and the world",
       "link": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
       "summary": "Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
       "source": "Financial Times",
