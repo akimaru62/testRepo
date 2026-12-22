@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:04:56.535034+00:00",
+  "generated_at": "2026-12-22T05:18:02.926269+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14030,9 +14030,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "民主改革・野間氏が離党届　新党「自由党」参加へ",
+      "link": "https://www.jiji.com/jc/article?k=2026122200608&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-22T05:17:58.572537+00:00"
+    },
     {
       "title": "1/3新横浜行き最終のぞみ追加運転",
       "link": "https://news.yahoo.co.jp/pickup/6607179?source=rss",
@@ -14040,6 +14052,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-22T04:50:41+00:00"
+    },
+    {
+      "title": "What US controls on chip exports to China mean for Nvidia — and the world",
+      "link": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+      "summary": "Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-22T04:49:27+00:00"
     },
     {
       "title": "Asian Equities Mixed as Investors Weigh Sustainability of AI Trade’s Rally",
