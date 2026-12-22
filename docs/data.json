@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:19:32.321507+00:00",
+  "generated_at": "2026-12-22T18:33:05.265303+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14250,9 +14250,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
+      "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+      "summary": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-22T18:21:00+00:00"
+    },
+    {
+      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
+      "link": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+      "summary": "Article URL: https://japannews.yomiuri.co.jp/business/companies/20261211-363556/\nComments URL: https://news.ycombinator.com/item?id=51010736\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T18:13:00+00:00"
+    },
     {
       "title": "Chip-Trade Restrictions, S&P Downgrade of Nvidia Push Tech Stocks Lower",
       "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main",
@@ -14294,6 +14314,14 @@
       "published": "2026-12-22T17:35:41+00:00"
     },
     {
+      "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+      "link": "https://github.com/mr-karan/paraph",
+      "summary": "Article URL: https://github.com/mr-karan/paraph\nComments URL: https://news.ycombinator.com/item?id=51010129\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T17:33:23+00:00"
+    },
+    {
       "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
       "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
       "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
@@ -14324,6 +14352,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-22T17:02:00+00:00"
+    },
+    {
+      "title": "You probably want to train your own decision model",
+      "link": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "summary": "Article URL: https://www.gradiated.com/library/train-your-own-decision-model/\nComments URL: https://news.ycombinator.com/item?id=51009503\nPoints: 16\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T16:53:20+00:00"
     },
     {
       "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
