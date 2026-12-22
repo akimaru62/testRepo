@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:21:07.328170+00:00",
+  "generated_at": "2026-12-22T08:32:52.434887+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14082,6 +14082,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14124,6 +14128,30 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-22T08:00:00+00:00"
+    },
+    {
+      "title": "品川区が「ごみ収集DX」　市民は「ごみ収集車もう来た？」をスマホで確認、行政のメリットは？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/22/news095.html",
+      "summary": "品川区が、ごみの収集状況を「見える化」する。渋滞などを踏まえて最適な収集ルートを導く「運行管理システム」のデータを活用する仕組みだ。なぜ、わざわざ見える化するのか。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-22T08:00:00+00:00"
+    },
+    {
+      "title": "なぜ、JR東や東京メトロは「新しい改札システム」を導入するのか　キャッシュレス時代に何を狙う？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/22/news054.html",
+      "summary": "JR東日本などSuica・PASMOエリアの鉄道36事業者が、2027年3月中に「新しい改札システム」を導入する。いま、このタイミングで取り組む狙いはどこにあるのか。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-22T08:00:00+00:00"
+    },
+    {
+      "title": "ASML Statement on Match Act",
+      "link": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "summary": "Article URL: https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act\nComments URL: https://news.ycombinator.com/item?id=51002999\nPoints: 10\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T07:36:41+00:00"
     },
     {
       "title": "I'm canceling my Anthropic Max subscription",
