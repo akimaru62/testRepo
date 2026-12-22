@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:47:32.895607+00:00",
+  "generated_at": "2026-12-22T17:04:25.994632+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14226,9 +14226,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
+      "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
+      "summary": "Protect yourself — and your family members — and limit any damage.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-22T17:02:00+00:00"
+    },
     {
       "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
       "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
@@ -14244,6 +14256,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-22T16:25:00+00:00"
+    },
+    {
+      "title": "W3C Security incident of 19–20 December 2026",
+      "link": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+      "summary": "Article URL: https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/\nComments URL: https://news.ycombinator.com/item?id=51009012\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T16:23:26+00:00"
     },
     {
       "title": "上皇さま、９３歳に　戦争犠牲者や被災者に心寄せ",
@@ -14284,6 +14304,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-22T15:58:09+00:00"
+    },
+    {
+      "title": "Show HN: Native macOS Immich App",
+      "link": "https://semblense.ricobeck.de",
+      "summary": "I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free.\n\nComments URL: https://news.ycombinator.com/item?id=51008514\nPoints: 12\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T15:53:08+00:00"
     },
     {
       "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
