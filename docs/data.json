@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:11:59.735244+00:00",
+  "generated_at": "2026-12-22T00:35:50.202482+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -13954,9 +13954,61 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "1838年創業のオーストラリア老舗百貨店が破綻　Xマス商戦に影響",
+      "link": "https://www.asahi.com/articles/ASVDL1C59VDLUHBI020M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-22T00:35:46.080627+00:00"
+    },
+    {
+      "title": "「戦争は嫌だ」、楽天市場から撤退の通販生活　社長が語る判断の裏側",
+      "link": "https://www.asahi.com/articles/ASVDJ2SJGVDJULFA019M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-22T00:35:46.080619+00:00"
+    },
+    {
+      "title": "米議会、半導体の輸出規制強化の法案を可決　日本企業にも影響か",
+      "link": "https://www.asahi.com/articles/ASVDQ0082VDQUHBI02JM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-22T00:35:46.080606+00:00"
+    },
+    {
+      "title": "2027年度当初予算案の一般会計総額150兆円超、政府調整",
+      "link": "https://www.asahi.com/articles/ASVDP7XD1VDPULFA033M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-22T00:35:46.080561+00:00"
+    },
+    {
+      "title": "｢自称聞き上手｣が周りからそう思われていない訳…｢真の聞き上手｣と言われる人が実践している\"話す･聞く割合\"とは？ | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967289?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "雑談が苦手な人ほど｢何を話せばいいか｣に悩みますが､好かれる人は話し上手ではなく｢聞き上手｣だといいます。ただ､話を聞いているつもりでも相手の受け止め方は違うよう。聞き上手な人が実践している話す･聞…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-22T00:30:00+00:00"
+    },
+    {
+      "title": "国債金利情報(令和8年12月21日)",
+      "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-22T00:30:00+00:00"
+    },
     {
       "title": "米国監督にマルティネス氏　サッカー",
       "link": "https://www.jiji.com/jc/article?k=2026122200276&g=spo&m=rss",
@@ -13996,6 +14048,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-21T23:57:00+00:00"
+    },
+    {
+      "title": "Apple Container",
+      "link": "https://github.com/apple/container",
+      "summary": "Article URL: https://github.com/apple/container\nComments URL: https://news.ycombinator.com/item?id=50999318\nPoints: 16\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-21T23:42:42+00:00"
     },
     {
       "title": "【2株の合計価値は304ドル】イーロン･マスク氏が1株､スペースXが1株…アメリカの子ども920万人に株式配布開始 | 政治・経済・投資 | 東洋経済オンライン",
@@ -15545,6 +15605,14 @@
       "title": "Stock Market Today: Stocks Extend Winning Streak to Four Days",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main",
       "summary": "Nasdaq advances but many AI Jitters Persist",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-21T10:02:57+00:00"
+    },
+    {
+      "title": "Stock Market News, Dec. 21, 2026: Stocks Extend Winning Streak to Four Days",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main",
+      "summary": "Nasdaq advances, but AI jitters persist",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-21T10:02:57+00:00"
