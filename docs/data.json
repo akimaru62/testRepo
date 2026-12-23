@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:36:23.647872+00:00",
+  "generated_at": "2026-12-23T12:47:31.623875+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14550,6 +14550,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14626,6 +14630,14 @@
       "published": "2026-12-23T12:20:00+00:00"
     },
     {
+      "title": "Building a Flying Whale",
+      "link": "https://uzupan.com/projects/flying-whale/",
+      "summary": "Article URL: https://uzupan.com/projects/flying-whale/\nComments URL: https://news.ycombinator.com/item?id=51021960\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T12:14:13+00:00"
+    },
+    {
       "title": "民主改革分裂へ　年内の立民再結集断念",
       "link": "https://www.jiji.com/jc/article?k=2026122300928&g=pol&m=rss",
       "summary": "",
@@ -14648,6 +14660,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-23T12:00:07+00:00"
+    },
+    {
+      "title": "Show HN: Cubicles",
+      "link": "https://karimmaassen.com/cubicles/",
+      "summary": "A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember.\n\nComments URL: https://news.ycombinator.com/item?id=51021826\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T11:58:33+00:00"
     },
     {
       "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
