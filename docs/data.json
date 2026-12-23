@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:47:27.198721+00:00",
+  "generated_at": "2026-12-23T02:06:37.493007+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14370,6 +14370,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14382,12 +14386,52 @@
       "published": "2026-12-23T10:30:00+00:00"
     },
     {
+      "title": "Public Policy Review Vol.22, No.4 : Socioeconomic Impacts of Population Aging and Strategic Policy Responses for Promoting Self-Help Effortsに2論文を掲載しました",
+      "link": "https://www.mof.go.jp/insideLink/20261222104918.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-23T02:00:00+00:00"
+    },
+    {
+      "title": "Public Policy Review Vol.22, No.3 : Japan and Asian Economies: Megadisasters and Resiliencesに1論文を掲載しました",
+      "link": "https://www.mof.go.jp/insideLink/20261222104843.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-23T02:00:00+00:00"
+    },
+    {
+      "title": "Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-2bdadd9d?mod=rss_markets_main",
+      "summary": "President Trump said the bill could harm the U.S. chip industry if it becomes law.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T01:57:00+00:00"
+    },
+    {
       "title": "六面パズル攻略0.081秒　学生に敗れた三菱電機、雪辱の世界記録",
       "link": "https://www.asahi.com/articles/ASVDQ3J9VVDQULFA027M.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-23T01:47:21.787380+00:00"
+    },
+    {
+      "title": "Clint Eastwood Dead at 96",
+      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\nComments URL: https://news.ycombinator.com/item?id=51017091\nPoints: 43\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T01:42:43+00:00"
+    },
+    {
+      "title": "Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs",
+      "link": "https://tools.imuxuan.com/agent-leak-scan/",
+      "summary": "Article URL: https://tools.imuxuan.com/agent-leak-scan/\nComments URL: https://news.ycombinator.com/item?id=51016998\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T01:30:46+00:00"
     },
     {
       "title": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027",
