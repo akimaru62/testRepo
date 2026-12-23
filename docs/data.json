@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:08:12.988435+00:00",
+  "generated_at": "2026-12-23T06:25:27.039817+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14438,6 +14438,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14448,6 +14452,54 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "中国商務省は、輸出管理法違反の疑いで日系２社に行政処分を出した",
+      "link": "https://www.jiji.com/jc/article?k=2026122300759&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T06:25:21.609697+00:00"
+    },
+    {
+      "title": "中国、日系２社に罰金１２５億円　ガリウム無許可輸出―商務省",
+      "link": "https://www.jiji.com/jc/article?k=2026122300761&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T06:25:21.609684+00:00"
+    },
+    {
+      "title": "中国商務省によると、日系２社に対する罰金総額は約１２５億円",
+      "link": "https://www.jiji.com/jc/article?k=2026122300769&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T06:25:21.609651+00:00"
+    },
+    {
+      "title": "勤務間インターバル義務化へ 課題",
+      "link": "https://news.yahoo.co.jp/pickup/6607316?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-23T06:21:56+00:00"
+    },
+    {
+      "title": "コミケ109 荷物確認など警備強化",
+      "link": "https://news.yahoo.co.jp/pickup/6607315?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-23T06:15:02+00:00"
+    },
+    {
+      "title": "アパレルが飲食事業を展開 背景は",
+      "link": "https://news.yahoo.co.jp/pickup/6607306?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-23T06:08:36+00:00"
     },
     {
       "title": "人手不足の工場にフィジカルAI　筑波大発企業が挑む新たな現場改革",
@@ -14472,6 +14524,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-23T05:37:59+00:00"
+    },
+    {
+      "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+      "link": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+      "summary": "Article URL: https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03\nComments URL: https://news.ycombinator.com/item?id=51018766\nPoints: 26\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T05:33:56+00:00"
     },
     {
       "title": "トヨタの27年世界生産、1千万台を計画　HVは過去最高530万台",
@@ -14536,6 +14596,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-23T05:04:54.385536+00:00"
+    },
+    {
+      "title": "JP Morgan AI Tracker report [pdf]",
+      "link": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+      "summary": "Article URL: https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf\nComments URL: https://news.ycombinator.com/item?id=51018567\nPoints: 5\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T05:03:17+00:00"
     },
     {
       "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
