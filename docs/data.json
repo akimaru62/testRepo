@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:18:23.435928+00:00",
+  "generated_at": "2026-12-23T10:32:48.970649+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14510,6 +14510,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14538,12 +14542,36 @@
       "published": "2026-12-23T15:30:00+00:00"
     },
     {
+      "title": "固定向けの国際電話、希望者以外は休止へ　特殊詐欺対策で総務省",
+      "link": "https://www.asahi.com/articles/ASVDR34DYVDRULFA016M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-23T10:32:43.918980+00:00"
+    },
+    {
       "title": "「令和8年熊本地震復興支援投資事業有限責任組合」の設立等について公表しました。",
       "link": "https://www.fsa.go.jp/ordinary/earthquake202607/fund2.html",
       "summary": "",
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "European Defense Stocks Regain Momentum as Russia Threats Escalate",
+      "link": "https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_markets_main",
+      "summary": "Shares have cooled after a spectacular rally, but rising threats from Russia and growing demand for air defense and military technology could fuel another wave of growth.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "Europe’s Booze Makers Can Keep the Good Times Going",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf?mod=rss_markets_main",
+      "summary": "European drinks groups can look forward to a continued recovery in the new year, Bernstein said, adding that beer has the edge over spirits.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T10:29:00+00:00"
     },
     {
       "title": "生成ＡＩ活用のリスク明記　小中高での活用、指針改定案―文科省",
