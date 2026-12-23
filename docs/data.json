@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:32:52.997793+00:00",
+  "generated_at": "2026-12-23T04:47:27.799736+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14414,6 +14414,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14424,6 +14428,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "基金の国庫返納3.5兆円　消費減税や防衛費の財源、片山財務相",
+      "link": "https://www.asahi.com/articles/ASVDR1DJVVDRULFA006M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-23T04:47:22.933328+00:00"
     },
     {
       "title": "立民、定数削減法案の採決拒否　比例中・四国を統合―臨時国会会期末",
@@ -14496,6 +14508,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-23T03:42:30+00:00"
+    },
+    {
+      "title": "What one person can operate",
+      "link": "https://blog.leonbecker.de/what-one-person-can-actually-operate/",
+      "summary": "Article URL: https://blog.leonbecker.de/what-one-person-can-actually-operate/\nComments URL: https://news.ycombinator.com/item?id=51018034\nPoints: 5\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T03:39:38+00:00"
     },
     {
       "title": "クリント・イーストウッドさん死去、９６歳　「ダーティハリー」「硫黄島からの手紙」―俳優・監督で成功",
