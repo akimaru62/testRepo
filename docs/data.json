@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:33:04.553718+00:00",
+  "generated_at": "2026-12-23T13:47:22.633193+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14566,6 +14566,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14594,6 +14598,14 @@
       "published": "2026-12-23T15:30:00+00:00"
     },
     {
+      "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+      "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+      "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end up with the highest inflation rate in four years.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T13:36:00+00:00"
+    },
+    {
       "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
       "link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
       "summary": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
@@ -14608,6 +14620,22 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-23T13:27:05+00:00"
+    },
+    {
+      "title": "Brussels moves to ‘reset’ ties with Israel",
+      "link": "https://www.ft.com/content/564fb416-f3cd-4a58-bb9c-b5724c8bea23?syn-25a6b1a6=1",
+      "summary": "European Commission says it has agreed ‘roadmap’ to restore frayed ties after change of government in Israel",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-23T13:18:56+00:00"
+    },
+    {
+      "title": "Undocumented Hacker News Features",
+      "link": "https://github.com/minimaxir/hacker-news-undocumented",
+      "summary": "Article URL: https://github.com/minimaxir/hacker-news-undocumented\nComments URL: https://news.ycombinator.com/item?id=51022690\nPoints: 18\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T13:18:34+00:00"
     },
     {
       "title": "中国、レアアース輸出規制強化検討　米半導体規制に対抗―報道",
