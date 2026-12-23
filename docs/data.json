@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:20:51.083547+00:00",
+  "generated_at": "2026-12-23T02:32:53.390064+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14378,6 +14378,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14388,6 +14392,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "京成押上線で車両脱線　押上－京成曳舟間、乗客５人けが",
+      "link": "https://www.jiji.com/jc/article?k=2026122300350&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T02:32:48.526376+00:00"
     },
     {
       "title": "人権問題の協議機関、日本提案　中国難色で断念―９５年の村山首相訪問・外交文書",
