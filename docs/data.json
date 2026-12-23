@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:18:45.432868+00:00",
+  "generated_at": "2026-12-23T14:33:06.199807+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14578,6 +14578,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14604,6 +14608,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T15:30:00+00:00"
+    },
+    {
+      "title": "Gold Slips as PCE Inflation Lands Above Expectations",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main",
+      "summary": "Gold turned lower after the U.S. PCE inflation reading for November came in above estimates, supporting expectations for further Fed interest-rate increases.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T14:25:00+00:00"
+    },
+    {
+      "title": "U.S. Natural Gas Futures Lower Ahead of Storage Data",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-ahead-of-storage-data-bc93c82e?mod=rss_markets_main",
+      "summary": "U.S. natural gas futures fell ahead of EIA inventory data.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T14:20:00+00:00"
     },
     {
       "title": "維新、来年２月に奈良で党大会",
@@ -14649,6 +14669,14 @@
       "title": "Altria makes final offer to buy Imperial Brands",
       "link": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
       "summary": "Takeover bid of £40 a share for London-listed company comes after four previous proposals were rebuffed",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-23T13:37:25+00:00"
+    },
+    {
+      "title": "Altria and Japan Tobacco make final bid to buy Imperial Brands",
+      "link": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
+      "summary": "Takeover proposal of £40 a share for London-listed company comes after four previous proposals were rebuffed",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-23T13:37:25+00:00"
@@ -15177,6 +15205,14 @@
       "title": "Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Chip Bill",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
       "summary": "Oil drops after president says no immediate Iran strikes planned; investors await Fed's preferred inflation gauge",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T09:52:56+00:00"
+    },
+    {
+      "title": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading, Uncertainty Over Chip Bill",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
+      "summary": "PCE inflation comes in slightly higher than expected",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-23T09:52:56+00:00"
