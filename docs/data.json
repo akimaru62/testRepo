@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:47:23.138515+00:00",
+  "generated_at": "2026-12-23T11:04:51.103174+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14518,6 +14518,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14546,12 +14550,60 @@
       "published": "2026-12-23T15:30:00+00:00"
     },
     {
+      "title": "衆院定数３１減法が成立　来年夏以降適用へ―国民除く野党反対",
+      "link": "https://www.jiji.com/jc/article?k=2026122300155&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T11:04:47.824401+00:00"
+    },
+    {
+      "title": "トヨタと日産 提携交渉を開始へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607362?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-23T11:02:25+00:00"
+    },
+    {
+      "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
+      "link": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
+      "summary": "Artificial intelligence plus physical robotics is going to be responsible for 40% of the world’s gross domestic product by 2040 and generate around $25 trillion in profits is the sensational forecast by the founder and chief executive of Japan’s SoftBank, Masayoshi San.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T10:58:00+00:00"
+    },
+    {
+      "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+      "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+      "summary": "",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T10:53:00+00:00"
+    },
+    {
+      "title": "U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment",
+      "link": "https://www.wsj.com/world/u-a-e-royal-cuts-ties-with-trump-crypto-firm-as-democrats-scrutinize-investment-f5a4606a?mod=rss_markets_main",
+      "summary": "Plus, Wall Street is cashing in like never before on an Asian stock boom, and our travel columnist shares how she leveled up her loyalty status in two quick Vegas trips.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T10:50:00+00:00"
+    },
+    {
       "title": "民主改革、分裂の公算　年内再結集断念、立民復党容認",
       "link": "https://www.jiji.com/jc/article?k=2026122300928&g=pol&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-23T10:47:18.680760+00:00"
+    },
+    {
+      "title": "なぜダイハツは「軽自動車初の本格HV」を発売できるのか？　井上社長が明かした展望",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/23/news071.html",
+      "summary": "ダイハツ工業は12月22日、モーターのみで走行する本格ハイブリッドシステムを軽自動車向けに実用化すると発表した。システムを搭載する軽の新モデルを2027年春に発売する。現在、軽市場で実用化されているのはモーターをエンジンの補助に使う簡易型ハイブリッド技術で、本格的な軽のハイブリッド車（HV）は初めてとなる。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-23T10:45:00+00:00"
     },
     {
       "title": "固定向けの国際電話、希望者以外は休止へ　特殊詐欺対策で総務省",
