@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:47:32.363584+00:00",
+  "generated_at": "2026-12-23T17:04:29.665272+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14622,6 +14622,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14640,6 +14644,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T17:00:00+00:00"
+    },
+    {
+      "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T16:59:00+00:00"
+    },
+    {
+      "title": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
+      "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
+      "summary": "“Prepay” energy municipal bonds are a new frontier for AI funding.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T16:55:00+00:00"
     },
     {
       "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
@@ -14672,6 +14692,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-23T16:18:00+00:00"
+    },
+    {
+      "title": "OpenAI also becomes unusable – what next?",
+      "link": "https://news.ycombinator.com/item?id=51025085",
+      "summary": "I'm maintaining a not-very-used-anymore tool for generating ext2 filesystems. I'd like it to continue to work well for people still interested. Today I was just trying to harden it a bit using Astra. My prompts got rejected and all my other (unrelated) sessions got failure messages.\nI already tried to apply to their \"Daybreak\" thing before, never heard of them back (maybe because I'm not a US citizen).What's the advised way of going forward nowadays ?> Error: cyber_policy: This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request. If you’re doing authorized security work that requires more cyber permissive safeguards, apply for Daybreak access via https://platform.openai.com/settings/organization/status-and-access before retrying.Edit: and now I can't even reapply to Daybreak anymore:> Auth login details> request_id: XXXX> error_code: not_authorized\n\nComments URL: https://news.ycombinator.com/item?id=51025085\nPoints: 25\n# Comments: 17",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T16:17:24+00:00"
     },
     {
       "title": "適格機関投資家等特例業務届出者（合同会社メロンアセットアドバイザーズ及び合同会社ライチアセットアドバイザーズ）に対する行政処分について公表しました。",
@@ -16080,6 +16108,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-23T05:03:17+00:00"
+    },
+    {
+      "title": "Global warming cools winter coat sales",
+      "link": "https://www.ft.com/content/68636b3b-2172-4769-a69f-285fe5175d4c?syn-25a6b1a6=1",
+      "summary": "Companies are adjusting materials, product mix and stock calendars to account for changes in the climate",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-23T05:00:23+00:00"
     },
     {
       "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
