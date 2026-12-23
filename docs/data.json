@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:20:49.972799+00:00",
+  "generated_at": "2026-12-23T08:33:25.167911+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14474,6 +14474,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14508,6 +14512,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "岩手のテレビ2局 経営統合を発表",
+      "link": "https://news.yahoo.co.jp/pickup/6607340?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-23T08:29:23+00:00"
+    },
+    {
+      "title": "Earnings Growth Slowdown in 2027 Could Be Sharper Than Consensus Estimates",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf?mod=rss_markets_main",
+      "summary": "Earnings growth might slow to below-consensus in 2027, Fullerton Fund Management said, with the deflating of the global IT investment bubble the key risk factor behind its bearish outlook.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T08:28:00+00:00"
+    },
+    {
+      "title": "ジープ約2万台リコール 発火恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6607335?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-23T08:22:52+00:00"
     },
     {
       "title": "全議員に緊急通報装置　襲撃事件受け安全強化―豪",
