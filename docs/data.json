@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:17:30.442129+00:00",
+  "generated_at": "2026-12-23T21:33:08.882953+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14698,9 +14698,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Chip Stocks Swing On Trump Question",
+      "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
+      "summary": "Plus, Treasurys shrug off inflation data and SpaceX gains",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T21:26:00+00:00"
+    },
+    {
+      "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+      "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T21:22:00+00:00"
+    },
+    {
+      "title": "U.S. Stocks Rise as AI Optimism Returns",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main",
+      "summary": "U.S. stocks rose as traders shrugged off interest-rate and inflation concerns and jumped back into artificial-intelligence bets.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T21:20:00+00:00"
+    },
     {
       "title": "ＪＴと米社が「最終」買収案　６．２兆円、英インペリアルに",
       "link": "https://www.jiji.com/jc/article?k=2026122400161&g=int&m=rss",
@@ -14734,12 +14766,28 @@
       "published": "2026-12-23T21:17:24.688851+00:00"
     },
     {
+      "title": "｢見切り発車すぎ｣｢結局は現場任せ｣の声も…明日施行\"保育士の性犯罪歴確認\"制度に筆者が2児の母として抱く期待と不安 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967920?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "子どもへの性暴力防止を目的に､教職員や保育士の性犯罪歴を確認する｢日本版DBS｣が施行されますが､課題は多いといいます。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-23T21:15:00+00:00"
+    },
+    {
       "title": "｢商談室でスモーク噴射｣｢コピー機はスロット｣西新宿の\"カオスすぎるオフィス\"に潜入…実は上場企業だった〈写真多数〉 | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968136?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "東京･西新宿の高層ビル内に､潜水艦や温泉宿などテーマパークさながらのオフィスを持つユーソナー。斬新な空間づくりの狙いは何か。増収増益でも株価が3割下落した背景と､上場企業ならではの課題に迫ります。企…",
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-23T21:05:00+00:00"
+    },
+    {
+      "title": "US and China agree 6-month extension to trade truce",
+      "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+      "summary": "Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-23T21:04:43+00:00"
     },
     {
       "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
@@ -14838,6 +14886,14 @@
       "published": "2026-12-23T21:00:00+00:00"
     },
     {
+      "title": "『地球の歩き方』×3COINS、コラボで生まれた真の価値は？　「2～3時間、延々と旅の話」→商品開発へ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/24/news018.html",
+      "summary": "旅行ガイドブック『地球の歩き方』と生活雑貨店「3COINS」のコラボはどのように生まれたのか。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-23T21:00:00+00:00"
+    },
+    {
       "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
       "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
       "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
@@ -14846,12 +14902,36 @@
       "published": "2026-12-23T20:54:00+00:00"
     },
     {
+      "title": "Ask HN: Books where one page holds what took you years to learn?",
+      "link": "https://news.ycombinator.com/item?id=51028704",
+      "summary": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out.It doesn't have to be about tech. I'd also like to know how well you knew the subject before you read it.\n\nComments URL: https://news.ycombinator.com/item?id=51028704\nPoints: 8\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T20:49:18+00:00"
+    },
+    {
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "link": "https://hexagonmath.org/2612.06298v1",
+      "summary": "Article URL: https://hexagonmath.org/2612.06298v1\nComments URL: https://news.ycombinator.com/item?id=51028661\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T20:45:35+00:00"
+    },
+    {
       "title": "加害者は｢性犯罪者の顔｣をしていない…ついに開始《日本版DBS》でも見抜けない\"性犯罪歴のない加害者\"という盲点 | キャリア・教育 | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968284?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "先生の性犯罪歴を確認する｢日本版DBS｣が､12月25日に始まります。しかし､｢性犯罪歴なし｣は安全の証明になりません。その理由と､子どもを守るために必要なことを､犯罪心理学者が解説します。",
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-23T20:45:00+00:00"
+    },
+    {
+      "title": "Perplexity for Engineering",
+      "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering\nComments URL: https://news.ycombinator.com/item?id=51028620\nPoints: 3\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T20:41:53+00:00"
     },
     {
       "title": "Oil Futures Retreat on Trump Comments, U.S. Stock Build",
@@ -14905,6 +14985,14 @@
       "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
       "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
       "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html\nComments URL: https://news.ycombinator.com/item?id=51028154\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T20:02:11+00:00"
+    },
+    {
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html\nComments URL: https://news.ycombinator.com/item?id=51028154\nPoints: 50\n# Comments: 9",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-23T20:02:11+00:00"
@@ -16721,6 +16809,14 @@
       "title": "Rheinmetall boss loses €4mn betting on his own company",
       "link": "https://www.ft.com/content/4e526d29-604c-48ba-9ff7-90fa8c75c975?syn-25a6b1a6=1",
       "summary": "Armin Papperger bought more shares in 2026 even as the defence group suffered a series of setbacks",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-23T05:00:04+00:00"
+    },
+    {
+      "title": "Why it takes 36 months to build a Patriot interceptor",
+      "link": "https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d?syn-25a6b1a6=1",
+      "summary": "Lockheed is ‘on a war footing’ to boost missile supplies after Iran war depletes stocks",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-23T05:00:04+00:00"
