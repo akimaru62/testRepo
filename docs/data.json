@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:06:03.681619+00:00",
+  "generated_at": "2026-12-23T03:19:01.658173+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14390,6 +14390,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14400,6 +14404,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "ガス遮断不作動で供給継続　熊本イオン爆発で中間整理―経産省事故調",
+      "link": "https://www.jiji.com/jc/article?k=2026122300467&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T03:18:54.911521+00:00"
+    },
+    {
+      "title": "クリント・イーストウッドさん死去、９６歳　「ダーティーハリー」―俳優・映画監督で成功",
+      "link": "https://www.jiji.com/jc/article?k=2026122300524&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T03:18:54.911490+00:00"
+    },
+    {
+      "title": "イオン熊本　爆発まで「相当量のLPガス供給」　その時、遮断弁は？",
+      "link": "https://www.asahi.com/articles/ASVDR0T0FVDRULFA019M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-23T03:18:54.497726+00:00"
     },
     {
       "title": "Wall Street Is Making More Money Than Ever on an Asian Stock Boom",
