@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:47:22.633193+00:00",
+  "generated_at": "2026-12-23T14:04:37.522936+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14570,6 +14570,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14598,6 +14602,38 @@
       "published": "2026-12-23T15:30:00+00:00"
     },
     {
+      "title": "Here’s something to talk about around the table this holiday: Your will and final wishes",
+      "link": "https://www.marketwatch.com/story/heres-something-to-talk-about-around-the-table-this-holiday-your-will-and-final-wishes-174e2253?mod=mw_rss_topstories",
+      "summary": "These topics are tough to discuss but so important — both for you and for your loved ones after you’re gone.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T14:00:00+00:00"
+    },
+    {
+      "title": "Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets",
+      "link": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main",
+      "summary": "Banks are reaping fees, traders are signing office leases and it seems like everyone is seeking a piece of the AI-fueled boom in Asian markets.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T13:50:00+00:00"
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "link": "https://github.com/erfanzar/inferrex",
+      "summary": "Article URL: https://github.com/erfanzar/inferrex\nComments URL: https://news.ycombinator.com/item?id=51022963\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T13:43:24+00:00"
+    },
+    {
+      "title": "Altria makes final offer to buy Imperial Brands",
+      "link": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
+      "summary": "Takeover bid of £40 a share for London-listed company comes after four previous proposals were rebuffed",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-23T13:37:25+00:00"
+    },
+    {
       "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
       "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
       "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end up with the highest inflation rate in four years.",
@@ -14620,6 +14656,22 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-23T13:27:05+00:00"
+    },
+    {
+      "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+      "link": "https://sunfield.dev/alexandria",
+      "summary": "Article URL: https://sunfield.dev/alexandria\nComments URL: https://news.ycombinator.com/item?id=51022771\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T13:25:58+00:00"
+    },
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "summary": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html\nComments URL: https://news.ycombinator.com/item?id=51022703\nPoints: 26\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T13:19:20+00:00"
     },
     {
       "title": "Brussels moves to ‘reset’ ties with Israel",
@@ -14676,6 +14728,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-23T12:59:00+00:00"
+    },
+    {
+      "title": "Making sense of Anthropic's crypto dump",
+      "link": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "summary": "Article URL: https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/\nComments URL: https://news.ycombinator.com/item?id=51022452\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T12:58:14+00:00"
     },
     {
       "title": "Companies Race to Make Their Cochlear Implants Invisible",
