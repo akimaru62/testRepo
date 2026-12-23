@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:47:33.848091+00:00",
+  "generated_at": "2026-12-23T03:06:03.681619+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14386,6 +14386,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14396,6 +14400,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "Wall Street Is Making More Money Than Ever on an Asian Stock Boom",
+      "link": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main",
+      "summary": "Banks are reaping fees, traders are signing up office leases and it seems like everyone is seeking a piece of the AI-fueled boom in Asian markets.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T03:00:00+00:00"
     },
     {
       "title": "Singapore Dollar Consolidates Amid Pre-Holiday-Thinned Trading",
@@ -14436,6 +14448,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-23T02:30:00+00:00"
+    },
+    {
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "link": "https://news.ycombinator.com/item?id=51017485",
+      "summary": "Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing.I'm not even talking about the constant barrage of massive hacks across the world, but i'm focusing on what (the hell) is going on at the labs.Ex:- \"Executives at OpenAI & Meta are reportedly hiring \"witches,\" astrologers, & psychics for business guidance amid the AI race.\"https://x.com/Polymarket/status/2135483129083359506- AI Researchers and CEOs Bunker Maniahttps://futurism.com/future-society/anthropic-insiders-building-sprawling-bunkershttps://thehill.com/policy/technology/6295500-openai-sam-altman-doomsday-bunkerAnd then we have the METR report where we learn that Anthropic, the company marketing itself as the adults in the room, the ones and only capable of building safe AI, are basically letting 50k agents do their things on their own with almost no human supervision.Is there a world where this ends happily ?\n\nComments URL: https://news.ycombinator.com/item?id=51017485\nPoints: 9\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T02:26:06+00:00"
     },
     {
       "title": "人権問題の協議機関、日本提案　中国難色で断念―９５年の村山首相訪問・外交文書",
@@ -15639,6 +15659,14 @@
     },
     {
       "title": "The good, the bad and the ugly in 2026",
+      "link": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
+      "summary": "Democracy triumphed in some places but tyranny, war and AI recklessness are on the rise",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-22T18:04:47+00:00"
+    },
+    {
+      "title": "2026 was a year of extremes",
       "link": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
       "summary": "Democracy triumphed in some places but tyranny, war and AI recklessness are on the rise",
       "source": "Financial Times",
