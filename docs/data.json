@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:47:42.684053+00:00",
+  "generated_at": "2026-12-23T21:04:18.811602+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14686,9 +14686,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "502 Server Error: Bad Gateway for url: https://hnrss.org/frontpage"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+      "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+      "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T20:54:00+00:00"
+    },
+    {
+      "title": "加害者は｢性犯罪者の顔｣をしていない…ついに開始《日本版DBS》でも見抜けない\"性犯罪歴のない加害者\"という盲点 | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968284?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "先生の性犯罪歴を確認する｢日本版DBS｣が､12月25日に始まります。しかし､｢性犯罪歴なし｣は安全の証明になりません。その理由と､子どもを守るために必要なことを､犯罪心理学者が解説します。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-23T20:45:00+00:00"
+    },
     {
       "title": "Oil Futures Retreat on Trump Comments, U.S. Stock Build",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a?mod=rss_markets_main",
@@ -14710,6 +14734,14 @@
       "link": "https://toyokeizai.net/articles/-/967831?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "世界の自動車市場は日本車と中国車の激しいシェア争いの渦中にあります。最大市場･中国では急伸するEVに圧倒され､日本車の販売は｢厳冬期｣に突入。はたして国内メーカーは北米や東南アジアなどの牙城を守り抜…",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-23T20:30:00+00:00"
+    },
+    {
+      "title": "いまさら聞けない「AI・半導体関連企業」　アドバンテスト・東京エレ・ソフトバンクG・電機御三家の現況は？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/24/news017.html",
+      "summary": "2026年のニュースで頻繁に名前が挙がったAI・半導体関連企業。実際はどんなビジネスで、なぜここまで業績が伸びているのでしょうか。いまさら聞けないアドバンテスト、東京エレクトロン、ソフトバンクグループ、電線御三家の特徴をわかりやすくまとめます。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-23T20:30:00+00:00"
     },
