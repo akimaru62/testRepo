@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:39:34.010698+00:00",
+  "generated_at": "2026-12-23T06:49:28.387514+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14446,6 +14446,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14458,12 +14462,28 @@
       "published": "2026-12-23T10:30:00+00:00"
     },
     {
+      "title": "トヨタとマツダのディーラー５社に勧告　委託先に車を無償運搬させる",
+      "link": "https://www.asahi.com/articles/ASVDR0H36VDRUTIL003M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-23T06:49:24.099947+00:00"
+    },
+    {
       "title": "２７年度予算総額、過去最大１５１兆円　国債発行３９兆円、税収「１００兆円に迫る」―高市首相表明",
       "link": "https://www.jiji.com/jc/article?k=2026122300677&g=pol&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-23T06:39:29.848113+00:00"
+    },
+    {
+      "title": "OECD加盟国労働生産性 日本31位",
+      "link": "https://news.yahoo.co.jp/pickup/6607317?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-23T06:38:23+00:00"
     },
     {
       "title": "中国商務省は、輸出管理法違反の疑いで日系２社に行政処分を出した",
@@ -14506,6 +14526,14 @@
       "published": "2026-12-23T06:15:02+00:00"
     },
     {
+      "title": "Happy Birthday, London Underground",
+      "link": "https://plus.maths.org/happy-birthday-london-underground",
+      "summary": "Article URL: https://plus.maths.org/happy-birthday-london-underground\nComments URL: https://news.ycombinator.com/item?id=51019090\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T06:14:19+00:00"
+    },
+    {
       "title": "アパレルが飲食事業を展開 背景は",
       "link": "https://news.yahoo.co.jp/pickup/6607306?source=rss",
       "summary": "",
@@ -14520,6 +14548,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-23T06:08:07.943281+00:00"
+    },
+    {
+      "title": "A simple trick to fix the data center debate",
+      "link": "https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/",
+      "summary": "Article URL: https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/\nComments URL: https://news.ycombinator.com/item?id=51019021\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T06:05:09+00:00"
     },
     {
       "title": "ランチ代「300円未満最多」内実は",
