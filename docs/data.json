@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:19:01.658173+00:00",
+  "generated_at": "2026-12-23T03:33:34.571416+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14394,6 +14394,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14404,6 +14408,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "クリント・イーストウッドさん死去、９６歳　「ダーティハリー」「硫黄島からの手紙」―俳優・監督で成功",
+      "link": "https://www.jiji.com/jc/article?k=2026122300524&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T03:33:30.833516+00:00"
     },
     {
       "title": "ガス遮断不作動で供給継続　熊本イオン爆発で中間整理―経産省事故調",
@@ -14580,6 +14592,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-23T01:30:46+00:00"
+    },
+    {
+      "title": "2027 will be a pivotal year for Rust",
+      "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+      "summary": "Article URL: https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/\nComments URL: https://news.ycombinator.com/item?id=51016989\nPoints: 8\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T01:28:56+00:00"
     },
     {
       "title": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027",
