@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:18:02.591121+00:00",
+  "generated_at": "2026-12-23T15:33:28.607011+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14594,6 +14594,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f8f75289d30>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14620,6 +14628,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T15:30:00+00:00"
+    },
+    {
+      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T15:18:00+00:00"
     },
     {
       "title": "横浜Ｃ、たくましく逆転　天皇杯サッカー",
