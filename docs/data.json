@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:36:09.179647+00:00",
+  "generated_at": "2026-12-23T00:52:48.120520+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14346,9 +14346,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Gold Ticks Higher as Key U.S. Data Loom",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main",
+      "summary": "Gold was 0.1% higher in early Asian trade, battling pressure from a rebound in oil prices that is giving markets more reason to bet on higher interest rates.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T00:39:00+00:00"
+    },
     {
       "title": "京成押上線で脱線事故 3人けが",
       "link": "https://news.yahoo.co.jp/pickup/6607277?source=rss",
@@ -14366,6 +14378,14 @@
       "published": "2026-12-23T00:30:00+00:00"
     },
     {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "link": "https://news.ycombinator.com/item?id=51016411",
+      "summary": "On December 8, the page said:> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/By December 15 (the next archive.org snapshot), that sentence had been removed.https://web.archive.org/web/20261215162727/https://www.cloudflare.com/trust-hub/responsible-ai/Does anyone know what LLMs they're now training on customers' data?\n\nComments URL: https://news.ycombinator.com/item?id=51016411\nPoints: 15\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T00:28:03+00:00"
+    },
+    {
       "title": "Asian Currencies Consolidate Ahead of Major U.S. Data",
       "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
       "summary": "Asian currencies consolidated against the dollar in early trade ahead of major U.S. data, due out later today.",
@@ -14380,6 +14400,22 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-23T00:24:00+00:00"
+    },
+    {
+      "title": "Letting Go of an Identity",
+      "link": "https://jaronpate.com/writing/2026/letting-go",
+      "summary": "Article URL: https://jaronpate.com/writing/2026/letting-go\nComments URL: https://news.ycombinator.com/item?id=51016339\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T00:22:09+00:00"
+    },
+    {
+      "title": "What made Bell Labs special? (2012) [pdf]",
+      "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+      "summary": "Article URL: https://sites.stat.columbia.edu/gelman/research/published/bell.pdf\nComments URL: https://news.ycombinator.com/item?id=51016262\nPoints: 8\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T00:16:32+00:00"
     },
     {
       "title": "月２回チェロレッスン継続　「白鳥」など２曲―上皇さま",
