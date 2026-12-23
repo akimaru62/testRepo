@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:32:48.970649+00:00",
+  "generated_at": "2026-12-23T10:47:23.138515+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14514,6 +14514,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14540,6 +14544,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T15:30:00+00:00"
+    },
+    {
+      "title": "民主改革、分裂の公算　年内再結集断念、立民復党容認",
+      "link": "https://www.jiji.com/jc/article?k=2026122300928&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T10:47:18.680760+00:00"
     },
     {
       "title": "固定向けの国際電話、希望者以外は休止へ　特殊詐欺対策で総務省",
@@ -14649,6 +14661,14 @@
       "title": "Stock Market Today: Stock Futures Tick Up, but Chip Export Bill Hangs Over Markets",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
       "summary": "President Trump expresses worries new restrictions could hurt economy",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T09:52:56+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Fate of Chip Bill",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
+      "summary": "Oil drops after president says no immediate Iran strikes planned; investors await Fed's preferred inflation gauge",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-23T09:52:56+00:00"
