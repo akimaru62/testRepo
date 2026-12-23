@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:47:21.191879+00:00",
+  "generated_at": "2026-12-23T06:08:12.988435+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14434,6 +14434,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14444,6 +14448,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "人手不足の工場にフィジカルAI　筑波大発企業が挑む新たな現場改革",
+      "link": "https://www.asahi.com/articles/ASVDJ31QDVDJUJHB006M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-23T06:08:07.943281+00:00"
     },
     {
       "title": "ランチ代「300円未満最多」内実は",
@@ -14612,6 +14624,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-23T04:20:28+00:00"
+    },
+    {
+      "title": "The Aurora Beta is here",
+      "link": "https://aurorasilicon.org/blog/aurora-beta/",
+      "summary": "Article URL: https://aurorasilicon.org/blog/aurora-beta/\nComments URL: https://news.ycombinator.com/item?id=51018318\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T04:20:27+00:00"
     },
     {
       "title": "定数削減、有識者に賛否　参院委で参考人質疑",
