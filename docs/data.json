@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:04:29.665272+00:00",
+  "generated_at": "2026-12-23T17:17:20.117834+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14626,9 +14626,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米ＧＤＰ、確定値４．３％増　改定値と変わらず―７～９月期",
+      "link": "https://www.jiji.com/jc/article?k=2026122301346&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T17:17:16.138576+00:00"
+    },
+    {
+      "title": "１１月の米物価、前年比３．８％上昇　インフレ依然根強く",
+      "link": "https://www.jiji.com/jc/article?k=2026122301290&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T17:17:16.138544+00:00"
+    },
+    {
+      "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
+      "link": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+      "summary": "Some software engineers dread babysitting AI agents all day. Others like the challenge of delving deeper into product design.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T17:12:00+00:00"
+    },
     {
       "title": "「監査基準の改訂に関する意見書」について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/sonota/20261223-3/20261223-3.html",
@@ -14654,6 +14682,14 @@
       "published": "2026-12-23T16:59:00+00:00"
     },
     {
+      "title": "Why Nobody Can Find a New Job",
+      "link": "https://www.derekthompson.org/p/why-nobody-you-know-can-find-a-new",
+      "summary": "Article URL: https://www.derekthompson.org/p/why-nobody-you-know-can-find-a-new\nComments URL: https://news.ycombinator.com/item?id=51025680\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T16:58:23+00:00"
+    },
+    {
       "title": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
       "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
       "summary": "“Prepay” energy municipal bonds are a new frontier for AI funding.",
@@ -14662,12 +14698,28 @@
       "published": "2026-12-23T16:55:00+00:00"
     },
     {
+      "title": "OSS Scanner: Early results and updates",
+      "link": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "summary": "Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026\nComments URL: https://news.ycombinator.com/item?id=51025439\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T16:41:44+00:00"
+    },
+    {
       "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
       "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
       "summary": "AI skepticism has pummeled the stock market in the past month.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-23T16:35:00+00:00"
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/\nComments URL: https://news.ycombinator.com/item?id=51025260\nPoints: 22\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T16:29:20+00:00"
     },
     {
       "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
@@ -14700,6 +14752,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-23T16:17:24+00:00"
+    },
+    {
+      "title": "The Economics of Shitposting",
+      "link": "https://artificialconfidence.com/p/the-economics-of-shitposting",
+      "summary": "Article URL: https://artificialconfidence.com/p/the-economics-of-shitposting\nComments URL: https://news.ycombinator.com/item?id=51024575\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T15:42:18+00:00"
     },
     {
       "title": "適格機関投資家等特例業務届出者（合同会社メロンアセットアドバイザーズ及び合同会社ライチアセットアドバイザーズ）に対する行政処分について公表しました。",
