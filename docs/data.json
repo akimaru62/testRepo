@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:47:33.603590+00:00",
+  "generated_at": "2026-12-23T19:04:15.457453+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14654,6 +14654,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14664,6 +14668,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-23T18:41:00+00:00"
+    },
+    {
+      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+      "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/\nComments URL: https://news.ycombinator.com/item?id=51026753\nPoints: 14\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T18:20:05+00:00"
     },
     {
       "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
