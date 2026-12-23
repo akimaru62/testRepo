@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:06:37.493007+00:00",
+  "generated_at": "2026-12-23T02:20:51.083547+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14374,6 +14374,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14384,6 +14388,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "人権問題の協議機関、日本提案　中国難色で断念―９５年の村山首相訪問・外交文書",
+      "link": "https://www.jiji.com/jc/article?k=2026122300419&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T02:20:46.076180+00:00"
+    },
+    {
+      "title": "東京消防庁によると、京成電鉄の脱線事故でけが人が４人出ており、さらに増える可能性がある",
+      "link": "https://www.jiji.com/jc/article?k=2026122300347&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T02:20:46.076150+00:00"
+    },
+    {
+      "title": "京成電鉄で車両脱線　５人けが、曳舟―押上間―東京",
+      "link": "https://www.jiji.com/jc/article?k=2026122300350&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T02:20:46.076117+00:00"
     },
     {
       "title": "Public Policy Review Vol.22, No.4 : Socioeconomic Impacts of Population Aging and Strategic Policy Responses for Promoting Self-Help Effortsに2論文を掲載しました",
@@ -14399,6 +14427,22 @@
       "summary": "",
       "source": "財務省",
       "category": "公的機関",
+      "published": "2026-12-23T02:00:00+00:00"
+    },
+    {
+      "title": "マオタイを振る舞うと支払いを待ってくれる…中国企業の資金繰りを支えてきた｢酒の信用力｣の正体 | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968162?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "中国の高級白酒｢マオタイ酒｣が企業間取引の信頼構築にどう影響するのか､経済学の最新論文が明らかにします。格付けの象徴にとどまらず､酒席での一杯が信用供与に直結する理由とは？酒とコネが織りなす独特のビ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-23T02:00:00+00:00"
+    },
+    {
+      "title": "実は名作の生みの親…ドストエフスキーに｢罪と罰｣を書かせた､《原稿料前借り》のもたらす強烈な\"2つの副作用\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967043?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "お金は｢稼ぐ→貯める→使う｣が正しい順番だと考えていませんか？　実はこの順番こそが人生の豊かさを遠ざけているかもしれません。企業や作家たちの事例をもとに｢先に使う｣ことで得られる驚くべき成長のメカニ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
       "published": "2026-12-23T02:00:00+00:00"
     },
     {
@@ -14464,6 +14508,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-23T01:17:37.307558+00:00"
+    },
+    {
+      "title": "Tiny Hat Linux – the new distro for old computers",
+      "link": "https://github.com/xyproto/tinyhat",
+      "summary": "Article URL: https://github.com/xyproto/tinyhat\nComments URL: https://news.ycombinator.com/item?id=51016887\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T01:16:36+00:00"
     },
     {
       "title": "PwC international executives rush to limit damage from Japan accounting fraud",
