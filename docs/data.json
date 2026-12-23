@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:12:04.071904+00:00",
+  "generated_at": "2026-12-23T00:36:09.179647+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14342,9 +14342,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "京成押上線で脱線事故 3人けが",
+      "link": "https://news.yahoo.co.jp/pickup/6607277?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-23T00:33:52+00:00"
+    },
+    {
+      "title": "国債金利情報(令和8年12月22日)",
+      "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-23T00:30:00+00:00"
+    },
+    {
+      "title": "Asian Currencies Consolidate Ahead of Major U.S. Data",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
+      "summary": "Asian currencies consolidated against the dollar in early trade ahead of major U.S. data, due out later today.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T00:28:00+00:00"
+    },
+    {
+      "title": "Nikkei Slips 0.3%, Dragged by Chip-Related Stocks",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf?mod=rss_markets_main",
+      "summary": "Japanese stocks were lower amid concerns about higher energy costs and caution ahead of U.S. inflation data due later Wednesday.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T00:24:00+00:00"
+    },
     {
       "title": "月２回チェロレッスン継続　「白鳥」など２曲―上皇さま",
       "link": "https://www.jiji.com/jc/article?k=2026122300005&g=soc&m=rss",
@@ -14392,6 +14428,22 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-23T00:12:00.017511+00:00"
+    },
+    {
+      "title": "A woman who mapped the moon",
+      "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "summary": "Article URL: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/\nComments URL: https://news.ycombinator.com/item?id=51016173\nPoints: 12\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T00:08:06+00:00"
+    },
+    {
+      "title": "I love you, William Morris",
+      "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+      "summary": "Article URL: https://www.deadlanguagesociety.com/p/i-love-you-william-morris\nComments URL: https://news.ycombinator.com/item?id=51016158\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T00:06:52+00:00"
     },
     {
       "title": "【65歳以上の本音】4割が｢収入を伴う仕事を続けたい｣､5人に1人は生活に満足せず…解決のカギとなる｢活躍寿命｣とは？ | ライフ | 東洋経済オンライン",
@@ -15005,6 +15057,14 @@
       "title": "Blood – Programming Language",
       "link": "https://github.com/anomalyco/blood",
       "summary": "Article URL: https://github.com/anomalyco/blood\nComments URL: https://news.ycombinator.com/item?id=51013015\nPoints: 12\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-22T20:37:35+00:00"
+    },
+    {
+      "title": "The Blood programming language",
+      "link": "https://github.com/anomalyco/blood",
+      "summary": "Article URL: https://github.com/anomalyco/blood\nComments URL: https://news.ycombinator.com/item?id=51013015\nPoints: 277\n# Comments: 135",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-22T20:37:35+00:00"
@@ -16197,6 +16257,14 @@
       "title": "Stock Market Today: Nvidia Downgrade, Chip Restrictions Send Tech Stocks Lower",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
       "summary": "Nasdaq drops more than 1.5%",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-22T09:56:07+00:00"
+    },
+    {
+      "title": "Stock Market News, Dec. 22, 2026: Chip Restrictions Send Tech Stocks Lower",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
+      "summary": "Nvidia debt downgraded, Nasdaq drops 1%",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-22T09:56:07+00:00"
