@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:18:58.468442+00:00",
+  "generated_at": "2026-12-23T16:32:54.898682+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14614,6 +14614,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14634,12 +14638,28 @@
       "published": "2026-12-23T17:00:00+00:00"
     },
     {
+      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+      "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+      "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T16:23:00+00:00"
+    },
+    {
       "title": "支援金、２７年度は最大２．７万円で調整　２０００円増額―政府",
       "link": "https://www.jiji.com/jc/article?k=2026122301324&g=pol&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-23T16:18:54.663852+00:00"
+    },
+    {
+      "title": "U.S. Crude Oil Supplies Post Weekly Increase",
+      "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-supplies-post-weekly-increase-c4ad62f8?mod=rss_markets_main",
+      "summary": "U.S. crude oil inventories rose last week as imports increased and exports fell, while product stocks extended builds with refineries running near full capacity, according to data from the U.S. Energy Information Administration.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T16:18:00+00:00"
     },
     {
       "title": "適格機関投資家等特例業務届出者（合同会社メロンアセットアドバイザーズ及び合同会社ライチアセットアドバイザーズ）に対する行政処分について公表しました。",
