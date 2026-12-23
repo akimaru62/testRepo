@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:33:06.199807+00:00",
+  "generated_at": "2026-12-23T14:47:32.477514+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14582,6 +14582,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14608,6 +14612,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T15:30:00+00:00"
+    },
+    {
+      "title": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
+      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+      "summary": "Moderna’s shares soared this year as the biotech company’s personalized cancer vaccine moves closer to reality.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T14:37:00+00:00"
+    },
+    {
+      "title": "Oil Returns Gains as Trump Says No Imminent Plans to Attack Iran",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a?mod=rss_markets_main",
+      "summary": "Oil futures were lower after President Trump said the U.S. and Israel don’t have any immediate plans for military action against Iran, removing some geopolitical risk premium.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T14:37:00+00:00"
     },
     {
       "title": "Gold Slips as PCE Inflation Lands Above Expectations",
@@ -14640,6 +14660,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-23T14:18:41.148721+00:00"
+    },
+    {
+      "title": "What Claude 3D Builds produces",
+      "link": "https://compilecad.com/claude-3d-builds",
+      "summary": "Article URL: https://compilecad.com/claude-3d-builds\nComments URL: https://news.ycombinator.com/item?id=51023248\nPoints: 5\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T14:08:29+00:00"
     },
     {
       "title": "Here’s something to talk about around the table this holiday: Your will and final wishes",
@@ -15211,6 +15239,14 @@
     },
     {
       "title": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading, Uncertainty Over Chip Bill",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
+      "summary": "PCE inflation comes in slightly higher than expected",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T09:52:56+00:00"
+    },
+    {
+      "title": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
       "summary": "PCE inflation comes in slightly higher than expected",
       "source": "WSJ マーケット",
