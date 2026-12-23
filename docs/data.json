@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:47:47.578323+00:00",
+  "generated_at": "2026-12-23T22:04:47.915667+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14710,9 +14710,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米中の関税合戦、来年7月まで休戦延長　ベッセント氏「混乱を回避」",
+      "link": "https://www.asahi.com/articles/ASVDR7595VDRUHBI006M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-23T22:04:41.633745+00:00"
+    },
+    {
+      "title": "ローカル局再編時代が到来？　岩手の日テレ系とフジ系2社、経営統合",
+      "link": "https://www.asahi.com/articles/ASVDR42KRVDRUCVL02QM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-23T22:04:41.633710+00:00"
+    },
+    {
+      "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
+      "link": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+      "summary": "Build one CDK or Terraform codebase and one pipeline that deploy the same workload to AWS Regions and to the AWS European Sovereign Cloud. This post covers four principles for partition-aware infrastructure as code and introduces esc-preflight, an open source CLI that scans your templates, CDK assembly, or Terraform plan before you deploy.",
+      "source": "AWS ブログ (アーキテクチャ)",
+      "category": "開発者向け",
+      "published": "2026-12-23T21:49:43+00:00"
+    },
+    {
+      "title": "｢100円台からのおせち｣が新定番に？ 人気の黒豆や伊達巻を少しずつ､物価高の今こそ《食べきりサイズ》で楽しむお正月 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967885?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "物価高騰や家族構成の変化で､おせち選びに悩む人が増える中､少量＆安価な\"食べきりおせち\"が注目を集めています。ローソンストア100の｢100円から選べるおせち｣や一正蒲鉾の食べきりサイズのセットなど…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-23T21:45:00+00:00"
+    },
     {
       "title": "腕にタトゥーの米国人が｢僧侶になりたい｣と能登の寺に､\"弟子を取らなかった\"住職が眠れなかった夜…日本人妻も仏門へ | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968141?utm_source=rss&utm_medium=http&utm_campaign=link_back",
