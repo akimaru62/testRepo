@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:33:07.017567+00:00",
+  "generated_at": "2026-12-23T18:47:33.603590+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14650,9 +14650,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Comex Gold Settles 0.38% Higher at $3602.60",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main",
+      "summary": "Gold settled 0.4% higher and silver rose 1.2%, with both metals snapping a three-session losing streak.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T18:41:00+00:00"
+    },
     {
       "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
       "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
@@ -14676,6 +14688,22 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-23T18:08:00+00:00"
+    },
+    {
+      "title": "Jobs That AI Will Take over First (Is Yours on the List?)",
+      "link": "https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/",
+      "summary": "Article URL: https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/\nComments URL: https://news.ycombinator.com/item?id=51026544\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T18:04:00+00:00"
+    },
+    {
+      "title": "What the hell happened to SkyMall's IP addresses?",
+      "link": "https://quin.fyi/posts/skymall.html",
+      "summary": "Article URL: https://quin.fyi/posts/skymall.html\nComments URL: https://news.ycombinator.com/item?id=51026488\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T17:58:39+00:00"
     },
     {
       "title": "US new home sales fall to four-year low",
