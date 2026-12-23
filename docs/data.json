@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:17:42.514947+00:00",
+  "generated_at": "2026-12-23T01:34:48.054368+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14358,9 +14358,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://azure.microsoft.com/ja-jp/blog/feed/",
+      "error": "HTTPSConnectionPool(host='azure.microsoft.com', port=443): Read timed out. (read timeout=15)"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「令和8年熊本地震復興支援投資事業有限責任組合」の設立等について公表しました。",
+      "link": "https://www.fsa.go.jp/ordinary/earthquake202607/fund2.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a?mod=rss_markets_main",
+      "summary": "Oil prices were mixed. There have been escalating attacks by Iran and its allies against energy facilities and commercial shipping that threaten Middle Eastern exports.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T01:21:00+00:00"
+    },
     {
       "title": "ロシアのドローン攻撃か　セルビア爆発で情報機関―報道",
       "link": "https://www.jiji.com/jc/article?k=2026122300332&g=int&m=rss",
@@ -14384,6 +14408,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-23T01:17:37.307558+00:00"
+    },
+    {
+      "title": "PwC international executives rush to limit damage from Japan accounting fraud",
+      "link": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1",
+      "summary": "Big Four accounting firm has repeatedly refused to sign off Nidec’s financial results",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-23T01:07:43+00:00"
     },
     {
       "title": "京成押上線で脱線事故 けが人複数",
@@ -15458,6 +15490,14 @@
       "published": "2026-12-22T18:00:00+00:00"
     },
     {
+      "title": "警察庁と金融庁による局長級会合（第3回）の開催について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261222-2/20261222-2.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-22T18:00:00+00:00"
+    },
+    {
       "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
       "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
       "summary": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit\nComments URL: https://news.ycombinator.com/item?id=51010508\nPoints: 34\n# Comments: 6",
@@ -15528,6 +15568,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-22T17:02:00+00:00"
+    },
+    {
+      "title": "ウリ信用組合に係る検査忌避等の告発について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261222-3/20261222-3.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-22T17:00:00+00:00"
     },
     {
       "title": "You probably want to train your own decision model",
@@ -15648,6 +15696,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-22T15:31:00+00:00"
+    },
+    {
+      "title": "銀行の合併認可について（株式会社荘内銀行・株式会社北都銀行）公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261222/20261222.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-22T15:30:00+00:00"
     },
     {
       "title": "Ask HN: Best book you read in 2026?",
@@ -18154,6 +18210,14 @@
       "published": "2026-12-21T18:02:00+00:00"
     },
     {
+      "title": "「株式市場構造の在り方に関する有識者会議」（第２回）議事次第について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/kabushikishijoukouzou/shiryou/20261221.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-21T18:00:00+00:00"
+    },
+    {
       "title": "Lebanon arrests top former officials over Beirut port blast",
       "link": "https://www.ft.com/content/d0337b2d-c50f-4ef7-a477-2f04a6c43d6e?syn-25a6b1a6=1",
       "summary": "Move raises hope that justice may finally be served for the families of the more than 200 people killed in 2020",
@@ -18234,6 +18298,14 @@
       "published": "2026-12-21T17:00:00+00:00"
     },
     {
+      "title": "SNS等で著名人になりすました広告による詐欺にご注意ください！",
+      "link": "https://www.fsa.go.jp/receipt/toushisagi_koukoku/chuui.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-21T17:00:00+00:00"
+    },
+    {
       "title": "Japan favoured by AI models when tested on open-ended cultural questions",
       "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
       "summary": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds\nComments URL: https://news.ycombinator.com/item?id=50993159\nPoints: 5\n# Comments: 0",
@@ -18271,6 +18343,22 @@
       "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nThe post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
       "source": "GitHub Blog",
       "category": "開発者向け",
+      "published": "2026-12-21T16:00:00+00:00"
+    },
+    {
+      "title": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in宮崎」の開催について更新しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261214/20261214.html",
+      "summary": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in宮崎」の開催について公表しました。詳しくは特設サイトをご覧ください。",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-21T16:00:00+00:00"
+    },
+    {
+      "title": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in津」の開催について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261221/20261221.html",
+      "summary": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in津」の開催について公表しました。詳しくは特設サイトをご覧ください。",
+      "source": "金融庁",
+      "category": "公的機関",
       "published": "2026-12-21T16:00:00+00:00"
     },
     {
@@ -18999,6 +19087,22 @@
       "summary": "元高校球児でフリーアナウンサーの上重聡がお送りする資産運用をテーマにした動画シリーズ。いつか「億り人」になれる日を目指して、資産運用の先輩からさまざまな極意を学んでいきます。今回のゲストは、中小型株…",
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
+      "published": "2026-12-21T10:00:00+00:00"
+    },
+    {
+      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月８日）について掲載しました。",
+      "link": "https://www.fsa.go.jp/common/conference/minister/2026b/20261208-1.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-21T10:00:00+00:00"
+    },
+    {
+      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月11日）について掲載しました。",
+      "link": "https://www.fsa.go.jp/common/conference/minister/2026b/20261211-1.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
       "published": "2026-12-21T10:00:00+00:00"
     },
     {
