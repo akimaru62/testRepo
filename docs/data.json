@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:32:49.083966+00:00",
+  "generated_at": "2026-12-23T07:47:18.215620+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14462,6 +14462,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14472,6 +14476,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "全員が利上げ続行の考え共有　金利据え置きの日銀10月会合議事要旨",
+      "link": "https://www.asahi.com/articles/ASVDR2F8KVDRULFA00LM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-23T07:47:13.904817+00:00"
+    },
+    {
+      "title": "ガソリン価格 4週連続の値上がり",
+      "link": "https://news.yahoo.co.jp/pickup/6607333?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-23T07:41:40+00:00"
     },
     {
       "title": "｢史上最低の決勝戦｣の声も…今年の｢M-1｣が前年超えの高視聴率だったのに酷評されている\"仕方がない\"理由 | ライフ | 東洋経済オンライン",
@@ -14512,6 +14532,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-23T07:18:36.600849+00:00"
+    },
+    {
+      "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
+      "link": "https://github.com/otthe/elda",
+      "summary": "Hello HN!For the past week I've been working on Elda, a small Erlang dialect with a cleaner syntax: fewer separators, fewer keywords, and operators that work as in most languages. It compiles to plain BEAM, so it works with all of Erlang and OTP.Elda also includes a shell that recompiles and reloads your Elda and Erlang code as you save, without restarting, and an easy way to move a project to rebar3 when it grows.It's an early experiment, and I'd love to hear your feedback.\n\nComments URL: https://news.ycombinator.com/item?id=51019509\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T07:13:13+00:00"
     },
     {
       "title": "ランチ代「300円未満が最多」背景",
@@ -14570,12 +14598,28 @@
       "published": "2026-12-23T06:38:23+00:00"
     },
     {
+      "title": "Targeted model compression leads to compute multipliers",
+      "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "summary": "Article URL: https://www.doubleai.com/research/compression-and-mechanistic-intervention\nComments URL: https://news.ycombinator.com/item?id=51019239\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T06:36:28+00:00"
+    },
+    {
       "title": "地方テレビ局の再編、狙いは？　フジ系「岩手めんこい」・日テレ系「テレビ岩手」が初の「同一地域・異系列」統合へ",
       "link": "https://www.itmedia.co.jp/business/articles/2612/23/news069.html",
       "summary": "フジテレビ系列の岩手めんこいテレビと日本テレビ系列のテレビ岩手が、2027年中に経営統合する方向で調整していることが12月22日、分かった。同じ地域で異なる系列の民放が統合すれば初めてのケースとなる。人口減少や地上波の広告市場の縮小で経営環境は厳しさを増しており、系列を超えた経営統合で合理化などを推進し、経営基盤を強化する。",
       "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-23T06:30:00+00:00"
+    },
+    {
+      "title": "Moonshot Kimi 3.2 Flash",
+      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart\nComments URL: https://news.ycombinator.com/item?id=51019176\nPoints: 13\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T06:27:34+00:00"
     },
     {
       "title": "中国商務省は、輸出管理法違反の疑いで日系２社に行政処分を出した",
