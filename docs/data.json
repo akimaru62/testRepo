@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:05:43.708076+00:00",
+  "generated_at": "2026-12-23T04:19:33.864575+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14406,6 +14406,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14416,6 +14420,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "定数削減、有識者に賛否　参院委で参考人質疑",
+      "link": "https://www.jiji.com/jc/article?k=2026122300532&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T04:19:28.319868+00:00"
+    },
+    {
+      "title": "定数削減法案採決へ　比例中・四国を統合―臨時国会会期末",
+      "link": "https://www.jiji.com/jc/article?k=2026122300155&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T04:19:28.319856+00:00"
+    },
+    {
+      "title": "イラン無人機からエヌビディア半導体　密輸広範囲に―米報道",
+      "link": "https://www.jiji.com/jc/article?k=2026122300609&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T04:19:28.319821+00:00"
     },
     {
       "title": "「イオンモール熊本」の爆発、ガス遮断不作動で供給継続　経産省事故調が中間整理公表",
@@ -14472,6 +14500,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-23T03:00:00+00:00"
+    },
+    {
+      "title": "The bitter lesson is still upon us",
+      "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "summary": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/\nComments URL: https://news.ycombinator.com/item?id=51017768\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T02:59:09+00:00"
     },
     {
       "title": "Singapore Dollar Consolidates Amid Pre-Holiday-Thinned Trading",
