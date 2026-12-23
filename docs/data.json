@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:17:42.450487+00:00",
+  "generated_at": "2026-12-23T05:33:12.603786+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14426,6 +14426,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14436,6 +14440,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "トヨタの27年世界生産、1千万台を計画　HVは過去最高530万台",
+      "link": "https://www.asahi.com/articles/ASVDR1JS9VDRULFA00JM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-23T05:33:06.825532+00:00"
+    },
+    {
+      "title": "冬コミ 手荷物確認など警備強化へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607312?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-23T05:26:25+00:00"
     },
     {
       "title": "片山財務相は基金の見直しにより、約３兆５０００億円を国庫に返納すると発表した",
@@ -14484,6 +14504,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-23T05:04:54.385536+00:00"
+    },
+    {
+      "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
+      "link": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
+      "summary": "Influential venture capital firm’s portfolio includes companies that offer explicit images, including AI-generated bikini or lingerie snaps",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-23T05:00:22+00:00"
     },
     {
       "title": "The stock market winners and losers of 2026",
@@ -14809,6 +14837,14 @@
       "title": "Clint Eastwood Dead at 96",
       "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
       "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\nComments URL: https://news.ycombinator.com/item?id=51017091\nPoints: 43\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T01:42:43+00:00"
+    },
+    {
+      "title": "Clint Eastwood has died",
+      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\nComments URL: https://news.ycombinator.com/item?id=51017091\nPoints: 412\n# Comments: 107",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-23T01:42:43+00:00"
