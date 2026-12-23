@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:47:27.799736+00:00",
+  "generated_at": "2026-12-23T05:04:59.399069+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14418,6 +14418,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14428,6 +14432,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "首相、来年度予算案151.7兆円と表明　税収は「100兆円迫る」",
+      "link": "https://www.asahi.com/articles/ASVDR1FKSVDRULFA00TM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-23T05:04:54.385536+00:00"
     },
     {
       "title": "基金の国庫返納3.5兆円　消費減税や防衛費の財源、片山財務相",
