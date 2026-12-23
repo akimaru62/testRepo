@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:32:54.898682+00:00",
+  "generated_at": "2026-12-23T16:47:32.363584+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14618,6 +14618,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14636,6 +14640,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T17:00:00+00:00"
+    },
+    {
+      "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
+      "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
+      "summary": "AI skepticism has pummeled the stock market in the past month.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T16:35:00+00:00"
     },
     {
       "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
