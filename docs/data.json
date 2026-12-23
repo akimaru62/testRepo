@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:05:27.634270+00:00",
+  "generated_at": "2026-12-23T16:18:58.468442+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14610,6 +14610,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14628,6 +14632,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T17:00:00+00:00"
+    },
+    {
+      "title": "支援金、２７年度は最大２．７万円で調整　２０００円増額―政府",
+      "link": "https://www.jiji.com/jc/article?k=2026122301324&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T16:18:54.663852+00:00"
     },
     {
       "title": "適格機関投資家等特例業務届出者（合同会社メロンアセットアドバイザーズ及び合同会社ライチアセットアドバイザーズ）に対する行政処分について公表しました。",
@@ -15393,6 +15405,14 @@
       "title": "The PhD System in Mathematics",
       "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
       "summary": "Article URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/\nComments URL: https://news.ycombinator.com/item?id=51020661\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T09:36:47+00:00"
+    },
+    {
+      "title": "The Langlands Lab",
+      "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "summary": "Article URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/\nComments URL: https://news.ycombinator.com/item?id=51020661\nPoints: 114\n# Comments: 51",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-23T09:36:47+00:00"
