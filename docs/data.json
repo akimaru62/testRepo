@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:19:01.136922+00:00",
+  "generated_at": "2026-12-23T09:33:26.009185+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14490,6 +14490,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f3bde225940>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14524,6 +14532,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "楽天証券の情報漏洩、被害者が賠償求めて提訴　「重大な過失」と主張",
+      "link": "https://www.asahi.com/articles/ASVDR2WDDVDRUTIL00CM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-23T09:33:21.243616+00:00"
     },
     {
       "title": "来年度、実質１．４％成長　官民投資・消費減税下支え―政府見通し",
@@ -14604,6 +14620,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-23T08:53:55+00:00"
+    },
+    {
+      "title": "人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/23/news079.html",
+      "summary": "エディオンなんば本店で、人型ロボットが接客していた。エディオンはなぜ「売り物ではないロボット」を店舗に置いたのか。実際に見てきて、狙いを探った。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-23T08:50:00+00:00"
     },
     {
       "title": "JR北海道が非鉄道事業で収益目指す新会社設立　千歳線沿線の開発へ",
