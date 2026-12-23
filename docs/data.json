@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:47:21.626145+00:00",
+  "generated_at": "2026-12-23T12:06:42.996979+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14534,6 +14534,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14562,6 +14566,30 @@
       "published": "2026-12-23T15:30:00+00:00"
     },
     {
+      "title": "民主改革分裂へ　年内の立民再結集断念",
+      "link": "https://www.jiji.com/jc/article?k=2026122300928&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T12:06:38.881905+00:00"
+    },
+    {
+      "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
+      "link": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
+      "summary": "PJM Interconnection’s capacity auction for 2029 to 2030 came 16.3 gigawatts below its target for the period.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T11:52:00+00:00"
+    },
+    {
+      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+      "link": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "summary": "Article URL: https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace\nComments URL: https://news.ycombinator.com/item?id=51021662\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T11:41:05+00:00"
+    },
+    {
       "title": "U.S. Economic Sanctions Haven’t Fazed Its Global Adversaries",
       "link": "https://www.wsj.com/finance/investing/u-s-economic-sanctions-havent-fazed-its-global-adversaries-77221f1f?mod=rss_markets_main",
       "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
@@ -14576,6 +14604,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-23T11:31:00+00:00"
+    },
+    {
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "link": "https://news.ycombinator.com/item?id=51021542",
+      "summary": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience.\n\nComments URL: https://news.ycombinator.com/item?id=51021542\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T11:29:39+00:00"
     },
     {
       "title": "ケンタッキー、最大1745万人分の情報流出か？　「SaaSリスク」が浮き彫りに",
@@ -14629,6 +14665,14 @@
       "title": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
       "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
       "summary": "A wild stat courtesy of Goldman Sachs: The S&amp;P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T11:16:00+00:00"
+    },
+    {
+      "title": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+      "summary": "A wild stat courtesy of Goldman Sachs: The S&amp;P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days and the trading day before were removed.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-23T11:16:00+00:00"
