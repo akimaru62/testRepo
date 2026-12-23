@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:17:30.983022+00:00",
+  "generated_at": "2026-12-23T11:32:54.050170+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14526,6 +14526,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14552,6 +14556,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T15:30:00+00:00"
+    },
+    {
+      "title": "ケンタッキー、最大1745万人分の情報流出か？　「SaaSリスク」が浮き彫りに",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/23/news082.html",
+      "summary": "日本ケンタッキー・フライド・チキン（KFC）は12月23日、利用する外部事業者のクラウド型データ分析サービスが不正アクセスを受け、最大約1745万人分の顧客情報などが流出した可能性があると発表した。クレジットカード番号は保持していないものの、プリペイドカードの番号・PINや外部連携IDなどが対象に含まれる。自社外のSaaS管理と初動対応の難しさが浮き彫りとなった。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-23T11:21:00+00:00"
     },
     {
       "title": "女性に火付け殺害未遂容疑　元交際相手の男逮捕―大阪府警",
@@ -14594,6 +14606,14 @@
       "published": "2026-12-23T11:17:25.470238+00:00"
     },
     {
+      "title": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+      "summary": "A wild stat courtesy of Goldman Sachs: The S&amp;P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T11:16:00+00:00"
+    },
+    {
       "title": "衆院定数３１減法が成立　来年夏以降適用へ―国民除く野党反対",
       "link": "https://www.jiji.com/jc/article?k=2026122300155&g=pol&m=rss",
       "summary": "",
@@ -14608,6 +14628,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-23T11:02:25+00:00"
+    },
+    {
+      "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+      "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
+      "summary": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-23T11:00:02+00:00"
     },
     {
       "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
@@ -14640,6 +14668,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-23T10:47:18.680760+00:00"
+    },
+    {
+      "title": "Are We Starting to Talk Like Chatbots?",
+      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+      "summary": "Article URL: https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html\nComments URL: https://news.ycombinator.com/item?id=51021197\nPoints: 9\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T10:46:08+00:00"
     },
     {
       "title": "なぜダイハツは「軽自動車初の本格HV」を発売できるのか？　井上社長が明かした展望",
@@ -14763,6 +14799,14 @@
     },
     {
       "title": "Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Fate of Chip Bill",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
+      "summary": "Oil drops after president says no immediate Iran strikes planned; investors await Fed's preferred inflation gauge",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T09:52:56+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Chip Bill",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
       "summary": "Oil drops after president says no immediate Iran strikes planned; investors await Fed's preferred inflation gauge",
       "source": "WSJ マーケット",
