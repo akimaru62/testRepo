@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:47:39.024022+00:00",
+  "generated_at": "2026-12-23T16:05:27.634270+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14606,6 +14606,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14768,6 +14772,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-23T14:08:29+00:00"
+    },
+    {
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "link": "https://yle.fi/a/74-20263893",
+      "summary": "Article URL: https://yle.fi/a/74-20263893\nComments URL: https://news.ycombinator.com/item?id=51023153\nPoints: 9\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T14:00:19+00:00"
     },
     {
       "title": "Here’s something to talk about around the table this holiday: Your will and final wishes",
@@ -15355,6 +15367,14 @@
     },
     {
       "title": "Stock Market Today: Stocks Advance After Trump Casts Uncertainty Over Chip Bill",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
+      "summary": "PCE inflation comes in slightly higher than expected",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T09:52:56+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
       "summary": "PCE inflation comes in slightly higher than expected",
       "source": "WSJ マーケット",
