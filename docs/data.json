@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:22:47.436196+00:00",
+  "generated_at": "2026-12-23T12:36:23.647872+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14546,6 +14546,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14612,6 +14616,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-23T12:22:43.241127+00:00"
+    },
+    {
+      "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+      "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
+      "summary": "With exports to Asia  of Nvidia’s industry-leading chips under the spotlight, reshoring a significant portion of revenue to the U.S.  is good news for the California-headquartered chip designer.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T12:20:00+00:00"
     },
     {
       "title": "民主改革分裂へ　年内の立民再結集断念",
