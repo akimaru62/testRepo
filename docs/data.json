@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:47:31.406646+00:00",
+  "generated_at": "2026-12-23T10:04:41.157890+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14502,6 +14502,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14538,12 +14542,68 @@
       "published": "2026-12-23T10:30:00+00:00"
     },
     {
+      "title": "トキエア民事再生、東京地裁が開始決定　来年3月ごろに再生計画案",
+      "link": "https://www.asahi.com/articles/ASVDR2RWGVDRUOHB002M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-23T10:04:36.762974+00:00"
+    },
+    {
+      "title": "Dollar’s Scope to Rise Further Could Prove Limited",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
+      "summary": "The DXY dollar index rose to 106.256. For the index to push past last week’s 21-month high of 106.650, investors will likely need to start anticipating a third hike next year, XS.com said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T10:01:00+00:00"
+    },
+    {
+      "title": "Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
+      "link": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?mod=rss_markets_main",
+      "summary": "The 49% stake in World Liberty was donated to a trust overseen by a former Democratic senator from Iowa.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T10:00:00+00:00"
+    },
+    {
+      "title": "Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million",
+      "link": "https://www.marketwatch.com/story/retired-mlb-star-clay-buchholz-relists-his-texas-megamansion-for-a-reduced-10-5-million-8941c2d7?mod=mw_rss_topstories",
+      "summary": "Former MLB star Clay Buchholz has renewed his efforts to effort to move his waterfront mansion in Austin, Texas, offering the property for $10.25 million after more than two years of trying to sell.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T09:59:00+00:00"
+    },
+    {
+      "title": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+      "summary": "A wild stat courtesy of Goldman Sachs: The S&amp;P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-23T09:59:00+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stock Futures Tick Up, but Chip Export Bill Hangs Over Markets",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
+      "summary": "President Trump expresses worries new restrictions could hurt economy",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T09:52:56+00:00"
+    },
+    {
       "title": "時間当たり労働生産性、日本は過去最低　OECD31位　円安も一因",
       "link": "https://www.asahi.com/articles/ASVDR32Z4VDRUEFT009M.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-23T09:47:27.771117+00:00"
+    },
+    {
+      "title": "The PhD System in Mathematics",
+      "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "summary": "Article URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/\nComments URL: https://news.ycombinator.com/item?id=51020661\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T09:36:47+00:00"
     },
     {
       "title": "Dollar Could Move on Any Surprises in U.S. PCE Data",
@@ -14736,6 +14796,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-23T08:36:00+00:00"
+    },
+    {
+      "title": "Show HN: Rarewords – How rare is your voacbulary?",
+      "link": "https://pzlgames.com/games/rarewords/",
+      "summary": "Article URL: https://pzlgames.com/games/rarewords/\nComments URL: https://news.ycombinator.com/item?id=51020168\nPoints: 9\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T08:34:17+00:00"
     },
     {
       "title": "岩手のテレビ2局 経営統合を発表",
