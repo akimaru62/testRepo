@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:05:16.577954+00:00",
+  "generated_at": "2026-12-23T09:19:01.136922+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14486,6 +14486,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14520,6 +14524,46 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "来年度、実質１．４％成長　官民投資・消費減税下支え―政府見通し",
+      "link": "https://www.jiji.com/jc/article?k=2026122300929&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T09:18:57.877470+00:00"
+    },
+    {
+      "title": "「高校まで私立」２２４９万円　過去最高、子供の学習費調査―文科省",
+      "link": "https://www.jiji.com/jc/article?k=2026122300771&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T09:18:57.877457+00:00"
+    },
+    {
+      "title": "株主提案、議決権「１％以上」に　３００個要件廃止、乱用防ぐ―会社法改正、法制審部会が要綱案",
+      "link": "https://www.jiji.com/jc/article?k=2026122300884&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T09:18:57.877447+00:00"
+    },
+    {
+      "title": "民改、分裂濃厚に　年内再結集断念、立民復党容認",
+      "link": "https://www.jiji.com/jc/article?k=2026122300928&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T09:18:57.877421+00:00"
+    },
+    {
+      "title": "浜岡原発の審査「拒否」を正式決定　規制委　中部電に長期の追加検査",
+      "link": "https://www.asahi.com/articles/ASVDR2S6LVDRUTFL01GM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-23T09:18:57.661600+00:00"
     },
     {
       "title": "ネッツトヨタ札幌に取適法違反で道内初の勧告　業者に無償で運ばせる",
