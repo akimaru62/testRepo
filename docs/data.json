@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:19:33.864575+00:00",
+  "generated_at": "2026-12-23T04:32:52.997793+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14410,6 +14410,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14420,6 +14424,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "title": "立民、定数削減法案の採決拒否　比例中・四国を統合―臨時国会会期末",
+      "link": "https://www.jiji.com/jc/article?k=2026122300155&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T04:32:48.078208+00:00"
+    },
+    {
+      "title": "浜岡原発審査見送り 停止長期化へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607301?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-23T04:23:07+00:00"
     },
     {
       "title": "定数削減、有識者に賛否　参院委で参考人質疑",
@@ -14446,12 +14466,28 @@
       "published": "2026-12-23T04:19:28.319821+00:00"
     },
     {
+      "title": "Chinese investors pile back into US stocks",
+      "link": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
+      "summary": "Purchases come as China’s holdings of Treasuries fall to lowest level since 2008",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-23T04:07:40+00:00"
+    },
+    {
       "title": "「イオンモール熊本」の爆発、ガス遮断不作動で供給継続　経産省事故調が中間整理公表",
       "link": "https://www.jiji.com/jc/article?k=2026122300467&g=soc&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-23T04:05:38.782966+00:00"
+    },
+    {
+      "title": "Can decoding dog DNA explain how genes influence personality?",
+      "link": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "summary": "Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality\nComments URL: https://news.ycombinator.com/item?id=51018215\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T04:04:57+00:00"
     },
     {
       "title": "Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan",
