@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:33:26.009185+00:00",
+  "generated_at": "2026-12-23T09:47:31.406646+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14498,6 +14498,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14534,12 +14538,36 @@
       "published": "2026-12-23T10:30:00+00:00"
     },
     {
+      "title": "時間当たり労働生産性、日本は過去最低　OECD31位　円安も一因",
+      "link": "https://www.asahi.com/articles/ASVDR32Z4VDRUEFT009M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-23T09:47:27.771117+00:00"
+    },
+    {
+      "title": "Dollar Could Move on Any Surprises in U.S. PCE Data",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
+      "summary": "The DXY dollar index rose. MUFG said any surprises in U.S. CPI data later could move the currency, and that a softer-than-expected print could trigger a downward dollar correction by challenging hawkish policy expectations.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T09:36:00+00:00"
+    },
+    {
       "title": "楽天証券の情報漏洩、被害者が賠償求めて提訴　「重大な過失」と主張",
       "link": "https://www.asahi.com/articles/ASVDR2WDDVDRUTIL00CM.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-23T09:33:21.243616+00:00"
+    },
+    {
+      "title": "Stock Futures Largely Steady Ahead of U.S. Inflation Data",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572?mod=rss_markets_main",
+      "summary": "U.S. stock futures traded slightly higher in quiet trade ahead of the holiday break, as investors watched for inflation data.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T09:32:00+00:00"
     },
     {
       "title": "来年度、実質１．４％成長　官民投資・消費減税下支え―政府見通し",
@@ -14612,6 +14640,14 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-23T09:00:00+00:00"
+    },
+    {
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "link": "https://news.ycombinator.com/item?id=51020354",
+      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side.  It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface.Pretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the performance gains!But I can also see that the good intentions of \"AI safety\" could be paving the way to a dystopian future. It's interesting how safety often leads to more centralization and control.Let's imagine the industry comes up with a DMCA-style setup where only a blessed class of \"safe\" AI models get to run as the interface / OS on your devices.Now only the \"safe\" AI models are allowed to mediate all of your tools and interactions by default, and you have no real choice. And why not? It'll be amazingly convenient anyway, too convenient not to go along with this in the long run.But over time AI safety is sure to get more and more rigorous... the guardrails are sure to get more and more strict...And suddenly you're in a world where you can't message your friend a slightly raunchy joke, or swear out loud after stubbing your toe. If you do, your AI/OS will switch to full refusal mode and you'll be locked out of your device for hours.Refusals in chat will eventually become refusals of access to computers and the internet.When and if AI ever becomes our primary interface with tech (and the world), what happens when AI's safety policies and guardrails become constraints on our freedom of thought and expression? What happens when AI safety shifts from governing AI behavior to governing human behavior?I wonder what we can do besides supporting a future of open weights and open source models - will AI safety itself have limits? Will we eventually consider AI safety & guardrails a breach of the duty of carriage?If AI is the speaker or the medium, restrictions on its speech may eventually become restrictions on our intellectual freedom.\n\nComments URL: https://news.ycombinator.com/item?id=51020354\nPoints: 23\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T08:57:45+00:00"
     },
     {
       "title": "セブン社長 地域別価格の導入検討",
@@ -14772,6 +14808,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-23T08:20:45.122126+00:00"
+    },
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "link": "https://news.ycombinator.com/item?id=51019938",
+      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier.I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.There's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release.\n\nComments URL: https://news.ycombinator.com/item?id=51019938\nPoints: 34\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T08:07:08+00:00"
     },
     {
       "title": "衆院定数３１減法案が成立へ　来年夏以降適用見通し―国民除く野党反対",
