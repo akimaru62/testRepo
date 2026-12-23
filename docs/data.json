@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:33:07.151417+00:00",
+  "generated_at": "2026-12-23T19:47:27.145635+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14666,9 +14666,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Major U.S. Stock Indexes Gain; Trump Puts Fate of Chip-Trade Bill in Question",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572?mod=rss_markets_main",
+      "summary": "U.S. stocks edged higher amid uncertainty over whether President Trump will sign a bill to restrict the export of advanced chips and manufacturing equipment to China and other U.S. adversaries.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T19:40:00+00:00"
+    },
+    {
+      "title": "能勢電鉄1700系､最後のイベントで見せた｢幻の姿｣ 表示器や車両ナンバー｢阪急時代｣再現の奇策 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967449?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "能勢電鉄で還暦を超えて活躍してきたベテラン車両1700系がついに引退。最後のイベントでは､かつての｢阪急時代｣の姿が精巧に復元されました。その貴重な｢幻の姿｣は､本文中の【写真を見る】からご覧いただ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-23T19:30:00+00:00"
+    },
     {
       "title": "Gold Futures Edge Up After PCE-Induced Dip",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main",
@@ -14697,6 +14717,14 @@
       "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
       "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
       "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/\nComments URL: https://news.ycombinator.com/item?id=51026753\nPoints: 14\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T18:20:05+00:00"
+    },
+    {
+      "title": "No human or AI has collected our security bounty yet",
+      "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/\nComments URL: https://news.ycombinator.com/item?id=51026753\nPoints: 37\n# Comments: 21",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-23T18:20:05+00:00"
