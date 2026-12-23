@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:05:02.587880+00:00",
+  "generated_at": "2026-12-23T13:17:38.066949+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14558,6 +14558,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14586,6 +14590,30 @@
       "published": "2026-12-23T15:30:00+00:00"
     },
     {
+      "title": "中国、レアアース輸出規制強化検討　米半導体規制に対抗―報道",
+      "link": "https://www.jiji.com/jc/article?k=2026122301242&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T13:17:33.626271+00:00"
+    },
+    {
+      "title": "定数削減「あるまじき暴挙」　野党が一斉批判",
+      "link": "https://www.jiji.com/jc/article?k=2026122301237&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T13:17:33.626257+00:00"
+    },
+    {
+      "title": "高市首相、防衛省報告遅れ批判　３等陸尉死亡巡り",
+      "link": "https://www.jiji.com/jc/article?k=2026122301205&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-23T13:17:33.626227+00:00"
+    },
+    {
       "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
       "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
       "summary": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
@@ -14600,6 +14628,22 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-23T12:59:00+00:00"
+    },
+    {
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "summary": "Article URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device\nComments URL: https://news.ycombinator.com/item?id=51022222\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T12:36:47+00:00"
+    },
+    {
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "summary": "Article URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes\nComments URL: https://news.ycombinator.com/item?id=51022194\nPoints: 8\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T12:33:51+00:00"
     },
     {
       "title": "北山聡さん死去　元関脇琴ケ梅",
