@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:33:28.607011+00:00",
+  "generated_at": "2026-12-23T15:47:39.024022+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14602,6 +14602,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14716,6 +14720,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-23T14:37:00+00:00"
+    },
+    {
+      "title": "Calgary Compression Challenge",
+      "link": "https://mattmahoney.net/dc/calgary.html",
+      "summary": "Article URL: https://mattmahoney.net/dc/calgary.html\nComments URL: https://news.ycombinator.com/item?id=51023585\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T14:32:22+00:00"
     },
     {
       "title": "Gold Slips as PCE Inflation Lands Above Expectations",
