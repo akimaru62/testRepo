@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:47:27.893829+00:00",
+  "generated_at": "2026-12-24T22:04:24.810743+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15118,9 +15118,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "なぜ「バスタオルキャンセル」？ 風呂上がりから見える社会の移ろい",
+      "link": "https://www.asahi.com/articles/ASVDP1G6HVDPTIPE00YM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-24T22:04:19.475352+00:00"
+    },
     {
       "title": "日本企業幹部１６人を入国禁止　ウクライナ支援に関与―ロシア",
       "link": "https://www.jiji.com/jc/article?k=2026122500110&g=int&m=rss",
@@ -15376,6 +15388,14 @@
       "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-24T20:30:00+00:00"
+    },
+    {
+      "title": "Oracle's cloud division faces 100-hour weeks,pay complaints and departures",
+      "link": "https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7",
+      "summary": "Article URL: https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7\nComments URL: https://news.ycombinator.com/item?id=51042275\nPoints: 22\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T20:18:17+00:00"
     },
     {
       "title": "ＮＹ株続伸、４３２ドル高　米中貿易休戦延長を好感",
