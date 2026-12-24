@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:49:39.902709+00:00",
+  "generated_at": "2026-12-24T07:05:23.109540+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14862,9 +14862,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fbddbb55e80>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "｢働いて､働いて…｣宣言から1年余､高市首相はなぜ\"正式会見\"を避けたのか？ ｢12分会見｣に透ける官邸\"内向き志向\"の是非 | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968511?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "政権の実績を誇示する一方で､異例の短時間\"ぶら下がり会見\"で臨時国会に幕を下ろした高市首相。その深層心理はどのようなものだったのでしょうか。｢働いて､働いて…｣宣言から1年余りを経た､初の女性宰相の…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T07:00:00+00:00"
+    },
+    {
+      "title": "「債券市場参加者会合」第25回議事要旨等（2026年12月7、8日）",
+      "link": "http://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+      "summary": "",
+      "source": "日本銀行",
+      "category": "公的機関",
+      "published": "2026-12-24T07:00:00+00:00"
+    },
     {
       "title": "「いじめやリンチと思った」　事件目撃の衛生科隊員―３尉暴行死",
       "link": "https://www.jiji.com/jc/article?k=2026122400660&g=soc&m=rss",
