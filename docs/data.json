@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:33:04.877308+00:00",
+  "generated_at": "2026-12-24T13:47:28.201078+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14978,6 +14978,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15028,6 +15032,22 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-24T13:15:00+00:00"
+    },
+    {
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "link": "https://github.com/guilt/buse",
+      "summary": "Article URL: https://github.com/guilt/buse\nComments URL: https://news.ycombinator.com/item?id=51037202\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T13:12:45+00:00"
+    },
+    {
+      "title": "Embattled asset managers notch up record dealmaking streak",
+      "link": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
+      "summary": "Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-24T13:00:08+00:00"
     },
     {
       "title": "How Nvidia tumbled from its perch as America’s most valuable company — in one chart",
