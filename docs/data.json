@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:33:11.949848+00:00",
+  "generated_at": "2026-12-24T20:47:32.572786+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15098,9 +15098,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "U.S. Dollar Little Changed",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+      "summary": "The dollar was little changed against a basket of global currencies after strengthening in the last session.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-24T20:36:00+00:00"
+    },
+    {
+      "title": "介護スキマバイトのカイテク､コロナ禍の｢地獄｣から登録者154万人へ劇的成長…｢不適切ケアが起こる根本に目を向ける｣ | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968352?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "介護業界の深刻な人手不足を背景に､有資格者のスポットワークを仲介する｢カイテク｣が急成長しています。介護現場のスポットワークは需要が高まる一方､現場でのリスクや課題も。成長の背景を探ります。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T20:30:00+00:00"
+    },
+    {
+      "title": "ドコモで3度止まった5G SA､ソフトバンクとKDDIが認めた｢他人事ではない｣リスク…\"利用者が増えるほど危うい\"構造 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968102?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "スマホに｢5G｣と表示されていても､5G専用の設備でつながっているとは限りません。ドコモで3度止まった5G SAは､つながる人が増えるほど障害のリスクも高まります。ソフトバンクとKDDIの責任者の話…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T20:30:00+00:00"
+    },
+    {
+      "title": "都心オフィスは空室率0.87%と好調､27年のマンションは｢我慢の年｣か､ローン金利上昇と建築費高騰の板挟み | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967833?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "都心の大規模オフィスは空室率0.87%と好調です。一方､マンションは住宅ローン金利の上昇で買い手が借りられる額が減り､建築費の高騰で値下げも難しい状況です。2027年の不動産市場はどう動くのでしょう…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T20:30:00+00:00"
+    },
     {
       "title": "ＮＹ株続伸、４３２ドル高　米中貿易休戦延長を好感",
       "link": "https://www.jiji.com/jc/article?k=2026122500095&g=int&m=rss",
@@ -15196,6 +15232,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-24T18:33:57+00:00"
+    },
+    {
+      "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
+      "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+      "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-24T18:33:00+00:00"
     },
     {
       "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
