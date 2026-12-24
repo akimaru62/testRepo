@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:47:43.162697+00:00",
+  "generated_at": "2026-12-24T04:05:39.747473+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14806,6 +14806,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14824,6 +14828,14 @@
       "source": "財務省",
       "category": "公的機関",
       "published": "2026-12-24T03:35:00+00:00"
+    },
+    {
+      "title": "ホンダ、AI人材に「最大月15万円」の手当、1000人育成へ　担当者「仕事は半減するくらい効率化している」",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/24/news016.html",
+      "summary": "ホンダは2028年までにAI人材を1000人に増やす計画を掲げ、2024年から社内認定制度「Gen-AIエキスパート制度」を導入した。認定ランクに応じ最大月15万円の手当を支給している。現場での成果を担当者に聞いた。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T03:33:00+00:00"
     },
     {
       "title": "競輪、不正アクセスでレース中止　顧客情報漏えいの可能性",
