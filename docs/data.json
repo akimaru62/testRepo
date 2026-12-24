@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:47:23.838275+00:00",
+  "generated_at": "2026-12-24T19:04:11.823688+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15070,9 +15070,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "U.S. Natural Gas Futures Settle Lower on Weather Outlook",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7?mod=rss_markets_main",
+      "summary": "U.S. natural gas futures fell for a second straight session with the market looking past the Christmas holiday to relatively mild weather expected into early January.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-24T18:53:00+00:00"
+    },
     {
       "title": "U.S. Stocks Climb as Santa Rally Window Opens",
       "link": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main",
@@ -15088,6 +15100,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-24T18:37:00+00:00"
+    },
+    {
+      "title": "An Ode to Header Files",
+      "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html\nComments URL: https://news.ycombinator.com/item?id=51041097\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T18:33:57+00:00"
     },
     {
       "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
@@ -15136,6 +15156,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-24T17:59:00+00:00"
+    },
+    {
+      "title": "The App Store and the end of software scarcity",
+      "link": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "summary": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html\nComments URL: https://news.ycombinator.com/item?id=51040683\nPoints: 18\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T17:56:56+00:00"
     },
     {
       "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
