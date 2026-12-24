@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:17:37.907003+00:00",
+  "generated_at": "2026-12-24T05:33:15.858206+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14830,6 +14830,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14848,6 +14852,54 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-24T05:04:51.822516+00:00"
+    },
+    {
+      "title": "The SpaceX moonshot | FT Film",
+      "link": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+      "summary": "SpaceX’s $1.8tn IPO: can Musk deliver?",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-24T05:01:35+00:00"
+    },
+    {
+      "title": "US eyes $45bn windfall from EU ban on Russian LNG",
+      "link": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+      "summary": "US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-24T05:00:27+00:00"
+    },
+    {
+      "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+      "link": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+      "summary": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-24T05:00:18+00:00"
+    },
+    {
+      "title": "Trump family crypto ventures hard hit in digital assets slump",
+      "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+      "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-24T05:00:18+00:00"
+    },
+    {
+      "title": "Global trade: a nativity story",
+      "link": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1",
+      "summary": "The Markangel Carney, the three wise men and a Starlink in the east",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-24T05:00:17+00:00"
+    },
+    {
+      "title": "ソフトバンク、聴覚障害のある社員に「スマートグラス」配布　“わずか2カ月”で実装できたワケ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/24/news053.html",
+      "summary": "ソフトバンクは聴覚障害のある従業員132人にスマートグラスを配布した。プロジェクト発足から2カ月間でスマホアプリを独自に開発し、セキュリティ面などの壁を乗り越え、実装にいたったという。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T04:50:00+00:00"
     },
     {
       "title": "専門料理店の倒産が過去最多 背景",
