@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:17:55.564753+00:00",
+  "generated_at": "2026-12-24T14:33:04.790469+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14994,6 +14994,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15012,6 +15016,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-24T14:17:50.597781+00:00"
+    },
+    {
+      "title": "Rust 1.101.0",
+      "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "summary": "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/\nComments URL: https://news.ycombinator.com/item?id=51037898\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T14:10:34+00:00"
     },
     {
       "title": "Russia and Ukraine largely observe holiday ceasefire",
