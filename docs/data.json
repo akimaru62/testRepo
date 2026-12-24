@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:05:53.549392+00:00",
+  "generated_at": "2026-12-24T18:18:52.498733+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15058,9 +15058,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ロシアとウクライナ、クリスマス停戦入り　違反主張、合意崩壊も",
+      "link": "https://www.jiji.com/jc/article?k=2026122400177&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-24T18:18:47.738818+00:00"
+    },
     {
       "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
       "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
@@ -15158,6 +15170,14 @@
       "published": "2026-12-24T16:18:30.334122+00:00"
     },
     {
+      "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+      "link": "https://github.com/anthod0/fast-prompt-guard",
+      "summary": "Article URL: https://github.com/anthod0/fast-prompt-guard\nComments URL: https://news.ycombinator.com/item?id=51039292\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T16:04:57+00:00"
+    },
+    {
       "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
       "link": "https://news.ycombinator.com/item?id=51039208",
       "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision.The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% financing.Recently there's been a trend of companies (eg. Mount Thor) setting up Apple Silicon cloud infra for agentic tasks. If this trend continues alongside the chip shortages it's likely that these high power machines will depreciate in value at a much slower rate.The setup is capable of running  4-7 1M context Muse Spark Glimmer models concurrently, so comfortably powering a swarm of agents. It also has enough processing and memory for fine tuning experimentation with smaller models. I get that it's not frontier intelligence but the models its capable of running will only get more powerful over the 3 years.So for $224.16 a month I get plenty of compute for open weight tokenmaxxing, enough power to fine tune some of the models to my own tasks, and at the end of 36 months I can spend ~$3000 more to own the hardware. Then I'm free to resell it if I want to further reduce my effective monthly costs. What am I missing? Please talk me out of getting this lease!\n\nComments URL: https://news.ycombinator.com/item?id=51039208\nPoints: 18\n# Comments: 8",
@@ -15182,6 +15202,14 @@
       "published": "2026-12-24T15:58:26+00:00"
     },
     {
+      "title": "MGBA 0.11.0",
+      "link": "https://mgba.io/2026/12/23/mgba-0.11.0/",
+      "summary": "Article URL: https://mgba.io/2026/12/23/mgba-0.11.0/\nComments URL: https://news.ycombinator.com/item?id=51039187\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T15:57:28+00:00"
+    },
+    {
       "title": "The Hackintosh Is Back",
       "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/\nComments URL: https://news.ycombinator.com/item?id=51039008\nPoints: 34\n# Comments: 2",
@@ -15190,9 +15218,25 @@
       "published": "2026-12-24T15:42:51+00:00"
     },
     {
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/\nComments URL: https://news.ycombinator.com/item?id=51039008\nPoints: 201\n# Comments: 94",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T15:42:51+00:00"
+    },
+    {
       "title": "Stocks Advance After U.S., China Extend Trade Truce",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
       "summary": "U.S. stocks were off to a hot start in the shortened Christmas Eve trading session after the U.S. and China agreed to extend their trade truce into the summer.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-24T15:34:00+00:00"
+    },
+    {
+      "title": "Stocks Rise After U.S., China Extend Trade Truce",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
+      "summary": "U.S. stocks rose in a shortened Christmas Eve trading session after the U.S. and China agreed to extend their trade truce into the summer.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-24T15:34:00+00:00"
