@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:40:11.543683+00:00",
+  "generated_at": "2026-12-24T06:49:39.902709+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14854,6 +14854,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www3.nhk.or.jp/rss/news/cat5.xml",
+      "error": "403 Client Error: Forbidden for url: https://www3.nhk.or.jp/rss/news/cat5.xml"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14906,6 +14914,14 @@
       "published": "2026-12-24T06:15:00+00:00"
     },
     {
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "link": "https://www.fermionresearch.com/research/neutrino-2/",
+      "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/\nComments URL: https://news.ycombinator.com/item?id=51033885\nPoints: 13\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T06:01:58+00:00"
+    },
+    {
       "title": "DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～",
       "link": "http://www.boj.or.jp/paym/digital/dig261224a1.pdf",
       "summary": "",
@@ -14949,6 +14965,14 @@
       "title": "OpenAI just banned Codex from composing music through code",
       "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
       "summary": "Article URL: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/\nComments URL: https://news.ycombinator.com/item?id=51033607\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T05:23:39+00:00"
+    },
+    {
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "summary": "Article URL: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/\nComments URL: https://news.ycombinator.com/item?id=51033607\nPoints: 53\n# Comments: 30",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-24T05:23:39+00:00"
