@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:32:54.570866+00:00",
+  "generated_at": "2026-12-24T21:47:27.893829+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15114,9 +15114,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "日本企業幹部１６人を入国禁止　ウクライナ支援に関与―ロシア",
+      "link": "https://www.jiji.com/jc/article?k=2026122500110&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-24T21:47:23.115996+00:00"
+    },
     {
       "title": "メタのスマートグラス販売停止命令　オランダ地裁、プライバシー懸念",
       "link": "https://www.asahi.com/articles/ASVDS6RYBVDSUHBI02VM.html?ref=rss",
@@ -15124,6 +15136,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-24T21:32:49.532140+00:00"
+    },
+    {
+      "title": "ポテチもラーメンも｢トリュフ風味｣が流行中…本場イタリアでは《本物の白トリュフ》が消えつつある\"深刻な事情\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967068?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "近年､日本でも空前のトリュフブームが広がり､｢トリュフ風味｣の食品が次々登場しています。しかし､その一方で白トリュフの本場･イタリアでは深刻な危機が迫っていました。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T21:30:00+00:00"
     },
     {
       "title": "ロシア外務省は、日本企業の幹部１６人を入国禁止にした",
@@ -15292,6 +15312,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-24T20:45:00+00:00"
+    },
+    {
+      "title": "US ambassador to Belgium threatens country",
+      "link": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
+      "summary": "Article URL: https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/\nComments URL: https://news.ycombinator.com/item?id=51042539\nPoints: 31\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T20:41:33+00:00"
     },
     {
       "title": "Roc is sans-io",
