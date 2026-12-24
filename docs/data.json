@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:05:01.207649+00:00",
+  "generated_at": "2026-12-24T01:17:56.832581+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14762,9 +14762,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "水道水がＰＦＡＳ汚染、沖縄で影響１８０万人か　米大報告書",
+      "link": "https://www.jiji.com/jc/article?k=2026122400267&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-24T01:17:52.852343+00:00"
+    },
+    {
+      "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+      "summary": "Asian currencies consolidated against the dollar but may be weighed by prospects for Fed rate hikes that typically enhance the appeal of U.S. fixed-income assets.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-24T01:07:00+00:00"
+    },
+    {
+      "title": "China’s year of the robot",
+      "link": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
+      "summary": "Beijing is betting heavily on the technology but concerns of a bubble are emerging",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-24T01:00:07+00:00"
+    },
+    {
+      "title": "Tokyo’s dying nightlife",
+      "link": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1",
+      "summary": "Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-24T01:00:07+00:00"
+    },
     {
       "title": "社員は｢社名入り作業服での買い物NG｣､幹部は｢使い捨て携帯｣…ロシアを警戒する欧州防衛企業の異様すぎる日常 | 政治・経済・投資 | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968463?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -14804,6 +14840,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-24T00:51:58.177053+00:00"
+    },
+    {
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "summary": "Article URL: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF\nComments URL: https://news.ycombinator.com/item?id=51031390\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T00:49:37+00:00"
     },
     {
       "title": "国債金利情報(令和8年12月23日)",
