@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:47:28.201078+00:00",
+  "generated_at": "2026-12-24T14:05:20.381038+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14982,9 +14982,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f625bea1e80>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "U.S. Natural Gas Futures Lower on Weather Outlook",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7?mod=rss_markets_main",
+      "summary": "U.S. natural gas futures fell as the outlook for weather-driven demand remained subdued and inventories are comfortably above the five-year average for the time of year.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-24T13:50:00+00:00"
+    },
+    {
+      "title": "Gold Futures Gain in Thin Pre-Christmas Trade",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
+      "summary": "Gold futures rose in light pre-holiday trading, helped by oil futures extending the previous day’s losses.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-24T13:46:00+00:00"
+    },
     {
       "title": "いのち、参院会派を解散　４人が離党届、大島氏は自由党へ",
       "link": "https://www.jiji.com/jc/article?k=2026122400515&g=pol&m=rss",
