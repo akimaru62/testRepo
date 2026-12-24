@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:19:18.850410+00:00",
+  "generated_at": "2026-12-24T04:33:02.385385+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14814,6 +14814,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -14994,6 +14998,14 @@
       "published": "2026-12-24T02:13:48+00:00"
     },
     {
+      "title": "A sonnet for another machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/\nComments URL: https://news.ycombinator.com/item?id=51032133\nPoints: 160\n# Comments: 143",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T02:13:48+00:00"
+    },
+    {
       "title": "古い｢価値観｣を捨てられない病…｢都合の悪い真実｣と向きあうよりは｢都合のいいウソ｣を信じたい人間の陥る罠 | キャリア・教育 | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967165?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "新しい知識を身につけるには､世界をシンプルに分類する｢構造化｣と､自分の価値観をいったん脇に置く｢判断中止｣が不可欠です。しかし､私たちは知らず知らず\"色メガネ\"で現実を見ていませんか？あなたは本当…",
@@ -15056,6 +15068,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-24T01:07:00+00:00"
+    },
+    {
+      "title": "Is this the end for Nvidia in China?",
+      "link": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+      "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-24T01:04:15+00:00"
     },
     {
       "title": "China’s year of the robot",
