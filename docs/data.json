@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:11:50.816695+00:00",
+  "generated_at": "2026-12-24T00:35:37.115733+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14750,9 +14750,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "国債金利情報(令和8年12月23日)",
+      "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-24T00:30:00+00:00"
+    },
     {
       "title": "海外逃亡主導役が県警に電話　「漁で乗船」一部音声公開―栃木強殺",
       "link": "https://www.jiji.com/jc/article?k=2026122400006&g=soc&m=rss",
@@ -14766,6 +14778,22 @@
       "link": "https://toyokeizai.net/articles/-/962669?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "｢全国一律｣の戦略では成果が出ない――地域ごとに異なる消費者心理と購買行動。最新データによると､例えばAIに抵抗がないのは東京より鳥取。なぜこんな違いが？都市型モデルを地方へ横展開するだけでは通用し…",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T00:00:00+00:00"
+    },
+    {
+      "title": "ANAは座席指定不可、JALは変動制マイルへ　苦境の国内線“値上げとサービス制限”の真相",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/24/news050.html",
+      "summary": "ANAは大胆な運賃体系の変更に踏み切り、JALは顧客への寄り添いを重視する戦略を取っている。目前に迫る「史上空前の燃料高騰」が浮き彫りにした国内線ビジネスの限界とは？　“運賃値上げ”を見据えた両社の生存戦略を分析する。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T00:00:00+00:00"
+    },
+    {
+      "title": "「11億円を自ら振り込んだ」エンジニア集団の悲劇　はてなを襲った巨額詐欺、IT企業の意外な盲点",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/24/news052.html",
+      "summary": "東証グロース上場のはてなが発表したニュースは、IT業界のみならず日本の経営層に激震を走らせた。悪意ある第三者からの「虚偽の送金指示」に従い、最大約11億円という巨額の資金を外部口座へ送金してしまったというのだ。これは「あの会社が特別に脇が甘かった話」ではない。どの業種の、どの規模の会社でも起こり得るリスクだ。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-24T00:00:00+00:00"
     },
@@ -16547,6 +16575,14 @@
     },
     {
       "title": "Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
+      "summary": "PCE inflation comes in slightly higher than expected",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-23T09:52:56+00:00"
+    },
+    {
+      "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
       "summary": "PCE inflation comes in slightly higher than expected",
       "source": "WSJ マーケット",
