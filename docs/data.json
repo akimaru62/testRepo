@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:17:29.087610+00:00",
+  "generated_at": "2026-12-24T13:33:04.877308+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14974,6 +14974,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15032,6 +15036,22 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-24T12:55:00+00:00"
+    },
+    {
+      "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+      "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+      "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-24T12:55:00+00:00"
+    },
+    {
+      "title": "OpenAI has banned composing music in Codex",
+      "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "summary": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a\nComments URL: https://news.ycombinator.com/item?id=51036911\nPoints: 14\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T12:47:51+00:00"
     },
     {
       "title": "JTと米大手の買収提案、英たばこ大手が賛同へ　総額6.2兆円規模",
