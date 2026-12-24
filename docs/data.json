@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:33:35.241998+00:00",
+  "generated_at": "2026-12-24T10:47:43.618647+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -14926,9 +14926,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fe37788de80>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
+      "link": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
+      "summary": "The Federal Reserve will  lean dovish sooner than markets think. That’s bullish for precious metals",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-24T10:37:00+00:00"
+    },
     {
       "title": "富山市職員ら２１人書類送検　国勢調査で人口水増し容疑―動機解明へ検証チーム発足",
       "link": "https://www.jiji.com/jc/article?k=2026122401004&g=soc&m=rss",
@@ -14936,6 +14952,22 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-24T10:33:29.479807+00:00"
+    },
+    {
+      "title": "Why This Year’s Blockbuster IPOs Weren’t a Win for Public Markets",
+      "link": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main",
+      "summary": "The number of public companies continues to shrink, as the biggest companies crowd out everyone else.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-24T10:30:00+00:00"
+    },
+    {
+      "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
+      "link": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=rss_markets_main",
+      "summary": "Rich travelers have handed rare pricing power to the lesser-known owners of American hotels.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-24T10:30:00+00:00"
     },
     {
       "title": "高市首相、維新に謝意",
