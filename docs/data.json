@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:47:41.487640+00:00",
+  "generated_at": "2026-12-24T16:05:17.614663+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15022,9 +15022,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "The Hackintosh Is Back",
+      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/\nComments URL: https://news.ycombinator.com/item?id=51039008\nPoints: 34\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T15:42:51+00:00"
+    },
     {
       "title": "Stocks Advance After U.S., China Extend Trade Truce",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
@@ -15224,6 +15236,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-24T12:22:18.398599+00:00"
+    },
+    {
+      "title": "French court forces public DNS providers to censor data visualization site [pdf]",
+      "link": "https://mafrance.app/jugementOVMF.pdf",
+      "summary": "Article URL: https://mafrance.app/jugementOVMF.pdf\nComments URL: https://news.ycombinator.com/item?id=51036536\nPoints: 18\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T12:13:57+00:00"
     },
     {
       "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
