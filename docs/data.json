@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:17:35.204756+00:00",
+  "generated_at": "2026-12-24T22:32:48.510821+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15126,6 +15126,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15144,6 +15148,30 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-24T22:17:29.177470+00:00"
+    },
+    {
+      "title": "建設労働者の「退職金」転売横行",
+      "link": "https://news.yahoo.co.jp/pickup/6607500?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-24T22:15:57+00:00"
+    },
+    {
+      "title": "｢高校生には早い｣｢本人の自由｣巨人ドラ1･織田翔希の《エルメス疑惑コート》に物議…18歳に世間が期待した\"勝手な物語\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968517?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "ドラフト1位で巨人と契約した横浜高校･織田翔希投手。その晴れ舞台と同日に､身につけていたコートとバッグが高級ブランドのものではないかとSNSで賛否両論を呼びました。なぜ人は他人の服装にこれほど反応す…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T22:15:00+00:00"
+    },
+    {
+      "title": "Trump set to impose export controls on AI chips to China",
+      "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-24T22:09:34+00:00"
     },
     {
       "title": "なぜ「バスタオルキャンセル」？ 風呂上がりから見える社会の移ろい",
@@ -15166,6 +15194,54 @@
       "link": "https://toyokeizai.net/articles/-/968132?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "熱海港からロープウェイでたどり着く｢熱海秘宝館｣。性をテーマにした伝統的な展示に加え､2024年の大規模リニューアルで女性客が急増し話題となっています。エロスと幻想が交錯する新たな体験型空間の魅力と…",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T22:00:00+00:00"
+    },
+    {
+      "title": "味の素、知られざる「半導体材料」事業の戦略は？　「うまみ調味料」の“副産物“が、世界シェア95％超の製品に",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news064.html",
+      "summary": "味の素が、半導体材料で稼いでいる。うまみ調味料「味の素」の副産物から生まれた絶縁フィルム「ABF」が、世界シェア95％超に成長した。AI需要をつかんだ戦略に迫る。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T22:00:00+00:00"
+    },
+    {
+      "title": "CD大国から転換できるか？　SKY-HIとSpotifyが示す、日本の音楽が「世界で勝つ」道筋",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news031.html",
+      "summary": "Spotifyで「1億回再生」を突破した国内アーティストの楽曲が、1年で200曲から310曲へと急増した。世界の音楽売上高の約7割を配信が占める一方、今なおCDが1686億円を売り上げる「CD大国」日本も転換点を迎えている。Spotify Japanの芦澤紀子氏と、BE:FIRSTの全米チャート入りを果たしながら危機感を訴えるBMSG代表・SKY-HI氏の言葉から、日本の音楽が世界で戦う仕組みと道筋を追った。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T22:00:00+00:00"
+    },
+    {
+      "title": "【DXヒット記事10連発】ラーメン山岡家、ソニー、すかいらーく、長谷工――なぜ、現場を変革できた？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news055.html",
+      "summary": "DXやAI活用は、業務や組織文化、ビジネスの仕組みの変革に取り組む企業が脚光を浴びている。2026年に掲載した「DX事例記事」から、ヒットした10本を紹介する。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T22:00:00+00:00"
+    },
+    {
+      "title": "データセンター特需で「空調の会社」はもうかる？　ダイキンと高砂熱学、冷却技術を生かせるか",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
+      "summary": "データセンターでは、AIサーバなどの排熱を冷却する必要がある。そこで、冷却技術に強みを持つ「空調の会社」に商機があるのではないか。空調設備のダイキンと、空調工事の高砂熱学のビジネス動向を解剖する。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T22:00:00+00:00"
+    },
+    {
+      "title": "新卒2年目「タワマン」に住む　23歳エースがあえて厳しい「ゾス系企業」で修行するワケ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news029.html",
+      "summary": "独立系金融アドバイザー（IFA）法人、Japan Asset Managementに勤務する一井翔さん（23）。あえて厳しい環境を選び、努力を続けるその原動力に迫る。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T22:00:00+00:00"
+    },
+    {
+      "title": "明治安田生命、“たらい回し”地獄から脱却　年間25万件の問い合わせを「30％削減」した3つの打ち手",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news016.html",
+      "summary": "全国の営業拠点からの問い合わせが年間25万件に上っていた明治安田生命保険の事務オペレーション部。対応に追われ、現場も本社も疲弊していた状況から、どのように抜け出したのか。その裏側に迫る。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-24T22:00:00+00:00"
     },
@@ -15584,6 +15660,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-24T18:13:50+00:00"
+    },
+    {
+      "title": "mbbm.kl - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92TXN0cTFpTGtscXdhREF1dEJseWVZUTc4WHFrNkRPQ2E5QkVtVUxuWGsxTEdmN1RId2VVcTRaOEpkNWtiWFdjQnVkeF9OUm5aZzBwNkZzNUJfR1p4aDVobmM5NU1Ydw?oc=5",
+      "summary": "mbbm.kl&nbsp;&nbsp;Reuters",
+      "source": "ロイター",
+      "category": "報道機関",
+      "published": "2026-12-24T18:08:49+00:00"
     },
     {
       "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
