@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:18:14.698530+00:00",
+  "generated_at": "2026-12-24T20:33:11.949848+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15094,6 +15094,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15120,6 +15124,22 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-24T20:18:10.634465+00:00"
+    },
+    {
+      "title": "｢テレビを持たない若者｣がなぜ福岡県議会問題に詳しいのか？ローカル局淘汰の裏で光る｢ニュースの地方分権｣という鉱脈 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968351?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "ローカルテレビ局の再編が加速する一方で､ローカル局発のYouTubeニュース配信が存在感を高めています。はたして､ローカル局は\"新たな役割\"を担い始めているのでしょうか。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-24T20:15:00+00:00"
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "link": "https://github.com/openai/codex/issues/70477",
+      "summary": "Article URL: https://github.com/openai/codex/issues/70477\nComments URL: https://news.ycombinator.com/item?id=51042083\nPoints: 20\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T20:02:13+00:00"
     },
     {
       "title": "これはSUVの皮を被ったスポーツカーである…マセラティ新型｢グレカーレ｣のトップモデル･トロフェオV6の過激な進化 | ライフ | 東洋経済オンライン",
