@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:04:28.473468+00:00",
+  "generated_at": "2026-12-24T17:17:23.414180+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15042,6 +15042,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15068,6 +15072,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-24T16:45:00+00:00"
+    },
+    {
+      "title": "Democrats say they will oppose any US military action in Cuba",
+      "link": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
+      "summary": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-24T16:33:57+00:00"
     },
     {
       "title": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave",
