@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:18:52.498733+00:00",
+  "generated_at": "2026-12-24T18:33:08.140724+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15062,9 +15062,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-24T18:24:00+00:00"
+    },
+    {
+      "title": "Trade Truce Helps Extend Stock Rally",
+      "link": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
+      "summary": "Plus, Anthropic gains and yields stay high",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-24T18:21:00+00:00"
+    },
     {
       "title": "ロシアとウクライナ、クリスマス停戦入り　違反主張、合意崩壊も",
       "link": "https://www.jiji.com/jc/article?k=2026122400177&g=int&m=rss",
@@ -15072,6 +15092,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-24T18:18:47.738818+00:00"
+    },
+    {
+      "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+      "link": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+      "summary": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-24T18:13:50+00:00"
     },
     {
       "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
@@ -16050,6 +16078,14 @@
       "published": "2026-12-24T07:52:14+00:00"
     },
     {
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "link": "https://wikimile.com/",
+      "summary": "Hey HN! I've been working for the past 2 months on Wikimile. It takes  Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place!It started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to work on, and I'm learning a bit more about Taipei (where I live now). One guy collected 32 cards while visiting Tokyo. He told me he loved it because it let him see the unusual parts of the city more than the mainstream stuffs, and sometimes there's a fun card with a fact you wouldn't expect.Built with MapLibre + Protomaps (thanks brandon!) and using it in many place in the app (including the packet ;) ) . Spent a good amount of time on the onboarding: if you have an iPhone, check out https://wikimile.com/i/eric. It uses an iOS App Clip, so you open your first card before downloading anything ( App Clips are underrated )! Android is an APK for now, Google Play is still reviewing it (I have google play testing if you prefer, just get into the waitlist).Now the fun part I did to get users: The iOS version got released the same week I was heading to Phuket for the EDC music festival.  Figured people traveling there could be my first users, so I added a hidden festival mode that uses the same card and steps mechanism, but with the artists performing at the festival. I built a better map of the festival and threw in some hidden side quests.I think I was doing something completely unimaginable last year: since you catch an artist within 50m of their stages, locations of them had to be accurate, and the festival changes its layout every year. I asked Claude to check satellite images and the previous years' plans to map it as accurately as possible. Then I made sure the map and the locations of everything could be updated server side, so I could ask Claude to fix things while I was at the festival. ended up with 535 ravers using it over the weekend! They danced 6.44 million steps,  caught 1,400+ artist cards across 122 of the 129 sets! One guy caught 42 of the 43 sets on Sunday, he just spent the festival running between stages.I'm not entirely sure where it's going, and I'm thinking about splitting the app in two. Would love your feedbacks!I'm at eric@wikimile.com\n\nComments URL: https://news.ycombinator.com/item?id=51034656\nPoints: 10\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T07:51:17+00:00"
+    },
+    {
       "title": "ジブリパーク新施設 イメージ公開",
       "link": "https://news.yahoo.co.jp/pickup/6607442?source=rss",
       "summary": "",
@@ -16906,6 +16942,14 @@
       "published": "2026-12-23T22:45:00+00:00"
     },
     {
+      "title": "He's the Voice of 'Dungeon Crawler Carl.' All 200 of Them",
+      "link": "https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-jeff-hays.html",
+      "summary": "Article URL: https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-jeff-hays.html\nComments URL: https://news.ycombinator.com/item?id=51030004\nPoints: 7\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T22:34:30+00:00"
+    },
+    {
       "title": "米中の関税合戦、来年7月まで「休戦」延長　トランプ氏「混乱回避」",
       "link": "https://www.asahi.com/articles/ASVDR7595VDRUHBI006M.html?ref=rss",
       "summary": "",
@@ -17154,6 +17198,14 @@
       "published": "2026-12-23T21:17:24.688851+00:00"
     },
     {
+      "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
+      "link": "https://www.elarisbrowser.com/",
+      "summary": "Elaris is a new browser, built by Oblique Co, aiming to bring the joys of \"Arc\" and other browsers into one. \nIts currently just released their first version after a month of alpha testing.It is still very young and bugs will be found, but it has gained 300+ stars on github and has been granted by ChatGPT for OSS.It is powered by ladybird, not chromium, gecko or webkit so it is a genuinely new browser ontop of a new browser engine.Definitely worth checking out!\nhttps://github.com/obliqueco/elarishttps://x.com/theo_slat/status/2135454237685633524\n\nComments URL: https://news.ycombinator.com/item?id=51029005\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T21:16:35+00:00"
+    },
+    {
       "title": "｢見切り発車すぎ｣｢結局は現場任せ｣の声も…明日施行\"保育士の性犯罪歴確認\"制度に筆者が2児の母として抱く期待と不安 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967920?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "子どもへの性暴力防止を目的に､教職員や保育士の性犯罪歴を確認する｢日本版DBS｣が施行されますが､課題は多いといいます。",
@@ -17322,6 +17374,14 @@
       "published": "2026-12-23T20:54:00+00:00"
     },
     {
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "summary": "https://archive.ph/oKuMH\n\nComments URL: https://news.ycombinator.com/item?id=51028723\nPoints: 11\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T20:50:59+00:00"
+    },
+    {
       "title": "Ask HN: Books where one page holds what took you years to learn?",
       "link": "https://news.ycombinator.com/item?id=51028704",
       "summary": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out.It doesn't have to be about tech. I'd also like to know how well you knew the subject before you read it.\n\nComments URL: https://news.ycombinator.com/item?id=51028704\nPoints: 8\n# Comments: 4",
@@ -17360,6 +17420,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-23T20:38:00+00:00"
+    },
+    {
+      "title": "Show HN: Say Sans – see how English sounds",
+      "link": "https://adam.am/saysans/",
+      "summary": "Article URL: https://adam.am/saysans/\nComments URL: https://news.ycombinator.com/item?id=51028540\nPoints: 11\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T20:34:29+00:00"
     },
     {
       "title": "沈黙を破った｢マセラティ｣の生存戦略　中国EV勢との異例タッグと元フェラーリ幹部招聘の勝算 | ビジネス | 東洋経済オンライン",
@@ -17488,6 +17556,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-23T19:21:30+00:00"
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight\nComments URL: https://news.ycombinator.com/item?id=51027595\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-23T19:17:45+00:00"
     },
     {
       "title": "Gold Futures Edge Up After PCE-Induced Dip",
