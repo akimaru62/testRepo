@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:32:55.890786+00:00",
+  "generated_at": "2026-12-25T07:47:12.858232+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15286,6 +15286,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15360,6 +15364,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "ANA国内線「翼の王国」搭載再開",
+      "link": "https://news.yahoo.co.jp/pickup/6607571?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-25T07:39:45+00:00"
+    },
+    {
+      "title": "「万博EVバス」190台を廃棄方針",
+      "link": "https://news.yahoo.co.jp/pickup/6607573?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-25T07:33:36+00:00"
     },
     {
       "title": "マイナポータルとは？DXの中核　マイナ普及に巨額予算、トラブルも",
@@ -15440,6 +15460,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-25T06:49:11.612713+00:00"
+    },
+    {
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "link": "https://regolith-desktop.com/",
+      "summary": "Article URL: https://regolith-desktop.com/\nComments URL: https://news.ycombinator.com/item?id=51046821\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T06:44:12+00:00"
     },
     {
       "title": "防衛財源に建設国債、2.9兆円と大幅増　戦闘機など対象経費に追加",
