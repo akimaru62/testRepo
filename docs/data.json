@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:17:39.800280+00:00",
+  "generated_at": "2026-12-25T14:33:04.328327+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15398,6 +15398,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15472,6 +15476,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-25T14:17:35.455392+00:00"
+    },
+    {
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "link": "https://github.com/cl3m/swift-native",
+      "summary": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload.Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity.\n\nComments URL: https://news.ycombinator.com/item?id=51049676\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T14:02:29+00:00"
     },
     {
       "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
