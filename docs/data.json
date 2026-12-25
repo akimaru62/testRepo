@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:19:55.614751+00:00",
+  "generated_at": "2026-12-25T04:33:11.039910+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15234,6 +15234,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15294,6 +15298,14 @@
       "published": "2026-12-25T10:00:00+00:00"
     },
     {
+      "title": "麻生コンクリートの不正、監督者が知りながら容認か　中間報告公表へ",
+      "link": "https://www.asahi.com/articles/ASVDT0VJWVDTTIPE019M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T04:33:06.415798+00:00"
+    },
+    {
       "title": "高市首相、防衛相は「対応に全力を」　陸尉死亡事件で",
       "link": "https://www.jiji.com/jc/article?k=2026122500475&g=pol&m=rss",
       "summary": "",
@@ -15324,6 +15336,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-25T04:19:50.537358+00:00"
+    },
+    {
+      "title": "セカスト カード番号などが漏えい",
+      "link": "https://news.yahoo.co.jp/pickup/6607553?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-25T04:18:01+00:00"
     },
     {
       "title": "変動型でも金利に上限？　住宅ローン新商品開発へ国交省が支援策",
