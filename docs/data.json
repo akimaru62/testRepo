@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:47:08.238170+00:00",
+  "generated_at": "2026-12-25T18:05:58.158527+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15458,6 +15458,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15556,6 +15560,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T16:00:00+00:00"
+    },
+    {
+      "title": "$200 Snapdragon C (ARM) Laptop 4GB/128GB",
+      "link": "https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/20663463409",
+      "summary": "Article URL: https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/20663463409\nComments URL: https://news.ycombinator.com/item?id=51050732\nPoints: 10\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T15:56:49+00:00"
     },
     {
       "title": "Inference Cooperative is AI under users' control",
