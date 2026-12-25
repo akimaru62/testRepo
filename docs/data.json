@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:33:13.386120+00:00",
+  "generated_at": "2026-12-25T18:47:17.547980+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15470,9 +15470,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Merry Christmas from the Rietta Family",
+      "link": "https://rietta.com/blog/merry-christmas-2026/",
+      "summary": "Article URL: https://rietta.com/blog/merry-christmas-2026/\nComments URL: https://news.ycombinator.com/item?id=51052393\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T18:35:20+00:00"
+    },
+    {
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "summary": "Article URL: https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/\nComments URL: https://news.ycombinator.com/item?id=51052363\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T18:32:19+00:00"
+    },
+    {
+      "title": "Challenging projects every programmer should try (2019)",
+      "link": "https://austinhenley.com/blog/challengingprojects.html",
+      "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html\nComments URL: https://news.ycombinator.com/item?id=51052301\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T18:26:27+00:00"
+    },
     {
       "title": "成長分野「東京で人材育成を」　大学定員規制で報告書、緩和も視野―政府",
       "link": "https://www.jiji.com/jc/article?k=2026122500735&g=soc&m=rss",
@@ -15488,6 +15516,46 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-25T18:18:55+00:00"
+    },
+    {
+      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+      "link": "https://freenet.org/about/news/freenet-1-0/",
+      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/\nComments URL: https://news.ycombinator.com/item?id=51052051\nPoints: 18\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T18:01:56+00:00"
+    },
+    {
+      "title": "Chronos – Can you tell when a video was recorded from the hum in the room?",
+      "link": "https://www.tomdco.com/projects/chronos",
+      "summary": "Article URL: https://www.tomdco.com/projects/chronos\nComments URL: https://news.ycombinator.com/item?id=51052040\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T18:00:57+00:00"
+    },
+    {
+      "title": "What Makes a Quantum Programming Language?",
+      "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "summary": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/\nComments URL: https://news.ycombinator.com/item?id=51052017\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T17:59:16+00:00"
+    },
+    {
+      "title": "Is Your API Latin or Mandarin?",
+      "link": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
+      "summary": "Article URL: https://truelathe.com/blog/is-your-API-Latin-or-Mandarin\nComments URL: https://news.ycombinator.com/item?id=51051982\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T17:56:10+00:00"
+    },
+    {
+      "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+      "link": "https://github.com/italianconcerto/roguelm",
+      "summary": "Article URL: https://github.com/italianconcerto/roguelm\nComments URL: https://news.ycombinator.com/item?id=51051890\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T17:48:18+00:00"
     },
     {
       "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
