@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:04:23.130665+00:00",
+  "generated_at": "2026-12-25T21:17:30.950131+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15514,9 +15514,101 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "首相動静（１２月２５日）",
+      "link": "https://www.jiji.com/jc/article?k=2026122500167&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T21:17:25.894212+00:00"
+    },
+    {
+      "title": "「積極財政」全開　税収頼みの151兆円予算、乏しかった健全化機運",
+      "link": "https://www.asahi.com/articles/ASVDT4VQ6VDTULFA01DM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T21:17:25.467727+00:00"
+    },
+    {
+      "title": "医学部合格→父は｢東大受け直すなら費用は出す｣…進学校に通うため引っ越しまでする九州の教育一家の長男の人生 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968602?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "幼少期から厳しい家庭環境で育った神田さん。勉強一筋の少年時代と､家族の期待の狭間で揺れてきた彼はどんな道を選ぶのでしょうか。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T21:15:00+00:00"
+    },
+    {
+      "title": "｢セダンじゃん､フィットでよくない？｣となめらた《ホンダ･グレイス》後席アコード並み､4WDでも燃費29kmの衝撃 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968586?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "中古車販売店に勤める新人・槇島ユズ。名車を愛でるだけのつもりが、熱烈なオタクトークで図らずも成約を連発！「売りたくない」と願うユズの悲鳴とは裏腹に、今日もまた一台、愛する名車が店を去っていく——。セ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T21:05:00+00:00"
+    },
+    {
+      "title": "〈1995年の悲劇〉が再来しかねない…イスラエルはネタニヤフ氏がデモを煽った末に首相暗殺が起きた30年前を辿っている | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968573?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "イスラエルで続く政治的混乱と深刻な社会分断。その背後には､政権復帰を狙うネタニヤフ氏の煽動があり､30年前のラビン暗殺を彷彿とさせる危機感が再燃しています。民主主義の根幹が問い直される今､果たしてイ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T21:00:00+00:00"
+    },
+    {
+      "title": "ソニーがタムロン買収撤回…\"主役はエンタメ\"でもカメラレンズ大手に見せた｢異例の熱視線｣と透ける投資規律の高さ | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968512?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "買収計画の浮上から約5カ月――。エンタメへの傾斜を強める“エレキの古豪”が打って出た大型案件は実らなかった。ソニーグループ傘下で祖業のエレクトロニクス事業を担うソニーが、カメラレンズ大手・タムロンの…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T21:00:00+00:00"
+    },
+    {
+      "title": "不正会計のアドバンスクリエイト､新社長に住友生命保険の元執行役員で業界に波紋､住友生命はスポンサー説を否定 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968491?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "代理店手数料や広告売り上げの不正会計により経営危機へ追い込まれたアドバンスクリエイト。再建に向けての新たな経営体制が生保業界に波紋を広げています。新社長の出身企業である住友生命はアドクリ支援に乗り出…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T21:00:00+00:00"
+    },
+    {
+      "title": "エヌビディア事件の波紋が拡大…AI半導体｢密輸容疑｣でアメリカ司法省に起訴された中国企業トップが突如辞任 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968397?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "\"エヌビディア事件\"の波紋が広がり続けています。ジェンスン･フアンCEOの不倫相手が幹部を務めていたメガスピードとの深い関係が浮上した､中国の利通電子の経営トップが突如辞任。この人物は､エヌビディア…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T21:00:00+00:00"
+    },
+    {
+      "title": "元PwC､米中の名門大学院を経た実務家に､立命館大など複数大学から声がかかった3つのカギ　アカデミックシフト24 | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968153?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "｢東大卒･大企業出身｣でも採用されない大学教員の選別ロジック。元PwCで米中の名門大学院を経た須原誠氏に､立命館大など複数の大学が声をかけたカギは｢学び直し｣｢現地就職｣｢人づてで道を開く｣の3つで…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T21:00:00+00:00"
+    },
+    {
+      "title": "イオンもドンキも参入で激戦の｢1000円フリース｣商戦！《ダサかわ柄》人気の\"トライアル\"がいち早く200万枚売ったワケ | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968150?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "この秋冬､小売各社が激しく競い合う｢1000円フリース｣市場。いち早く取り組み､独自の《ダサかわ柄》で人気のトライアルを取材しました。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T21:00:00+00:00"
+    },
+    {
+      "title": "最新版〈本当に強い大学ランキング〉国際力上位100､外国人教員比率などで評価､1位APU､2位東北大､3位大阪女学院大 | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968022?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "18歳人口が急減し､学びの多様化も進む今､大学の強みとして問われるのが国際力です。外国人学生比率や海外留学協定校数､外国人教員比率などの定量データで評価した｢本当に強い大学ランキング｣から､偏差値で…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T21:00:00+00:00"
+    },
     {
       "title": "｢ロンドン行きビジネスが4万円台｣Xを騒がせた\"カンタス祭り\"の顛末 ｢エラー運賃｣が今なお発生する裏事情 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968525?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -15548,6 +15640,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-25T20:30:00+00:00"
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "summary": "Article URL: https://github.com/daedlock/hyperbox\nComments URL: https://news.ycombinator.com/item?id=51053511\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T20:26:59+00:00"
     },
     {
       "title": "タモリさん「Ｍステ」卒業",
@@ -15614,6 +15714,14 @@
       "published": "2026-12-25T19:58:31+00:00"
     },
     {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51053147",
+      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?As for myself, I've finally read A Tale of Two Cities, by Charles Dickens.The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories.I attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me.The last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.\n\nComments URL: https://news.ycombinator.com/item?id=51053147\nPoints: 7\n# Comments: 17",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T19:53:20+00:00"
+    },
+    {
       "title": "Hy4.1 Flash",
       "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
       "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash\nComments URL: https://news.ycombinator.com/item?id=51053113\nPoints: 9\n# Comments: 1",
@@ -15652,6 +15760,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-25T18:54:11+00:00"
+    },
+    {
+      "title": "Why does England have green belts?",
+      "link": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+      "summary": "Article URL: https://worksinprogress.co/issue/why-does-england-have-green-belts/\nComments URL: https://news.ycombinator.com/item?id=51052555\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T18:49:05+00:00"
     },
     {
       "title": "Merry Christmas from the Rietta Family",
@@ -15742,6 +15858,14 @@
       "published": "2026-12-25T17:59:16+00:00"
     },
     {
+      "title": "World's largest telescope dome perform its first half-turn",
+      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "summary": "Article URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912\nComments URL: https://news.ycombinator.com/item?id=51051998\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T17:57:49+00:00"
+    },
+    {
       "title": "Is Your API Latin or Mandarin?",
       "link": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
       "summary": "Article URL: https://truelathe.com/blog/is-your-API-Latin-or-Mandarin\nComments URL: https://news.ycombinator.com/item?id=51051982\nPoints: 5\n# Comments: 0",
@@ -15764,6 +15888,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-25T17:48:18+00:00"
+    },
+    {
+      "title": "Leonard Bernstein – What is a Melody? [video]",
+      "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "summary": "Article URL: https://www.youtube.com/watch?v=rytQgMhjh5I\nComments URL: https://news.ycombinator.com/item?id=51051835\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T17:44:51+00:00"
     },
     {
       "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
