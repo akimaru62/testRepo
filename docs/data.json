@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:04:27.331737+00:00",
+  "generated_at": "2026-12-25T22:17:45.370010+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15530,9 +15530,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "三浦佳生「久々にゾクゾクした」　男子ＳＰ、非公認ながら自己ベスト超えで首位発進―全日本フィギュア・発言詳報",
+      "link": "https://www.jiji.com/jc/article?k=2026122500959&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T22:17:41.455858+00:00"
+    },
+    {
+      "title": "Ｘマス停戦終了　前線で違反、大規模攻撃なし―ウクライナ",
+      "link": "https://www.jiji.com/jc/article?k=2026122600077&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T22:17:41.455816+00:00"
+    },
+    {
+      "title": "だから板野友美は何をしても叩かれる…｢推し活｣と驚くほど似ている､嫌いな芸能人の粗を探し続ける｢堕とし活｣の病理 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968243?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "SNSの普及とともに激化する芸能人への誹謗中傷。｢堕とし活｣と呼ばれる歪んだ\"叩き\"が､今や個人や家族にまで及んでいます。有名税では済まされないこの現状に､芸能事務所も法的措置で対抗しはじめました。…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T22:15:00+00:00"
+    },
+    {
+      "title": "『探偵はBARにいる』新作の舞台は《巨大炭鉱の廃墟》…地下650mのスケール､閉山から32年を経た今も残る圧巻の光景 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968475?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "9年ぶりに復活した映画『探偵はBARにいる』最新作は､名バディの再会に加え､北海道赤平市の旧炭鉱を舞台にした壮大な物語が展開します。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T22:00:00+00:00"
+    },
     {
       "title": "《漫画》｢たま駅長｣が羨ましすぎて…木次線が思いついた\"まさかの新駅長\"～経済効果11億円も｢猫の手｣だけでは足りない現実 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968462?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -15548,6 +15584,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-25T21:30:00+00:00"
+    },
+    {
+      "title": "Show HN: Zr – Ruby compiler written in Ruby",
+      "link": "https://github.com/ryanseys/zr",
+      "summary": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes. I’m sure there are plenty of bugs left to fix.Merry Christmas!\n\nComments URL: https://news.ycombinator.com/item?id=51054032\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T21:17:37+00:00"
     },
     {
       "title": "首相動静（１２月２５日）",
