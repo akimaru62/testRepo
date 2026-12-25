@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:32:54.807838+00:00",
+  "generated_at": "2026-12-25T15:47:08.676230+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15422,6 +15422,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15464,6 +15468,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T16:00:00+00:00"
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "link": "https://news.ycombinator.com/item?id=51050528",
+      "summary": "Just read through Anthropic’s privacy policyhttps://www.anthropic.com/legal/privacySection 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding model training)Section 2 says:\n...to train and improve Anthropic AI models, unless you opt out through your account settings.Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine?That would explain these subsidized $20/$200 subscriptions.\n\nComments URL: https://news.ycombinator.com/item?id=51050528\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T15:34:21+00:00"
     },
     {
       "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
@@ -15528,6 +15540,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T15:00:00+00:00"
+    },
+    {
+      "title": "The Grug Brained AI-Developer: An LLM Appendix",
+      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a\nComments URL: https://news.ycombinator.com/item?id=51050198\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T14:59:14+00:00"
     },
     {
       "title": "Found a backdoor on my NixOS laptop",
