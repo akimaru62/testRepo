@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:17:14.992434+00:00",
+  "generated_at": "2026-12-25T19:32:52.615611+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15406,6 +15406,10 @@
     {
       "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
       "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     },
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
@@ -389915,6 +389919,14 @@
       "source": "ロイター",
       "category": "報道機関",
       "published": "2024-06-13T19:14:35+00:00"
+    },
+    {
+      "title": "BDX.ZY - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84d1IyOW9UQTFoYmJ6NmZ6N2h0YkU4VGJfdV9EM05tNzhnNGlndWtJSUUtSWx0U2h2SmFRTVlkeENRTGMweTRmWXlxZmc4STJVNG1fMlA1SGFuclFf?oc=5",
+      "summary": "BDX.ZY&nbsp;&nbsp;Reuters",
+      "source": "ロイター",
+      "category": "報道機関",
+      "published": "2024-05-06T04:21:59+00:00"
     },
     {
       "title": "IEMl.TQ - Reuters",
