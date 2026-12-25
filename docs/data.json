@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:20:40.618220+00:00",
+  "generated_at": "2026-12-25T08:32:51.118176+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15302,6 +15302,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15432,6 +15436,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "なくせ金融不祥事　金融庁・財務省が信金・信組などへの検査大幅増強",
+      "link": "https://www.asahi.com/articles/ASVDT2PGXVDTULFA02LM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T08:32:45.185744+00:00"
+    },
+    {
+      "title": "大手冬ボーナス 平均104万9千円",
+      "link": "https://news.yahoo.co.jp/pickup/6607579?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-25T08:28:29+00:00"
     },
     {
       "title": "同志国協力、後方支援の２局新設　２７年度、退職自衛官支援で「本部」―防衛省",
@@ -15701,6 +15721,14 @@
       "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
       "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
       "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-25T05:00:18+00:00"
+    },
+    {
+      "title": "Spectacular Northern Lights draw tourists during dark Nordic winter",
+      "link": "https://www.ft.com/content/338a835d-8787-47e4-a572-646c9b0bd20d?syn-25a6b1a6=1",
+      "summary": "Norway and Iceland are among the countries experiencing a boom in visitors hoping to see the aurora borealis",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-25T05:00:18+00:00"
