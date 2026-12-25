@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:32:46.985275+00:00",
+  "generated_at": "2026-12-25T10:48:20.309953+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15338,6 +15338,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15444,6 +15448,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T11:00:00+00:00"
+    },
+    {
+      "title": "【そもそも解説】マイナポータルとは？　マイナカードと何が違うの？",
+      "link": "https://www.asahi.com/articles/ASVDT3D3NVDTULFA02YM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T10:48:16.257011+00:00"
+    },
+    {
+      "title": "【まとめてわかる】日産がトヨタと提携?　ホンダとも協議、背景は",
+      "link": "https://www.asahi.com/articles/ASVDT2VZBVDTULFA014M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T10:48:16.256978+00:00"
+    },
+    {
+      "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
+      "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+      "summary": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-25T10:30:00+00:00"
     },
     {
       "title": "フラット３５より金利２％下げ　国交省、住宅ローン対策で新商品",
