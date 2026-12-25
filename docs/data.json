@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:47:27.551822+00:00",
+  "generated_at": "2026-12-25T06:08:06.059740+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15258,6 +15258,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15334,12 +15338,84 @@
       "published": "2026-12-25T10:00:00+00:00"
     },
     {
+      "title": "日産とトヨタ､ホンダで再編機運高まる自動車業界､2027年の行方は？東海東京の杉浦誠司シニアアナリストに聞く | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968585?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "――統合協議が一度は破談となった日産とホンダですが、資本提携を含めた関係強化の機運が再燃しています。日産は、トヨタとの間でもエンジン分野での提携交渉に踏み出しており、出資を受ける可能性も取り沙汰され…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T06:00:00+00:00"
+    },
+    {
+      "title": "｢イラン製ドローンにエヌビディア半導体｣で高まる懸念　中国は核兵器関連施設での使用を模索､ロシアは… | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968531?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "中東で迎撃されたイラン製ドローンからエヌビディア製の半導体が発見され､｢密輸｣がいかに広がっているかが示されました。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T06:00:00+00:00"
+    },
+    {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671\nComments URL: https://news.ycombinator.com/item?id=51046440\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T05:34:38+00:00"
+    },
+    {
       "title": "福島医大元教授を書類送検　１４００万円収賄容疑―警視庁など",
       "link": "https://www.jiji.com/jc/article?k=2026122500503&g=soc&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-25T05:17:31.701117+00:00"
+    },
+    {
+      "title": "Wine investors toast gains after three years in the red",
+      "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+      "summary": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-25T05:00:18+00:00"
+    },
+    {
+      "title": "There’s a reason we return to old films at Christmas",
+      "link": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
+      "summary": "This is the season for temporarily liberating ourselves from the tyranny of the new",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-25T05:00:18+00:00"
+    },
+    {
+      "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
+      "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+      "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-25T05:00:18+00:00"
+    },
+    {
+      "title": "Can Oxford’s great library adapt to the AI era?",
+      "link": "https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1",
+      "summary": "As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-25T05:00:09+00:00"
+    },
+    {
+      "title": "How the Gulf conflict reshaped the global airline map",
+      "link": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1",
+      "summary": "Airspace closures and rerouted flights have led to carriers adding millions of extra miles and billions to their costs",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-25T05:00:09+00:00"
+    },
+    {
+      "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
+      "link": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
+      "summary": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-25T05:00:09+00:00"
     },
     {
       "title": "（論文）企業物価指数・2025年基準改定の最終案",
