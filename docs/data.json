@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:33:20.630833+00:00",
+  "generated_at": "2026-12-25T02:47:27.812803+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15194,6 +15194,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fe1f009a120>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15252,6 +15260,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "電車内「編み物」賛否 JR東回答",
+      "link": "https://news.yahoo.co.jp/pickup/6607535?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-25T02:31:52+00:00"
+    },
+    {
+      "title": "スカイマークわずか7カ月で修正した新中計は｢利益目標ほぼ半減｣…民事再生手続き終結から10年で再び直面する財務圧力 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968313?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "わずか7カ月での目標修正となった。スカイマークが12月17日に新しい中期経営計画を公表した。最終年度に当たる2030年度の営業利益目標は78億円と、5月に公表した中期経営目標の140億円からほぼ半減…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T02:30:00+00:00"
+    },
+    {
+      "title": "最も優秀なGDP速報予測のプレイヤーは誰か？シンクタンクの腕には明確な差がある…15機関の四半世紀を一挙採点 | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968071?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "政府が発表する経済成長率予測は､本当に信頼できるのでしょうか。過去の誤差や民間機関の成績を検証すると､平均値であるコンセンサス予測がいかに優秀かが浮き彫りになります。予測の裏に潜む真実に迫ります。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T02:30:00+00:00"
+    },
+    {
+      "title": "地方からオフグリッド技術のスタートアップ支援でインフラ改善目指す､日本の未来を変える未上場企業③（山梨県） | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967991?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "日本が抱える人口減少やインフラ維持の限界に､山梨県が挑戦しています。太陽光発電と水素エネルギー､ドローンや遠隔医療など先進技術の社会実装を目指し､自治体がスタートアップと共創。未来の持続可能な集落は…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T02:30:00+00:00"
     },
     {
       "title": "政府は来年度予算案を閣議決定した",
