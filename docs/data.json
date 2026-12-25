@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:04:37.930719+00:00",
+  "generated_at": "2026-12-25T14:17:39.800280+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15394,6 +15394,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15452,6 +15456,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T15:00:00+00:00"
+    },
+    {
+      "title": "特別な備え、呼び掛け終了　「後発地震注意情報」―気象庁・防災庁",
+      "link": "https://www.jiji.com/jc/article?k=2026122500942&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T14:17:35.455428+00:00"
+    },
+    {
+      "title": "米半導体規制に「必ず断固対抗」　休戦延長ムード一変―中国",
+      "link": "https://www.jiji.com/jc/article?k=2026122500831&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T14:17:35.455392+00:00"
+    },
+    {
+      "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+      "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+      "summary": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-25T14:00:08+00:00"
     },
     {
       "title": "その他,令和８年度第２次補正予算（案）について公表しました。",
