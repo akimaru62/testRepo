@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:33:07.459129+00:00",
+  "generated_at": "2026-12-25T17:47:08.238170+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15454,9 +15454,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "link": "https://github.com/ErikHellman/kiri/",
+      "summary": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary.I created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my MacBook M1. It is macOS 26+ only, as I wanted an editor with a great native feel. Free and open source.Let me know what you think and if there's a feature you think is missing.\n\nComments URL: https://news.ycombinator.com/item?id=51051509\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T17:15:56+00:00"
+    },
+    {
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "link": "https://microsprite.com/",
+      "summary": "Article URL: https://microsprite.com/\nComments URL: https://news.ycombinator.com/item?id=51051388\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T17:03:56+00:00"
+    },
     {
       "title": "その他,「金融庁の１年（2025事務年度版）」について公表しました。",
       "link": "https://www.fsa.go.jp/common/paper/2025/index.html",
@@ -15480,6 +15500,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T17:00:00+00:00"
+    },
+    {
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "link": "https://rejigged.app/",
+      "summary": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verified to work. At that point, I thought, could I combine my other 2 sets: Supercar + Off-roader. That produced an amazing combine harvester. I've made this available now as Rejigged. There a some free designs available there, feedback welcome.\n\nComments URL: https://news.ycombinator.com/item?id=51051252\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T16:49:28+00:00"
     },
     {
       "title": "I think I suffer from what I'd call AGI nihilism",
