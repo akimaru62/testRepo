@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:47:17.547980+00:00",
+  "generated_at": "2026-12-25T19:04:00.522054+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15474,6 +15474,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15558,6 +15562,14 @@
       "published": "2026-12-25T17:48:18+00:00"
     },
     {
+      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+      "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "summary": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/\nComments URL: https://news.ycombinator.com/item?id=51051727\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T17:35:19+00:00"
+    },
+    {
       "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
       "link": "https://github.com/ErikHellman/kiri/",
       "summary": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary.I created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my MacBook M1. It is macOS 26+ only, as I wanted an editor with a great native feel. Free and open source.Let me know what you think and if there's a feature you think is missing.\n\nComments URL: https://news.ycombinator.com/item?id=51051509\nPoints: 4\n# Comments: 0",
@@ -15617,6 +15629,14 @@
       "title": "Christmas HN Edition?",
       "link": "https://news.ycombinator.com/item?id=51050983",
       "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.\n\nComments URL: https://news.ycombinator.com/item?id=51050983\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T16:21:43+00:00"
+    },
+    {
+      "title": "Ask HN: Christmas HN Edition?",
+      "link": "https://news.ycombinator.com/item?id=51050983",
+      "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.\n\nComments URL: https://news.ycombinator.com/item?id=51050983\nPoints: 78\n# Comments: 28",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-25T16:21:43+00:00"
