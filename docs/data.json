@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:17:34.276752+00:00",
+  "generated_at": "2026-12-25T13:32:52.113949+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15382,6 +15382,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15480,6 +15484,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-25T13:17:28.068764+00:00"
+    },
+    {
+      "title": "Ruby 4.1.0 Released",
+      "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "summary": "Article URL: https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/\nComments URL: https://news.ycombinator.com/item?id=51049178\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T13:10:21+00:00"
     },
     {
       "title": "小泉氏、情報収集に積極性欠く　残虐行為報告されず、検証の余地―特別防衛監察、３尉死亡事件",
