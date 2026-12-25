@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:04:00.522054+00:00",
+  "generated_at": "2026-12-25T19:17:14.992434+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15478,9 +15478,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Finland says downed object was probably a Russian cruise missile",
+      "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+      "summary": "Incident this week the latest in an escalating series of incursions by Moscow into Nato airspace",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-25T18:54:11+00:00"
+    },
     {
       "title": "Merry Christmas from the Rietta Family",
       "link": "https://rietta.com/blog/merry-christmas-2026/",
@@ -15520,6 +15532,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-25T18:18:55+00:00"
+    },
+    {
+      "title": "LiveWhere: What is it like to live there?",
+      "link": "https://livewhere.ilias.in/",
+      "summary": "Article URL: https://livewhere.ilias.in/\nComments URL: https://news.ycombinator.com/item?id=51052117\nPoints: 4\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T18:06:58+00:00"
     },
     {
       "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
@@ -16227,6 +16247,14 @@
     },
     {
       "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
+      "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+      "summary": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-25T10:30:00+00:00"
+    },
+    {
+      "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
       "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
       "summary": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.",
       "source": "WSJ マーケット",
