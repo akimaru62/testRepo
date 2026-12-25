@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:34:46.704052+00:00",
+  "generated_at": "2026-12-25T01:47:17.050524+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15178,6 +15178,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15196,6 +15200,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "151兆円、何に使う？　核融合から子育てまで「高市予算」の力点は",
+      "link": "https://www.asahi.com/articles/ASVDT05WJVDTULFA00BM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T01:47:12.183313+00:00"
+    },
+    {
+      "title": "令和９年度財務省所管予算概算が決まりました",
+      "link": "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2027/20261225.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-25T01:40:00+00:00"
     },
     {
       "title": "消費者物価が3.1%上昇、都区部12月　1年半ぶりに3%超える",
