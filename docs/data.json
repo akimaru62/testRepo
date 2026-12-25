@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:32:51.118176+00:00",
+  "generated_at": "2026-12-25T08:47:33.061092+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15306,6 +15306,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15438,12 +15442,36 @@
       "published": "2026-12-25T10:00:00+00:00"
     },
     {
+      "title": "政府システム「耐量子暗号」移行へ　首相、年度内に工程表作成を指示",
+      "link": "https://www.asahi.com/articles/ASVDT2PDNVDTULFA01CM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T08:47:28.154101+00:00"
+    },
+    {
       "title": "なくせ金融不祥事　金融庁・財務省が信金・信組などへの検査大幅増強",
       "link": "https://www.asahi.com/articles/ASVDT2PGXVDTULFA02LM.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-25T08:32:45.185744+00:00"
+    },
+    {
+      "title": "AIは頼れる仕事のパートナーへと進化､まずは｢つなぐ｣｢覚えさせる｣｢止める｣の3つの作法を身に付けよう | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968434?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "生成AIが｢ただの質問応答ツール｣から｢頼れる仕事のパートナー｣へと進化しています。初級編から上級編まで､目的やセキュリティーに合わせてAIエージェントを活用する方法を詳しく紹介します。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T08:31:00+00:00"
+    },
+    {
+      "title": "AIビッグ4の使い勝手を総チェック､AIを上手に活用できるビジネスパーソンだけが成功する時代になった | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968433?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "生成AIは私たちの働き方や日常生活を劇的に変えつつあります。多彩なツールが登場する今､どのAIをどう使いこなせば､効率や成果を最大化できるのでしょうか？ 最新トレンドと選び方のコツを探ります。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T08:30:00+00:00"
     },
     {
       "title": "大手冬ボーナス 平均104万9千円",
