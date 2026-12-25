@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:05:04.889531+00:00",
+  "generated_at": "2026-12-25T05:17:36.291396+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15246,6 +15246,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15320,6 +15324,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "福島医大元教授を書類送検　１４００万円収賄容疑―警視庁など",
+      "link": "https://www.jiji.com/jc/article?k=2026122500503&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T05:17:31.701117+00:00"
     },
     {
       "title": "（論文）企業物価指数・2025年基準改定の最終案",
@@ -15528,6 +15540,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-25T03:11:09+00:00"
+    },
+    {
+      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+      "link": "https://github.com/Ionavel/WPSplinter-askey",
+      "summary": "Article URL: https://github.com/Ionavel/WPSplinter-askey\nComments URL: https://news.ycombinator.com/item?id=51045685\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T03:09:24+00:00"
     },
     {
       "title": "アメリカと日本の｢カラオケの違い｣が気づかせてくれた《メタバース》の空間には存在しない\"場\"が発するシグナル | ライフ | 東洋経済オンライン",
