@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:47:33.061092+00:00",
+  "generated_at": "2026-12-25T09:05:10.390244+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15310,6 +15310,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15442,12 +15446,28 @@
       "published": "2026-12-25T10:00:00+00:00"
     },
     {
+      "title": "財務局 LANにおける不審なアクセスに関する調査の実施について",
+      "link": "https://www.mof.go.jp/insideLink/20261225.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-25T09:00:00+00:00"
+    },
+    {
       "title": "政府システム「耐量子暗号」移行へ　首相、年度内に工程表作成を指示",
       "link": "https://www.asahi.com/articles/ASVDT2PDNVDTULFA01CM.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-25T08:47:28.154101+00:00"
+    },
+    {
+      "title": "You Are in a Simulation",
+      "link": "https://simulation.segfaulte.com/",
+      "summary": "Article URL: https://simulation.segfaulte.com/\nComments URL: https://news.ycombinator.com/item?id=51047450\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T08:33:49+00:00"
     },
     {
       "title": "なくせ金融不祥事　金融庁・財務省が信金・信組などへの検査大幅増強",
@@ -15781,6 +15801,14 @@
       "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
       "link": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
       "summary": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-25T05:00:09+00:00"
+    },
+    {
+      "title": "‘Technologies come and go’: inside Oxford’s great library",
+      "link": "https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1",
+      "summary": "As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-25T05:00:09+00:00"
