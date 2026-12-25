@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:33:11.039910+00:00",
+  "generated_at": "2026-12-25T04:48:06.515285+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15238,6 +15238,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15298,12 +15302,28 @@
       "published": "2026-12-25T10:00:00+00:00"
     },
     {
+      "title": "EV補助金、25日の登録分から再開　最大補助額は78万円にダウン",
+      "link": "https://www.asahi.com/articles/ASVDT1CCMVDTULFA00TM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T04:47:47.427600+00:00"
+    },
+    {
       "title": "麻生コンクリートの不正、監督者が知りながら容認か　中間報告公表へ",
       "link": "https://www.asahi.com/articles/ASVDT0VJWVDTTIPE019M.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-25T04:33:06.415798+00:00"
+    },
+    {
+      "title": "河合郁人の突然の契約解除に残る疑問…｢コンプラ違反｣は便利な言葉？相次ぐ\"理由非公表\"の処分に抱く違和感の正体 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968590?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "背景を｢コンプライアンス違反｣とのみ説明し､詳細を明かさない処分発表が多くなっています。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T04:30:00+00:00"
     },
     {
       "title": "高市首相、防衛相は「対応に全力を」　陸尉死亡事件で",
@@ -15432,6 +15452,14 @@
       "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-25T03:15:00+00:00"
+    },
+    {
+      "title": "Apocalypse Warning System",
+      "link": "https://apocalypse.watch/",
+      "summary": "Article URL: https://apocalypse.watch/\nComments URL: https://news.ycombinator.com/item?id=51045715\nPoints: 4\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T03:13:52+00:00"
     },
     {
       "title": "早稲田の町中華 常連客に託す味",
