@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:17:37.820009+00:00",
+  "generated_at": "2026-12-25T15:32:54.807838+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15418,6 +15418,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15460,6 +15464,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T16:00:00+00:00"
+    },
+    {
+      "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
+      "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+      "summary": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-25T15:19:00+00:00"
     },
     {
       "title": "サイバー攻撃の脅威で「現金」が再び主役に？ 欧州中銀も備えを呼び掛け",
@@ -15548,6 +15560,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-25T14:17:35.455392+00:00"
+    },
+    {
+      "title": "Ask HN: What's up with all the AI hate?",
+      "link": "https://news.ycombinator.com/item?id=51049713",
+      "summary": "Every day, someone or few people will appear on random social channels, hating AI and calling others’ work “slop” being derogatory and disrespectful of their effort and usage of the technology. Why is this happening in the industry? Anyone else experiencing this wave of negativity and toxicity?\n\nComments URL: https://news.ycombinator.com/item?id=51049713\nPoints: 12\n# Comments: 11",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T14:06:50+00:00"
     },
     {
       "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
