@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:04:20.671803+00:00",
+  "generated_at": "2026-12-25T15:17:37.820009+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15414,6 +15414,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15458,6 +15462,46 @@
       "published": "2026-12-25T16:00:00+00:00"
     },
     {
+      "title": "サイバー攻撃の脅威で「現金」が再び主役に？ 欧州中銀も備えを呼び掛け",
+      "link": "https://www.jiji.com/jc/article?k=20261225049756a&g=afp&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T15:17:32.992856+00:00"
+    },
+    {
+      "title": "佐藤駿、無心で　全日本フィギュア",
+      "link": "https://www.jiji.com/jc/article?k=2026122500937&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T15:17:32.992844+00:00"
+    },
+    {
+      "title": "楽しみ尽くした三浦佳生　美しきトーループ―全日本フィギュア",
+      "link": "https://www.jiji.com/jc/article?k=2026122500943&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T15:17:32.992834+00:00"
+    },
+    {
+      "title": "中田璃士、堂々と演技　全日本フィギュア",
+      "link": "https://www.jiji.com/jc/article?k=2026122500948&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T15:17:32.992821+00:00"
+    },
+    {
+      "title": "大阪薫英女学院など８強　全国高校バスケット",
+      "link": "https://www.jiji.com/jc/article?k=2026122500924&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T15:17:32.992791+00:00"
+    },
+    {
       "title": "G-SIB及びD-SIBの資本賦課水準の変更について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/ginkou/20261225.html",
       "summary": "",
@@ -15472,6 +15516,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T15:00:00+00:00"
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793\nComments URL: https://news.ycombinator.com/item?id=51050196\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T14:59:10+00:00"
     },
     {
       "title": "Coinbase Hack – $80M+ Stolen",
