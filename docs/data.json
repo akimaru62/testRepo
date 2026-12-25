@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:25:16.614741+00:00",
+  "generated_at": "2026-12-25T06:39:59.396923+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15266,6 +15266,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15340,6 +15344,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "防衛財源に建設国債、2.9兆円と大幅増　戦闘機など対象経費に追加",
+      "link": "https://www.asahi.com/articles/ASVDT21CPVDTULFA01WM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T06:39:54.340607+00:00"
     },
     {
       "title": "イラン、ドローン製造工場公開　司令官「現代戦で重要な役割」",
@@ -15676,6 +15688,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-25T03:09:24+00:00"
+    },
+    {
+      "title": "Anacron was backdoored, what now",
+      "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "summary": "Article URL: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/\nComments URL: https://news.ycombinator.com/item?id=51045657\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T03:05:17+00:00"
     },
     {
       "title": "アメリカと日本の｢カラオケの違い｣が気づかせてくれた《メタバース》の空間には存在しない\"場\"が発するシグナル | ライフ | 東洋経済オンライン",
