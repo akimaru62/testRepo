@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:18:10.522548+00:00",
+  "generated_at": "2026-12-25T01:34:46.704052+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15170,6 +15170,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f6a81a3a120>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15188,6 +15196,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "消費者物価が3.1%上昇、都区部12月　1年半ぶりに3%超える",
+      "link": "https://www.asahi.com/articles/ASVDT0CPQVDTULFA00CM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T01:34:43.037880+00:00"
+    },
+    {
+      "title": "目上の大物にも忖度ゼロ！激怒した英国の権威を｢正論で怒鳴り返す→生涯の親友に変えた｣南方熊楠の胆力 | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967598?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "天才と言われる偉人たちですが､人間関係にさまざまなトラブルを抱えることも。今回は南方熊楠のあるエピソードを紹介します。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T01:30:00+00:00"
     },
     {
       "title": "南鳥島レアアース開発に5年で3700億円　首相肝いりで計画前倒し",
