@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:19:08.963148+00:00",
+  "generated_at": "2026-12-25T18:33:13.386120+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15466,6 +15466,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15476,6 +15480,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-25T18:19:04.682230+00:00"
+    },
+    {
+      "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+      "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "summary": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-25T18:18:55+00:00"
     },
     {
       "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
@@ -15564,6 +15576,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-25T16:18:20.359938+00:00"
+    },
+    {
+      "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+      "link": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+      "summary": "Article URL: https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/\nComments URL: https://news.ycombinator.com/item?id=51050900\nPoints: 7\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T16:13:28+00:00"
     },
     {
       "title": "「店頭FX業者の決済リスク管理強化に向けた規制導入」に係る規制の政策評価（RIA）について公表しました。",
