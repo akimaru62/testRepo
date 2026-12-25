@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:05:27.908183+00:00",
+  "generated_at": "2026-12-25T07:18:19.318906+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15278,6 +15278,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15352,6 +15356,46 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "高市首相、耐量子暗号へ移行指示　政府システム、３１年までに",
+      "link": "https://www.jiji.com/jc/article?k=2026122500601&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T07:18:15.026235+00:00"
+    },
+    {
+      "title": "【独自】マンジャロ、添付文書を改訂　重大な副作用に「重度の食欲減退」―厚労省",
+      "link": "https://www.jiji.com/jc/article?k=2026122500617&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T07:18:15.026221+00:00"
+    },
+    {
+      "title": "高市財政、「責任」置き去り　２７年度予算案",
+      "link": "https://www.jiji.com/jc/article?k=2026122500232&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T07:18:15.026201+00:00"
+    },
+    {
+      "title": "米オープンＡＩ、従業員が監視機能無効化　「結婚式」事案、利用再開",
+      "link": "https://www.jiji.com/jc/article?k=2026122500578&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T07:18:15.026168+00:00"
+    },
+    {
+      "title": "151兆円予算「インフレによる税収増に支えられた」財政学者の分析",
+      "link": "https://www.asahi.com/articles/ASVDT243KVDTULFA01SM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T07:18:14.840140+00:00"
     },
     {
       "title": "国債市場の流動性指標（11月）",
