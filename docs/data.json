@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:33:02.280482+00:00",
+  "generated_at": "2026-12-25T16:47:31.426590+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15438,6 +15438,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15538,6 +15542,14 @@
       "published": "2026-12-25T15:27:18+00:00"
     },
     {
+      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+      "link": "https://news.ycombinator.com/item?id=51050386",
+      "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps?\n\nComments URL: https://news.ycombinator.com/item?id=51050386\nPoints: 12\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T15:19:36+00:00"
+    },
+    {
       "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
       "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
       "summary": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
@@ -15610,6 +15622,14 @@
       "published": "2026-12-25T14:59:14+00:00"
     },
     {
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a\nComments URL: https://news.ycombinator.com/item?id=51050198\nPoints: 38\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T14:59:14+00:00"
+    },
+    {
       "title": "Found a backdoor on my NixOS laptop",
       "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
       "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793\nComments URL: https://news.ycombinator.com/item?id=51050196\nPoints: 4\n# Comments: 0",
@@ -15656,6 +15676,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-25T14:02:29+00:00"
+    },
+    {
+      "title": "Cohere and AlephAlpha Merged",
+      "link": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "summary": "Article URL: https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination\nComments URL: https://news.ycombinator.com/item?id=51049674\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T14:02:10+00:00"
     },
     {
       "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
