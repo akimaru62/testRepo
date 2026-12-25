@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:47:12.858232+00:00",
+  "generated_at": "2026-12-25T08:06:24.761581+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15290,9 +15290,73 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f5a41096120>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "その他,「金融庁の１年（2025事務年度版）」について公表しました。",
+      "link": "https://www.fsa.go.jp/common/paper/2025/index.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-25T17:00:00+00:00"
+    },
+    {
+      "title": "「財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令」等の公布及びパブリックコメントの結果について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261225.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-25T17:00:00+00:00"
+    },
+    {
+      "title": "ファンドモニタリング調査（第３回）の結果概要について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/shouken/20261225/20261225.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-25T17:00:00+00:00"
+    },
+    {
+      "title": "「店頭FX業者の決済リスク管理強化に向けた規制導入」に係る規制の政策評価（RIA）について公表しました。",
+      "link": "https://www.fsa.go.jp/seisaku/r8ria.html#r8_02",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-25T16:00:00+00:00"
+    },
+    {
+      "title": "「地域の資金循環検討会」（第２回）資料の掲載について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/shikin_junkan/index.html#c02_20261209",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-25T16:00:00+00:00"
+    },
+    {
+      "title": "G-SIB及びD-SIBの資本賦課水準の変更について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261225.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-25T15:00:00+00:00"
+    },
+    {
+      "title": "「非課税口座に受け入れることができる上場株式等の範囲に関する基準」の一部改正について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261225-2/20261225.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-25T15:00:00+00:00"
+    },
     {
       "title": "その他,令和８年度第２次補正予算（案）について公表しました。",
       "link": "https://www.fsa.go.jp/common/budget/yosan/8youkyuu-5.html",
@@ -15364,6 +15428,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月）",
+      "link": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "summary": "",
+      "source": "日本銀行",
+      "category": "公的機関",
+      "published": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "title": "財務省ホームページのメンテナンスによる通信断について",
+      "link": "https://www.mof.go.jp/public_relations/ohter/2026122617.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-25T08:00:00+00:00"
     },
     {
       "title": "ANA国内線「翼の王国」搭載再開",
