@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:05:04.134227+00:00",
+  "generated_at": "2026-12-25T01:18:10.522548+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15166,6 +15166,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15184,6 +15188,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "南鳥島レアアース開発に5年で3700億円　首相肝いりで計画前倒し",
+      "link": "https://www.asahi.com/articles/ASVDS4DK6VDSUTFL019M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T01:18:05.208012+00:00"
+    },
+    {
+      "title": "AIが「これは悪質商法」と警鐘　高利益うたう7件、消費者庁が公表",
+      "link": "https://www.asahi.com/articles/ASVDS3PX6VDSUTFL02DM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T01:18:05.207978+00:00"
+    },
+    {
+      "title": "エージェント時代の組織設計の要諦　人とエージェントのハイブリッドマネジメントを成功に導く3つのポイント | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967817?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "エージェント型AIの普及により､企業経営は｢人とAIの最適な協働｣という新たな課題へと進化しています。しかし､導入効果を最大化する鍵は技術以上に\"マネジメント\"。成果創出に不可欠なハイブリッドマネジ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-25T01:00:00+00:00"
     },
     {
       "title": "個人向け国債の新商品等を公表しました",
@@ -15236,6 +15264,14 @@
     {
       "title": "令和8年度財務省所管一般会計補正予算（第2号）概算が決まりました",
       "link": "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2026/hosei2_20261225.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-25T00:45:00+00:00"
+    },
+    {
+      "title": "令和８年度補正予算（第２号）",
+      "link": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/20261225.html",
       "summary": "",
       "source": "財務省",
       "category": "公的機関",
