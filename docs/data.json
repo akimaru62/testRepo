@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:39:59.396923+00:00",
+  "generated_at": "2026-12-25T06:49:15.548609+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15270,6 +15270,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15344,6 +15348,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "ユニクロやジーユー、幹部候補の初任給40万円へ　3年連続引き上げ",
+      "link": "https://www.asahi.com/articles/ASVDT22CFVDTULFA020M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T06:49:11.612745+00:00"
+    },
+    {
+      "title": "防衛省予算案、過去最高の13.4兆円　前年の1.5倍も財源は？",
+      "link": "https://www.asahi.com/articles/ASVDT0TYBVDTUTFK003M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-25T06:49:11.612713+00:00"
     },
     {
       "title": "防衛財源に建設国債、2.9兆円と大幅増　戦闘機など対象経費に追加",
