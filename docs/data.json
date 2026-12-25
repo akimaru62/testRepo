@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:47:22.270668+00:00",
+  "generated_at": "2026-12-25T15:04:20.671803+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15410,6 +15410,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15470,6 +15474,14 @@
       "published": "2026-12-25T15:00:00+00:00"
     },
     {
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/\nComments URL: https://news.ycombinator.com/item?id=51049880\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T14:24:43+00:00"
+    },
+    {
       "title": "特別な備え、呼び掛け終了　「後発地震注意情報」―気象庁・防災庁",
       "link": "https://www.jiji.com/jc/article?k=2026122500942&g=soc&m=rss",
       "summary": "",
@@ -15492,6 +15504,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-25T14:02:29+00:00"
+    },
+    {
+      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+      "link": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+      "summary": "Article URL: https://codewithrails.com/blog/ruby-4-1-whats-new/\nComments URL: https://news.ycombinator.com/item?id=51049653\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T14:00:12+00:00"
     },
     {
       "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
@@ -15574,6 +15594,14 @@
       "published": "2026-12-25T13:02:31+00:00"
     },
     {
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "link": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "summary": "Article URL: https://hol.org/blog/france-antai-amendes-fine-payment-suspended\nComments URL: https://news.ycombinator.com/item?id=51048999\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T12:52:34+00:00"
+    },
+    {
       "title": "マイナの信頼、また揺らぐ　流出に識者｢設計の基本ができていない｣",
       "link": "https://www.asahi.com/articles/ASVDT428FVDTULFA02MM.html?ref=rss",
       "summary": "",
@@ -15588,6 +15616,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-25T12:47:31.113138+00:00"
+    },
+    {
+      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+      "link": "https://news.ycombinator.com/item?id=51048950",
+      "summary": "I have several hobby projects dating back few years ago in 2012. I didn't log in for few years I would say that's my fault but today, to my surprise, all my repositories were deleted and there's no communication in my email inbox warning me about my repositories being deleted.Support is of course useless and unreachable.\n\nComments URL: https://news.ycombinator.com/item?id=51048950\nPoints: 11\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T12:47:03+00:00"
     },
     {
       "title": "Opus disagreed with my decisions changed my project and lied about it",
