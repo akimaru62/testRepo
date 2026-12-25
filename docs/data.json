@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:08:06.059740+00:00",
+  "generated_at": "2026-12-25T06:25:16.614741+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15262,6 +15262,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15336,6 +15340,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "イラン、ドローン製造工場公開　司令官「現代戦で重要な役割」",
+      "link": "https://www.jiji.com/jc/article?k=2026122500524&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T06:25:12.053749+00:00"
+    },
+    {
+      "title": "悪質商法で初の早期警戒情報　類似被害ＡＩ分析、手口公表―消費者庁",
+      "link": "https://www.jiji.com/jc/article?k=2026122500282&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T06:25:12.053738+00:00"
+    },
+    {
+      "title": "デジタル庁は、マイナポータルへの不正アクセスで個人情報３０万人分が流出した可能性があると発表した",
+      "link": "https://www.jiji.com/jc/article?k=2026122500525&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T06:25:12.053720+00:00"
+    },
+    {
+      "title": "マイナポータル、３０万人分の情報流出か　不正アクセス、マイナンバー９０００人分",
+      "link": "https://www.jiji.com/jc/article?k=2026122500572&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T06:25:12.053685+00:00"
     },
     {
       "title": "日産とトヨタ､ホンダで再編機運高まる自動車業界､2027年の行方は？東海東京の杉浦誠司シニアアナリストに聞く | ビジネス | 東洋経済オンライン",
