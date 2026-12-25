@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:32:52.113949+00:00",
+  "generated_at": "2026-12-25T13:47:21.838369+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15386,6 +15386,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15534,12 +15538,28 @@
       "published": "2026-12-25T12:45:18+00:00"
     },
     {
+      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "link": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "summary": "Article URL: https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh\nComments URL: https://news.ycombinator.com/item?id=51048870\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T12:36:02+00:00"
+    },
+    {
       "title": "出国税の流用見直しへ　クマ対策などへの充当、来年度に大幅削減",
       "link": "https://www.asahi.com/articles/ASVDT2TNBVDTULFA011M.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-25T12:34:10.210014+00:00"
+    },
+    {
+      "title": "How Perplexity made sessions faster",
+      "link": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "summary": "Article URL: https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster\nComments URL: https://news.ycombinator.com/item?id=51048822\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T12:30:48+00:00"
     },
     {
       "title": "消防士長、部下の頭蹴り免職　暴力容認した上司は減給―東京消防庁",
