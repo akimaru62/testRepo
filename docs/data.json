@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:21:32.254251+00:00",
+  "generated_at": "2026-12-25T02:33:20.630833+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15190,9 +15190,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "令和９年度税制改正大綱における金融庁関係の主要項目について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261225_2.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-25T11:30:00+00:00"
+    },
     {
       "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月15日）について掲載しました。",
       "link": "https://www.fsa.go.jp/common/conference/minister/2026b/20261215-1.html",
@@ -15317,6 +15329,14 @@
       "title": "Meta's Legal Exposure for Spammy Ads Isn't Going Away Quickly",
       "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
       "summary": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm\nComments URL: https://news.ycombinator.com/item?id=51044928\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T01:04:56+00:00"
+    },
+    {
+      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+      "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+      "summary": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm\nComments URL: https://news.ycombinator.com/item?id=51044928\nPoints: 11\n# Comments: 2",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-25T01:04:56+00:00"
@@ -16109,6 +16129,14 @@
       "title": "An Ode to Header Files",
       "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
       "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html\nComments URL: https://news.ycombinator.com/item?id=51041097\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-24T18:33:57+00:00"
+    },
+    {
+      "title": "An Ode to Header Files (2025)",
+      "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html\nComments URL: https://news.ycombinator.com/item?id=51041097\nPoints: 110\n# Comments: 76",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-24T18:33:57+00:00"
