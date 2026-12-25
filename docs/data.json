@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:18:23.528640+00:00",
+  "generated_at": "2026-12-25T16:33:02.280482+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15434,6 +15434,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15460,6 +15464,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T17:00:00+00:00"
+    },
+    {
+      "title": "Christmas HN Edition?",
+      "link": "https://news.ycombinator.com/item?id=51050983",
+      "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.\n\nComments URL: https://news.ycombinator.com/item?id=51050983\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T16:21:43+00:00"
     },
     {
       "title": "ロシア巡航ミサイル撃墜か　ＮＡＴＯが連帯表明―フィンランド",
@@ -15492,6 +15504,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T16:00:00+00:00"
+    },
+    {
+      "title": "Inference Cooperative is AI under users' control",
+      "link": "https://docs.inference.coop/",
+      "summary": "Article URL: https://docs.inference.coop/\nComments URL: https://news.ycombinator.com/item?id=51050669\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T15:49:54+00:00"
+    },
+    {
+      "title": "Meta's AI bot hit us 7,660 times in 6 days. Facebook tells such bots: keep out",
+      "link": "https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/",
+      "summary": "Article URL: https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/\nComments URL: https://news.ycombinator.com/item?id=51050613\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T15:44:32+00:00"
     },
     {
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
