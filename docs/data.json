@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:06:43.083860+00:00",
+  "generated_at": "2026-12-25T02:21:32.254251+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15186,6 +15186,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15228,6 +15232,30 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "国際関係,「J.P.モルガン ジャパン マーケッツ フォーラム」における片山金融担当大臣の講演資料を掲載しました。",
+      "link": "https://www.fsa.go.jp/common/conference/danwa/20261201-2.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "title": "政府は来年度予算案を閣議決定した",
+      "link": "https://www.jiji.com/jc/article?k=2026122500203&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T02:21:27.538754+00:00"
+    },
+    {
+      "title": "車で走行中、男女襲われる　名古屋で強盗致傷、３日連続―愛知県警",
+      "link": "https://www.jiji.com/jc/article?k=2026122500239&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-25T02:21:27.538706+00:00"
     },
     {
       "title": "ディスカッション・ペーパーを掲載しました「日本の金融所得の分布－2019 年と2023 年の所得税確定申告書及び法定調書データを用いた分析－」",
@@ -15284,6 +15312,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-25T01:18:05.207978+00:00"
+    },
+    {
+      "title": "Meta's Legal Exposure for Spammy Ads Isn't Going Away Quickly",
+      "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+      "summary": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm\nComments URL: https://news.ycombinator.com/item?id=51044928\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-25T01:04:56+00:00"
     },
     {
       "title": "エージェント時代の組織設計の要諦　人とエージェントのハイブリッドマネジメントを成功に導く3つのポイント | ビジネス | 東洋経済オンライン",
