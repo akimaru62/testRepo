@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:17:28.433105+00:00",
+  "generated_at": "2026-12-26T13:32:51.275830+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15786,6 +15786,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15836,6 +15840,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-26T12:20:27.708255+00:00"
+    },
+    {
+      "title": "A Year of GrapheneOS",
+      "link": "https://mossward.li/articles/a-year-of-grapheneos/",
+      "summary": "Article URL: https://mossward.li/articles/a-year-of-grapheneos/\nComments URL: https://news.ycombinator.com/item?id=51060211\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T12:09:13+00:00"
     },
     {
       "title": "本田真凜「もう少しはっちゃけて」宇野昌磨「取れるところは取れた」　アイスダンスＲＤで４位発進―全日本フィギュア・発言詳報",
