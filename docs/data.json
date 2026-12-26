@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:17:19.655785+00:00",
+  "generated_at": "2026-12-26T11:32:56.457191+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15742,6 +15742,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15752,6 +15756,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-26T11:17:14.170248+00:00"
+    },
+    {
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr\nComments URL: https://news.ycombinator.com/item?id=51059804\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T11:10:31+00:00"
     },
     {
       "title": "AI半導体関連で注目 業績2倍！背景は？【四季報新春号を編集長が解説】 | ビジネス | 東洋経済オンライン",
@@ -15824,6 +15836,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-26T09:33:47+00:00"
+    },
+    {
+      "title": "Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs",
+      "link": "https://levi-blog.pages.dev/blog/claude-opus-5-6-codebase-sabotage-audit-en/",
+      "summary": "Article URL: https://levi-blog.pages.dev/blog/claude-opus-5-6-codebase-sabotage-audit-en/\nComments URL: https://news.ycombinator.com/item?id=51059143\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T09:23:22+00:00"
     },
     {
       "title": "短期養殖マグロ、飲食店に広がり　天然に近い身質、安定供給も",
