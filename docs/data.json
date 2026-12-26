@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:17:28.523525+00:00",
+  "generated_at": "2026-12-26T01:34:15.872487+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15582,9 +15582,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "京成押上線 一部区間で運転再開",
+      "link": "https://news.yahoo.co.jp/pickup/6607647?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-26T01:28:37+00:00"
+    },
     {
       "title": "日本人が減り｢外国人が増えた｣市区町村ランキング…5位は埼玉県川口市､4位京都市､ではトップ3は？（再配信） | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967676?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -15616,6 +15628,22 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-26T00:30:00+00:00"
+    },
+    {
+      "title": "Bash is the only tool a coding agent needs",
+      "link": "https://ytimesy.com/blog/bash-only",
+      "summary": "Article URL: https://ytimesy.com/blog/bash-only\nComments URL: https://news.ycombinator.com/item?id=51055600\nPoints: 10\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T00:25:10+00:00"
+    },
+    {
+      "title": "Hardening Neural Networks for Space",
+      "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "summary": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/\nComments URL: https://news.ycombinator.com/item?id=51055548\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T00:19:57+00:00"
     },
     {
       "title": "「大手の後追いでは意味がない」　エーザイ次期CEOが語る成長戦略",
