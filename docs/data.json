@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:32:51.948138+00:00",
+  "generated_at": "2026-12-26T08:47:25.408189+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15698,6 +15698,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15734,6 +15738,14 @@
       "published": "2026-12-26T07:09:05+00:00"
     },
     {
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "summary": "Article URL: https://hardenedvault.com/articles/sonicboom-v0-2-0\nComments URL: https://news.ycombinator.com/item?id=51058253\nPoints: 27\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T07:02:46+00:00"
+    },
+    {
       "title": "｢僕は辞めようと思う｣…白川日銀総裁､辞任覚悟で巻き返し､達成時期はあいまいに　2％物価目標への道③ | 政治・経済・投資 | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968452?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "2012年末の新政権発足とともに日本銀行への金融緩和圧力が高まり､翌年1月に白川総裁は辞任も覚悟する事態に。政府と日銀の軋轢､政治との攻防､物価2％目標設定の舞台裏で､決断を迫られた人々の知られざる…",
@@ -15758,12 +15770,28 @@
       "published": "2026-12-26T07:00:00+00:00"
     },
     {
+      "title": "Happy Eyeballs v3 in Firefox",
+      "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "summary": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00\nComments URL: https://news.ycombinator.com/item?id=51058181\nPoints: 7\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T06:49:32+00:00"
+    },
+    {
       "title": "金利上昇 住み替え巡る相談急増か",
       "link": "https://news.yahoo.co.jp/pickup/6607675?source=rss",
       "summary": "",
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-26T06:44:26+00:00"
+    },
+    {
+      "title": "Bookworm is a 3D PDF reader",
+      "link": "https://github.com/resarytrew/bookworm",
+      "summary": "Article URL: https://github.com/resarytrew/bookworm\nComments URL: https://news.ycombinator.com/item?id=51058093\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T06:32:15+00:00"
     },
     {
       "title": "高齢者施設で火災、１４人死亡　ブラジル",
@@ -15788,6 +15816,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-26T06:23:03.635019+00:00"
+    },
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F\nComments URL: https://news.ycombinator.com/item?id=51058031\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T06:21:09+00:00"
     },
     {
       "title": "京成押上線 全線で15時運転再開",
