@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:20:31.737654+00:00",
+  "generated_at": "2026-12-26T12:33:05.653125+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15762,9 +15762,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f13a9dda120>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "中井亜美が初Ｖ、島田麻央３位　本田真凜、宇野昌磨組はＲＤ４位―全日本フィギュア",
+      "link": "https://www.jiji.com/jc/article?k=2026122600205&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-26T12:33:00.147468+00:00"
+    },
     {
       "title": "序盤の攻防で主導権　埼玉、強風も味方に―ラグビーリーグワン",
       "link": "https://www.jiji.com/jc/article?k=2026122600234&g=spo&m=rss",
