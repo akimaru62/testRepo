@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:20:27.950101+00:00",
+  "generated_at": "2026-12-26T02:32:49.298416+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15598,6 +15598,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15688,6 +15692,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-26T00:47:39+00:00"
+    },
+    {
+      "title": "Thin NbP wires outperform copper in computer chips – ASM International",
+      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/\nComments URL: https://news.ycombinator.com/item?id=51055742\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T00:39:14+00:00"
     },
     {
       "title": "Dolphin Progress Release 2612",
