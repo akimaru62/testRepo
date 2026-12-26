@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:47:35.397942+00:00",
+  "generated_at": "2026-12-26T13:04:25.522320+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15774,9 +15774,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fd303d0a120>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+      "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+      "summary": "Nvidia and Micron are poised to lift S&amp;P 500 profit growth for one more year. Then come the tough questions.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-26T13:01:00+00:00"
+    },
+    {
+      "title": "麻生グループ企業姿勢 厳しい視線",
+      "link": "https://news.yahoo.co.jp/pickup/6607721?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-26T13:00:26+00:00"
+    },
     {
       "title": "中井亜美が初Ｖ、島田麻央３位　本田真凜、宇野昌磨組はＲＤ４位―全日本フィギュア",
       "link": "https://www.jiji.com/jc/article?k=2026122600205&g=spo&m=rss",
