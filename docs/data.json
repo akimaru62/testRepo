@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:32:51.110123+00:00",
+  "generated_at": "2026-12-26T18:47:29.934576+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15834,6 +15834,10 @@
     {
       "url": "https://www3.nhk.or.jp/rss/news/cat5.xml",
       "error": "403 Client Error: Forbidden for url: https://www3.nhk.or.jp/rss/news/cat5.xml"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     },
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
