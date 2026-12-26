@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:17:22.184832+00:00",
+  "generated_at": "2026-12-26T21:32:54.729166+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15922,9 +15922,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "男子プロゴルファーがファッションやファイナンスも学ぶ？ 新生｢J-TOUR｣の\"ヒーロー\"養成アカデミーをのぞいてみた | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968505?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "2027年､男子プロゴルフツアーが大きく生まれ変わります。選手が輝くために始動した｢J-TOUR Academy｣では､技術だけでなく笑顔や姿勢､セルフブランディングまで幅広いレッスンを導入。ヒーロ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-26T21:30:00+00:00"
+    },
     {
       "title": "首相動静（１２月２６日）",
       "link": "https://www.jiji.com/jc/article?k=2026122600105&g=pol&m=rss",
@@ -15932,6 +15944,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-26T21:17:17.682157+00:00"
+    },
+    {
+      "title": "50代女性の一人暮らしは｢さみしい｣？ 築34年の賃貸2DKで自分軸の暮らしを楽しむ住まい | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968549?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "子どもたちの独立を機に､50歳目前で一人暮らしを始めた人気インスタグラマー･ようさん。片付け下手だった過去を経て､今やシンプルで自分らしい住まいを実現し､生活やインテリアの発信で多くの共感を呼びます…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-26T21:15:00+00:00"
     },
     {
       "title": "49歳で｢修士を経ず｣金沢大の博士課程へ…文系出身の男性を大学院進学へと導いたテクノロジーの仕事 | ライフ | 東洋経済オンライン",
@@ -16068,6 +16088,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-26T19:17:29.117179+00:00"
+    },
+    {
+      "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
+      "link": "https://nycoverworld.volkopat.me",
+      "summary": "When I first came across this project I was wondering what would a game be like in this? https://news.ycombinator.com/item?id=46721802Purely vibecoded with a combined effort of Opus 5.6, Astra 6.3 and Neon, gave direction, pointed out bugs, initially wanted to build out a pokemon emeraldesque version of an open world game but it was hard to get that implemented in 3D.Wanted a 1:1 parity with NYC, with some freeroam, minigames, gta style hijacks and wanted levels (maybe added a little too much)Will likely find some bugs as I didnt do a heavy audit and wanted to keep this as a fun proof of concept than a story based gamehttps://volkopat.me/vibe/nyc-overworld\n\nComments URL: https://news.ycombinator.com/item?id=51065080\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T18:58:43+00:00"
     },
     {
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
