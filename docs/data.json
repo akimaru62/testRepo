@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:17:36.902495+00:00",
+  "generated_at": "2026-12-26T17:32:51.042454+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15858,9 +15858,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "link": "https://news.ycombinator.com/item?id=51063238",
+      "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on.The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons:1 - Reading code vs documentation takes roughly about the same amount of time for an expert in a familiar codebase (I know it does for me in most cases). So why would I want to read paragraphs of ambiguous-natural-language descriptions of what the precise-programming-language version is already telling me?2 - As programmers of “real” systems, which I thus define as systems built by a team (or person) upon which other teams (or people) depend, we need to have strong mental models of the systems we are responsible for. These mental models are best built by understanding the nuances and details of the decisions that culminate into the system. Said nuances, are thoroughly expressed in the code and often skimmed over in documentation.3 - I enjoy the work I do. I like providing feedback to juniors (or colleagues) and see how their style and quality of decisions improves over time. How are we going to teach programmers (or LLM operators) to get better if we don’t review the output of their work?PS: Please don’t compare jumping from assembly to high-level programming languages, to going from high-level programming languages to LLM prompting. Compilation is fairly determininstic and does not embue undecided behavior in code. LLMs decide behavior. In one, we deletate tedious work in the other we delegate decision.PPS: I write 99% of my code with LLMs today. I still read in detail all the relevant portions of the code.\n\nComments URL: https://news.ycombinator.com/item?id=51063238\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T16:42:17+00:00"
+    },
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
