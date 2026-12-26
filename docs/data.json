@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:47:37.745507+00:00",
+  "generated_at": "2026-12-26T17:04:13.185545+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15850,6 +15850,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15889,6 +15893,14 @@
       "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
       "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna\nComments URL: https://news.ycombinator.com/item?id=51062008\nPoints: 24\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T15:20:23+00:00"
+    },
+    {
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna\nComments URL: https://news.ycombinator.com/item?id=51062008\nPoints: 142\n# Comments: 66",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-26T15:20:23+00:00"
