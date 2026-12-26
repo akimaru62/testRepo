@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:32:56.457191+00:00",
+  "generated_at": "2026-12-26T11:47:30.574135+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15578,6 +15578,10 @@
     {
       "url": "https://www3.nhk.or.jp/rss/news/cat5.xml",
       "error": "403 Client Error: Forbidden for url: https://www3.nhk.or.jp/rss/news/cat5.xml"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     },
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
@@ -391515,6 +391519,14 @@
       "source": "ロイター",
       "category": "報道機関",
       "published": "2023-10-14T00:22:39+00:00"
+    },
+    {
+      "title": "nesf.l - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2d0hJUHVxelZGZHMzZjNmaTR4WFZoT3pacVpNYk5TSTJBam1qSEJMY1h5dkdnU1FQdjJMRDZDVXBkdXpLZE9VZXB5UTJuNVVjY3U2cjBOOW1vLU5q?oc=5",
+      "summary": "nesf.l&nbsp;&nbsp;Reuters",
+      "source": "ロイター",
+      "category": "報道機関",
+      "published": "2023-09-17T21:14:21+00:00"
     },
     {
       "title": "CDLX.OQ - Reuters",
