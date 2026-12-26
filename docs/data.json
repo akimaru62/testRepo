@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:32:56.882598+00:00",
+  "generated_at": "2026-12-26T10:47:30.013566+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15730,6 +15730,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15756,6 +15760,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-26T10:17:21.475715+00:00"
+    },
+    {
+      "title": "Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml",
+      "link": "https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061",
+      "summary": "Article URL: https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061\nComments URL: https://news.ycombinator.com/item?id=51059460\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T10:14:27+00:00"
     },
     {
       "title": "【NISAで何を買う？】プロが選んだ2027年の相場テーマ＆注目銘柄／まだまだ伸びる「半導体・AI」銘柄は？／電力設備投資＆生活防衛関連に脚光／大型株ではトヨタ・ソニー・武田薬品に期待 | ビジネス | 東洋経済オンライン",
