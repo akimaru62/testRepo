@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:04:51.289880+00:00",
+  "generated_at": "2026-12-26T18:17:43.691108+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15870,9 +15870,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\nComments URL: https://news.ycombinator.com/item?id=51063954\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T17:35:31+00:00"
+    },
+    {
+      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "link": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "summary": "Article URL: https://surgehq.ai/blog/amazon-ergo-coding-benchmarks\nComments URL: https://news.ycombinator.com/item?id=51063915\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T17:32:50+00:00"
+    },
+    {
+      "title": "Ask HN: How are you hoping build a business in the AI era?",
+      "link": "https://news.ycombinator.com/item?id=51063812",
+      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...What is the solution for the solo hacker out there?\n\nComments URL: https://news.ycombinator.com/item?id=51063812\nPoints: 5\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T17:23:59+00:00"
+    },
     {
       "title": "Why doesn't the compiler do that?",
       "link": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
@@ -15880,6 +15908,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-26T17:00:32+00:00"
+    },
+    {
+      "title": "My blog does not have DNSSEC any more",
+      "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html\nComments URL: https://news.ycombinator.com/item?id=51063338\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T16:48:44+00:00"
     },
     {
       "title": "Ask HN: What is with the whole stop reading code posts?",
@@ -15909,6 +15945,14 @@
       "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
       "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
       "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/\nComments URL: https://news.ycombinator.com/item?id=51062162\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T15:33:02+00:00"
+    },
+    {
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/\nComments URL: https://news.ycombinator.com/item?id=51062162\nPoints: 275\n# Comments: 98",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-26T15:33:02+00:00"
@@ -15997,6 +16041,14 @@
       "title": "The Bitter Lesson of Biology",
       "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
       "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology\nComments URL: https://news.ycombinator.com/item?id=51061657\nPoints: 5\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T14:51:39+00:00"
+    },
+    {
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology\nComments URL: https://news.ycombinator.com/item?id=51061657\nPoints: 45\n# Comments: 56",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-26T14:51:39+00:00"
