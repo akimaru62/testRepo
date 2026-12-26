@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:17:43.691108+00:00",
+  "generated_at": "2026-12-26T18:32:51.110123+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15874,6 +15874,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16270,6 +16274,14 @@
       "published": "2026-12-26T11:00:00+00:00"
     },
     {
+      "title": "Logic Theorist",
+      "link": "https://en.wikipedia.org/wiki/Logic_Theorist",
+      "summary": "Article URL: https://en.wikipedia.org/wiki/Logic_Theorist\nComments URL: https://news.ycombinator.com/item?id=51059688\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T10:52:03+00:00"
+    },
+    {
       "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
       "link": "https://github.com/MaxGramser/homeassistant_espscreen",
       "summary": "Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!Would anyone recommend another solution?\n\nComments URL: https://news.ycombinator.com/item?id=51059526\nPoints: 3\n# Comments: 2",
@@ -16412,6 +16424,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-26T08:55:13+00:00"
+    },
+    {
+      "title": "Moonotype: A font that runs Lua",
+      "link": "https://moonotype.jross.dev/",
+      "summary": "Article URL: https://moonotype.jross.dev/\nComments URL: https://news.ycombinator.com/item?id=51058779\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T08:22:22+00:00"
     },
     {
       "title": "スタースポットが優勝　競馬ホープフルＳ",
