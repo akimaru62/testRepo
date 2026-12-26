@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:32:51.275830+00:00",
+  "generated_at": "2026-12-26T13:47:19.628130+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15790,6 +15790,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15800,6 +15804,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-26T13:17:25.311431+00:00"
+    },
+    {
+      "title": "Simpler, Faster, Alternative to Nix",
+      "link": "https://namios.dev/#",
+      "summary": "Article URL: https://namios.dev/#\nComments URL: https://news.ycombinator.com/item?id=51060641\nPoints: 20\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T13:08:10+00:00"
     },
     {
       "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
