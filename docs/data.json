@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:17:37.055186+00:00",
+  "generated_at": "2026-12-26T14:32:50.732175+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -15802,6 +15802,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -15830,12 +15834,68 @@
       "published": "2026-12-26T14:17:32.435131+00:00"
     },
     {
+      "title": "One Flipped Bit Sent Russian Missile into Finland",
+      "link": "https://100toolkit.com/blog/kh101-finland/",
+      "summary": "Article URL: https://100toolkit.com/blog/kh101-finland/\nComments URL: https://news.ycombinator.com/item?id=51061201\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T14:11:10+00:00"
+    },
+    {
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "link": "https://news.ycombinator.com/item?id=51061126",
+      "summary": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet?\n\nComments URL: https://news.ycombinator.com/item?id=51061126\nPoints: 6\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T14:04:54+00:00"
+    },
+    {
+      "title": "Global real house prices suffer longest losing streak since 2008",
+      "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+      "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-26T14:00:09+00:00"
+    },
+    {
+      "title": "How lab-made lightning is creating cleaner fertiliser",
+      "link": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels",
+      "summary": "Article URL: https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels\nComments URL: https://news.ycombinator.com/item?id=51060984\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T13:49:38+00:00"
+    },
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "https://www.bbc.com/news/articles/cqdrrd642v36o",
+      "summary": "Article URL: https://www.bbc.com/news/articles/cqdrrd642v36o\nComments URL: https://news.ycombinator.com/item?id=51060980\nPoints: 12\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T13:49:14+00:00"
+    },
+    {
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "summary": "Article URL: https://www.bbc.com/news/articles/c3rrr5gdreveo\nComments URL: https://news.ycombinator.com/item?id=51060978\nPoints: 15\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T13:48:56+00:00"
+    },
+    {
       "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
       "link": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
       "summary": "Article URL: https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305\nComments URL: https://news.ycombinator.com/item?id=51060935\nPoints: 8\n# Comments: 1",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-26T13:43:39+00:00"
+    },
+    {
+      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+      "link": "https://news.ycombinator.com/item?id=51060903",
+      "summary": "And how critical is it in reality?Are we already used to the fact that AI can make things up?Or there is still hope that it will be fixed?\n\nComments URL: https://news.ycombinator.com/item?id=51060903\nPoints: 23\n# Comments: 28",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-26T13:37:46+00:00"
     },
     {
       "title": "フィギュアスケートの全日本選手権女子で中井亜美（なかい・あみ）が初優勝した",
