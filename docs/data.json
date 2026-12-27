@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:32:44.595672+00:00",
+  "generated_at": "2026-12-27T15:47:24.662343+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16222,6 +16222,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16288,6 +16292,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-27T15:01:07+00:00"
+    },
+    {
+      "title": "Rust's LLM policy doesn't work",
+      "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "summary": "Article URL: https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/\nComments URL: https://news.ycombinator.com/item?id=51074176\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T14:29:52+00:00"
     },
     {
       "title": "三井住友フィナンシャルグループは、インドの大手銀行を総額１兆円超で買収する方針を固めた",
