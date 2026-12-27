@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:47:18.620355+00:00",
+  "generated_at": "2026-12-27T15:04:16.456566+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16206,6 +16206,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16264,6 +16268,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-27T13:47:21.469832+00:00"
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "link": "https://tinyapps.org/",
+      "summary": "Article URL: https://tinyapps.org/\nComments URL: https://news.ycombinator.com/item?id=51073734\nPoints: 7\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T13:45:12+00:00"
     },
     {
       "title": "三井住友FG 印大手銀の買収検討",
