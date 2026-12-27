@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:06:09.384606+00:00",
+  "generated_at": "2026-12-27T03:19:52.462343+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16010,9 +16010,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "【経済倶楽部･講演録動画】元日本銀行理事の早川英男氏｢2027年の経済展望-『金利ある世界』の行方-｣ | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967694?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "元日本銀行理事の早川英男氏が、2027年の経済展望と「金利のある世界」の行方をテーマに講演しました。日本のデフレからインフレへの転換、世界経済の動向、日銀の金融政策を分析。金利上昇が企業や家計に与え…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-27T03:10:00+00:00"
+    },
     {
       "title": "｢欲しがりません勝つまでは｣作者は東京･麻布の国民学校5年生の少女だった…軍国主義を煽った新聞キャンペーンの全容 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967052?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -16030,12 +16042,28 @@
       "published": "2026-12-27T03:00:00+00:00"
     },
     {
+      "title": "Ask HN: How Would AI Smell?",
+      "link": "https://news.ycombinator.com/item?id=51069669",
+      "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology?\n\nComments URL: https://news.ycombinator.com/item?id=51069669\nPoints: 5\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T02:48:26+00:00"
+    },
+    {
       "title": "Nvidia GPUs and foundation models are obsolete",
       "link": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
       "summary": "Article URL: https://momandpop.network/posts/nvidia-is-obsolete-local-ai/\nComments URL: https://news.ycombinator.com/item?id=51069581\nPoints: 13\n# Comments: 6",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-27T02:36:47+00:00"
+    },
+    {
+      "title": "Show HN: An ESP32 Car Gauge",
+      "link": "https://github.com/zhengnanli/round-gauge",
+      "summary": "Article URL: https://github.com/zhengnanli/round-gauge\nComments URL: https://news.ycombinator.com/item?id=51069573\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T02:35:48+00:00"
     },
     {
       "title": "高市首相は本当に冷遇されたといえるのか？　アメリカの元儀典長が読み解くトランプ流G20サミットの舞台裏 | 政治・経済・投資 | 東洋経済オンライン",
