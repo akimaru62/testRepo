@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:47:06.777562+00:00",
+  "generated_at": "2026-12-27T08:05:58.449371+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16090,9 +16090,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+      "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+      "summary": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-27T07:49:28+00:00"
+    },
     {
       "title": "国内観光客の京都離れ 変化の兆し",
       "link": "https://news.yahoo.co.jp/pickup/6607793?source=rss",
@@ -16297,6 +16309,14 @@
       "title": "OSAI Defense: AI You Control, Not AI That Controls You",
       "link": "https://osaidefense.org/",
       "summary": "Article URL: https://osaidefense.org/\nComments URL: https://news.ycombinator.com/item?id=51070257\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T04:16:32+00:00"
+    },
+    {
+      "title": "OSAI Defense",
+      "link": "https://osaidefense.org/",
+      "summary": "Article URL: https://osaidefense.org/\nComments URL: https://news.ycombinator.com/item?id=51070257\nPoints: 108\n# Comments: 21",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-27T04:16:32+00:00"
