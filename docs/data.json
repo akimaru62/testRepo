@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:03:52.644144+00:00",
+  "generated_at": "2026-12-27T19:17:21.292546+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16278,9 +16278,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm\nComments URL: https://news.ycombinator.com/item?id=51076855\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T18:46:34+00:00"
+    },
     {
       "title": "Tell HN: Dot refuses to run sudo, lies about reason",
       "link": "https://news.ycombinator.com/item?id=51076681",
