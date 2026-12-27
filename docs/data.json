@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:32:47.488186+00:00",
+  "generated_at": "2026-12-27T11:47:10.583877+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16154,6 +16154,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16364,6 +16368,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-27T08:19:08.955738+00:00"
+    },
+    {
+      "title": "OSMates, Parallels Alternative for macOS",
+      "link": "https://osmates.com/",
+      "summary": "Article URL: https://osmates.com/\nComments URL: https://news.ycombinator.com/item?id=51071534\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T07:54:18+00:00"
     },
     {
       "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
