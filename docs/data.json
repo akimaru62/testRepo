@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:17:45.981280+00:00",
+  "generated_at": "2026-12-27T18:32:51.101546+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16266,9 +16266,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "US builds up military presence near Cuba as speculation of a strike mounts",
+      "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+      "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-27T18:13:58+00:00"
+    },
     {
       "title": "Kremlin’s war against Ukraine spills across borders",
       "link": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
@@ -16284,6 +16296,22 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-27T17:00:00+00:00"
+    },
+    {
+      "title": "AI debt insurance cost surges to record level",
+      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+      "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-27T17:00:00+00:00"
+    },
+    {
+      "title": "Windows 3.1 source code leaked",
+      "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "summary": "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/\nComments URL: https://news.ycombinator.com/item?id=51075782\nPoints: 14\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T16:58:30+00:00"
     },
     {
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
