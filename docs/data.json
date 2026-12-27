@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:33:09.606174+00:00",
+  "generated_at": "2026-12-27T09:47:31.169102+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16122,6 +16122,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16164,6 +16168,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-27T09:04:37.292579+00:00"
+    },
+    {
+      "title": "Ask HN: Writing a Book",
+      "link": "https://news.ycombinator.com/item?id=51071910",
+      "summary": "I'm writing a sci-fi/fantasy book series, I'm 117 pages in. Where would one post it to get feedback?\n\nComments URL: https://news.ycombinator.com/item?id=51071910\nPoints: 5\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T09:00:01+00:00"
     },
     {
       "title": "Ｇ大阪が決勝進出　鹿島は横浜Ｃと対戦―天皇杯サッカー",
