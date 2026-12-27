@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:32:51.101546+00:00",
+  "generated_at": "2026-12-27T18:47:20.793199+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16270,11 +16270,31 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
     {
+      "title": "Tell HN: Dot refuses to run sudo, lies about reason",
+      "link": "https://news.ycombinator.com/item?id=51076681",
+      "summary": "Has anyone else run into this issue?Dot suddenly(?) refuses to run sudo on a machine with chatgpt desktop (codex) and Dot on it, but will run sudo on other machines.It first claims this is just a technical limitation with systemd nonewprivileges, but then when I show Dot how to get around this limit, it says it wont circumvent it.Mighty annoying to be served Claude when I'm trying to use OpenAI models.\n\nComments URL: https://news.ycombinator.com/item?id=51076681\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T18:26:01+00:00"
+    },
+    {
       "title": "US builds up military presence near Cuba as speculation of a strike mounts",
+      "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+      "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-27T18:13:58+00:00"
+    },
+    {
+      "title": "US builds up military presence near Cuba as speculation of strike mounts",
       "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
       "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
       "source": "Financial Times",
@@ -16658,6 +16678,14 @@
       "published": "2026-12-27T11:10:56+00:00"
     },
     {
+      "title": "New Collision Attacks on SHA-512",
+      "link": "https://eprint.iacr.org/2026/3595",
+      "summary": "Article URL: https://eprint.iacr.org/2026/3595\nComments URL: https://news.ycombinator.com/item?id=51072633\nPoints: 407\n# Comments: 133",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T11:10:56+00:00"
+    },
+    {
       "title": "2027年は「未年」 睡眠グッズ続々",
       "link": "https://news.yahoo.co.jp/pickup/6607821?source=rss",
       "summary": "",
@@ -16669,6 +16697,14 @@
       "title": "He was one of the World's most wanted men. So he bought a west African country",
       "link": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
       "summary": "Article URL: https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone\nComments URL: https://news.ycombinator.com/item?id=51072509\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T10:48:46+00:00"
+    },
+    {
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "summary": "https://www.economist.com/interactive/1843/2026/09/18/cocain...\n\nComments URL: https://news.ycombinator.com/item?id=51072509\nPoints: 188\n# Comments: 88",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-27T10:48:46+00:00"
