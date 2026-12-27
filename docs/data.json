@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:04:34.369567+00:00",
+  "generated_at": "2026-12-27T07:17:35.423532+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16078,9 +16078,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "サウジでフーシ派ミサイル迎撃、２人死亡　イエメンでは避難所に無人機",
+      "link": "https://www.jiji.com/jc/article?k=2026122700074&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-27T07:17:31.261568+00:00"
+    },
+    {
+      "title": "倉敷、持ち味発揮　高校ラグビー",
+      "link": "https://www.jiji.com/jc/article?k=2026122700159&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-27T07:17:31.261522+00:00"
+    },
     {
       "title": "大予測2027　自由な未来か､新たな支配か…イーロン･マスクが大胆に予測する｢お金も仕事も不要となる未来｣ | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968343?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -16200,6 +16220,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-27T05:00:00+00:00"
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html\nComments URL: https://news.ycombinator.com/item?id=51070459\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T04:46:00+00:00"
     },
     {
       "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
