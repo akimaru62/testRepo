@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:47:31.169102+00:00",
+  "generated_at": "2026-12-27T10:04:12.991676+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16126,6 +16126,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16152,6 +16156,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-27T09:17:08.651945+00:00"
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275\nComments URL: https://news.ycombinator.com/item?id=51072023\nPoints: 15\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T09:16:39+00:00"
     },
     {
       "title": "Ｇ大阪と鹿島が決勝進出　柏、Ｊ２横浜Ｃは敗退―天皇杯サッカー",
