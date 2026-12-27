@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:18:56.692037+00:00",
+  "generated_at": "2026-12-27T04:33:02.788260+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16030,6 +16030,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16141,6 +16145,14 @@
       "title": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
       "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
       "summary": "Article URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer\nComments URL: https://news.ycombinator.com/item?id=51069516\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T02:28:47+00:00"
+    },
+    {
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "summary": "Article URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer\nComments URL: https://news.ycombinator.com/item?id=51069516\nPoints: 25\n# Comments: 4",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-27T02:28:47+00:00"
