@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:32:49.883942+00:00",
+  "generated_at": "2026-12-28T13:47:18.753985+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16590,6 +16590,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16616,6 +16620,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-28T17:00:00+00:00"
+    },
+    {
+      "title": "What student loan borrowers should be watching in 2027",
+      "link": "https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c?mod=mw_rss_topstories",
+      "summary": "Borrowers and students using loans for their studies saw major changes in 2026 and they’ll keep feeling the impacts next year, experts say.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-28T13:30:00+00:00"
     },
     {
       "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
@@ -16648,6 +16660,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-28T13:19:26.411206+00:00"
+    },
+    {
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "summary": "Article URL: https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/\nComments URL: https://news.ycombinator.com/item?id=51086990\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T13:07:00+00:00"
     },
     {
       "title": "FastAPI now supports MCP (powered by FastMCP)",
