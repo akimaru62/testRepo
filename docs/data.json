@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:19:17.383570+00:00",
+  "generated_at": "2026-12-28T14:32:53.642431+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16606,6 +16606,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16634,6 +16638,14 @@
       "published": "2026-12-28T17:00:00+00:00"
     },
     {
+      "title": "U.S. Natural Gas Futures Fall on Warmer Weather Forecasts",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main",
+      "summary": "U.S. natural gas futures were sharply lower after short-term and longer-range weather forecasts turned warmer over the holiday weekend, reducing heating demand expectations.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T14:28:00+00:00"
+    },
+    {
       "title": "中国、米攻撃に「強烈な非難」　キューバの主権支持",
       "link": "https://www.jiji.com/jc/article?k=2026122800926&g=int&m=rss",
       "summary": "",
@@ -16648,6 +16660,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-28T14:19:12.156719+00:00"
+    },
+    {
+      "title": "Oil Futures Edge Up as U.S. Strike on Cuba Adds Some Risk",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
+      "summary": "Oil futures started the week slightly higher with the U.S. strike on a Cuban military base in Havana adding another geopolitical focal point to watch.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T14:19:00+00:00"
     },
     {
       "title": "U.S. Treasury Yields Higher as Investors Seek Safer Assets",
@@ -16696,6 +16716,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-28T13:48:41+00:00"
+    },
+    {
+      "title": "US attacks Havana naval base in escalation of pressure campaign",
+      "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
+      "summary": "Cuba denounces ‘limited but completely unjustified attack’",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T13:47:50+00:00"
     },
     {
       "title": "OpenSSH 10.7 Released",
@@ -16776,6 +16804,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T12:39:41+00:00"
+    },
+    {
+      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211\nComments URL: https://news.ycombinator.com/item?id=51086611\nPoints: 54\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T12:36:17+00:00"
     },
     {
       "title": "個人情報６万件超漏えい　政府システムへの不正アクセス―デジタル庁",
