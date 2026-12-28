@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:32:54.753372+00:00",
+  "generated_at": "2026-12-28T11:47:16.747108+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16558,6 +16558,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16584,6 +16588,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-28T17:00:00+00:00"
+    },
+    {
+      "title": "Profiting From Wild Swings in Asian Markets",
+      "link": "https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109?mod=rss_markets_main",
+      "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T11:31:00+00:00"
     },
     {
       "title": "年明け、日本海側中心に大雪恐れ　強い冬型の影響で―気象庁",
@@ -16640,6 +16652,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-28T10:47:27.622408+00:00"
+    },
+    {
+      "title": "Exploring CPU Caches",
+      "link": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "summary": "Article URL: https://david.alvarezrosa.com/posts/exploring-cpu-caches/\nComments URL: https://news.ycombinator.com/item?id=51085152\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T10:30:31+00:00"
     },
     {
       "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
