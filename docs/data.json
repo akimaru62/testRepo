@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:33:24.515831+00:00",
+  "generated_at": "2026-12-28T10:47:32.918598+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16538,6 +16538,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16572,6 +16576,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-28T11:00:00+00:00"
+    },
+    {
+      "title": "麻生コンクリートを工事発注や物品購入から1年間排除　福岡市が決定",
+      "link": "https://www.asahi.com/articles/ASVDX346CVDXTIPE00KM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-28T10:47:27.622408+00:00"
     },
     {
       "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
@@ -16732,6 +16744,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-28T09:16:00+00:00"
+    },
+    {
+      "title": "The Fault Lines Under the AI Boom",
+      "link": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
+      "summary": "Article URL: https://www.innerkore.com/blog/ai-boom-fault-lines/\nComments URL: https://news.ycombinator.com/item?id=51084404\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T09:15:47+00:00"
     },
     {
       "title": "US Has Attacked Cuba",
