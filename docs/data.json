@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:17:41.101445+00:00",
+  "generated_at": "2026-12-28T20:33:03.119865+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16710,9 +16710,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Oil Settles Lower With Little Impact From U.S. Strikes on Cuba",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
+      "summary": "Oil futures settled lower as U.S. strikes overnight on a military facility in the Cuban capital are seen having little impact on the market beyond adding a source of geopolitical risk.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T20:24:00+00:00"
+    },
+    {
+      "title": "U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main",
+      "summary": "U.S. natural gas futures posted their sharpest single-day drop since February as the market reacted to weekend weather forecasts showing even warmer weather going into January.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T20:22:00+00:00"
+    },
     {
       "title": "ランクルファミリーの末っ子《可愛い見た目に反して本格派》トヨタ｢ランドクルーザー\"FJ\"｣が越えたクロカン四駆の壁 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968074?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -16770,9 +16790,25 @@
       "published": "2026-12-28T19:39:32+00:00"
     },
     {
+      "title": "What will enter the public domain in 2027?",
+      "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/\nComments URL: https://news.ycombinator.com/item?id=51092981\nPoints: 66\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T19:39:32+00:00"
+    },
+    {
       "title": "Blood, sweat, and beers: Mosquito biting preferences at a large music festival",
       "link": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
       "summary": "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875\nComments URL: https://news.ycombinator.com/item?id=51092939\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T19:36:56+00:00"
+    },
+    {
+      "title": "Mosquito biting preferences at a large music festival",
+      "link": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "summary": "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875\nComments URL: https://news.ycombinator.com/item?id=51092939\nPoints: 9\n# Comments: 3",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T19:36:56+00:00"
@@ -16797,6 +16833,14 @@
       "title": "I am still not convinced",
       "link": "https://news.ycombinator.com/item?id=51092820",
       "summary": "I still don't think AI code output is that great. I don't think that humans can reason about all the code LLMs output. And I don't think that not knowing your codebase in any strong capacity is a sustainable solution for any business.I think we are still at a point where a lot of businesses have a core of engineers that have been around before AI got better (I think the middle of this past year) who have the mental models to keep things going. I also think there are many angry and insecure men out there who seem really get off on thinking AI will take away software engineering jobs.I still think the process matters, and this thinking we have now is the result of a decades long VC marketing campaign that made us believe the next Facebook is simply an idea away. Queue the oft linked \"No Silver Bullet\" essay.My prediction is that development will go back to a cursor-esque balance where people can reason about things but have easy IDE access to spot bugs, typos, and ideate. But I think the firms, if any, that have kept a balance approach will win out.I think that some things will go back to on-prem. I think if it comes out that these AI labs are training on private IP people will protect it. I think the smaller models have gotten good enough.I think that AI mental load will be a real thing, where catching a whiff of an AI generated ouput or text will cause the reader to turn away immediately.I have always felt that if AI were actually that great, the people who would be most afraid would be big tech. Microsoft, Amazon, Google, etc. They don't seem too worried.I also don't think I have used anything new that was made by AI? I use the LLM's themselves all the time - but I really cannot think of anything new I use that was made by AI.Some positives: I think Replit and Loveable make sense though. Other than wordpress and substack there was no real solution to get a blog up quickly or any site. Even just a landing page. I think that integrations are no longer a thorn in everyone's side. I think parsing through endless documentation on sites that didnt implement even intermediate search functionality was a huge chore. I am glad to not have to do that as much, or at least be way more easily pointed to the page I need to get to.Just my thoughts - I think tooling for more human driven development will be hot in the coming years.\n\nComments URL: https://news.ycombinator.com/item?id=51092820\nPoints: 40\n# Comments: 10",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T19:28:44+00:00"
+    },
+    {
+      "title": "Tell HN: I am still not convinced",
+      "link": "https://news.ycombinator.com/item?id=51092820",
+      "summary": "I still don't think AI code output is that great. I don't think that humans can reason about all the code LLMs output. And I don't think that not knowing your codebase in any strong capacity is a sustainable solution for any business.I think we are still at a point where a lot of businesses have a core of engineers that have been around before AI got better (I think the middle of this past year) who have the mental models to keep things going. I also think there are many angry and insecure men out there who seem really get off on thinking AI will take away software engineering jobs.I still think the process matters, and this thinking we have now is the result of a decades long VC marketing campaign that made us believe the next Facebook is simply an idea away. Queue the oft linked \"No Silver Bullet\" essay.My prediction is that development will go back to a cursor-esque balance where people can reason about things but have easy IDE access to spot bugs, typos, and ideate. But I think the firms, if any, that have kept a balance approach will win out.I think that some things will go back to on-prem. I think if it comes out that these AI labs are training on private IP people will protect it. I think the smaller models have gotten good enough.I think that AI mental load will be a real thing, where catching a whiff of an AI generated ouput or text will cause the reader to turn away immediately.I have always felt that if AI were actually that great, the people who would be most afraid would be big tech. Microsoft, Amazon, Google, etc. They don't seem too worried.I also don't think I have used anything new that was made by AI? I use the LLM's themselves all the time - but I really cannot think of anything new I use that was made by AI.Some positives: I think Replit and Loveable make sense though. Other than wordpress and substack there was no real solution to get a blog up quickly or any site. Even just a landing page. I think that integrations are no longer a thorn in everyone's side. I think parsing through endless documentation on sites that didnt implement even intermediate search functionality was a huge chore. I am glad to not have to do that as much, or at least be way more easily pointed to the page I need to get to.Just my thoughts - I think tooling for more human driven development will be hot in the coming years.\n\nComments URL: https://news.ycombinator.com/item?id=51092820\nPoints: 140\n# Comments: 104",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T19:28:44+00:00"
@@ -17235,6 +17279,14 @@
     },
     {
       "title": "Trump claims Cuba had ‘unbelievably sophisticated’ weapons",
+      "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
+      "summary": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T15:07:20+00:00"
+    },
+    {
+      "title": "Democrats move to block further strikes as international condemnation grows",
       "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
       "summary": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
       "source": "Financial Times",
