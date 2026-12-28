@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:33:02.130946+00:00",
+  "generated_at": "2026-12-28T17:47:05.452123+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16662,6 +16662,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16672,6 +16676,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-28T17:31:00+00:00"
+    },
+    {
+      "title": "LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts",
+      "link": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1",
+      "summary": "Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T17:30:29+00:00"
     },
     {
       "title": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
@@ -16744,6 +16756,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T16:52:49+00:00"
+    },
+    {
+      "title": "Geoffrey Hinton wants open weights banned",
+      "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "summary": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban\nComments URL: https://news.ycombinator.com/item?id=51090253\nPoints: 16\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T16:47:41+00:00"
     },
     {
       "title": "U.S. Stocks Fall After U.S. Strike on Cuba",
