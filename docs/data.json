@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:17:36.493875+00:00",
+  "generated_at": "2026-12-28T10:33:24.515831+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16530,6 +16530,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f84dfc8a3c0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16566,6 +16574,38 @@
       "published": "2026-12-28T11:00:00+00:00"
     },
     {
+      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "summary": "“He has given them until March 2027 to move out.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-28T10:30:00+00:00"
+    },
+    {
+      "title": "The Investing Calls I Got Right—and Wrong—and What It Means for the Year Ahead",
+      "link": "https://www.wsj.com/finance/stocks/the-investing-calls-i-got-rightand-wrongand-what-it-means-for-the-year-ahead-bbb0361f?mod=rss_markets_main",
+      "summary": "Three big investment calls mattered in 2026: Recognize the AI bubble, recognize the gold bubble and buy the dollar.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T10:30:00+00:00"
+    },
+    {
+      "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
+      "link": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_markets_main",
+      "summary": "The use of old-school, analog chips is growing fast in cars, medical devices and smartphones.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T10:30:00+00:00"
+    },
+    {
+      "title": "Munis Are Now Offering Stock-Like Returns—at a Fraction of the Risk",
+      "link": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88?mod=rss_markets_main",
+      "summary": "Yields are the highest in nearly 20 years, offering returns rivaling the stock market.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T10:30:00+00:00"
+    },
+    {
       "title": "米大統領は、キューバへの追加攻撃は想定していないと米紙に語った",
       "link": "https://www.jiji.com/jc/article?k=2026122800785&g=flash&m=rss",
       "summary": "",
@@ -16595,6 +16635,22 @@
       "summary": "",
       "source": "金融庁",
       "category": "公的機関",
+      "published": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "title": "【現物のみで300万円→26億円】コシダカHD（2157）が株価50倍／市場から撤退しない／AI株は買わない／多数決に乗ると負ける？／2倍株を7回当てれば億り人／勝つより「負けない」投資術（後編） | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968709?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "【前編はこちら】https://youtu.be/DQYsUX6MdVs元高校球児でフリーアナウンサーの上重聡がお送りする資産運用をテーマにした動画シリーズ。いつか「億り人」になれる日を目指して、資…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "title": "元手300万から株式投資で資産26億円 小型株特化/現物のみのバリュー投資の極意 兼業投資家・reformer21さん（前編）【上重聡の熱闘！投資園】 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968708?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "【出演者】◆reformer21甲信越地方在住の個人投資家。経理関連の仕事を続けながら、株式資産26億円を運用。18歳から投資を始め、元手は累計300万円程度。信用取引は使わず、現物投資のみ◆上…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
       "published": "2026-12-28T10:00:00+00:00"
     },
     {
