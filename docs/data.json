@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:34:33.291230+00:00",
+  "generated_at": "2026-12-28T01:47:30.170458+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16386,9 +16386,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "HSBC cracks down on property loans in Hong Kong",
+      "link": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
+      "summary": "Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T01:31:51+00:00"
+    },
     {
       "title": "がんを生き延びて気づいた｢残された時間｣の尊さ…寸暇を惜しんで仕事もランニングも全力で生きる元WIRED編集者の流儀 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967772?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -16532,6 +16544,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T00:56:44+00:00"
+    },
+    {
+      "title": "I want my MTV Rewind",
+      "link": "https://wantmymtv.org/",
+      "summary": "Article URL: https://wantmymtv.org/\nComments URL: https://news.ycombinator.com/item?id=51080029\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T00:54:50+00:00"
     },
     {
       "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
