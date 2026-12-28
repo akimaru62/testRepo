@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:33:24.520345+00:00",
+  "generated_at": "2026-12-28T05:47:38.744045+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16450,6 +16450,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16510,6 +16514,14 @@
       "published": "2026-12-28T05:00:12+00:00"
     },
     {
+      "title": "Amazon AI health assistant duped into helping list own bugs and errors",
+      "link": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
+      "summary": "Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T05:00:12+00:00"
+    },
+    {
       "title": "China puts brakes on infrastructure spending splurge",
       "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
       "summary": "Slowdown in public investment leaves the world’s second-largest economy dependent on exports for growth",
@@ -16540,6 +16552,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-28T05:00:00+00:00"
+    },
+    {
+      "title": "FM Radio Cartridge for Game Boy",
+      "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "summary": "Article URL: https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html\nComments URL: https://news.ycombinator.com/item?id=51081936\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T04:39:26+00:00"
     },
     {
       "title": "関文科相、辞任決意は「昨日」　改革に心残りも",
