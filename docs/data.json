@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:33:26.533047+00:00",
+  "generated_at": "2026-12-28T18:47:35.048739+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16678,6 +16678,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16704,6 +16708,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-28T18:13:00+00:00"
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/\nComments URL: https://news.ycombinator.com/item?id=51091536\nPoints: 12\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T18:06:20+00:00"
     },
     {
       "title": "Stronger Dollar Pressures Commodities and Crypto",
@@ -16794,9 +16806,25 @@
       "published": "2026-12-28T17:04:00+00:00"
     },
     {
+      "title": "File descriptors with strings attached",
+      "link": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+      "summary": "Article URL: https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/\nComments URL: https://news.ycombinator.com/item?id=51090522\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T17:03:47+00:00"
+    },
+    {
       "title": "Major Breach of Ansible's Official Registry",
       "link": "https://lava.security/blog/ansible-galaxy-compromise",
       "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise\nComments URL: https://news.ycombinator.com/item?id=51090466\nPoints: 12\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T17:00:54+00:00"
+    },
+    {
+      "title": "Major breach of Ansible's official registry",
+      "link": "https://lava.security/blog/ansible-galaxy-compromise",
+      "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise\nComments URL: https://news.ycombinator.com/item?id=51090466\nPoints: 86\n# Comments: 19",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T17:00:54+00:00"
@@ -17698,6 +17726,14 @@
       "published": "2026-12-28T08:31:20+00:00"
     },
     {
+      "title": "Playing chess with Astra and Fable",
+      "link": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "summary": "Article URL: https://alexandershov.github.io/playing-chess-with-astra-and-fable/\nComments URL: https://news.ycombinator.com/item?id=51083908\nPoints: 123\n# Comments: 69",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T08:31:20+00:00"
+    },
+    {
       "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
       "link": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
       "summary": "Former prime minister vows to try again next month despite facing death sentence",
@@ -17829,6 +17865,14 @@
       "title": "US Launches Strike on Cuba",
       "link": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
       "summary": "Article URL: https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk\nComments URL: https://news.ycombinator.com/item?id=51083354\nPoints: 31\n# Comments: 17",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T07:39:31+00:00"
+    },
+    {
+      "title": "US launches airstrikes on Cuba",
+      "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "summary": "https://www.reuters.com/live/live-trump-says-us-has-launched...https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike...https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr...\n\nComments URL: https://news.ycombinator.com/item?id=51083354\nPoints: 440\n# Comments: 1386",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T07:39:31+00:00"
