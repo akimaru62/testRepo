@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:06:45.990475+00:00",
+  "generated_at": "2026-12-28T12:23:35.437193+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16566,6 +16566,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16592,6 +16596,38 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-28T17:00:00+00:00"
+    },
+    {
+      "title": "個人情報６万件超漏えい　政府システムへの不正アクセス―デジタル庁",
+      "link": "https://www.jiji.com/jc/article?k=2026122800903&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-28T12:23:31.452887+00:00"
+    },
+    {
+      "title": "情報収集、邦人保護に全力　キューバ攻撃、論評避ける―高市首相",
+      "link": "https://www.jiji.com/jc/article?k=2026122800782&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-28T12:23:31.452851+00:00"
+    },
+    {
+      "title": "Dollar Strengthens After U.S. Announces Attack on Cuba",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
+      "summary": "The dollar rose against other developed-market currencies due to safe-haven demand after President Trump said that the U.S. attacked a Cuban naval shipyard in Havana.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T12:17:00+00:00"
+    },
+    {
+      "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
+      "link": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
+      "summary": "Who will get chips now that U.S. restrictions look like they’re here to stay. Also, U.S. strikes on Cuba come as Wall Street kicks off its final trading week of 2026.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-28T12:16:00+00:00"
     },
     {
       "title": "Google just pulled off a surprising AI comeback. Here’s how.",
@@ -16640,6 +16676,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T11:09:37+00:00"
+    },
+    {
+      "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+      "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "summary": "Article URL: https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html\nComments URL: https://news.ycombinator.com/item?id=51085553\nPoints: 12\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T11:07:42+00:00"
     },
     {
       "title": "Trump’s Military Attack on Cuba",
