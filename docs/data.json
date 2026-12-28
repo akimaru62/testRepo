@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:35:27.560131+00:00",
+  "generated_at": "2026-12-28T08:47:25.711911+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16502,6 +16502,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16544,6 +16548,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
+      "link": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+      "summary": "Former prime minister vows to try again next month despite facing death sentence",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T08:27:54+00:00"
     },
     {
       "title": "現職が再選出馬を表明　北九州市長選",
@@ -17581,6 +17593,14 @@
       "title": "Trump won’t sign China export controls bill but says it will become law",
       "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
       "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-27T23:35:47+00:00"
+    },
+    {
+      "title": "Trump will not sign China export controls bill but says it will become law",
+      "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+      "summary": "President reverses pledge to sign legislation, saying it is ‘bad and dangerous’ for the US",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-27T23:35:47+00:00"
