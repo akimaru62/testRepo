@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:32:58.525409+00:00",
+  "generated_at": "2026-12-28T16:48:13.304037+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16642,6 +16642,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www.mof.go.jp/news.rss",
+      "error": "HTTPSConnectionPool(host='www.mof.go.jp', port=443): Read timed out."
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16668,6 +16676,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-28T17:00:00+00:00"
+    },
+    {
+      "title": "U.S. Stocks Fall After U.S. Strike on Cuba",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+      "summary": "U.S. stocks fell after the U.S. launched a strike against Cuba to eliminate its drone and missile program.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T16:42:00+00:00"
     },
     {
       "title": "キューバ、米との外交関係断絶を発表",
