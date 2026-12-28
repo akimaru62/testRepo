@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:17:32.034115+00:00",
+  "generated_at": "2026-12-28T15:32:57.686105+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16622,6 +16622,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16674,12 +16678,36 @@
       "published": "2026-12-28T15:15:00+00:00"
     },
     {
+      "title": "Why you can't get into big marathons anymore",
+      "link": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/",
+      "summary": "Article URL: https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/\nComments URL: https://news.ycombinator.com/item?id=51088841\nPoints: 4\n# Comments: 10",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T15:13:28+00:00"
+    },
+    {
+      "title": "Trump claims Cuba had ‘unbelievably sophisticated’ weapons",
+      "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
+      "summary": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T15:07:20+00:00"
+    },
+    {
       "title": "たかた創業者 息子に経営託した訳",
       "link": "https://news.yahoo.co.jp/pickup/6607990?source=rss",
       "summary": "",
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-28T15:05:33+00:00"
+    },
+    {
+      "title": "How Trump’s pressure campaign against Cuba escalated",
+      "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
+      "summary": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T15:03:34+00:00"
     },
     {
       "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
