@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:47:35.561396+00:00",
+  "generated_at": "2026-12-28T15:04:48.706759+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16614,6 +16614,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16642,6 +16646,30 @@
       "published": "2026-12-28T17:00:00+00:00"
     },
     {
+      "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+      "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+      "summary": "Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-28T15:01:00+00:00"
+    },
+    {
+      "title": "Gold, Silver Prices Fall in Post-Holiday Trading",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main",
+      "summary": "Precious metals futures were lower as the U.S. dollar firmed and the market maintained expectations of more Fed interest rate increases.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T15:01:00+00:00"
+    },
+    {
+      "title": "Here are the painful amounts you need to save in 2027 if you really want to be wealthy — 15% won’t cut it",
+      "link": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
+      "summary": "The path starts with saving so much that it “hurts,” says one financial guru who retired at 34.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-28T15:00:00+00:00"
+    },
+    {
       "title": "Stocks Slip, Dollar Strengthens After U.S. Strikes Cuba",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
       "summary": "All three major U.S. stock indexes opened lower after President Trump announced the strike on a military facility and naval shipyard in Havana.",
@@ -16656,6 +16684,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-28T14:32:00+00:00"
+    },
+    {
+      "title": "Ask HN: What's your optimistic take on Software Engineering going forward?",
+      "link": "https://news.ycombinator.com/item?id=51088098",
+      "summary": "There's no shortage of doomerismm about software engineering as a profession and given recent advances in AI, it's easy to imagine the most negative scenario of the job being automated away. However there's also probably a more optimistic probable scenario too. What might that look like?\n\nComments URL: https://news.ycombinator.com/item?id=51088098\nPoints: 8\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T14:30:45+00:00"
     },
     {
       "title": "U.S. Natural Gas Futures Fall on Warmer Weather Forecasts",
@@ -16752,6 +16788,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T13:41:43+00:00"
+    },
+    {
+      "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+      "link": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+      "summary": "Article URL: https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g\nComments URL: https://news.ycombinator.com/item?id=51087392\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T13:38:58+00:00"
     },
     {
       "title": "What student loan borrowers should be watching in 2027",
