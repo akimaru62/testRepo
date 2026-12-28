@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:19:01.345968+00:00",
+  "generated_at": "2026-12-28T16:32:58.525409+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16638,6 +16638,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16704,6 +16708,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-28T16:18:55.654736+00:00"
+    },
+    {
+      "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main",
+      "summary": "Oil prices moved lower, giving up early gains that followed news of a U.S. strike on a Cuban military base that analysts expect could add some geopolitical risk premium to the market.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T16:18:00+00:00"
     },
     {
       "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
