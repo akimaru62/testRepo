@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:47:32.918598+00:00",
+  "generated_at": "2026-12-28T11:05:00.810345+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16542,6 +16542,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fd4973023c0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16570,12 +16578,28 @@
       "published": "2026-12-28T17:00:00+00:00"
     },
     {
+      "title": "Trump’s Military Attack on Cuba",
+      "link": "https://www.wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main",
+      "summary": "Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T11:01:00+00:00"
+    },
+    {
       "title": "その他,Japan Weeks 2026における講演資料を公表しました。",
       "link": "https://www.fsa.go.jp/common/conference/danwa/index_kouen.html",
       "summary": "",
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-28T11:00:00+00:00"
+    },
+    {
+      "title": "Japanese Yen Hits Five-Month Low Versus Dollar",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
+      "summary": "The Japanese yen fell to its lowest level since July against the dollar, mainly due to the dollar’s strength after the U.S. said it struck Cuba.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T10:53:00+00:00"
     },
     {
       "title": "麻生コンクリートを工事発注や物品購入から1年間排除　福岡市が決定",
