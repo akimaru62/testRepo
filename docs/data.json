@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:14:52.870942+00:00",
+  "generated_at": "2026-12-28T07:25:54.464683+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16470,9 +16470,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fd9c6eee3c0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Trump says US has launched ‘precision strike’ on Cuba",
+      "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e",
+      "summary": "Attack targeted drone and missile programme following days of military build-up",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T07:17:41+00:00"
+    },
     {
       "title": "豊昇龍「新鮮な気持ちに」　大相撲初場所",
       "link": "https://www.jiji.com/jc/article?k=2026122800559&g=spo&m=rss",
