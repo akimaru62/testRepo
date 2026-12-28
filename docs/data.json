@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:21:54.038708+00:00",
+  "generated_at": "2026-12-28T09:34:15.087711+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16514,6 +16514,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16556,6 +16560,22 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "title": "円安、一時162円台後半に　米追加利上げ観測とキューバ攻撃で",
+      "link": "https://www.asahi.com/articles/ASVDX2DFRVDXULFA017M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-28T09:34:10.052745+00:00"
+    },
+    {
+      "title": "Stock Futures Fall After Trump Says U.S. Struck Cuba",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+      "summary": "U.S. stock futures fell after Trump said the U.S. launched a strike against Cuba to eliminate its drone and missile program.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T09:29:00+00:00"
     },
     {
       "title": "立民、渡辺氏ら２人復党　小川淳也氏は中道改革に",
