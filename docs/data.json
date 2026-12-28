@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:05:54.202666+00:00",
+  "generated_at": "2026-12-28T05:19:21.039236+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16442,9 +16442,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "法務省は死刑を執行した",
+      "link": "https://www.jiji.com/jc/article?k=2026122800206&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-28T05:19:17.002750+00:00"
+    },
+    {
+      "title": "宮城２遺体事件、女子高生の遺棄罪などで男起訴　死亡の経緯、捜査続く",
+      "link": "https://www.jiji.com/jc/article?k=2026122800448&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-28T05:19:17.002717+00:00"
+    },
+    {
+      "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
+      "link": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main",
+      "summary": "Asian equities fell Monday morning amid renewed concerns over U.S. restrictions on chip exports to China.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T05:12:00+00:00"
+    },
     {
       "title": "The silent epidemic unleashed by heat",
       "link": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
@@ -16617,6 +16645,14 @@
       "title": "Writing Leads to Thinking (and Not the Other Way Around)",
       "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
       "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/\nComments URL: https://news.ycombinator.com/item?id=51081074\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T02:59:06+00:00"
+    },
+    {
+      "title": "Writing Leads to Thinking",
+      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/\nComments URL: https://news.ycombinator.com/item?id=51081074\nPoints: 78\n# Comments: 10",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T02:59:06+00:00"
@@ -23780,6 +23816,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-24T15:04:00+00:00"
+    },
+    {
+      "title": "‘If You’re Reading This, I Must Be Dead.’ What People Put in Their ‘Death Boxes’",
+      "link": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2?mod=rss_markets_main",
+      "summary": "Jokes, games and drive-by property visits lighten up the task of preparing heirs for estate administration.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-24T14:58:00+00:00"
     },
     {
       "title": "小泉防衛相は２５日に特別防衛監察の初期報告を受ける",
