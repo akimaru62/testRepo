@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:47:27.364111+00:00",
+  "generated_at": "2026-12-28T10:04:50.814325+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16522,6 +16522,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16558,12 +16562,44 @@
       "published": "2026-12-28T11:00:00+00:00"
     },
     {
+      "title": "Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home",
+      "link": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
+      "summary": "“Property Brothers” star Jonathan Scott has opened the doors of the Los Angeles home he shares with fiancé, Zooey Deschanel, to show off the couple’s lavish Christmas decorations.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-28T10:02:00+00:00"
+    },
+    {
       "title": "外国監査法人等の廃業等の届出について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/sonota/20261228/20261228.html",
       "summary": "",
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "title": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
+      "link": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories",
+      "summary": "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this month.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-28T09:58:00+00:00"
+    },
+    {
+      "title": "Dollar Rises After U.S. Says it Struck Cuba",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
+      "summary": "The U.S. dollar rose after Trump said a U.S. strike against Cuba had destroyed a military facility and naval shipyard in the Port of Havana.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T09:56:00+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stock Futures Drop After U.S. Strikes Cuba",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main",
+      "summary": "Trump's decision not to veto chip bill weighs on semiconductor stocks",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T09:45:58+00:00"
     },
     {
       "title": "Hotel Stocks Mostly Up After Cuba Strikes",
@@ -16620,6 +16656,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-28T09:16:00+00:00"
+    },
+    {
+      "title": "US Has Attacked Cuba",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "summary": "Article URL: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military\nComments URL: https://news.ycombinator.com/item?id=51084326\nPoints: 23\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T09:09:05+00:00"
     },
     {
       "title": "U.S. Cruise Stocks Fall in Early Extended Hours After Cuba Strike",
