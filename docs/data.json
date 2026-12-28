@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:47:51.065248+00:00",
+  "generated_at": "2026-12-28T22:05:02.512700+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16734,6 +16734,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16778,6 +16782,14 @@
       "published": "2026-12-28T21:30:00+00:00"
     },
     {
+      "title": "Federal law enforcement is trying to unmask anonymous online critics of ICE",
+      "link": "https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media",
+      "summary": "Article URL: https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media\nComments URL: https://news.ycombinator.com/item?id=51094527\nPoints: 21\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T21:22:32+00:00"
+    },
+    {
       "title": "首相動静（１２月２８日）",
       "link": "https://www.jiji.com/jc/article?k=2026122800148&g=pol&m=rss",
       "summary": "",
@@ -16800,6 +16812,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-28T21:14:00+00:00"
+    },
+    {
+      "title": "Caldera – Abstract Strategy Game",
+      "link": "https://github.com/TheImmortalPython/caldera-game",
+      "summary": "Article URL: https://github.com/TheImmortalPython/caldera-game\nComments URL: https://news.ycombinator.com/item?id=51094404\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T21:13:19+00:00"
     },
     {
       "title": "｢資本提携は話が飛躍しすぎ｣トヨタと日産\"エンジン提携\"の真相…焦ったホンダが再び鳴らす業界再編の号砲 | ビジネス | 東洋経済オンライン",
@@ -17208,6 +17228,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T18:39:27+00:00"
+    },
+    {
+      "title": "Trump to Appoint Puerto Rico Board Members as Utility Bankruptcy Lingers",
+      "link": "https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main",
+      "summary": "The president is expected to make appointments to the U.S. territory’s financial oversight board before Democrats take control of Congress.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T18:31:00+00:00"
     },
     {
       "title": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks",
@@ -17654,6 +17682,14 @@
       "link": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
       "summary": "The path starts with saving so much that it “hurts,” says one financial guru who retired at 34.",
       "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-28T15:00:00+00:00"
+    },
+    {
+      "title": "Trivest Partners Sells LineBridge Stake to Gryphon Investors as Part of $835 Million Deal",
+      "link": "https://www.wsj.com/pro/private-equity/trivest-partners-sells-linebridge-stake-to-gryphon-investors-as-part-of-835-million-deal-7418f8c0?mod=rss_markets_main",
+      "summary": "The lower midmarket private-equity firm is exiting its stake after about four years.",
+      "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-28T15:00:00+00:00"
     },
