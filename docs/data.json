@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:17:50.476496+00:00",
+  "generated_at": "2026-12-28T23:32:46.757772+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16758,6 +16758,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16794,6 +16798,14 @@
       "published": "2026-12-28T23:17:45.635079+00:00"
     },
     {
+      "title": "受験直前の子どもが｢学校を休みたい｣と言ったら…『ドラゴン桜』でも描かれた\"直前期の意外な正解\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968300?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "受験直前､子どもが｢学校を休んで家で勉強したい｣と言い出したら､親はどう対応すべきか悩むものです。一見効率的に思える自主学習ですが､学校生活が受験勉強のリズムや精神的支えになっていることも多いのです…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-28T23:15:00+00:00"
+    },
+    {
       "title": "独裁者にも反体制派にも正面から向き合った｢台北特派員｣…時代の狭間に埋もれた戦後日台関係の知られざる秘話 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968660?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "戦後台湾で38年続いた戒厳令と｢白色テロ｣の時代､理不尽な弾圧に苦しむ人々に寄り添い続けた日本人記者･若菜正義。国民党独裁と反体制派の間で葛藤しつつも､現地の声を届けた彼の足跡とは。迫真のドラマ､そ…",
@@ -16814,6 +16826,22 @@
       "link": "https://toyokeizai.net/articles/-/968502?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "統合失調症への理解不足から根強い偏見が残るなか､精神科医･夏苅郁子さんは､病を抱えた母との壮絶な人生を歩みました。絶縁と和解､そして自分の人生を守りながら支える道――母娘がたどった葛藤と再生の物語を…",
       "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-28T23:00:00+00:00"
+    },
+    {
+      "title": "出社回帰、賃上げ、AIと雇用の行方――2026年「働き方10大ニュース」まとめ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/29/news005.html",
+      "summary": "最低賃金1177円、男性育休取得率50％超え、出社回帰、AIの進化による雇用への影響――。2026年に起きた働き方を巡る変化を10大ニュースで振り返り、2027年に企業や働き手が注目すべきテーマを整理する。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2026-12-28T23:00:00+00:00"
+    },
+    {
+      "title": "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+      "summary": "2024年に創業した日本発のAI企業が、半導体チップを大量に確保している。Tenstorrent製チップについては「世界で最も持っている」と説明するほどだ。なぜ、これだけ多くのチップを入手できたのか。",
+      "source": "ITmedia ビジネス",
       "category": "経済専門メディア",
       "published": "2026-12-28T23:00:00+00:00"
     },
@@ -17024,6 +17052,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-28T21:30:00+00:00"
+    },
+    {
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "link": "https://github.com/facebookresearch/stem-fission",
+      "summary": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it.Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since that was published, and we worked hard to see how far we could push the quality boundary now.Stem Fission achieves a new state-of-the-art result on the MUSDB18-HQ benchmark. But the result I'm personally most excited about is from our blind listening test. We collected hundreds of ratings from human listeners on the quality of vocal stems, and people rated the outputs of our model just as highly as the ground truth stems (and much higher than prior models).We recently published a research paper on this, and now we’re extremely happy to be open sourcing the weights + inference code under the MIT license! I'd love to hear what you think, what you end up using it for, and if it falls short of other models for anything. Happy to answer questions!Paper: https://arxiv.org/abs/2612.27694\nGitHub: https://github.com/facebookresearch/stem-fission\nHugging Face: https://huggingface.co/facebook/stem-fission\n\nComments URL: https://news.ycombinator.com/item?id=51094636\nPoints: 15\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T21:28:47+00:00"
     },
     {
       "title": "Federal law enforcement is trying to unmask anonymous online critics of ICE",
