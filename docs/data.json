@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:33:09.005038+00:00",
+  "generated_at": "2026-12-28T19:47:36.940406+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16694,9 +16694,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www3.nhk.or.jp/rss/news/cat5.xml",
+      "error": "403 Client Error: Forbidden for url: https://www3.nhk.or.jp/rss/news/cat5.xml"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+      "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+      "summary": "When picking dividend stocks, look beyond simply the yield",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-28T19:31:00+00:00"
+    },
+    {
+      "title": "｢ロマンスカーにDRC｣東の大手私鉄､昭和の記憶　看板特急から電気機関車まで､通勤電車も個性派揃い | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968123?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "大都市圏の輸送を担う大手私鉄各社は､通勤電車から豪華さを競う特急列車まで､さまざまな個性ある車両を走らせてきました。鉄道写真家･南正時氏が撮影した､関東と東海の大手私鉄を走った｢昭和の名車｣の貴重な…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-28T19:30:00+00:00"
+    },
     {
       "title": "Gold Futures Settle Lower As U.S. Dollar, Yields Tick Up",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main",
@@ -16704,6 +16728,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-28T19:22:00+00:00"
+    },
+    {
+      "title": "The current president of MIT faked her cancer research",
+      "link": "https://twitter.com/friknjoebravo77/status/2137209652924629044",
+      "summary": "Article URL: https://twitter.com/friknjoebravo77/status/2137209652924629044\nComments URL: https://news.ycombinator.com/item?id=51092698\nPoints: 13\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T19:19:43+00:00"
     },
     {
       "title": "This map shows why the strike on Cuba is rattling the natural-gas market",
@@ -16730,6 +16762,30 @@
       "published": "2026-12-28T18:48:58+00:00"
     },
     {
+      "title": "Trump gives Cuba a ‘short’ window to negotiate after US strikes",
+      "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
+      "summary": "President declines to set out his demands but says he will order further military action if Havana does not agree to talks",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T18:48:58+00:00"
+    },
+    {
+      "title": "Why is everyone excited to be unemployed?",
+      "link": "https://foal.neocities.org/post/llm_programming",
+      "summary": "Article URL: https://foal.neocities.org/post/llm_programming\nComments URL: https://news.ycombinator.com/item?id=51092087\nPoints: 29\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T18:39:27+00:00"
+    },
+    {
+      "title": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks",
+      "link": "https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z",
+      "summary": "Article URL: https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z\nComments URL: https://news.ycombinator.com/item?id=51091911\nPoints: 16\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T18:28:15+00:00"
+    },
+    {
       "title": "キューバ攻撃、中南米で賛否　メキシコ、ブラジルは「反対」",
       "link": "https://www.jiji.com/jc/article?k=2026122801067&g=int&m=rss",
       "summary": "",
@@ -16752,6 +16808,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-28T18:13:00+00:00"
+    },
+    {
+      "title": "Chemical from car tires might disrupt human brain cells and promote dementia",
+      "link": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/",
+      "summary": "Article URL: https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/\nComments URL: https://news.ycombinator.com/item?id=51091554\nPoints: 19\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T18:07:30+00:00"
     },
     {
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
