@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:19:21.039236+00:00",
+  "generated_at": "2026-12-28T05:33:24.520345+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16446,9 +16446,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "松屋 年末年始期間のみ値上げ",
+      "link": "https://news.yahoo.co.jp/pickup/6607915?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-28T05:29:55+00:00"
+    },
+    {
+      "title": "行列できるおにぎり店 女将の半生",
+      "link": "https://news.yahoo.co.jp/pickup/6607914?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-28T05:24:33+00:00"
+    },
     {
       "title": "法務省は死刑を執行した",
       "link": "https://www.jiji.com/jc/article?k=2026122800206&g=flash&m=rss",
@@ -16493,6 +16513,14 @@
       "title": "China puts brakes on infrastructure spending splurge",
       "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
       "summary": "Slowdown in public investment leaves the world’s second-largest economy dependent on exports for growth",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T05:00:02+00:00"
+    },
+    {
+      "title": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
+      "link": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
+      "summary": "Per Narvinger says European telecoms groups should merge to compete with larger rivals",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-28T05:00:02+00:00"
@@ -17213,6 +17241,14 @@
       "title": "Anthropic engineer argues Claude should have conditional lethal authority",
       "link": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
       "summary": "Article URL: https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&amp;s=20\nComments URL: https://news.ycombinator.com/item?id=51079241\nPoints: 15\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-27T23:05:55+00:00"
+    },
+    {
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287\nComments URL: https://news.ycombinator.com/item?id=51079241\nPoints: 167\n# Comments: 181",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-27T23:05:55+00:00"
