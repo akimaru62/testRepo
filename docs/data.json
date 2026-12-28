@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:47:35.048739+00:00",
+  "generated_at": "2026-12-28T19:05:19.355295+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16682,9 +16682,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Dollar Strengthens After U.S. Attack on Cuba",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
+      "summary": "The dollar rose against other developed-market currencies due to safe-haven demand after President Trump said the U.S. attacked a Cuban naval shipyard in Havana.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T19:00:00+00:00"
+    },
+    {
+      "title": "Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes",
+      "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
+      "summary": "President declines to set out his demands but says he will order further military action if Havana does not agree to talks",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T18:48:58+00:00"
+    },
     {
       "title": "キューバ攻撃、中南米で賛否　メキシコ、ブラジルは「反対」",
       "link": "https://www.jiji.com/jc/article?k=2026122801067&g=int&m=rss",
@@ -16727,6 +16747,14 @@
     },
     {
       "title": "Trump’s Cuban strikes draw outrage from US lawmakers",
+      "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
+      "summary": "US president’s latest foreign military action condemned in Washington and global capitals",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T17:49:54+00:00"
+    },
+    {
+      "title": "Strikes on Cuba draw outrage from US lawmakers",
       "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
       "summary": "US president’s latest foreign military action condemned in Washington and global capitals",
       "source": "Financial Times",
