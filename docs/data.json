@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:34:07.513436+00:00",
+  "generated_at": "2026-12-28T06:57:53.924880+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16462,9 +16462,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "イオンのネットスーパーで注文できず　不正アクセスで障害、復旧未定",
+      "link": "https://www.asahi.com/articles/ASVDX23Q8VDXULFA00ZM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-28T06:57:49.217647+00:00"
+    },
+    {
+      "title": "麻生コンクリ 福岡市が排除措置",
+      "link": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-28T06:48:03+00:00"
+    },
+    {
+      "title": "Bangladesh’s Sheikh Hasina arrives at Indian border in attempted return",
+      "link": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+      "summary": "Former prime minister has vowed to go back despite having been sentenced to death in absentia",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T06:37:16+00:00"
+    },
     {
       "title": "関文科相辞任、後任に高階氏　「政治とカネ」事実上更迭",
       "link": "https://www.jiji.com/jc/article?k=2026122800189&g=pol&m=rss",
@@ -16624,6 +16652,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-28T05:00:00+00:00"
+    },
+    {
+      "title": "Do we need a cloud for small software?",
+      "link": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
+      "summary": "Article URL: https://www.ycombinator.com/rfs#a-cloud-for-small-software\nComments URL: https://news.ycombinator.com/item?id=51082059\nPoints: 11\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T04:52:40+00:00"
     },
     {
       "title": "FM Radio Cartridge for Game Boy",
