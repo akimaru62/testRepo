@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:17:28.116344+00:00",
+  "generated_at": "2026-12-28T11:32:54.753372+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16554,6 +16554,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16588,6 +16592,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-28T11:17:23.056923+00:00"
+    },
+    {
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm\nComments URL: https://news.ycombinator.com/item?id=51085572\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T11:09:37+00:00"
     },
     {
       "title": "Trump’s Military Attack on Cuba",
@@ -16809,6 +16821,14 @@
       "title": "US Has Attacked Cuba",
       "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "summary": "Article URL: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military\nComments URL: https://news.ycombinator.com/item?id=51084326\nPoints: 23\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T09:09:05+00:00"
+    },
+    {
+      "title": "U.S. Has Launched Military Strike on Cuba",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "summary": "Article URL: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military\nComments URL: https://news.ycombinator.com/item?id=51084326\nPoints: 282\n# Comments: 190",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T09:09:05+00:00"
