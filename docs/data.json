@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:05:28.398682+00:00",
+  "generated_at": "2026-12-28T14:19:17.383570+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16598,6 +16598,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f4b883ae510>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16626,6 +16634,30 @@
       "published": "2026-12-28T17:00:00+00:00"
     },
     {
+      "title": "中国、米攻撃に「強烈な非難」　キューバの主権支持",
+      "link": "https://www.jiji.com/jc/article?k=2026122800926&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-28T14:19:12.156759+00:00"
+    },
+    {
+      "title": "無人機拠点を「精密攻撃」　爆弾３２発、倉庫４棟破壊―米キューバ攻撃",
+      "link": "https://www.jiji.com/jc/article?k=2026122801019&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-28T14:19:12.156719+00:00"
+    },
+    {
+      "title": "U.S. Treasury Yields Higher as Investors Seek Safer Assets",
+      "link": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
+      "summary": "U.S. Treasury yields were higher amid a shortened holiday week and a light calendar for economic indicators.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T14:15:00+00:00"
+    },
+    {
       "title": "キューバ関係識者談話　三牧聖子・同志社大大学院教授",
       "link": "https://www.jiji.com/jc/article?k=2026122800952&g=int&m=rss",
       "summary": "",
@@ -16651,6 +16683,14 @@
     },
     {
       "title": "Trump to speak after US launched strike on Cuba",
+      "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
+      "summary": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T13:48:41+00:00"
+    },
+    {
+      "title": "Trump to speak after US strike on Cuba",
       "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
       "summary": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
       "source": "Financial Times",
