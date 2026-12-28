@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:34:15.087711+00:00",
+  "generated_at": "2026-12-28T09:47:27.364111+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16518,6 +16518,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16560,6 +16564,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "title": "Hotel Stocks Mostly Up After Cuba Strikes",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
+      "summary": "Cruise and airline stocks fell in early extended hours, but some hotel stocks—even those with large operations in the Caribbean—remained resilient after the U.S. launched strikes on Cuba.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T09:40:00+00:00"
     },
     {
       "title": "円安、一時162円台後半に　米追加利上げ観測とキューバ攻撃で",
