@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:06:44.623182+00:00",
+  "generated_at": "2026-12-28T09:21:54.038708+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16510,6 +16510,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16554,12 +16558,68 @@
       "published": "2026-12-28T10:00:00+00:00"
     },
     {
+      "title": "立民、渡辺氏ら２人復党　小川淳也氏は中道改革に",
+      "link": "https://www.jiji.com/jc/article?k=2026122800672&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-28T09:21:48.198423+00:00"
+    },
+    {
+      "title": "再審請求の死刑囚弁護人、憤り　元妻「反省、贖罪なかった」",
+      "link": "https://www.jiji.com/jc/article?k=2026122800583&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-28T09:21:48.198408+00:00"
+    },
+    {
+      "title": "米がキューバ攻撃　無人機、ミサイル計画排除―指導部交代で圧力強化",
+      "link": "https://www.jiji.com/jc/article?k=2026122800675&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-28T09:21:48.198371+00:00"
+    },
+    {
+      "title": "Oil Rises After Trump Says U.S. Struck Cuba",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main",
+      "summary": "Reports of the U.S. attack against Cuba  sent oil benchmarks higher before paring gains.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T09:16:00+00:00"
+    },
+    {
       "title": "U.S. Cruise Stocks Fall in Early Extended Hours After Cuba Strike",
       "link": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
       "summary": "Cruise stocks slumped in early extended-hours trading after Trump said the U.S. launched strikes on Cuba.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-28T09:02:00+00:00"
+    },
+    {
+      "title": "中国AI｢低コスト開発｣の限界が露呈…アメリカの｢蒸留｣封じと遠隔アクセス規制で相次ぐ開発遅延のリアル | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967607?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "米国の規制強化や大手AI企業の防御策によって､中国AI企業の｢低コスト開発｣モデルが大きな壁に直面しています。技術学習の主流であった｢蒸留｣への対抗策や計算資源規制により､開発や更新に遅れも。中国A…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-28T09:00:00+00:00"
+    },
+    {
+      "title": "Joining Thinking Machines",
+      "link": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "summary": "Article URL: https://www.andyrdt.com/posts/joining-thinking-machines\nComments URL: https://news.ycombinator.com/item?id=51084032\nPoints: 5\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T08:42:48+00:00"
+    },
+    {
+      "title": "Playing Chess with Astra and Fable",
+      "link": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "summary": "Article URL: https://alexandershov.github.io/playing-chess-with-astra-and-fable/\nComments URL: https://news.ycombinator.com/item?id=51083908\nPoints: 13\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T08:31:20+00:00"
     },
     {
       "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
