@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:17:30.317797+00:00",
+  "generated_at": "2026-12-28T17:33:02.130946+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16658,9 +16658,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Coinbase Loses Estimated $86 Million in Christmas Day Hack",
+      "link": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06?mod=rss_markets_main",
+      "summary": "Coinbase’s chief security officer said a bug allowed hackers to siphon corporate cash from the cryptocurrency exchange.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T17:31:00+00:00"
+    },
+    {
+      "title": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
+      "link": "https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f?mod=rss_markets_main",
+      "summary": "The precious metal usually fell with the S&amp;P 500 since September.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T17:23:00+00:00"
+    },
+    {
+      "title": "Cuba Strike, Chip Bill Send Nasdaq Lower",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+      "summary": "U.S. stocks fell after the U.S. launched a strike against Cuba to eliminate its drone and missile program.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T17:21:00+00:00"
+    },
+    {
+      "title": "U.S. Natural Gas Futures Extend Weather-Driven Losses",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main",
+      "summary": "U.S. natural gas futures fell further after weekend weather forecasts turn warmer going into January.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T17:19:00+00:00"
+    },
     {
       "title": "Oil Prices Turn Lower",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
@@ -17513,6 +17549,14 @@
       "title": "U.S. Has Launched Military Strike on Cuba",
       "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "summary": "Article URL: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military\nComments URL: https://news.ycombinator.com/item?id=51084326\nPoints: 282\n# Comments: 190",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T09:09:05+00:00"
+    },
+    {
+      "title": "U.S. has launched military strike on Cuba",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "summary": "Article URL: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military\nComments URL: https://news.ycombinator.com/item?id=51084326\nPoints: 709\n# Comments: 740",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T09:09:05+00:00"
