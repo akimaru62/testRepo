@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:06:47.577016+00:00",
+  "generated_at": "2026-12-28T03:21:22.679515+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16410,9 +16410,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "【速報】法務省、死刑を執行　山下法相が臨時記者会見",
+      "link": "https://www.jiji.com/jc/article?k=2026122800267&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-28T03:21:18.530402+00:00"
+    },
     {
       "title": "関文科相が辞任、後任に高階恵美子氏　パーティー問題、高市政権２人目",
       "link": "https://www.jiji.com/jc/article?k=2026122800189&g=pol&m=rss",
@@ -16676,6 +16688,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T01:14:56+00:00"
+    },
+    {
+      "title": "Why people don't use RSS readers",
+      "link": "https://dynomight.net/feed-readers/",
+      "summary": "Article URL: https://dynomight.net/feed-readers/\nComments URL: https://news.ycombinator.com/item?id=51080118\nPoints: 18\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T01:08:01+00:00"
     },
     {
       "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
