@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:05:00.810345+00:00",
+  "generated_at": "2026-12-28T11:17:28.116344+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16550,6 +16550,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16578,6 +16582,14 @@
       "published": "2026-12-28T17:00:00+00:00"
     },
     {
+      "title": "年明け、日本海側中心に大雪恐れ　強い冬型の影響で―気象庁",
+      "link": "https://www.jiji.com/jc/article?k=2026122800721&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-28T11:17:23.056923+00:00"
+    },
+    {
       "title": "Trump’s Military Attack on Cuba",
       "link": "https://www.wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main",
       "summary": "Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill",
@@ -16600,6 +16612,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-28T10:53:00+00:00"
+    },
+    {
+      "title": "I Give Up on Games",
+      "link": "https://ivysly.com/blog/i-give-up-on-games",
+      "summary": "Article URL: https://ivysly.com/blog/i-give-up-on-games\nComments URL: https://news.ycombinator.com/item?id=51085372\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T10:49:57+00:00"
     },
     {
       "title": "麻生コンクリートを工事発注や物品購入から1年間排除　福岡市が決定",
@@ -16762,6 +16782,14 @@
       "published": "2026-12-28T09:21:48.198371+00:00"
     },
     {
+      "title": "NetHack 5.0.1",
+      "link": "https://www.nethack.org/common/index.html",
+      "summary": "Article URL: https://www.nethack.org/common/index.html\nComments URL: https://news.ycombinator.com/item?id=51084462\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T09:21:31+00:00"
+    },
+    {
       "title": "Oil Rises After Trump Says U.S. Struck Cuba",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main",
       "summary": "Reports of the U.S. attack against Cuba  sent oil benchmarks higher before paring gains.",
@@ -16893,6 +16921,14 @@
       "title": "US attack targets Cuba’s drone and missile programme, Trump says",
       "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
       "summary": "President said ‘precision strike’ overnight destroyed military facility and naval shipyard in Havana",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T08:22:18+00:00"
+    },
+    {
+      "title": "Cuba says US attack ‘violates’ international law",
+      "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
+      "summary": "US said overnight strike destroyed military facility and naval shipyard in Havana",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-28T08:22:18+00:00"
@@ -17157,6 +17193,14 @@
       "title": "Amazon AI health assistant duped into helping list own bugs and errors",
       "link": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
       "summary": "Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T05:00:12+00:00"
+    },
+    {
+      "title": "Year in a word: The house",
+      "link": "https://www.ft.com/content/07415b7e-ac43-42e8-ae36-7d0b9039c149?syn-25a6b1a6=1",
+      "summary": "Scott Bessent is daring you to bet against him",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-28T05:00:12+00:00"
