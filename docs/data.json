@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:19:31.271670+00:00",
+  "generated_at": "2026-12-28T13:32:49.883942+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16586,6 +16586,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16614,6 +16618,22 @@
       "published": "2026-12-28T17:00:00+00:00"
     },
     {
+      "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
+      "link": "https://www.wsj.com/health/healthcare/surgery-partners-receives-unsolicited-takeover-bid-from-unitedhealth-group-6bd77835?mod=rss_markets_main",
+      "summary": "Surgery Partners said it expects an unsolicited takeover bid from UnitedHealth Group to result in a better offer than its existing agreement to get acquired by Bon Secours Mercy Health affiliate HealthSpan Partners.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T13:29:00+00:00"
+    },
+    {
+      "title": "Treasury Yields Fall After U.S. Attacks Cuba",
+      "link": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
+      "summary": "Treasury yields fell amid risk-off sentiment and high demand for safe-haven assets after Trump said the U.S. launched a strike against Cuba.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T13:24:00+00:00"
+    },
+    {
       "title": "キューバ関係・識者談話",
       "link": "https://www.jiji.com/jc/article?k=2026122800952&g=int&m=rss",
       "summary": "",
@@ -16628,6 +16648,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-28T13:19:26.411206+00:00"
+    },
+    {
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "summary": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/\nComments URL: https://news.ycombinator.com/item?id=51086720\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T12:43:26+00:00"
     },
     {
       "title": "Trump’s Cuban fireworks are a gamble",
