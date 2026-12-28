@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:47:32.454867+00:00",
+  "generated_at": "2026-12-28T08:07:17.165174+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16486,9 +16486,89 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "経営強化計画等の変更承認について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-28T17:00:00+00:00"
+    },
+    {
+      "title": "共同化措置実施計画の認定について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-28T17:00:00+00:00"
+    },
+    {
+      "title": "「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-28T17:00:00+00:00"
+    },
+    {
+      "title": "その他,Japan Weeks 2026における講演資料を公表しました。",
+      "link": "https://www.fsa.go.jp/common/conference/danwa/index_kouen.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-28T11:00:00+00:00"
+    },
+    {
+      "title": "外国監査法人等の廃業等の届出について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261228/20261228.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "title": "Oil Edges Higher on U.S.-Iran Talks Report",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
+      "summary": "Oil prices edged higher following a Reuters report that U.S. Vice President JD Vance proposed direct talks with Iran earlier this month.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T08:04:00+00:00"
+    },
+    {
+      "title": "ハウステンボス 2年ぶり値上げへ",
+      "link": "https://news.yahoo.co.jp/pickup/6607936?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-28T08:03:01+00:00"
+    },
+    {
+      "title": "Financial Markets Mixed After Trump Says U.S. Launches Strike Against Cuba",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
+      "summary": "Financial markets were mixed after Trump said the U.S. launched a strike against Cuba which destroyed the military facility and naval shipyard in the Port of Havana.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T08:01:00+00:00"
+    },
+    {
+      "title": "財務省ウェブサイトにおけるプライバシーポリシーを改定しました。",
+      "link": "https://www.mof.go.jp/about_mof/privacy_policy/index.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-28T08:00:00+00:00"
+    },
     {
       "title": "円安、一時162円台半ばに　約5カ月ぶり、米追加利上げ観測で",
       "link": "https://www.asahi.com/articles/ASVDX2DFRVDXULFA017M.html?ref=rss",
@@ -16496,6 +16576,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-28T07:47:28.215982+00:00"
+    },
+    {
+      "title": "US Launches Strike on Cuba",
+      "link": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+      "summary": "Article URL: https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk\nComments URL: https://news.ycombinator.com/item?id=51083354\nPoints: 31\n# Comments: 17",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T07:39:31+00:00"
     },
     {
       "title": "Trump says US has launched ‘precision strike’ on Cuba",
@@ -21328,6 +21416,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-25T18:00:57+00:00"
+    },
+    {
+      "title": "「経営者保証に関するガイドライン」等の活用実績（令和８年４月～令和８年９月末）について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261225-2/20261225.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-25T18:00:00+00:00"
     },
     {
       "title": "What Makes a Quantum Programming Language?",
