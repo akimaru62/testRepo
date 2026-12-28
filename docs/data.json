@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:48:13.304037+00:00",
+  "generated_at": "2026-12-28T17:04:31.398844+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16650,6 +16650,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16678,12 +16682,44 @@
       "published": "2026-12-28T17:00:00+00:00"
     },
     {
+      "title": "The retirement cost families aren’t talking about",
+      "link": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
+      "summary": "The difference between healthcare and long-term care may not become clear until you’re living through it.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-28T16:55:00+00:00"
+    },
+    {
+      "title": "Claymation with Three.js",
+      "link": "https://github.com/fournarin/claymation",
+      "summary": "Article URL: https://github.com/fournarin/claymation\nComments URL: https://news.ycombinator.com/item?id=51090336\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T16:52:49+00:00"
+    },
+    {
       "title": "U.S. Stocks Fall After U.S. Strike on Cuba",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
       "summary": "U.S. stocks fell after the U.S. launched a strike against Cuba to eliminate its drone and missile program.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-28T16:42:00+00:00"
+    },
+    {
+      "title": "Stocks Fall After U.S. Strike on Cuba",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+      "summary": "U.S. stocks fell after the U.S. launched a strike against Cuba to eliminate its drone and missile program.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T16:42:00+00:00"
+    },
+    {
+      "title": "Doomerism is more exhausting than AI",
+      "link": "https://news.ycombinator.com/item?id=51089986",
+      "summary": "Over the last week the HN frontpage has been absolutely full to the brim with negativity. People mourning the perceived loss of their careers, people giving up on the things that have brought them happiness and satisfaction for decades, \"I'm exhausted\", \"I give up\", \"AI is the worst invention of mankind\", \"Open source is broken\", \"A funeral for coding\". It's endless, and it's endlessly depressing.I've been on this site for more than 17 years, and I've never seen such hopelessness.This should be the most exciting time to be a software developer. We have a new primitive in our toolbox, one that can and is fundamentally changing the world. Ideas that were completely out of reach are now accessible and the only limits are our imagination and our ability to care about what we produce.I do not buy into the narrative that AI will eat all our jobs. The job is changing, no doubt, but the demand for software is going to grow massively. Things that were uneconomical to automate in the past are now possible, markets that were too small for people to care about in the past are now addressable, techniques that we eschewed as too slow or expensive in the past are seeing a resurgence. This is a new golden age.I do not see a world in which everyone vibe codes their own software. That narrative ignores human nature. Speak to any serious business owner and they'll laugh at the thought of taking on the responsibility for creating and maintaining their own systems, just to save a few hundred bucks a month. Humans historically trade money to offload that kind of responsibility, and they always will, it's what allows them to sleep at night. Layoffs are happening in some places as they always have, but many companies are still hiring.The other point I want to make is: if software development disappears as a career, then every career disappears along with it. People talk about retraining to become plumbers or builders, but those industries will see wage collapse as thousands or millions of white-collar workers flood the market and demand subsequently collapses. The relative nature of the economy means that if everyone is screwed, then no one is screwed.HN tends to be a pretty optimistic place full of smart people. If you're here reading this then you're probably much better positioned to ride this wave than the average person - it's time to learn and adapt - something that we've all had to do throughout our careers. Technology has always progressed, it's always been necessary to learn new skills and change how we work, that's what has made this career so engaging and this time is no different. Go and build stuff and have some faith in yourselves.\n\nComments URL: https://news.ycombinator.com/item?id=51089986\nPoints: 37\n# Comments: 11",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T16:29:37+00:00"
     },
     {
       "title": "キューバ、米との外交関係断絶を発表",
@@ -17006,6 +17042,14 @@
       "published": "2026-12-28T13:41:43+00:00"
     },
     {
+      "title": "OpenSSH 10.7",
+      "link": "https://www.openssh.org/releasenotes.html",
+      "summary": "Article URL: https://www.openssh.org/releasenotes.html\nComments URL: https://news.ycombinator.com/item?id=51087429\nPoints: 301\n# Comments: 56",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T13:41:43+00:00"
+    },
+    {
       "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
       "link": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
       "summary": "Article URL: https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g\nComments URL: https://news.ycombinator.com/item?id=51087392\nPoints: 6\n# Comments: 0",
@@ -17097,6 +17141,14 @@
       "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
       "link": "https://twitter.com/centendwiz/status/2137249654743941211",
       "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211\nComments URL: https://news.ycombinator.com/item?id=51086611\nPoints: 54\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T12:36:17+00:00"
+    },
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211\nComments URL: https://news.ycombinator.com/item?id=51086611\nPoints: 826\n# Comments: 248",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T12:36:17+00:00"
