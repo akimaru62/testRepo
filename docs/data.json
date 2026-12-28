@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:55:51.975269+00:00",
+  "generated_at": "2026-12-28T01:06:32.052288+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16370,9 +16370,49 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fe0b660e3c0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "｢成金趣味｣といわれる400億円のバブル遺産ホテル…予算30億円が膨張､ゼネコンなしで建てた｢狂気｣の舞台裏（再配信） | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967684?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "建設費400億円の｢ホテル川久｣は､バブル期の象徴とされSNSでも話題ですが､その華麗な舞台裏には予想外のドラマが隠されていました。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-28T01:00:00+00:00"
+    },
+    {
+      "title": "平均年齢86歳｢夕食だけ一緒｣の超快適シニアライフ…老人ホームとも違う､食事でつながる《ゆるい共同生活》の醍醐味（再配信） | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967680?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "超高齢社会の今､新たなシニアの住まい方として注目されている｢グループリビング｣。神奈川県川崎市にある｢おでんせ中の島｣のルールは､｢1日1回の夕食をみんなで囲むこと｣だといいます。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-28T01:00:00+00:00"
+    },
+    {
+      "title": "出国統制を強める中国で｢外国人旅行客｣が急増する理由…｢閉鎖的｣の見方を覆す\"統制型の開放政策\" | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/961887?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "中国の外国人観光客が急増しています。厳格な出国統制が強まる一方､ビザ免除拡大やスマホ決済の利便性向上など開放策も推進。SNS発の｢チャイナトラベル｣ブームも追い風に､地方都市への旅行や消費も拡大中。…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-28T01:00:00+00:00"
+    },
+    {
+      "title": "国債の償還予定額（令和9年1月分）",
+      "link": "https://www.mof.go.jp/insideLink/20261222150850.html",
+      "summary": "",
+      "source": "財務省",
+      "category": "公的機関",
+      "published": "2026-12-28T01:00:00+00:00"
+    },
     {
       "title": "｢毒素が血液中に漏れ出すことも｣｢たかが便秘と放置は危険｣…専門医が指南､安全に便秘を解消する方法 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966140?utm_source=rss&utm_medium=http&utm_campaign=link_back",
