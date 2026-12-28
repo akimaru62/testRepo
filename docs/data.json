@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:04:31.398844+00:00",
+  "generated_at": "2026-12-28T17:17:30.317797+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16654,9 +16654,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Oil Prices Turn Lower",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
+      "summary": "News of the U.S. strike against Cuba initially sent oil benchmarks higher, but they have since swung back down.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T17:04:00+00:00"
+    },
     {
       "title": "経営強化計画等の変更承認について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html",
