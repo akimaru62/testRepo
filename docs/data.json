@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:47:24.788031+00:00",
+  "generated_at": "2026-12-28T16:05:03.542300+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16630,6 +16630,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16658,6 +16662,14 @@
       "published": "2026-12-28T17:00:00+00:00"
     },
     {
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…\nThe post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "category": "開発者向け",
+      "published": "2026-12-28T16:00:00+00:00"
+    },
+    {
       "title": "Markets face two new threats as a wild year draws to a close",
       "link": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
       "summary": "New export controls on chips and a U.S. strike against Cuba rattled investors on Monday.",
@@ -16672,6 +16684,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-28T15:19:27+00:00"
+    },
+    {
+      "title": "Yann LeCun \"Give me one example where you think I was wrong.\"",
+      "link": "https://yann.ml/",
+      "summary": "Article URL: https://yann.ml/\nComments URL: https://news.ycombinator.com/item?id=51088919\nPoints: 19\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T15:18:27+00:00"
     },
     {
       "title": "浅田真央さんがタラソワさん追悼　「寂しさと悲しみでいっぱい」―フィギュア",
@@ -16730,6 +16750,14 @@
       "published": "2026-12-28T15:03:34+00:00"
     },
     {
+      "title": "How Trump’s Cuba campaign unfolded",
+      "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
+      "summary": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T15:03:34+00:00"
+    },
+    {
       "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
       "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
       "summary": "Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.",
@@ -16747,6 +16775,14 @@
     },
     {
       "title": "Here are the painful amounts you need to save in 2027 if you really want to be wealthy — 15% won’t cut it",
+      "link": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
+      "summary": "The path starts with saving so much that it “hurts,” says one financial guru who retired at 34.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-28T15:00:00+00:00"
+    },
+    {
+      "title": "Here are the amounts you need to save — by income level — in 2027 if you want to be wealthy",
       "link": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
       "summary": "The path starts with saving so much that it “hurts,” says one financial guru who retired at 34.",
       "source": "MarketWatch",
