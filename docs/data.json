@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:47:20.265435+00:00",
+  "generated_at": "2026-12-28T13:05:23.727425+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16578,6 +16578,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16604,6 +16608,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-28T17:00:00+00:00"
+    },
+    {
+      "title": "Trump’s Cuban fireworks are a gamble",
+      "link": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1",
+      "summary": "Will the leadership in Havana retaliate or dig in?",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-28T12:39:45+00:00"
     },
     {
       "title": "個人情報６万件超漏えい　政府システムへの不正アクセス―デジタル庁",
