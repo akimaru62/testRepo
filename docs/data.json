@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:47:25.711911+00:00",
+  "generated_at": "2026-12-28T09:06:44.623182+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16506,6 +16506,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16548,6 +16552,14 @@
       "source": "金融庁",
       "category": "公的機関",
       "published": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "title": "U.S. Cruise Stocks Fall in Early Extended Hours After Cuba Strike",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
+      "summary": "Cruise stocks slumped in early extended-hours trading after Trump said the U.S. launched strikes on Cuba.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T09:02:00+00:00"
     },
     {
       "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
