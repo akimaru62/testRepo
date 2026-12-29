@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:18:48.961885+00:00",
+  "generated_at": "2026-12-29T16:33:21.037545+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17018,6 +17018,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -17505,6 +17509,14 @@
       "title": "Those times the US military tried to shoot down the planet Venus",
       "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
       "summary": "Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html\nComments URL: https://news.ycombinator.com/item?id=51101836\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T10:54:19+00:00"
+    },
+    {
+      "title": "Times the US military tried to shoot down the planet Venus",
+      "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "summary": "Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html\nComments URL: https://news.ycombinator.com/item?id=51101836\nPoints: 195\n# Comments: 45",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-29T10:54:19+00:00"
@@ -18300,6 +18312,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-29T01:00:00+00:00"
+    },
+    {
+      "title": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
+      "link": "https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/",
+      "summary": "Article URL: https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/\nComments URL: https://news.ycombinator.com/item?id=51097277\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T00:58:12+00:00"
     },
     {
       "title": "Trump set for showdown with Congress over Cuba strikes",
