@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:18:06.695908+00:00",
+  "generated_at": "2026-12-29T20:33:08.120579+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17082,9 +17082,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation\nComments URL: https://news.ycombinator.com/item?id=51109070\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T20:01:30+00:00"
+    },
     {
       "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
       "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
@@ -17140,6 +17152,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-29T19:11:29+00:00"
+    },
+    {
+      "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+      "link": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+      "summary": "Article URL: https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability\nComments URL: https://news.ycombinator.com/item?id=51108219\nPoints: 48\n# Comments: 12",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T19:02:16+00:00"
     },
     {
       "title": "Ask HN: What is the end game of AI?",
