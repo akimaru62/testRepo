@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:04:42.508626+00:00",
+  "generated_at": "2026-12-29T17:17:34.448039+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17030,9 +17030,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Europe's Electricity, Live",
+      "link": "https://380kv.eu/",
+      "summary": "Article URL: https://380kv.eu/\nComments URL: https://news.ycombinator.com/item?id=51106419\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T16:56:17+00:00"
+    },
     {
       "title": "Cheap Swiss Watches Are Having a Moment. Don’t Bet It Will Last.",
       "link": "https://www.wsj.com/business/retail/cheap-swiss-watches-are-having-a-moment-dont-bet-it-will-last-6ef7330f?mod=rss_markets_main",
@@ -17064,6 +17076,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-29T16:18:44.931668+00:00"
+    },
+    {
+      "title": "F/OSS Comics #18: The Birth of 386BSD",
+      "link": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
+      "summary": "Article URL: https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/\nComments URL: https://news.ycombinator.com/item?id=51105800\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T16:15:51+00:00"
     },
     {
       "title": "Opinion | Should Credit-Card Interest Rates Be Capped?",
@@ -17269,6 +17289,14 @@
       "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
       "link": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
       "summary": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-29T14:00:02+00:00"
+    },
+    {
+      "title": "AI-driven megadeals push global M&A above $5tn",
+      "link": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1",
+      "summary": "Rush to add artificial intelligence capabilities helps lift dealmaking to second-biggest year on record",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-29T14:00:02+00:00"
