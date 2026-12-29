@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:05:44.838786+00:00",
+  "generated_at": "2026-12-29T18:21:13.752249+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17046,9 +17046,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "山中に女性遺体を遺棄か　「殺害し埋めた」、男逮捕へ―愛知県警",
+      "link": "https://www.jiji.com/jc/article?k=2026122900571&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-29T18:21:08.758409+00:00"
+    },
     {
       "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
       "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
@@ -17058,12 +17070,52 @@
       "published": "2026-12-29T18:05:00+00:00"
     },
     {
+      "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+      "link": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
+      "summary": "The incoming opposition majority in Congress has no sure-fire way to halt strikes until a budget showdown in mid-March, analysts say",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-29T18:00:09+00:00"
+    },
+    {
       "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
       "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
       "summary": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-29T17:52:00+00:00"
+    },
+    {
+      "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+      "link": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+      "summary": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-29T17:50:04+00:00"
+    },
+    {
+      "title": "Why did the US really attack Cuba?",
+      "link": "https://www.ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1",
+      "summary": "Washington says Havana posed a security threat. Experts aren’t so sure.",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-29T17:49:12+00:00"
+    },
+    {
+      "title": "Trump’s reckless trifecta of wars of choice",
+      "link": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1",
+      "summary": "Attacks on Cuba breach international law and give cover to Moscow and Beijing",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-29T17:40:36+00:00"
+    },
+    {
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "link": "https://github.com/kpdyer/dualcoll",
+      "summary": "Article URL: https://github.com/kpdyer/dualcoll\nComments URL: https://news.ycombinator.com/item?id=51107070\nPoints: 10\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T17:38:47+00:00"
     },
     {
       "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
@@ -17104,6 +17156,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-29T16:50:00+00:00"
+    },
+    {
+      "title": "TSMC is looking to raise prices by 5% to 10% next year",
+      "link": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+      "summary": "Article URL: https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/\nComments URL: https://news.ycombinator.com/item?id=51106320\nPoints: 24\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T16:49:53+00:00"
     },
     {
       "title": "Building language models from scratch [video]",
