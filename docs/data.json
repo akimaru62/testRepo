@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:05:17.514741+00:00",
+  "generated_at": "2026-12-29T16:18:48.961885+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17014,9 +17014,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ロシア大統領はキューバ大統領と電話会談し、米国の攻撃は「国際法の基本原則に反する」との見方を示した",
+      "link": "https://www.jiji.com/jc/article?k=2026122900843&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-29T16:18:44.931718+00:00"
+    },
+    {
+      "title": "米国のキューバ攻撃「国際法に反する」　プーチン氏",
+      "link": "https://www.jiji.com/jc/article?k=2026123000007&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-29T16:18:44.931668+00:00"
+    },
+    {
+      "title": "Opinion | Should Credit-Card Interest Rates Be Capped?",
+      "link": "https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe?mod=rss_markets_main",
+      "summary": "Readers debate whether a government-imposed ceiling is the solution to consumer debt.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-29T16:07:00+00:00"
+    },
     {
       "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
       "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
@@ -17032,6 +17060,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-29T15:55:00+00:00"
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "link": "https://github.com/simeronAI/marlin",
+      "summary": "Article URL: https://github.com/simeronAI/marlin\nComments URL: https://news.ycombinator.com/item?id=51105330\nPoints: 19\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T15:45:09+00:00"
     },
     {
       "title": "In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.",
