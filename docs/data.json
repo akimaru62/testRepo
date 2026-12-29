@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:43:42.045550+00:00",
+  "generated_at": "2026-12-29T01:04:18.602797+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16774,9 +16774,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-29T00:50:00+00:00"
+    },
     {
       "title": "初めて米を炊いた息子が､二十数年ぶりに昼の街へ出た日〜辻堂ゆめ『今日未明』第1話全公開（4） | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/965616?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -16792,6 +16804,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-29T00:30:00+00:00"
+    },
+    {
+      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+      "link": "https://omalled.com/projects/apps/uncraq/",
+      "summary": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched.You can try it with WebGPU in your browser -- it's pretty quick even on a phone. There's a lot of variety in crack patterns and this model doesn't work universally. If you find a painting where it doesn't do well, please let me know. I want to add more training data and improve the model. Images where it fails are really helpful for this.\n\nComments URL: https://news.ycombinator.com/item?id=51096951\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T00:28:19+00:00"
     },
     {
       "title": "M&Aで手に入れるのは事業だけではない──買収先に潜む｢サイバーリスク｣がグループ全体を危険にさらす | ビジネス | 東洋経済オンライン",
@@ -18603,6 +18623,14 @@
     },
     {
       "title": "Stock Market Today: Cuba Strike, Chip Bill Send Nasdaq Lower",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main",
+      "summary": "Trump's decision not to veto legislation weighs on semiconductor stocks",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-28T09:45:58+00:00"
+    },
+    {
+      "title": "Stock Market News, Dec. 28, 2026: Cuba Strike, Chip Bill Send Nasdaq Lower",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main",
       "summary": "Trump's decision not to veto legislation weighs on semiconductor stocks",
       "source": "WSJ マーケット",
