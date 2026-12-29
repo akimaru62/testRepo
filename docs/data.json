@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:54:29.758253+00:00",
+  "generated_at": "2026-12-29T05:09:10.670725+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16826,6 +16826,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16836,6 +16840,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-29T04:35:09+00:00"
+    },
+    {
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "link": "https://emeraldbook.org/news/dec-2526-2/",
+      "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/\nComments URL: https://news.ycombinator.com/item?id=51098769\nPoints: 15\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T04:13:21+00:00"
     },
     {
       "title": "丸山希が３位、伊藤有希７位　ジャンプ週間開幕―Ｗ杯ジャンプ",
