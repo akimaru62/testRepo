@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:47:38.331881+00:00",
+  "generated_at": "2026-12-29T16:05:17.514741+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17010,9 +17010,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "category": "開発者向け",
+      "published": "2026-12-29T16:00:00+00:00"
+    },
+    {
+      "title": "Gold Futures Move Lower as Yields, Dollar Edge Up",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
+      "summary": "Gold futures remained under pressure from an uptick in yields and the strong U.S. dollar.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-29T15:55:00+00:00"
+    },
+    {
+      "title": "In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.",
+      "link": "https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/",
+      "summary": "Article URL: https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/\nComments URL: https://news.ycombinator.com/item?id=51104987\nPoints: 15\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T15:23:27+00:00"
+    },
     {
       "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
       "link": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
@@ -17108,6 +17136,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-29T14:34:56+00:00"
+    },
+    {
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "summary": "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html\nComments URL: https://news.ycombinator.com/item?id=51104263\nPoints: 20\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T14:34:50+00:00"
     },
     {
       "title": "Moneymaxxing in the new year",
