@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:33:05.121157+00:00",
+  "generated_at": "2026-12-29T15:47:38.331881+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17006,6 +17006,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -17018,12 +17022,28 @@
       "published": "2026-12-29T15:20:13+00:00"
     },
     {
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "summary": "Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/\nComments URL: https://news.ycombinator.com/item?id=51104907\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T15:18:47+00:00"
+    },
+    {
       "title": "宇山大使、ロ次官と意見交換　邦人記者の解放要求",
       "link": "https://www.jiji.com/jc/article?k=2026122900745&g=int&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-29T15:18:07.786134+00:00"
+    },
+    {
+      "title": "Putin joins world leaders in condemning US strikes on Cuba",
+      "link": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
+      "summary": "British Prime Minister Andy Burnham says London ‘can’t support’ attack",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-29T15:15:28+00:00"
     },
     {
       "title": "U.S. Natural Gas Futures Steady After Big Drop",
@@ -17168,6 +17188,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-29T13:22:29+00:00"
+    },
+    {
+      "title": "Billionaire trader Chris Rokos paid himself £132mn this year",
+      "link": "https://www.ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625?syn-25a6b1a6=1",
+      "summary": "Hedge fund manager’s payout fell 72% compared with previous year as overall profit pool available for firm’s partners dropped",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-29T13:19:09+00:00"
     },
     {
       "title": "Treasury and European Bond Yields Climb Due to Geopolitical Concerns",
