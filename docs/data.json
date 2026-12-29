@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:07:13.033236+00:00",
+  "generated_at": "2026-12-29T08:21:41.482735+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16882,9 +16882,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "最高裁長官の弾劾審判開始　「訴追権の乱用」と却下主張―韓国憲法裁",
+      "link": "https://www.jiji.com/jc/article?k=2026122900533&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-29T08:21:37.453103+00:00"
+    },
+    {
+      "title": "松本紗季、宮崎友花が決勝進出　全日本バドミントン",
+      "link": "https://www.jiji.com/jc/article?k=2026122900575&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-29T08:21:37.453063+00:00"
+    },
     {
       "title": "物価高に影響? なぜ円安は続く",
       "link": "https://news.yahoo.co.jp/pickup/6608051?source=rss",
@@ -16892,6 +16912,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-29T07:49:12+00:00"
+    },
+    {
+      "title": "Building a joyful and extensive font-testing machine",
+      "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+      "summary": "Article URL: https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/\nComments URL: https://news.ycombinator.com/item?id=51100388\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T07:39:35+00:00"
     },
     {
       "title": "Dollar Steady in Wake of U.S. Attack on Cuba",
@@ -16916,6 +16944,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-29T07:19:21.009992+00:00"
+    },
+    {
+      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+      "link": "https://news.ycombinator.com/item?id=51100230",
+      "summary": "Did Anthropic succeed in their quest to become the most hated company in the tech community?Microsoft, Oracle, Tesla, Google got their fair share of hate and protests.But judging by the online outrage and backlash against Anthropic not just on HN but all over the Internet, it seems we have a new champion of wrong doing.Anthropic justified its existence by fighting against the evil things OpenAI was doing, but they pushed evil to a new level.Also, they seem to not care if users, scientists, researchers and competition are disliking them. They think they are intangible and that corporations will be happy to hand them the cash no questions asked. They also seem to think they have the politicians on their side.They picture themselves as well invincible Goliaths not being bothered by protests of the small Davids of this world.\n\nComments URL: https://news.ycombinator.com/item?id=51100230\nPoints: 7\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T07:17:37+00:00"
     },
     {
       "title": "流出する日本の高級フルーツ 実態",
@@ -17004,6 +17040,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-29T05:28:12+00:00"
+    },
+    {
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "link": "https://github.com/JacksonDam/32Silicon",
+      "summary": "Article URL: https://github.com/JacksonDam/32Silicon\nComments URL: https://news.ycombinator.com/item?id=51099304\nPoints: 9\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T05:21:30+00:00"
     },
     {
       "title": "Why Did the US Strike Cuba Now? The stated rationale doesn't make sense",
