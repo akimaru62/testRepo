@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:17:27.414299+00:00",
+  "generated_at": "2026-12-29T19:32:57.250780+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17066,9 +17066,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "U.S. Stocks Slip as Treasury Yields Climb",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
+      "summary": "U.S. stocks slipped as investors weighed higher borrowing costs against a strong session for artificial-intelligence stocks in Asia.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-29T19:21:00+00:00"
+    },
+    {
+      "title": "Gold Futures Fall As Market Awaits Fed Minutes",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
+      "summary": "Gold futures posted back-to-back losses as the U.S. dollar strengthened and yields rose.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-29T19:19:00+00:00"
+    },
+    {
+      "title": "SBCL 2.7.0 Released",
+      "link": "https://sbcl.org/news.html#2.7.0",
+      "summary": "Article URL: https://sbcl.org/news.html#2.7.0\nComments URL: https://news.ycombinator.com/item?id=51108402\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T19:14:39+00:00"
+    },
+    {
+      "title": "Ask HN: What is the end game of AI?",
+      "link": "https://news.ycombinator.com/item?id=51108165",
+      "summary": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they do will envelop the whole scope of entire jobs.Will eventually all work be done by AI? I can't imagine most humans would feel safe in a world where they are completely useless. Do you think OpenAI and Anthropic will stop AI development before this point?\n\nComments URL: https://news.ycombinator.com/item?id=51108165\nPoints: 7\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T18:59:30+00:00"
+    },
     {
       "title": "Comex Gold Settles 1.08% Lower at $3549.40",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
@@ -17078,12 +17114,28 @@
       "published": "2026-12-29T18:54:00+00:00"
     },
     {
+      "title": "Discovery of radio emission from the exoplanet β Pictoris b",
+      "link": "https://arxiv.org/abs/2609.16720",
+      "summary": "Article URL: https://arxiv.org/abs/2609.16720\nComments URL: https://news.ycombinator.com/item?id=51108037\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T18:48:53+00:00"
+    },
+    {
       "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
       "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
       "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-29T18:43:00+00:00"
+    },
+    {
+      "title": "The great de-skilling of tech workers",
+      "link": "https://johncodes.com/archive/2026/12-29-im-angry/",
+      "summary": "Article URL: https://johncodes.com/archive/2026/12-29-im-angry/\nComments URL: https://news.ycombinator.com/item?id=51107861\nPoints: 20\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T18:35:58+00:00"
     },
     {
       "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
