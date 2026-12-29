@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:57:34.136319+00:00",
+  "generated_at": "2026-12-29T02:23:05.187953+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16790,9 +16790,89 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www.mof.go.jp/news.rss",
+      "error": "503 Server Error: Service Unavailable for url: https://www.mof.go.jp/news.rss"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "在留邦人全員の安全確認　キューバ攻撃で高市首相",
+      "link": "https://www.jiji.com/jc/article?k=2026122900276&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-29T02:22:46.994645+00:00"
+    },
+    {
+      "title": "ブラジル・メキシコ・カナダが米非難の共同声明",
+      "link": "https://www.jiji.com/jc/article?k=2026122900319&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-29T02:22:46.994638+00:00"
+    },
+    {
+      "title": "高梨、悔しい飛躍　Ｗ杯ジャンプ",
+      "link": "https://www.jiji.com/jc/article?k=2026122900236&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-29T02:22:46.994627+00:00"
+    },
+    {
+      "title": "「キューバに手を出すな」　欧州各地で米抗議デモ",
+      "link": "https://www.jiji.com/jc/article?k=2026122900274&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-29T02:22:46.994603+00:00"
+    },
+    {
+      "title": "エヌビディア半導体迂回輸出疑惑、メガスピードを起訴　シンガポール",
+      "link": "https://www.asahi.com/articles/ASVDY04DQVDYUHBI00FM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-29T02:22:46.900532+00:00"
+    },
+    {
+      "title": "兄を介護した妹と、危篤でも顔見せなかった弟　遺産の分け前は平等?",
+      "link": "https://www.asahi.com/articles/ASVDR0SG6VDRULLI006M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-29T02:22:46.900501+00:00"
+    },
+    {
+      "title": "食品値上げ 来年1-4月に4919品目",
+      "link": "https://news.yahoo.co.jp/pickup/6608022?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-29T02:12:01+00:00"
+    },
+    {
+      "title": "Asian Equities Rise Amid Hopes U.S. Attack on Cuba Will Not Escalate",
+      "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main",
+      "summary": "Asian equities rose Tuesday morning amid hopes that the U.S. attack on Cuba will not escalate into a broader conflict.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-29T02:09:00+00:00"
+    },
+    {
+      "title": "会っただけなのにぐったり､気力を吸い取られる…距離を置くべき相手\"エネルギーバンパイア\"を見抜く｢5つの特徴｣ | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967288?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "会ったあと､なぜか身体が鉛のように重くなる。何時間経っても､相手の言葉が頭の中でよみがえる。そんな相手は､あなたの気力を吸い取る｢エネルギーバンパイア｣かもしれません。運を遠ざける人を見分けるポイン…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-29T02:00:00+00:00"
+    },
     {
       "title": "Oil Rises Amid Diminished Prospects of U.S.-Iran Talks to End Conflict",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
@@ -16864,6 +16944,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-29T01:18:53+00:00"
+    },
+    {
+      "title": "Humane",
+      "link": "https://www.yanirnulman.com/humane",
+      "summary": "Article URL: https://www.yanirnulman.com/humane\nComments URL: https://news.ycombinator.com/item?id=51097400\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T01:13:50+00:00"
     },
     {
       "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
@@ -17517,6 +17605,14 @@
       "title": "Check if Claude's trojan ran on your device",
       "link": "https://github.com/LayoutXML/Umber-Finch-check",
       "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check\nComments URL: https://news.ycombinator.com/item?id=51093851\nPoints: 24\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-28T20:36:56+00:00"
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "link": "https://github.com/LayoutXML/Umber-Finch-check",
+      "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check\nComments URL: https://news.ycombinator.com/item?id=51093851\nPoints: 697\n# Comments: 239",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T20:36:56+00:00"
