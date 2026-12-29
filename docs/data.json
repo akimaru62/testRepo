@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:04:21.058346+00:00",
+  "generated_at": "2026-12-29T22:17:26.955637+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17110,9 +17110,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "アンソロＣＥＯら議会証言へ　２月、安全性巡り―米下院",
+      "link": "https://www.jiji.com/jc/article?k=2026123000158&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-29T22:17:22.807724+00:00"
+    },
+    {
+      "title": "米キューバが非難応酬　国連安保理",
+      "link": "https://www.jiji.com/jc/article?k=2026123000155&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-29T22:17:22.807682+00:00"
+    },
+    {
+      "title": "サステナ開示で問われる経営者の｢当事者能力｣､投資家がAIで企業を見極める時代に日本企業は何を示すべきか | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967109?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "2027年から大手上場企業に義務化されるSSBJ（サステナビリティ基準委員会）基準による情報開示は､日本企業に100年ぶりの大改革をもたらします。財務指標に加え､持続可能性やリスク対応能力が厳しく問…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-29T22:00:00+00:00"
+    },
+    {
+      "title": "｢写らなくていいから｣ハンディのある息子が記念撮影を拒否…必死に説得する母を止めた父の真意　漫画｢でこぼこマーチ｣ | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967074?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "ハンディキャップのある長男と、個性豊かな3姉妹。でこぼこな4人きょうだいの長男が、卒園を控えた保育園の運動会を迎えた日のこと。長男は「嫌だ」と競技に参加せず、最後の全員そろっての記念撮影まで拒みます…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-29T22:00:00+00:00"
+    },
+    {
+      "title": "スピリチュアルにハマったシンママ…恐怖の\"呪い\"の顛末 漫画｢まどいのいきもの―銀河生物観察記―｣（第2集 第8話） | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965237?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "頭が良くなるヒトデ、なぜかモテちゃう虫、男性器を光らせるナニカ……そんな生き物たちと人間と、珍生物マニアのお医者さんが織りなす、すこしふしぎな日常譚。『まどいのいきもの ―銀河生物観察記―』（小学館…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-29T22:00:00+00:00"
+    },
     {
       "title": "《NHK紅白》中島みゆき､L'Arc-en-Ciel､小林旭…\"久しぶりの復活組\"が増加　｢中高年狙い｣路線ににじむ､先細りへの不安 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968396?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -18186,6 +18230,14 @@
       "published": "2026-12-29T11:37:46+00:00"
     },
     {
+      "title": "The only way that math will survive is by becoming an experimental science",
+      "link": "https://sites.math.rutgers.edu/~zeilberg/Opinion199.html",
+      "summary": "Article URL: https://sites.math.rutgers.edu/~zeilberg/Opinion199.html\nComments URL: https://news.ycombinator.com/item?id=51102087\nPoints: 21\n# Comments: 22",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T11:25:41+00:00"
+    },
+    {
       "title": "日本のパックご飯に商機　先行する韓国勢に挑戦―米",
       "link": "https://www.jiji.com/jc/article?k=2026122900164&g=int&m=rss",
       "summary": "",
@@ -18648,6 +18700,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-29T05:21:30+00:00"
+    },
+    {
+      "title": "EWM – Emacs Wayland Manager",
+      "link": "https://codeberg.org/ezemtsov/ewm",
+      "summary": "Article URL: https://codeberg.org/ezemtsov/ewm\nComments URL: https://news.ycombinator.com/item?id=51099258\nPoints: 49\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T05:16:12+00:00"
     },
     {
       "title": "Why Did the US Strike Cuba Now? The stated rationale doesn't make sense",
