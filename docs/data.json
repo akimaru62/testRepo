@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:47:19.130454+00:00",
+  "generated_at": "2026-12-29T15:04:32.228828+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16990,11 +16990,51 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://www.ft.com/rss/home",
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     }
   ],
   "items": [
     {
+      "title": "Crude Futures Steady in Light Holiday Trading",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
+      "summary": "Oil futures were steady in light year-end trading, with Iran’s rejection of direct talks with the U.S. and continuing attacks on shipping weighing against comfortable supplies.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-29T15:02:00+00:00"
+    },
+    {
+      "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "summary": "“He has given them until March 2027 to move out.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "title": "Dow Opens Flat as Treasury Yields Rise",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
+      "summary": "U.S. stocks were broadly flat as investors weighed higher borrowing costs against a strong session for artificial-intelligence stocks in Asia.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-29T14:54:00+00:00"
+    },
+    {
       "title": "My brother left 70% of his estate to his favorite charities. Can I challenge these beneficiary designations?",
+      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-29T14:45:00+00:00"
+    },
+    {
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
       "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
       "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
       "source": "MarketWatch",
@@ -17008,6 +17048,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-29T14:41:00+00:00"
+    },
+    {
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "link": "https://kantiai.com/",
+      "summary": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.)The size includes the engine, dictionary and rules. Kanti models have no memory allocation, plain C99, 24 kHz output.You can try both models on our website (processes the audio on your own device, no telemetry).This release supports English text-to-speech application in one voice, and can be embedded and run literally anywhere (ESP32-C3, Raspberry Pi, Low-End Smartphones, Wearables, Toys, Browsers, Home Appliances, Alarms, Intercoms, Medical Devices etc). No GPU required. We are working on new tiny models with different voices and different languages too and will be launching them over the coming days!We'd love your feedback. We started working on this as a fun experiment wondering if we can get a tiny neural TTS model working on an ESP-8266, we were impressed ourselves by the quality of output we can get out of such a tiny sized model, and kept going full steam ahead!Github: https://github.com/kantiai/kanti-tts\nHugging Face: https://huggingface.co/kantiml/kanti-tiny\n\nComments URL: https://news.ycombinator.com/item?id=51104266\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T14:34:56+00:00"
     },
     {
       "title": "Moneymaxxing in the new year",
