@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:17:29.593221+00:00",
+  "generated_at": "2026-12-29T11:32:49.618474+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16934,6 +16934,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16978,12 +16982,44 @@
       "published": "2026-12-29T11:17:25.941162+00:00"
     },
     {
+      "title": "We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-29T11:15:00+00:00"
+    },
+    {
+      "title": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
+      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-29T11:15:00+00:00"
+    },
+    {
       "title": "How Trump Landed on a Warning Shot for Cuba",
       "link": "https://www.wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_markets_main",
       "summary": "Plus, Wall Street’s capital bonanza is about to get more intense, and Ohio State places a risky bet on an “AI-first” education.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-29T11:02:00+00:00"
+    },
+    {
+      "title": "US takes record share of private capital fundraising despite Trump turbulence",
+      "link": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
+      "summary": "Funds based in the US received more than three-fifths of new cash allocated to private capital in 2026",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-29T11:00:02+00:00"
+    },
+    {
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "summary": "Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html\nComments URL: https://news.ycombinator.com/item?id=51101836\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T10:54:19+00:00"
     },
     {
       "title": "UK jobs being 'devoured' by AI",
