@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:17:32.341760+00:00",
+  "generated_at": "2026-12-29T13:32:51.900106+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16966,6 +16966,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16976,6 +16980,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-29T13:07:00+00:00"
+    },
+    {
+      "title": "Ask HN: Why Build a Software Factory?",
+      "link": "https://news.ycombinator.com/item?id=51103021",
+      "summary": "I've been a Software Developer for 25 years, mostly building CRUD apps. Because there's no market for selling software development anymore, my bosses are pushing me hard into consulting clients on building their own software factories instead. But I just don't see why anyone would want a software factory in the first place?I'm lucky to be able to also build internal tooling and just with 2-3 parallel Claude Code sessions, my colleagues and I can build SO much more in SO much less time. We're easily more productive by a factor of at least 10, while still maintaining a good grip of what the software Claude built actually does (without reviewing every line of code) and iteratively approach a goal.Why would anyone give up this rather balanced approach for a software factory which is 100x more productive, burns tokens like crazy, produces quite a lot of overhead, and in the end, nobody knows what's going on anymore?To me, this all sounds like microservices and webscale craze all over again. Maybe a handful of companies (frontier labs and FAANG-like) really do benefit from setting up such factories, but my gut feeling is that 99% would be better off just letting their developers closely steer the LLMs and orchestrate/guardrail everything with good old development tools: Git, automated tests, linting, formatting, type-checking, CI/CD, etc.\n\nComments URL: https://news.ycombinator.com/item?id=51103021\nPoints: 10\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T13:01:28+00:00"
     },
     {
       "title": "ワタミへのTOBが成立 上場廃止へ",
