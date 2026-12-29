@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:32:49.618474+00:00",
+  "generated_at": "2026-12-29T11:47:30.155099+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16938,9 +16938,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ヨーカ堂 中国法人株式9割を譲渡",
+      "link": "https://news.yahoo.co.jp/pickup/6608085?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-29T11:40:44+00:00"
+    },
     {
       "title": "日本のパックご飯に商機　先行する韓国勢に挑戦―米",
       "link": "https://www.jiji.com/jc/article?k=2026122900164&g=int&m=rss",
@@ -16996,6 +17008,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-29T11:15:00+00:00"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\nComments URL: https://news.ycombinator.com/item?id=51101985\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T11:12:53+00:00"
     },
     {
       "title": "How Trump Landed on a Warning Shot for Cuba",
