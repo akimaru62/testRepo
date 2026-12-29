@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:32:53.319432+00:00",
+  "generated_at": "2026-12-29T21:47:17.867723+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17102,9 +17102,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
+      "summary": "U.S. stocks declined as Treasury yields rose and trading remained light in the final week of the year.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-29T21:35:00+00:00"
+    },
     {
       "title": "プーチン氏、米攻撃「国際法違反」　ロ・キューバ首脳が電話会談",
       "link": "https://www.jiji.com/jc/article?k=2026123000007&g=int&m=rss",
@@ -17112,6 +17124,22 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-29T21:32:47.593647+00:00"
+    },
+    {
+      "title": "｢いまだガラケー｣｢自宅にWi-Fiなし｣…フランスの漫画家カップルが創作のヒントを得る《日本の意外なモノ》 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967982?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "スマホも自宅のWi-Fiも使わないフランス人漫画家カップル。日本の｢あるモノ｣からインスピレーションを受けていると語る､2人の創作の現場を訪ねました。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-29T21:30:00+00:00"
+    },
+    {
+      "title": "｢薬師丸ひろ子が好き｣｢寂れた喫茶店に行きたい｣…フランス人漫画家カップルが日本で探し求める《昭和の風景》 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967981?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "昭和の映画や音楽､アイドルを愛し､日本各地を旅してスケッチを描くフランス人漫画家ユニット｢アトリエ･セントー｣。2人が感じる\"本物の昭和\"の魅力とは——。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-29T21:30:00+00:00"
     },
     {
       "title": "首相動静（１２月２９日）",
@@ -17234,6 +17262,14 @@
       "published": "2026-12-29T20:54:00+00:00"
     },
     {
+      "title": "Ask HN: Best short but information dense books?",
+      "link": "https://news.ycombinator.com/item?id=51109767",
+      "summary": "For example one I came across that I found really great is called The Machinery of LifeIt basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizationsAny other books like this where it’s information dense but short and not just a textbook?To put it like karpathy, a high “eurekas per second”\n\nComments URL: https://news.ycombinator.com/item?id=51109767\nPoints: 16\n# Comments: 9",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T20:50:58+00:00"
+    },
+    {
       "title": "パン食べ放題なのに｢店員が来てくれない｣と炎上…サンマルクが運営｢鎌倉パスタ｣炎上から久々に訪れて見た\"驚きの光景\" | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968470?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "2026年､SNSで炎上した鎌倉パスタの｢パン食べ放題｣サービス。提供間隔の長さや運営体制に不満が噴出しましたが､9カ月後の現状はどうなったのでしょうか。追加料金803円の価値や､セルフ式への移行な…",
@@ -17248,6 +17284,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-29T20:46:58+00:00"
+    },
+    {
+      "title": "BamboUI: C++20 UI Framework",
+      "link": "https://bamboui.art/",
+      "summary": "Article URL: https://bamboui.art/\nComments URL: https://news.ycombinator.com/item?id=51109699\nPoints: 6\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T20:45:35+00:00"
     },
     {
       "title": "なぜ今｢十割そば｣が爆売れ？ 20代女性の購入額が約4.8倍に激増した意外な理由　《データで解明》 | ライフ | 東洋経済オンライン",
@@ -17421,6 +17465,14 @@
       "title": "Troomi: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice",
       "link": "https://pentester.ca/blog/troomi",
       "summary": "Article URL: https://pentester.ca/blog/troomi\nComments URL: https://news.ycombinator.com/item?id=51108351\nPoints: 10\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T19:11:52+00:00"
+    },
+    {
+      "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "link": "https://pentester.ca/blog/troomi",
+      "summary": "Article URL: https://pentester.ca/blog/troomi\nComments URL: https://news.ycombinator.com/item?id=51108351\nPoints: 11\n# Comments: 4",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-29T19:11:52+00:00"
