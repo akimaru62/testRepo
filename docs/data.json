@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:47:35.629677+00:00",
+  "generated_at": "2026-12-29T20:05:14.505040+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17074,6 +17074,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -17084,6 +17088,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-29T19:41:00+00:00"
+    },
+    {
+      "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+      "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
+      "summary": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-29T19:28:17+00:00"
     },
     {
       "title": "U.S. Stocks Slip as Treasury Yields Climb",
@@ -17108,6 +17120,22 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-29T19:14:39+00:00"
+    },
+    {
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal\nComments URL: https://news.ycombinator.com/item?id=51108394\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T19:14:09+00:00"
+    },
+    {
+      "title": "FBI investigates theft of Google’s state of the art AI model",
+      "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+      "summary": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-29T19:11:29+00:00"
     },
     {
       "title": "Ask HN: What is the end game of AI?",
@@ -17140,6 +17168,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-29T18:43:00+00:00"
+    },
+    {
+      "title": "Cybersecurity's Holiday from Hell",
+      "link": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
+      "summary": "Article URL: https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout\nComments URL: https://news.ycombinator.com/item?id=51107919\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T18:40:17+00:00"
     },
     {
       "title": "The great de-skilling of tech workers",
@@ -17268,6 +17304,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-29T17:03:22+00:00"
+    },
+    {
+      "title": "Niri window manager v26.12 released",
+      "link": "https://github.com/niri-wm/niri/releases/tag/v26.12",
+      "summary": "Article URL: https://github.com/niri-wm/niri/releases/tag/v26.12\nComments URL: https://news.ycombinator.com/item?id=51106490\nPoints: 13\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T17:01:06+00:00"
     },
     {
       "title": "Europe's Electricity, Live",
@@ -17521,6 +17565,14 @@
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
       "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "summary": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\nComments URL: https://news.ycombinator.com/item?id=51104011\nPoints: 34\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T14:16:35+00:00"
+    },
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "summary": "https://www.theguardian.com/technology/2026/dec/29/google-sa...https://www.nytimes.com/2026/12/29/technology/google-attacke...\n\nComments URL: https://news.ycombinator.com/item?id=51104011\nPoints: 1160\n# Comments: 606",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-29T14:16:35+00:00"
