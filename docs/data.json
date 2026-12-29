@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:47:08.463371+00:00",
+  "generated_at": "2026-12-29T13:04:31.331021+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16958,9 +16958,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ワタミへのTOBが成立 上場廃止へ",
+      "link": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-29T13:00:10+00:00"
+    },
     {
       "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
       "link": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
@@ -17267,6 +17279,14 @@
     },
     {
       "title": "Stock Market Today: Treasury Yields Jump, Stock Futures Slip",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main",
+      "summary": "High borrowing costs and uncertainty around the fate of the AI trade weigh on Nasdaq futures",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-29T09:59:19+00:00"
+    },
+    {
+      "title": "Stock Market Today: Treasury Yields Rise, Stock Futures Slip",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main",
       "summary": "High borrowing costs and uncertainty around the fate of the AI trade weigh on Nasdaq futures",
       "source": "WSJ マーケット",
