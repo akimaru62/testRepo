@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:25:31.160951+00:00",
+  "generated_at": "2026-12-29T06:40:33.637412+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -16850,6 +16850,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -16884,6 +16888,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-29T06:00:00+00:00"
+    },
+    {
+      "title": "AI Is Making Everything Sound the Same",
+      "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/\nComments URL: https://news.ycombinator.com/item?id=51099528\nPoints: 14\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T05:47:47+00:00"
     },
     {
       "title": "漁獲枠上限 クロマグロ大漁も放流",
@@ -16929,6 +16941,14 @@
       "title": "European IPOs buck global trend to shrink in 2026",
       "link": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
       "summary": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-29T05:00:12+00:00"
+    },
+    {
+      "title": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
+      "link": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
+      "summary": "The Rock’s British status is a visceral issue for many on the Spanish right",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-29T05:00:12+00:00"
