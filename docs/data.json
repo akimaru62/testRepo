@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:33:08.120579+00:00",
+  "generated_at": "2026-12-29T20:47:17.184656+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17086,9 +17086,61 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "｢AIメモ術｣でビジネスも生活も一変､毎日1行のメモの蓄積で自分と同じ思考を持つ｢分身｣が誕生 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968440?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "日々のメモやデータをAIに集積すれば､あなただけの分身AIが誕生し､ビジネスや情報整理を圧倒的にサポートします。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-29T20:30:00+00:00"
+    },
+    {
+      "title": "名車復活でクロスカントリーSUV市場に注目が集まる､三菱｢パジェロ｣対トヨタ｢ランドクルーザー\"250\"｣徹底比較 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968293?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "かつて一世を風靡した本格派クロスカントリーSUVが再び脚光を浴びはじめている。国内復活を遂げた三菱｢パジェロ｣とトヨタ｢ランドクルーザー\"250\"｣を徹底比較。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-29T20:30:00+00:00"
+    },
+    {
+      "title": "JPX山道CEO｢PBR1倍は最低ライン､ガバナンス改革は揺り戻さず｣､海外投資家の関心は改革の持続性に | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967838?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "日経平均株価が一時7万2000円台をつけた2026年､海外投資家の関心は東証改革が｢どれくらい続くのか｣に移りました。ガバナンス問題やIPOの低迷も抱える中､改革の次の段階をJPX（日本取引所グルー…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-29T20:30:00+00:00"
+    },
+    {
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9\nComments URL: https://news.ycombinator.com/item?id=51109304\nPoints: 9\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T20:17:47+00:00"
+    },
+    {
+      "title": "5.4M Solar Panels",
+      "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "summary": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html\nComments URL: https://news.ycombinator.com/item?id=51109261\nPoints: 5\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T20:13:52+00:00"
+    },
+    {
+      "title": "I won Fabraix's (YC S26) $10k red-teaming challenge. I haven't been paid",
+      "link": "https://www.lovethatforyou.blog/article/fabraix-10000-is-the-cheap-part",
+      "summary": "Article URL: https://www.lovethatforyou.blog/article/fabraix-10000-is-the-cheap-part\nComments URL: https://news.ycombinator.com/item?id=51109140\nPoints: 26\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-29T20:05:44+00:00"
+    },
     {
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
