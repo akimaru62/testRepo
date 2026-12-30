@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:33:06.660683+00:00",
+  "generated_at": "2026-12-30T05:47:43.083323+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17230,9 +17230,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "金正恩氏、日本は「最も重大な脅威」　米軍のキューバ攻撃「一線越えた」",
+      "link": "https://www.jiji.com/jc/article?k=2026123000205&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-30T05:47:39.316217+00:00"
+    },
     {
       "title": "Trump is ravaging the Cuban economy  — and making it more reliant on the US",
       "link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
@@ -17253,6 +17265,14 @@
       "title": "Year in a word: Chokepoint",
       "link": "https://www.ft.com/content/84dd0eeb-50b0-4b0b-adf9-3bbbe10e7c5a?syn-25a6b1a6=1",
       "summary": "A narrow waterway in the Gulf proved to be a source of leverage",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-30T05:00:13+00:00"
+    },
+    {
+      "title": "Biggest hedge funds thrive in banner fundraising year for sector",
+      "link": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
+      "summary": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-30T05:00:13+00:00"
