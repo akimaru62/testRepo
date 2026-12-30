@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:04:57.188331+00:00",
+  "generated_at": "2026-12-30T19:17:38.413209+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17470,9 +17470,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Fed officials backed December rate hike and signaled support for future increases after inflation ’stalled,’ minutes show",
+      "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+      "summary": "The Federal Reserve was so worried about stubborn U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear sign to the public that they were determined to slow the rise in prices.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-30T19:10:00+00:00"
+    },
     {
       "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
       "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
@@ -17538,6 +17550,22 @@
       "published": "2026-12-30T18:16:26+00:00"
     },
     {
+      "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+      "link": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+      "summary": "Article URL: https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/\nComments URL: https://news.ycombinator.com/item?id=51121955\nPoints: 34\n# Comments: 10",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T18:09:34+00:00"
+    },
+    {
+      "title": "All Oru woodburning stove monitors recalled",
+      "link": "https://www.getoru.com/recall#refund",
+      "summary": "Article URL: https://www.getoru.com/recall#refund\nComments URL: https://news.ycombinator.com/item?id=51121923\nPoints: 11\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T18:06:46+00:00"
+    },
+    {
       "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
       "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
       "summary": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline\nComments URL: https://news.ycombinator.com/item?id=51121758\nPoints: 5\n# Comments: 1",
@@ -17584,6 +17612,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-30T17:21:28+00:00"
+    },
+    {
+      "title": "Show HN: Much Faster Rust Compiles",
+      "link": "https://github.com/eisbaw/rustc-brr",
+      "summary": "Article URL: https://github.com/eisbaw/rustc-brr\nComments URL: https://news.ycombinator.com/item?id=51121230\nPoints: 11\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T17:09:31+00:00"
     },
     {
       "title": "Gold Futures Lose Ground As U.S. Dollar Gains",
@@ -18506,6 +18542,14 @@
       "published": "2026-12-30T05:00:23+00:00"
     },
     {
+      "title": "How software groups are gearing up for the AI era",
+      "link": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b?syn-25a6b1a6=1",
+      "summary": "After fears of ‘SaaSpocalypse’ earlier this year, investors are sussing out which companies can survive radical technological change",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-30T05:00:23+00:00"
+    },
+    {
       "title": "Year in a word: Chokepoint",
       "link": "https://www.ft.com/content/84dd0eeb-50b0-4b0b-adf9-3bbbe10e7c5a?syn-25a6b1a6=1",
       "summary": "A narrow waterway in the Gulf proved to be a source of leverage",
@@ -18533,6 +18577,14 @@
       "title": "OpenAI Foundation beats time target for $1bn grant commitments",
       "link": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1",
       "summary": "Richest charity in US has disbursed a third of money pledged to causes including healthcare, AI safety and digital education",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-30T05:00:13+00:00"
+    },
+    {
+      "title": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
+      "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+      "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure in 2027 is expected to surpass the rest of the S&amp;P 500 combined",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-30T05:00:13+00:00"
