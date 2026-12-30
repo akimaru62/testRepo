@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:33:34.665766+00:00",
+  "generated_at": "2026-12-30T02:48:00.504717+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17182,6 +17182,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -17224,6 +17228,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-30T02:07:42+00:00"
+    },
+    {
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "link": "https://github.com/Kaiyao-Ge/vg-api",
+      "summary": "Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by argument, and easily enough to use, at least easier than vulkan. I really think exiting GPU programming model always ask users to determine something they don't need. VG is tring to make programmer just focus on algorithms, other questions like where needs sync and which datas should keep in VRAM, are more naturally to be answered by the complier.So VG attempt to clearly define parallel semantics to make complier knows what is the best way to organize data storage and execution process. Changing how a matrix is   accessed, the compiler can re-evaluate its physical layout; breaking a single function into multiple functions, the compiler can re-combine the underlying computations; using computation results for rendering, the compiler can manage resource binding and sync; repeatedly calling the same function each loop, the compiler can determine which results can be reused. Writing CPU/GPU codes in one language is more like a \"Free gift\" now.Of course VG is still a long way from fully achieving this goal, sometimes it just perform closly to CUDA or Taichi, sometimes it's even slower. But I am still tring to balance the good habbit of coding an high performance computing, HPC shouldn't be such hard in codes.\n\nComments URL: https://news.ycombinator.com/item?id=51113247\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T02:00:08+00:00"
     },
     {
       "title": "体力の衰え､AIへの苦手意識､迫る役職定年…先が見えた50代ベテラン社員が､今後も戦力であり続けるための\"5つの視点\" | ライフ | 東洋経済オンライン",
