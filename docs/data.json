@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:47:20.970930+00:00",
+  "generated_at": "2026-12-30T17:04:23.814269+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17422,9 +17422,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Gold Futures Lose Ground As U.S. Dollar Gains",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
+      "summary": "Gold futures were lower as the U.S. dollar hit a fresh 21-month high, with the market awaiting the minutes of the Fed’s December meeting for more clues to the interest-rate outlook.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-30T16:58:00+00:00"
+    },
     {
       "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
       "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
@@ -17544,6 +17556,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-30T15:06:49+00:00"
+    },
+    {
+      "title": "Anthropic is building a program to get right wing medias on board",
+      "link": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+      "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/\nComments URL: https://news.ycombinator.com/item?id=51119693\nPoints: 20\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T15:05:26+00:00"
     },
     {
       "title": "Anthropic hacks Millions of Claude users [video]",
@@ -17986,6 +18006,14 @@
       "published": "2026-12-30T10:08:56+00:00"
     },
     {
+      "title": "Stock Market Today: Stocks Drop to Session Lows",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+      "summary": "Investors await clues on interest-rate trajectory next year",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-30T10:08:56+00:00"
+    },
+    {
       "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
       "link": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
       "summary": "Rob Gronkowski may be known for his larger-than-life personality, Super Bowl rings, and party-boy reputation, but the NFL legend has revealed that when it comes to money, he has been surprisingly conservative.",
@@ -18317,6 +18345,14 @@
       "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
       "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
       "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-30T05:00:13+00:00"
+    },
+    {
+      "title": "OpenAI Foundation beats time target for $1bn grant commitments",
+      "link": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1",
+      "summary": "Richest charity in US has disbursed a third of money pledged to causes including healthcare, AI safety and digital education",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-30T05:00:13+00:00"
