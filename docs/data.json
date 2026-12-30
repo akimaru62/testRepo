@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:32:56.493387+00:00",
+  "generated_at": "2026-12-30T09:47:36.874587+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17302,9 +17302,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "U.S. Dollar Strengthens to Nearly 22-Month High",
+      "link": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
+      "summary": "The U.S. dollar rose to a nearly 22-month high as geopolitical uncertainty drove investors to the safe-haven asset.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-30T09:40:00+00:00"
+    },
+    {
+      "title": "Stock Futures Steady as Investors Look to Fed Minutes",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
+      "summary": "U.S. stock futures were little moved and longer-dated Treasury yields rose ahead of the publication of minutes from the Fed’s December policy meeting later Wednesday.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-30T09:36:00+00:00"
+    },
     {
       "title": "大手5行、住宅ローン変動金利据え置き　一部は4月に大幅引き上げも",
       "link": "https://www.asahi.com/articles/ASVDZ2TC0VDZULFA007M.html?ref=rss",
@@ -17312,6 +17332,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-30T09:32:51.907448+00:00"
+    },
+    {
+      "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+      "link": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
+      "summary": "SK Hynix said it plans to purchase nearly $7 billion of equipment from ASML Holding to support its memory-chip production.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-30T09:31:00+00:00"
     },
     {
       "title": "住宅ローン10年固定 3行金利下げ",
