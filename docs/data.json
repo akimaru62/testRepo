@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:33:07.898067+00:00",
+  "generated_at": "2026-12-30T17:47:27.268168+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17434,9 +17434,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Embracing USB-C",
+      "link": "https://chuck.is/usb-c/",
+      "summary": "Article URL: https://chuck.is/usb-c/\nComments URL: https://news.ycombinator.com/item?id=51121362\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T17:21:28+00:00"
+    },
     {
       "title": "Gold Futures Lose Ground As U.S. Dollar Gains",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
@@ -17468,6 +17480,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-30T16:38:29+00:00"
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "link": "https://github.com/xraymemory/shrooms.md",
+      "summary": "Article URL: https://github.com/xraymemory/shrooms.md\nComments URL: https://news.ycombinator.com/item?id=51120843\nPoints: 14\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T16:34:35+00:00"
     },
     {
       "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
