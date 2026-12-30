@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:47:13.548992+00:00",
+  "generated_at": "2026-12-30T20:05:02.230783+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17482,9 +17482,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Gold Futures Settle Lower as Dollar Gains",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
+      "summary": "Gold futures lost ground as the U.S. dollar gained for a third consecutive session.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-30T19:53:00+00:00"
+    },
     {
       "title": "Fed officials backed December rate hike, signaled support for future increases after inflation fight ‘stalled,’ minutes show",
       "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
@@ -17494,12 +17506,52 @@
       "published": "2026-12-30T19:42:00+00:00"
     },
     {
+      "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+      "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+      "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-30T19:42:00+00:00"
+    },
+    {
+      "title": "SpaceX reportedly used Anthropic's models to train Grok without permission",
+      "link": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+      "summary": "Article URL: https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/\nComments URL: https://news.ycombinator.com/item?id=51123056\nPoints: 12\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T19:30:25+00:00"
+    },
+    {
       "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
       "link": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
       "summary": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-30T19:28:00+00:00"
+    },
+    {
+      "title": "Past Imperfect: The art of telling the full story",
+      "link": "https://yalereview.org/article/yiyun-li-past-imperfect",
+      "summary": "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect\nComments URL: https://news.ycombinator.com/item?id=51122943\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T19:22:42+00:00"
+    },
+    {
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "link": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "summary": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing\nComments URL: https://news.ycombinator.com/item?id=51122864\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T19:16:35+00:00"
+    },
+    {
+      "title": "My Dinner with Rasputin (1924)",
+      "link": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+      "summary": "Article URL: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/\nComments URL: https://news.ycombinator.com/item?id=51122861\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T19:16:23+00:00"
     },
     {
       "title": "Claude 5.6 now bans genealogical research",
