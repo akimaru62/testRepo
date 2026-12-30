@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:47:33.157010+00:00",
+  "generated_at": "2026-12-30T23:04:31.687945+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17530,9 +17530,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "link": "https://csrc.nist.gov/projects/crypto-transitions",
+      "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions\nComments URL: https://news.ycombinator.com/item?id=51125724\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T22:47:32+00:00"
+    },
     {
       "title": "物価安定で追加利上げ適切　大幅上げ主張も―米ＦＲＢ会合要旨",
       "link": "https://www.jiji.com/jc/article?k=2026123100103&g=int&m=rss",
@@ -17542,12 +17554,36 @@
       "published": "2026-12-30T22:47:28.426064+00:00"
     },
     {
+      "title": "｢第一志望､E判定だった｣に親はどう返す？成績表より先に聞くべきこと､東大生149人調査で見えた意外な傾向 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968044?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "受験という大きな壁に直面したとき､子どもの｢E判定だった｣という言葉に親はどう向き合うべきなのでしょうか。実際の東大生は厳しい判定をどのように受け止め､親子の間でどんな対話が生まれていたのでしょう？…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-30T22:45:00+00:00"
+    },
+    {
       "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
       "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
       "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-30T22:42:00+00:00"
+    },
+    {
+      "title": "Running Windows NT on a PlayStation 2",
+      "link": "https://rgsilva.com/blog/ps2-nt/",
+      "summary": "Article URL: https://rgsilva.com/blog/ps2-nt/\nComments URL: https://news.ycombinator.com/item?id=51125610\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T22:37:27+00:00"
+    },
+    {
+      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "link": "https://arxiv.org/abs/2612.40127",
+      "summary": "Article URL: https://arxiv.org/abs/2612.40127\nComments URL: https://news.ycombinator.com/item?id=51125566\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T22:34:47+00:00"
     },
     {
       "title": "東京に巨大データセンター、耳慣れぬ事業主　住民不安「責任どこが」",
