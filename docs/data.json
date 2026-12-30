@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:17:56.962522+00:00",
+  "generated_at": "2026-12-30T16:33:04.074677+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17414,9 +17414,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "How the Democrats Plan to Level Their Sights on Wall Street",
+      "link": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main",
+      "summary": "Democrats are preparing actions on credit cards, private equity and housing as they take control of Congress.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-30T16:29:00+00:00"
+    },
     {
       "title": "ロシア大統領と電話会談　トランプ氏",
       "link": "https://www.jiji.com/jc/article?k=2026123000851&g=int&m=rss",
@@ -17448,6 +17460,14 @@
       "source": "GitHub Blog",
       "category": "開発者向け",
       "published": "2026-12-30T16:00:00+00:00"
+    },
+    {
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "link": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "summary": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/\nComments URL: https://news.ycombinator.com/item?id=51120164\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T15:42:51+00:00"
     },
     {
       "title": "Fed Hike Expectations Hold U.S. Dollar Near 22-Month High",
@@ -17931,6 +17951,14 @@
     },
     {
       "title": "Stock Market Today: Stocks Edge Lower Ahead of Fed Minutes",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+      "summary": "Investors await clues on interest-rate trajectory next year",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-30T10:08:56+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stocks Fall Ahead of Fed Minutes",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
       "summary": "Investors await clues on interest-rate trajectory next year",
       "source": "WSJ マーケット",
