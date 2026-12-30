@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:32:58.070310+00:00",
+  "generated_at": "2026-12-30T20:47:16.067810+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17494,6 +17494,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -20877,6 +20881,14 @@
       "title": "The Misguided Government Rule Creating AI Blind Spots",
       "link": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?mod=rss_markets_main",
       "summary": "Circular deals and chip-smuggling probes have made customer names vital, yet company disclosures now force investors to guess.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-29T10:30:00+00:00"
+    },
+    {
+      "title": "Businesses Face Rising Prices for Cyber Insurance in 2027",
+      "link": "https://www.wsj.com/pro/cybersecurity/businesses-face-rising-prices-for-cyber-insurance-in-2027-ab730918?mod=rss_markets_main",
+      "summary": "Mounting claims from a barrage of hacks and a tightening reinsurance market are squeezing insurers.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-29T10:30:00+00:00"
