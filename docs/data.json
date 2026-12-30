@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:50:18.979611+00:00",
+  "generated_at": "2026-12-30T07:05:13.904058+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17254,9 +17254,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Nikkei Rises 0.5%, Led by Tech Stocks",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main",
+      "summary": "Japan’s Nikkei Stock Average closed 0.5% higher at 61060.46 on the final trading day of 2026, driven by gains in technology shares.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-30T06:51:00+00:00"
+    },
     {
       "title": "宮崎友花が２年ぶり優勝　渡辺勇大、田口真彩組は連覇―全日本バドミントン",
       "link": "https://www.jiji.com/jc/article?k=2026123000548&g=spo&m=rss",
@@ -17288,6 +17300,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-30T06:47:01+00:00"
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/",
+      "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/\nComments URL: https://news.ycombinator.com/item?id=51115249\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T06:35:19+00:00"
     },
     {
       "title": "宮崎友花が２年ぶり優勝　全日本バドミントン",
