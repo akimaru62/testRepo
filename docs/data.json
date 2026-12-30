@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:47:32.888853+00:00",
+  "generated_at": "2026-12-30T09:05:07.508207+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17290,9 +17290,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "東北新幹線 全線で運転を再開",
+      "link": "https://news.yahoo.co.jp/pickup/6608198?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-30T08:56:20+00:00"
+    },
     {
       "title": "吉良大弥が計量クリア　ＷＢＡフライ級、３１日ボクシング世界戦",
       "link": "https://www.jiji.com/jc/article?k=2026123000653&g=spo&m=rss",
@@ -17505,6 +17517,14 @@
       "title": "Biggest hedge funds thrive in banner fundraising year for sector",
       "link": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
       "summary": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-30T05:00:13+00:00"
+    },
+    {
+      "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+      "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+      "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-30T05:00:13+00:00"
