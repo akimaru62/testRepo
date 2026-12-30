@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:32:44.985719+00:00",
+  "generated_at": "2026-12-30T15:47:29.932866+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17398,9 +17398,49 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fede33deba0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Fed Hike Expectations Hold U.S. Dollar Near 22-Month High",
+      "link": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
+      "summary": "Expectations for more interest rate hikes from the Federal Reserve are the main support for the U.S. dollar’s recent buoyancy as it hovers near a 22-month high, ICM MENA said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-30T15:42:00+00:00"
+    },
+    {
+      "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
+      "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+      "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-30T15:33:00+00:00"
+    },
+    {
+      "title": "Learn how to moneymaxx in the new year",
+      "link": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
+      "summary": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-30T15:30:00+00:00"
+    },
+    {
+      "title": "US strikes won’t deliver a brighter future for Cuba",
+      "link": "https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde",
+      "summary": "The Trump administration appears bent on regime change but has no plan for what comes afterwards",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-30T15:28:52+00:00"
+    },
     {
       "title": "民家で４人死亡、心中か　浴槽に練炭―千葉",
       "link": "https://www.jiji.com/jc/article?k=2026122900334&g=soc&m=rss",
@@ -17485,6 +17525,14 @@
       "title": "Wall Street’s elite investment banks leave rivals in the dust",
       "link": "https://www.ft.com/content/bd04fe55-0173-41f9-b2aa-ca587ab2e596?syn-25a6b1a6=1",
       "summary": "Goldman Sachs captured a record share of the M&amp;A market during a bumper year for dealmaking",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-30T14:00:03+00:00"
+    },
+    {
+      "title": "Documentaries in 2026: you can see everything and still learn nothing",
+      "link": "https://www.ft.com/content/cb8ee4e3-2adb-4422-a483-51e46065acb3?syn-25a6b1a6=1",
+      "summary": "Reactions to three very different confessionals proved a poor guide to what a documentary can and can’t achieve",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-30T14:00:03+00:00"
@@ -17811,6 +17859,14 @@
     },
     {
       "title": "Stock Market Today: Dow Edges Lower Ahead of Fed Minutes",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+      "summary": "Investors await clues on interest-rate trajectory next year",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-30T10:08:56+00:00"
+    },
+    {
+      "title": "Stock Market Today: Stocks Edge Lower Ahead of Fed Minutes",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
       "summary": "Investors await clues on interest-rate trajectory next year",
       "source": "WSJ マーケット",
