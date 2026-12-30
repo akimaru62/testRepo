@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:33:24.374983+00:00",
+  "generated_at": "2026-12-30T04:47:33.512916+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17214,6 +17214,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -17224,6 +17228,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-30T04:33:19.453464+00:00"
+    },
+    {
+      "title": "I Can't Afford to Quit Facebook",
+      "link": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
+      "summary": "Article URL: https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/\nComments URL: https://news.ycombinator.com/item?id=51114340\nPoints: 5\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T04:23:57+00:00"
     },
     {
       "title": "常温で保存できる牛乳 製造元解説",
@@ -17240,6 +17252,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-30T04:19:33.015897+00:00"
+    },
+    {
+      "title": "France's National Assembly website defaced",
+      "link": "https://www.assemblee-nationale.fr/",
+      "summary": "Article URL: https://www.assemblee-nationale.fr/\nComments URL: https://news.ycombinator.com/item?id=51114179\nPoints: 8\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T04:01:11+00:00"
     },
     {
       "title": "Oil Markets Shift Focus to Supply Disruptions",
