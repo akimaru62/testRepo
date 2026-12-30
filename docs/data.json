@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:04:51.114224+00:00",
+  "generated_at": "2026-12-30T16:17:56.962522+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17410,9 +17410,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ロシア大統領と電話会談　トランプ氏",
+      "link": "https://www.jiji.com/jc/article?k=2026123000851&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-30T16:17:51.084899+00:00"
+    },
+    {
+      "title": "U.S. Crude Oil Stockpiles Post Large Weekly Increase",
+      "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78?mod=rss_markets_main",
+      "summary": "Commercial crude oil inventories rose by 5 million barrels, the EIA said. Crude inventories were expected to have fallen by 900,000 barrels, according to a Wall Street Journal survey of analysts.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-30T16:11:00+00:00"
+    },
+    {
+      "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+      "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+      "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-30T16:04:00+00:00"
+    },
     {
       "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
@@ -17468,6 +17496,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-30T15:17:53.320355+00:00"
+    },
+    {
+      "title": "Who Gets the Moon's Radio Spectrum?",
+      "link": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "summary": "Article URL: https://spectrum.ieee.org/moon-radio-spectrum\nComments URL: https://news.ycombinator.com/item?id=51119713\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T15:06:49+00:00"
     },
     {
       "title": "Anthropic hacks Millions of Claude users [video]",
@@ -17532,6 +17568,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-30T14:19:14.191112+00:00"
+    },
+    {
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "link": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "summary": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/\nComments URL: https://news.ycombinator.com/item?id=51119124\nPoints: 30\n# Comments: 21",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T14:15:09+00:00"
     },
     {
       "title": "George Soros gives Open Society Foundations control of family office",
