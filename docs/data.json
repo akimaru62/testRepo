@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:34:20.085332+00:00",
+  "generated_at": "2026-12-30T01:47:26.298334+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17166,9 +17166,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "イトーヨーカ堂、中国事業を売却へ　現地の消費が低迷、国内に集中",
+      "link": "https://www.asahi.com/articles/ASVDZ0CXCVDZULFA002M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-30T01:47:21.857383+00:00"
+    },
     {
       "title": "ピューロランドがV字回復 背景",
       "link": "https://news.yahoo.co.jp/pickup/6608137?source=rss",
@@ -17216,6 +17228,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-30T01:11:00+00:00"
+    },
+    {
+      "title": "ChatGPT Is Not Your Friend",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html\nComments URL: https://news.ycombinator.com/item?id=51112813\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T01:09:28+00:00"
     },
     {
       "title": "Nikkei Falls 0.2%, Dragged by Chip Stocks",
