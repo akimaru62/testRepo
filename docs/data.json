@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:05:53.959882+00:00",
+  "generated_at": "2026-12-30T18:19:37.019164+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17442,9 +17442,69 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "三井住友フィナンシャルグループは、インドの大手銀行を買収すると発表した",
+      "link": "https://www.jiji.com/jc/article?k=2026123000760&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-30T18:19:31.614836+00:00"
+    },
+    {
+      "title": "米大統領は、ロシア大統領と電話会談し、ウクライナ紛争について話したと明らかにした",
+      "link": "https://www.jiji.com/jc/article?k=2026123000844&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-30T18:19:31.614805+00:00"
+    },
+    {
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3",
+      "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/",
+      "summary": "In the final post of the series, put your Well-Architected optimization recommendations to work with AWS Ops Agent: ask the agent about them, apply fixes through change control, share optimization profiles with workload teams, report across your organization, and shift left by reviewing infrastructure as code before it ships.",
+      "source": "AWS ブログ (アーキテクチャ)",
+      "category": "開発者向け",
+      "published": "2026-12-30T18:16:58+00:00"
+    },
+    {
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 2",
+      "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/",
+      "summary": "Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agent: define application context and boundaries, choose Well-Architected pillars, write goals it can rank against, and turn on the data sources that sharpen recommendations for your own environment.",
+      "source": "AWS ブログ (アーキテクチャ)",
+      "category": "開発者向け",
+      "published": "2026-12-30T18:16:43+00:00"
+    },
+    {
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 1",
+      "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/",
+      "summary": "Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continuously analyzes your accounts and delivers prioritized recommendations across cost, security, resilience, and performance. In this first post of a three-part series, learn how to design and onboard optimization profiles so your recommendations stay relevant from day one.",
+      "source": "AWS ブログ (アーキテクチャ)",
+      "category": "開発者向け",
+      "published": "2026-12-30T18:16:26+00:00"
+    },
+    {
+      "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+      "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "summary": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline\nComments URL: https://news.ycombinator.com/item?id=51121758\nPoints: 5\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T17:52:33+00:00"
+    },
+    {
+      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+      "link": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
+      "summary": "Article URL: https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/\nComments URL: https://news.ycombinator.com/item?id=51121682\nPoints: 8\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T17:47:11+00:00"
+    },
     {
       "title": "Gucci faces backlash after bosses tell staff to 'milk' top customers 'like cows'",
       "link": "https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566",
@@ -17460,6 +17520,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-30T17:35:24+00:00"
+    },
+    {
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "link": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "summary": "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033\nComments URL: https://news.ycombinator.com/item?id=51121469\nPoints: 16\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T17:30:17+00:00"
     },
     {
       "title": "Embracing USB-C",
