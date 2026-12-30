@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:17:49.516987+00:00",
+  "generated_at": "2026-12-30T13:33:10.368268+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17362,6 +17362,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -17372,6 +17376,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-30T13:17:42.329462+00:00"
+    },
+    {
+      "title": "The end of coding, and the beginning of doing",
+      "link": "https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/",
+      "summary": "Article URL: https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/\nComments URL: https://news.ycombinator.com/item?id=51118354\nPoints: 9\n# Comments: 8",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T12:57:39+00:00"
     },
     {
       "title": "チケ転売百枚超 メールで日常一変",
