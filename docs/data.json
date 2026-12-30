@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:36:10.080060+00:00",
+  "generated_at": "2026-12-30T00:54:01.246673+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17146,9 +17146,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f5586676a50>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "【中学受験】国語は直前でも伸びる！｢文章は読めるのに問題が解けない子｣は\"設問\"を読み違えている | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968105?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "東京大学合格者を多数輩出した実力派教諭･市野瀬早織氏が､難関突破のカギとなる｢読み方スキル｣の秘密を解説します。文章の本質を見抜く力は､受験だけでなく､社会人やリーダーにも不可欠。家庭で実践でき…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-30T00:45:00+00:00"
+    },
     {
       "title": "日本は「最も重大な脅威」　米キューバ攻撃「一線越えた」―金正恩氏",
       "link": "https://www.jiji.com/jc/article?k=2026123000205&g=pol&m=rss",
