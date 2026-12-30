@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:04:18.531082+00:00",
+  "generated_at": "2026-12-30T22:17:19.210305+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17518,9 +17518,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ウクライナで新年停戦　捕虜７００人交換",
+      "link": "https://www.jiji.com/jc/article?k=2026123100132&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-30T22:17:14.812028+00:00"
+    },
     {
       "title": "｢障害の受容なんて､できるはずない｣31歳で突然倒れ半身麻痺に…復職･結婚しても続く苦悩､それでも見つけた\"帰る場所\"  | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968371?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -17536,6 +17548,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-30T22:00:00+00:00"
+    },
+    {
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "summary": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html\nComments URL: https://news.ycombinator.com/item?id=51125003\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T21:55:29+00:00"
     },
     {
       "title": "3位は｢1日2時間営業｣の行列店､2位は｢店主1人｣の新店､では1位は…ラーメンライターが選ぶ《2026年ベスト10》 | ライフ | 東洋経済オンライン",
@@ -17608,6 +17628,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-30T21:15:00+00:00"
+    },
+    {
+      "title": "Grace: a systems language that proves its own code",
+      "link": "https://grace.egoist.dev/",
+      "summary": "Article URL: https://grace.egoist.dev/\nComments URL: https://news.ycombinator.com/item?id=51124433\nPoints: 8\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-30T21:11:31+00:00"
     },
     {
       "title": "元日特番にクイズ番組が4つも激突する\"異例事態\"…｢格付け｣1強の壁と､新MCに二宮和也･櫻井翔が選ばれた《深い理由》 | ライフ | 東洋経済オンライン",
