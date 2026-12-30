@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:34:10.954924+00:00",
+  "generated_at": "2026-12-30T18:47:41.869509+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17454,9 +17454,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7ffbe0ba2e40>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Oura Removes Pricing, Size from IPO Filing",
+      "link": "https://www.wsj.com/business/oura-removes-pricing-size-from-ipo-filing-2b14c0cc?mod=rss_markets_main",
+      "summary": "The maker of biometric smart rings had previously aimed to raise as much as $2.2 billion in a listing that valued it at around $15.6 billion.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-30T18:39:00+00:00"
+    },
+    {
+      "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+      "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-30T18:34:00+00:00"
+    },
     {
       "title": "三井住友フィナンシャルグループは、インドの大手銀行を買収すると発表した",
       "link": "https://www.jiji.com/jc/article?k=2026123000760&g=flash&m=rss",
