@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:05:07.508207+00:00",
+  "generated_at": "2026-12-30T09:18:54.578216+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17294,9 +17294,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin, Gold Face Liquidity Pinch After Strikes on Cuba",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
+      "summary": "Gold traded below $3,600 following U.S. military strikes on Cuba and faces a liquidity squeeze,  Moon Pursuit Capital said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-30T09:10:00+00:00"
+    },
     {
       "title": "東北新幹線 全線で運転を再開",
       "link": "https://news.yahoo.co.jp/pickup/6608198?source=rss",
