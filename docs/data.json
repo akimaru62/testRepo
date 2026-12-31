@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:47:26.933131+00:00",
+  "generated_at": "2026-12-31T20:04:32.269466+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17886,9 +17886,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "5年間で若者がどれだけ流出したのか…｢20代の転出超過率｣が高い自治体ランキングTOP500 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968572?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "進学や就職をきっかけに地元を離れる若者が増え､地方自治体の人口減少が深刻化しています。最新の国勢調査データをもとに､20代の若者の転出超過率が高い自治体上位500をランキング。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-31T20:00:00+00:00"
+    },
+    {
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent\nComments URL: https://news.ycombinator.com/item?id=51137617\nPoints: 13\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T19:27:22+00:00"
+    },
     {
       "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
       "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
@@ -17896,6 +17916,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-31T19:21:00+00:00"
+    },
+    {
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "link": "https://orlp.net/blog/anchorsort/",
+      "summary": "Article URL: https://orlp.net/blog/anchorsort/\nComments URL: https://news.ycombinator.com/item?id=51137522\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T19:20:25+00:00"
     },
     {
       "title": "Gold and Silver Suffer Worst Years on Record",
