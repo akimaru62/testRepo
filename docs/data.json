@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:47:12.578009+00:00",
+  "generated_at": "2026-12-31T15:04:47.279662+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17802,9 +17802,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f938e957230>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Inside the $19 Billion Overhaul of New York’s JFK International",
+      "link": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=rss_markets_main",
+      "summary": "Watch WSJ’s exclusive look inside how New York is overhauling America’s busiest international gateway with private money for new Terminals 1 and 6.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T15:02:00+00:00"
+    },
+    {
+      "title": "Trump Drives Markets With Oil and Copper Jump",
+      "link": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+      "summary": "U.S. stocks slipped on the last day of the year, but the main action is in commodities, where President Trump is driving some big moves.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T15:01:00+00:00"
+    },
+    {
+      "title": "Gold Futures Rise As Middle East Risk Lifts Oil",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
+      "summary": "Gold futures were higher after reports that the U.S. is weighing renewed attacks on Iran lifted oil prices.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T14:55:00+00:00"
+    },
     {
       "title": "Oil Bounces Back as Trump Said Considering Iran Strikes",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
