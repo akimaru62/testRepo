@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:17:56.362230+00:00",
+  "generated_at": "2026-12-31T07:33:08.625251+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17670,6 +17670,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -17680,6 +17684,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-31T07:17:51.444297+00:00"
+    },
+    {
+      "title": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes",
+      "link": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main",
+      "summary": "The bellwether cryptocurrency was 6% higher, rising above $51,000 after signs of increased consensus among developers on quantum-proofing the technology emerged.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T07:17:00+00:00"
     },
     {
       "title": "Hong Kong Stocks End 2026 11% Lower, Breaking Two-Year Winning Streak",
