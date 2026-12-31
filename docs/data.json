@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:33:08.625251+00:00",
+  "generated_at": "2026-12-31T07:47:35.613828+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17674,9 +17674,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Dollar Stays Firm After Fed Minutes Point to Further Rate Hikes",
+      "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+      "summary": "The dollar remained elevated after reaching a 22-month high as the minutes from the Fed’s December meeting cemented expectations for further interest-rate hikes as soon as January.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T07:46:00+00:00"
+    },
+    {
+      "title": "チョコ市場前半戦 2トップけん引",
+      "link": "https://news.yahoo.co.jp/pickup/6608309?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-31T07:40:00+00:00"
+    },
+    {
+      "title": "Copper Jumps After U.S. Imposes New Tariff",
+      "link": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main",
+      "summary": "Prices jumped after the U.S. imposed a 15% tariff on imports of the refined metal.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T07:37:00+00:00"
+    },
     {
       "title": "３遺体は一酸化炭素中毒　５人死亡の新聞販売店火災―北海道警",
       "link": "https://www.jiji.com/jc/article?k=2026123100345&g=soc&m=rss",
@@ -17740,6 +17768,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-31T06:26:07.175194+00:00"
+    },
+    {
+      "title": "Copper surges after Trump imposes new tariff",
+      "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+      "summary": "15% levy on refined metal to take effect in January",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-31T06:15:06+00:00"
     },
     {
       "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
