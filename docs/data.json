@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:34:30.325627+00:00",
+  "generated_at": "2026-12-31T01:47:08.285251+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17574,9 +17574,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
+      "summary": "Oil prices rose in early Asia trade, bouncing back after declining on reports of a bigger-than-expected U.S. crude-stocks build.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T01:31:00+00:00"
+    },
     {
       "title": "Computer, Please",
       "link": "https://computerplease.dev/",
