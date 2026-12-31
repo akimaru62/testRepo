@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:47:31.681851+00:00",
+  "generated_at": "2026-12-31T14:04:59.342147+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17782,9 +17782,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "link": "https://ghuntley.com/quine/",
+      "summary": "Article URL: https://ghuntley.com/quine/\nComments URL: https://news.ycombinator.com/item?id=51132740\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T13:55:13+00:00"
+    },
     {
       "title": "吉良大弥、世界２階級制覇　日本男子最速６戦目、井岡一翔は再起戦飾れず引退―ボクシング",
       "link": "https://www.jiji.com/jc/article?k=2026123100447&g=spo&m=rss",
@@ -17832,6 +17844,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "title": "Kimi 3.2 Flash (332B)",
+      "link": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "summary": "Article URL: https://twitter.com/casper_hansen_/status/2138353458055131327\nComments URL: https://news.ycombinator.com/item?id=51132311\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T13:13:51+00:00"
     },
     {
       "title": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive",
