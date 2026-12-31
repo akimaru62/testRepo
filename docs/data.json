@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:32:36.386942+00:00",
+  "generated_at": "2026-12-31T23:47:48.174907+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17954,9 +17954,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "トランプ氏、カナダ製の車関税を35%に引き上げ　日本企業に影響も",
+      "link": "https://www.asahi.com/articles/ASVD07QX8VD0UHBI00ZM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-31T23:47:38.095306+00:00"
+    },
+    {
+      "title": "郵便料金値上げ方針 はがき120円",
+      "link": "https://news.yahoo.co.jp/pickup/6608406?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-31T23:36:33+00:00"
+    },
+    {
+      "title": "《出会いの繁忙期》相席ラウンジが1年で最も空く元日､マッチングアプリが主戦場に　恋人探し\"本当の勝負\"は｢1月第2週｣ | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968383?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "相席ラウンジは12月に来店者数がピークを迎え､1月は1年で最も客足が落ちます。その一方で伸びるのがマッチングアプリです。出会いには､年末年始ならではの\"流れ\"があるようです。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-31T23:30:00+00:00"
+    },
     {
       "title": "カタール首長、トランプ氏とイラン情勢協議か",
       "link": "https://www.jiji.com/jc/article?k=2027010100134&g=int&m=rss",
