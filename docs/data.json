@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:47:35.613828+00:00",
+  "generated_at": "2026-12-31T08:06:28.963340+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17678,6 +17678,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -17778,6 +17782,14 @@
       "published": "2026-12-31T06:15:06+00:00"
     },
     {
+      "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
+      "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "summary": "Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/\nComments URL: https://news.ycombinator.com/item?id=51129195\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T06:05:35+00:00"
+    },
+    {
       "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
       "link": "https://www.hallattorneys.com/dockets/anthropic",
       "summary": "Article URL: https://www.hallattorneys.com/dockets/anthropic\nComments URL: https://news.ycombinator.com/item?id=51129158\nPoints: 20\n# Comments: 0",
@@ -17845,6 +17857,14 @@
       "title": "Offshore wind developers threaten to cancel or delay European projects",
       "link": "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1",
       "summary": "Companies including BP and TotalEnergies that previously won development rights are reviewing their projects after a surge in costs",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-31T05:00:19+00:00"
+    },
+    {
+      "title": "The new faces of American populism",
+      "link": "https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1",
+      "summary": "Blue-collar Democrats are taking on Washington",
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-31T05:00:19+00:00"
@@ -23952,6 +23972,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-28T18:06:20+00:00"
+    },
+    {
+      "title": "年末年始におけるサイバーセキュリティ対策の徹底について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html",
+      "summary": "",
+      "source": "金融庁",
+      "category": "公的機関",
+      "published": "2026-12-28T18:00:00+00:00"
     },
     {
       "title": "Stronger Dollar Pressures Commodities and Crypto",
