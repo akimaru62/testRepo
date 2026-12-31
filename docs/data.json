@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:03:48.335031+00:00",
+  "generated_at": "2026-12-31T19:17:41.206574+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17874,9 +17874,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic\nComments URL: https://news.ycombinator.com/item?id=51137223\nPoints: 25\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T19:00:34+00:00"
+    },
     {
       "title": "Comex Gold Ends the Year 17.13% Lower at $3584.70",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
@@ -17900,6 +17912,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-31T18:16:00+00:00"
+    },
+    {
+      "title": "Canada faces looming Trump tariff deadline",
+      "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+      "summary": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-31T18:05:18+00:00"
     },
     {
       "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
@@ -18540,6 +18560,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-31T11:11:00+00:00"
+    },
+    {
+      "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
+      "link": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
+      "summary": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-31T11:00:07+00:00"
     },
     {
       "title": "麻生コンクリートの不正生コン　マンション39件で法規制部位に使用",
