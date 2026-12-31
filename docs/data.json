@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:17:49.271786+00:00",
+  "generated_at": "2026-12-31T20:33:02.895348+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17894,9 +17894,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "U.S. 10-Year Treasury Yield Ends Year Above 5%",
+      "link": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+      "summary": "U.S. Treasury yields jumped after news that President Trump was weighing a fresh round of strikes on Iran. The 10-year yield ended the year above 5% for the first time since 2001.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T20:19:00+00:00"
+    },
     {
       "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
       "link": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
