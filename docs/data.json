@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:47:23.365141+00:00",
+  "generated_at": "2026-12-31T09:05:09.642577+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17698,9 +17698,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Dollar Rises to Near Two-Year High on Fed Rate-Rise Prospects",
+      "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+      "summary": "The dollar rose to a 22-month high in holiday-thinned trade, supported by the prospect of further U.S. interest-rate hikes.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T09:02:00+00:00"
+    },
+    {
+      "title": "Oil rises as Trump considers new strikes on Iran",
+      "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+      "summary": "US president is weighing major military strikes but has yet to make a final decision",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-31T08:45:51+00:00"
+    },
     {
       "title": "Treasury, Gilt Yields Jump in Shortened Trading Day",
       "link": "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
@@ -17745,6 +17765,14 @@
       "title": "California Outlaws Free AI Tools That Won't Tag Your Pictures",
       "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging\nComments URL: https://news.ycombinator.com/item?id=51129875\nPoints: 12\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T08:00:01+00:00"
+    },
+    {
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging\nComments URL: https://news.ycombinator.com/item?id=51129875\nPoints: 48\n# Comments: 9",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-31T08:00:01+00:00"
@@ -17857,6 +17885,14 @@
       "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
       "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
       "summary": "Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/\nComments URL: https://news.ycombinator.com/item?id=51129195\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T06:05:35+00:00"
+    },
+    {
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "summary": "Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/\nComments URL: https://news.ycombinator.com/item?id=51129195\nPoints: 139\n# Comments: 35",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-31T06:05:35+00:00"
