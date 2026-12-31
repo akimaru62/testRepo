@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:04:47.279662+00:00",
+  "generated_at": "2026-12-31T15:17:35.805014+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17810,9 +17810,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "神村学園など３回戦進出　高校サッカー",
+      "link": "https://www.jiji.com/jc/article?k=2026123100390&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-31T15:17:30.969523+00:00"
+    },
+    {
+      "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
+      "link": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
+      "summary": "Critics are raising concerns about denials of care and lack of information about appeals.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-31T15:03:00+00:00"
+    },
     {
       "title": "Inside the $19 Billion Overhaul of New York’s JFK International",
       "link": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=rss_markets_main",
@@ -17836,6 +17856,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-31T14:55:00+00:00"
+    },
+    {
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "summary": "Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html\nComments URL: https://news.ycombinator.com/item?id=51133483\nPoints: 10\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T14:48:13+00:00"
     },
     {
       "title": "Oil Bounces Back as Trump Said Considering Iran Strikes",
@@ -17868,6 +17896,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-31T14:09:00+00:00"
+    },
+    {
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "summary": "Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/\nComments URL: https://news.ycombinator.com/item?id=51132881\nPoints: 13\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T14:04:36+00:00"
     },
     {
       "title": "9,502 programming languages in one self-reproducing loop",
