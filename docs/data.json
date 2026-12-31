@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:21:15.622394+00:00",
+  "generated_at": "2026-12-31T08:32:44.792875+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17690,6 +17690,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -17718,12 +17722,28 @@
       "published": "2026-12-31T08:13:00+00:00"
     },
     {
+      "title": "California Outlaws Free AI Tools That Won't Tag Your Pictures",
+      "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging\nComments URL: https://news.ycombinator.com/item?id=51129875\nPoints: 12\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T08:00:01+00:00"
+    },
+    {
       "title": "Dollar Stays Firm After Fed Minutes Point to Further Rate Hikes",
       "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
       "summary": "The dollar remained elevated after reaching a 22-month high as the minutes from the Fed’s December meeting cemented expectations for further interest-rate hikes as soon as January.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-31T07:46:00+00:00"
+    },
+    {
+      "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
+      "link": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
+      "summary": "Article URL: https://e360.yale.edu/digest/nasa-satellite-images-2026\nComments URL: https://news.ycombinator.com/item?id=51129748\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T07:40:04+00:00"
     },
     {
       "title": "チョコ市場前半戦 2トップけん引",
