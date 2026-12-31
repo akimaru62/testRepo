@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:17:33.030718+00:00",
+  "generated_at": "2026-12-31T14:32:54.499926+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17790,9 +17790,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Oil Bounces Back as Trump Said Considering Iran Strikes",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
+      "summary": "Oil futures recovered much of this week’s losses on reports that President Trump is weighing the possibility of renewing strikes on Iran.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T14:22:00+00:00"
+    },
     {
       "title": "２歳の娘を殺害か　フィリピン国籍の母親逮捕―静岡県警",
       "link": "https://www.jiji.com/jc/article?k=2026123100501&g=soc&m=rss",
@@ -17800,6 +17812,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-31T14:17:29.562438+00:00"
+    },
+    {
+      "title": "元日大雪予報 鉄道フライト情報",
+      "link": "https://news.yahoo.co.jp/pickup/6608376?source=rss",
+      "summary": "最新の鉄道運行情報、フライト情報。災害による交通機関への影響を確認。",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-31T14:16:45+00:00"
     },
     {
       "title": "U.S. Treasury Yields Rise as Oil Climbs",
@@ -17874,6 +17894,14 @@
       "published": "2026-12-31T13:13:51+00:00"
     },
     {
+      "title": "Maybe We're All a Bit Liable?",
+      "link": "https://leejo.github.io/2026/12/31/liability/",
+      "summary": "Article URL: https://leejo.github.io/2026/12/31/liability/\nComments URL: https://news.ycombinator.com/item?id=51132243\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T13:07:42+00:00"
+    },
+    {
       "title": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive",
       "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
       "summary": "The dollar was flat versus the yen at 162.47. The Japanese currency remained subdued, and XM said it was fueling traders’ expectations that the BOJ could possibly intervene in the currency markets.",
@@ -17904,6 +17932,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-31T13:00:07+00:00"
+    },
+    {
+      "title": "Goodbye EC-256",
+      "link": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "summary": "Article URL: https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256\nComments URL: https://news.ycombinator.com/item?id=51132170\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T12:59:39+00:00"
     },
     {
       "title": "The unlikely driver of value stocks’ dramatic outperformance this year",
