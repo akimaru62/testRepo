@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:04:42.971317+00:00",
+  "generated_at": "2026-12-31T23:17:27.167656+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17946,9 +17946,61 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "カタール首長、トランプ氏とイラン情勢協議か",
+      "link": "https://www.jiji.com/jc/article?k=2027010100134&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-31T23:17:23.461168+00:00"
+    },
+    {
+      "title": "「強くなければいけない」　サッカー日本代表の大岩剛新監督が抱負―森保ジャパンから継承",
+      "link": "https://www.jiji.com/jc/article?k=2027010100157&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-31T23:17:23.461157+00:00"
+    },
+    {
+      "title": "未年生まれ９８７万人　新成人は１万人増の１１０万人―総務省推計",
+      "link": "https://www.jiji.com/jc/article?k=2026123100381&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-31T23:17:23.461146+00:00"
+    },
+    {
+      "title": "仮設入居なお１万２０００人　新たに関連死７２人、課題山積―能登地震、１日で３年",
+      "link": "https://www.jiji.com/jc/article?k=2026123100341&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-31T23:17:23.461132+00:00"
+    },
+    {
+      "title": "ＮＹ株、一時７００ドル超安　原油高や金利上昇が重荷",
+      "link": "https://www.jiji.com/jc/article?k=2027010100137&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-31T23:17:23.461118+00:00"
+    },
+    {
+      "title": "高市首相の総裁再選が焦点　林氏出馬か、長期政権へ正念場―統一選が試金石、２７年政局展望",
+      "link": "https://www.jiji.com/jc/article?k=2026123100335&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-31T23:17:23.461082+00:00"
+    },
     {
       "title": "《箱根駅伝》区間賞の9割近くが\"非体育系\"…日本の学生が学部を問わず部活に打ち込める一因に\"人柄重視の就職事情\" | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968418?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -17958,12 +18010,28 @@
       "published": "2026-12-31T23:00:00+00:00"
     },
     {
+      "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+      "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+      "summary": "President’s decision to increase import taxes on autos and parts will heap fresh pressure on supply chains",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-31T22:51:55+00:00"
+    },
+    {
       "title": "｢会社を辞めて世界一周｣は若者だけの特権？ 夢を定年後に先送りする40～50代にこそ｢人生の充電｣が必要な理由 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/968526?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "キャリアや家庭に追われがちなミドル世代は､長期の旅やまとまった休暇を取りづらい現実があります。筆者がリモートワークを活用し､50歳目前で世界一周を実現した体験から見えたのは､｢休み直しこそ必要｣とい…",
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-31T22:45:00+00:00"
+    },
+    {
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "link": "https://news.ycombinator.com/item?id=51139671",
+      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this.I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6Pretty much untrustable now... Maybe I'll switch to codex.\n\nComments URL: https://news.ycombinator.com/item?id=51139671\nPoints: 15\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T22:33:02+00:00"
     },
     {
       "title": "｢お年玉がゲーム課金に消えた…｣ムダ遣いこそお金を学ぶ最高のチャンス､令和の小学生に必要なお金の知識とは？ | ライフ | 東洋経済オンライン",
@@ -18030,6 +18098,22 @@
       "published": "2026-12-31T22:05:10+00:00"
     },
     {
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "summary": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf\nComments URL: https://news.ycombinator.com/item?id=51139410\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T22:05:00+00:00"
+    },
+    {
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "link": "https://news.ycombinator.com/item?id=51139409",
+      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches.Astra is currently ... OK, but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?\n\nComments URL: https://news.ycombinator.com/item?id=51139409\nPoints: 13\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T22:05:00+00:00"
+    },
+    {
       "title": "｢グランピング？｣\"インドア一家\"､人生初ロピアと忘れ物3回のドタバタ出発 漫画『小林一家と今日は｢おでかけ！｣』（1） | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967065?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "5人家族と愛犬2匹の「小林一家」が、20年ぶりに家族旅行へ出かけることに！選んだ行き先は、インドア派の一家にとって初めてのグランピング。スーパーで迷子になるお父さん、忘れ物で3度目となる出発…",
@@ -18060,6 +18144,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-31T21:45:00+00:00"
+    },
+    {
+      "title": "Fil-C Forks",
+      "link": "https://fil-c.org/forks",
+      "summary": "Article URL: https://fil-c.org/forks\nComments URL: https://news.ycombinator.com/item?id=51139180\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T21:41:33+00:00"
     },
     {
       "title": "正月の帰省で9割以上の人が感じる｢親の老い｣…なぜ急に老けて見えるのか？ 一方､同居のきょうだいは気がつかないワケ | ライフ | 東洋経済オンライン",
@@ -18556,6 +18648,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-31T16:05:00+00:00"
+    },
+    {
+      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+      "link": "https://alexalejandre.com/interviews/doug-moen/",
+      "summary": "Article URL: https://alexalejandre.com/interviews/doug-moen/\nComments URL: https://news.ycombinator.com/item?id=51134572\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T16:03:25+00:00"
     },
     {
       "title": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
