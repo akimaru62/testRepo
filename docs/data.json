@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:35:36.413606+00:00",
+  "generated_at": "2026-12-31T12:47:39.197536+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17762,9 +17762,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "JR西 1日は特急など計画運休発表",
+      "link": "https://news.yahoo.co.jp/pickup/6608362?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2026-12-31T12:37:11+00:00"
+    },
     {
       "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
       "link": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
@@ -17812,6 +17824,22 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-31T12:22:09.697991+00:00"
+    },
+    {
+      "title": "Performance Prompts",
+      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html\nComments URL: https://news.ycombinator.com/item?id=51131787\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T12:15:39+00:00"
+    },
+    {
+      "title": "Happy families make better businesses",
+      "link": "https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1",
+      "summary": "The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-31T12:00:08+00:00"
     },
     {
       "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
@@ -17996,6 +18024,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-31T09:59:00+00:00"
+    },
+    {
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "link": "https://news.ycombinator.com/item?id=51130664",
+      "summary": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models.Yes, the date has been sitting on the pricing page for months, so technically we were warned. Same model, same code, same answers, twice the bill. Gemini 4 Carbon and Argon got the same treatment on December 1, so at least it's consistent.Flash-Lite is spared, for now.https://ai.google.dev/gemini-api/docs/pricingHappy New Year.\n\nComments URL: https://news.ycombinator.com/item?id=51130664\nPoints: 13\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T09:58:59+00:00"
     },
     {
       "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026",
