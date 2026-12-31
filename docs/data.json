@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:06:28.963340+00:00",
+  "generated_at": "2026-12-31T08:21:15.622394+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17682,9 +17682,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fb8129430e0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "中国、ＡＩ悪用も摘発対象に　反スパイ法新条例公布",
+      "link": "https://www.jiji.com/jc/article?k=2026123100347&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-31T08:21:11.478891+00:00"
+    },
+    {
+      "title": "精錬銅１５％関税、１日発動　２８年から３０％―米大統領",
+      "link": "https://www.jiji.com/jc/article?k=2026123100351&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-31T08:21:11.478844+00:00"
+    },
+    {
+      "title": "Treasury Yields Jump as Oil Prices Rise",
+      "link": "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+      "summary": "Treasury yields rose sharply in holiday-thinned trade as higher oil prices fuel inflationary concerns.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T08:13:00+00:00"
+    },
     {
       "title": "Dollar Stays Firm After Fed Minutes Point to Further Rate Hikes",
       "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
