@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:47:32.930669+00:00",
+  "generated_at": "2026-12-31T21:04:54.281695+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17902,9 +17902,73 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fa7f9d4f380>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "M!LK｢好きすぎて滅！｣が大躍進､2026年の音楽チャートは推し活パワー健在､リバイバルヒットも続々 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968455?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "2026年の音楽チャートは､推し活のパワーと多様なヒットが交錯する混戦となりました。米津玄師やM!LKの大躍進､back numberやサカナクションなどリバイバルヒットも豊富でした。27年も女性フ…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-31T21:00:00+00:00"
+    },
+    {
+      "title": "水や掃除機は後回し｢餅による窒息｣の応急処置…5分以内が生死の分かれ道､調査で判明\"元気な高齢者\"ほど危ないワケ | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968112?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "1月1日は､1年で最も窒息事故が多い日。原因は餅です。詰まらせたら､5分以内に取り除けるかどうかが生死の分かれ道です。調査でわかった｢元気な高齢者ほど危ない｣理由と､家族ができる応急処置とは――。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-31T21:00:00+00:00"
+    },
+    {
+      "title": "病院への唯一の道が寸断…作業員の命も懸かる大津波警報下のがれき撤去､国交省出張所長と地元業者の決断 | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967332?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "数ある東日本大震災のエピソードの中に、あまり知られていない逸話がある。震災が起きる前日、2011年3月10日の「準備」が、多くの人を津波の危険から遠ざけたことだ。その前日の3月9日、東北地方を最大震…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-31T21:00:00+00:00"
+    },
+    {
+      "title": "Oil Futures Bounce as Trump Said Mulling New Strikes on Iran",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
+      "summary": "Oil futures settled sharply higher on reports that President Trump is considering a renewal of strikes against Iran.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T20:58:00+00:00"
+    },
+    {
+      "title": "U.S. Natural Gas Ends Year Lower as Mild Winter Crimps Demand",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
+      "summary": "U.S. natural-gas futures settled lower to close out the year with a 27% loss as a mild start to the winter has kept a lid on heating demand, limiting typical seasonal withdrawals from storage.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T20:53:00+00:00"
+    },
+    {
+      "title": "【査定員は見た】出張買い取りで出された｢使用済みオムツ70枚｣｢レジ袋500枚｣…トラブル実例と｢悪質業者｣の見分け方 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968560?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "出張買い取りの訪問先で起きる予想外の出品やお客さんとの予期せぬトラブル､そして近年後を絶たない悪質な業者の見分け方とは――。ベテラン査定員･加藤さん（仮名･33歳）が明かす､現場のリアルに迫ります。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-31T20:50:00+00:00"
+    },
+    {
+      "title": "国内シェア8割の《寿司ロボット》の衝撃､｢スシロー｣｢はま寿司｣を支える\"謎の企業\"に迫った | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967487?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "国内シェア8割の｢寿司ロボット｣を手がける企業があります。いったいどんな会社なのでしょうか。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-31T20:45:00+00:00"
+    },
     {
       "title": "四季報お年玉銘柄ランキング③｢高ROE｣株主の資本を効率活用､世界の投資家が重視､稼ぐ力が高い銘柄群 | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967841?utm_source=rss&utm_medium=http&utm_campaign=link_back",
