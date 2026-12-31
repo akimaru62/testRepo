@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:50:45.028922+00:00",
+  "generated_at": "2026-12-31T01:05:11.372535+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17558,9 +17558,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f03afad30e0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米スペースＸ、アンソロピックＡＩを秘密裏に「蒸留」　報道",
+      "link": "https://www.jiji.com/jc/article?k=2026123100153&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-31T01:05:06.799186+00:00"
+    },
     {
       "title": "富裕客は「正気と思えない」　グッチ親会社トップの侮辱発言が波紋",
       "link": "https://www.jiji.com/jc/article?k=2026123100116&g=int&m=rss",
@@ -17568,6 +17584,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-31T00:50:40.644227+00:00"
+    },
+    {
+      "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+      "link": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c?mod=rss_markets_main",
+      "summary": "The NSA and cybersecurity agencies confirmed that AI has identified potential weaknesses in the math underlying a type of encryption used by web browsers and bitcoin.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T00:50:00+00:00"
     },
     {
       "title": "父を信じてきた息子に突きつけられた､あまりにも残酷な事実〜辻堂ゆめ『今日未明』第1話全公開（8） | ライフ | 東洋経済オンライン",
@@ -18672,6 +18696,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-30T15:17:53.320355+00:00"
+    },
+    {
+      "title": "China advanced options to assault Taiwan, says Pentagon",
+      "link": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1",
+      "summary": "Report warns PLA made strides towards modernising its military and bolstering ability to take island by force",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-30T15:16:47+00:00"
     },
     {
       "title": "Concord: End-to-end encrypted communities on Nostr",
