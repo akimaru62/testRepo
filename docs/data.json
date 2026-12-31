@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:05:09.642577+00:00",
+  "generated_at": "2026-12-31T09:18:52.226902+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17702,9 +17702,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f458693b0e0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ＷＢＡフライ級、吉良大弥が２階級制覇に挑戦　井岡一翔は再起戦―ボクシング",
+      "link": "https://www.jiji.com/jc/article?k=2026123100366&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-31T09:18:47.466631+00:00"
+    },
+    {
+      "title": "全人代、３月５日開幕　中国",
+      "link": "https://www.jiji.com/jc/article?k=2026123100376&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2026-12-31T09:18:47.466587+00:00"
+    },
     {
       "title": "Dollar Rises to Near Two-Year High on Fed Rate-Rise Prospects",
       "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
