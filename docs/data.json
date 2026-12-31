@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:33:42.205212+00:00",
+  "generated_at": "2026-12-31T02:47:18.768725+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17590,9 +17590,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Hawkish Fed, Haven Demand Lift Dollar Into Year-End",
+      "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+      "summary": "The dollar was ending 2026 near its highs, driven by hawkish Fed expectations, solid U.S. growth and safe-haven demand amid Middle East and Cuba tensions, Saxo Markets’ said.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T02:43:00+00:00"
+    },
     {
       "title": "鹿島とＧ大阪の名門対決　天皇杯サッカー、６年ぶり元日決勝",
       "link": "https://www.jiji.com/jc/article?k=2026123000650&g=spo&m=rss",
@@ -17672,6 +17684,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-31T01:19:32+00:00"
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\nComments URL: https://news.ycombinator.com/item?id=51127182\nPoints: 41\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T01:14:32+00:00"
     },
     {
       "title": "米スペースＸ、アンソロピックＡＩを秘密裏に「蒸留」　報道",
