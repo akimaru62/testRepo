@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:47:23.114373+00:00",
+  "generated_at": "2026-12-31T23:04:42.971317+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17938,9 +17938,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fb29e7d74d0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "《箱根駅伝》区間賞の9割近くが\"非体育系\"…日本の学生が学部を問わず部活に打ち込める一因に\"人柄重視の就職事情\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968418?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "正月の箱根駅伝で3連覇した青山学院大学には体育学部がなく､他大学の区間賞受賞者の多くも体育･スポーツ系以外の学部の学生です。学生が､大学での専攻を問わず部活に打ち込める背景には､日本独自の就職事情も…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-31T23:00:00+00:00"
+    },
+    {
+      "title": "｢会社を辞めて世界一周｣は若者だけの特権？ 夢を定年後に先送りする40～50代にこそ｢人生の充電｣が必要な理由 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968526?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "キャリアや家庭に追われがちなミドル世代は､長期の旅やまとまった休暇を取りづらい現実があります。筆者がリモートワークを活用し､50歳目前で世界一周を実現した体験から見えたのは､｢休み直しこそ必要｣とい…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-31T22:45:00+00:00"
+    },
     {
       "title": "｢お年玉がゲーム課金に消えた…｣ムダ遣いこそお金を学ぶ最高のチャンス､令和の小学生に必要なお金の知識とは？ | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966915?utm_source=rss&utm_medium=http&utm_campaign=link_back",
