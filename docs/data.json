@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:47:23.498797+00:00",
+  "generated_at": "2026-12-31T18:05:47.640654+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17854,9 +17854,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+      "link": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+      "summary": "U.S. stocks were in the red on the last day of the year, but the main action is in commodities, where President Trump is driving some big moves.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T17:57:00+00:00"
+    },
     {
       "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
       "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
@@ -17864,6 +17876,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-31T17:45:00+00:00"
+    },
+    {
+      "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
+      "link": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+      "summary": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&amp;A law is inapplicable",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2026-12-31T17:32:38+00:00"
     },
     {
       "title": "Most frontier labs are tracking you, and you cannot stop them",
@@ -17944,6 +17964,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2026-12-31T16:30:17+00:00"
+    },
+    {
+      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "summary": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers\nComments URL: https://news.ycombinator.com/item?id=51134890\nPoints: 33\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T16:22:24+00:00"
     },
     {
       "title": "特命担当相の英語表記を変更",
