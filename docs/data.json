@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:17:39.227821+00:00",
+  "generated_at": "2026-12-31T10:33:01.409176+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17726,9 +17726,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "麻生コンクリートの不正生コン　マンション39件で法規制部位に使用",
+      "link": "https://www.asahi.com/articles/ASVDY335VVDYTIPE009M.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2026-12-31T10:32:57.450815+00:00"
+    },
+    {
+      "title": "Bitcoin Has Flunked Every Test",
+      "link": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee?mod=rss_markets_main",
+      "summary": "A tough year for the cryptocurrency highlights that it has yet to deliver on its many promises.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T10:30:00+00:00"
+    },
+    {
+      "title": "This Simple Step Can Help You Avoid IRA and 401(k) Catastrophes",
+      "link": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78?mod=rss_markets_main",
+      "summary": "Check your retirement-beneficiary forms to prevent costly mistakes.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T10:30:00+00:00"
+    },
     {
       "title": "明桜、初の２勝　高校サッカー",
       "link": "https://www.jiji.com/jc/article?k=2026123100405&g=spo&m=rss",
@@ -17746,12 +17774,28 @@
       "published": "2026-12-31T10:12:40+00:00"
     },
     {
+      "title": "Tell HN: Happy New Year",
+      "link": "https://news.ycombinator.com/item?id=51130763",
+      "summary": "from sympy import nextprimeprint(nextprime(2017))\n\nComments URL: https://news.ycombinator.com/item?id=51130763\nPoints: 5\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T10:11:24+00:00"
+    },
+    {
       "title": "Euro’s Scope to Recover Against Dollar Could Prove Limited",
       "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
       "summary": "The euro was flat against the dollar after earlier hitting a 22-month low against the dollar. XS.com said the euro could struggle to recover against the dollar in 2027 because of the different reasons behind persistent inflationary pressures in the U.S. and the eurozone.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-31T10:10:00+00:00"
+    },
+    {
+      "title": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
+      "summary": "Stocks set to dip on final session of year",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T10:06:36+00:00"
     },
     {
       "title": "7 celebrities who celebrated their success by buying homes for their parents",
@@ -17824,6 +17868,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2026-12-31T09:18:47.466587+00:00"
+    },
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite\nComments URL: https://news.ycombinator.com/item?id=51130327\nPoints: 26\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T09:16:33+00:00"
     },
     {
       "title": "Dollar Rises to Near Two-Year High on Fed Rate-Rise Prospects",
