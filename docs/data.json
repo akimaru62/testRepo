@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:47:11.540781+00:00",
+  "generated_at": "2026-12-31T10:04:50.785087+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17718,9 +17718,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "7 celebrities who celebrated their success by buying homes for their parents",
+      "link": "https://www.marketwatch.com/story/7-celebrities-who-celebrated-their-success-by-buying-homes-for-their-parents-0f94b6fc?mod=mw_rss_topstories",
+      "summary": "For some of the world’s biggest celebrities, the most meaningful real estate purchases of their careers haven’t been the multimillion-dollar mansions they bought for themselves—but the properties they gifted to their parents.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-31T10:02:00+00:00"
+    },
+    {
+      "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
+      "link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+      "summary": "Copper miners rallied following the tariff announcement, while industries sensitive to the spike, including homebuilders, edged lower.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2026-12-31T09:59:00+00:00"
+    },
+    {
+      "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026",
+      "link": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+      "summary": "U.S. stocks looked set to end 2026 on a sour note, with futures for major indexes falling after a jump in oil prices.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2026-12-31T09:44:00+00:00"
+    },
     {
       "title": "ケリングCEO謝罪 客への発言巡り",
       "link": "https://news.yahoo.co.jp/pickup/6608331?source=rss",
@@ -17760,6 +17788,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-31T09:02:00+00:00"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence\nComments URL: https://news.ycombinator.com/item?id=51130170\nPoints: 54\n# Comments: 10",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T08:50:46+00:00"
     },
     {
       "title": "Oil rises as Trump considers new strikes on Iran",
@@ -17834,12 +17870,36 @@
       "published": "2026-12-31T08:00:01+00:00"
     },
     {
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "link": "https://github.com/sunmodza/picgrep",
+      "summary": "Article URL: https://github.com/sunmodza/picgrep\nComments URL: https://news.ycombinator.com/item?id=51129845\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T07:55:34+00:00"
+    },
+    {
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "summary": "Article URL: https://f-droid.org/packages/org.chromium.chrome.fdroid/\nComments URL: https://news.ycombinator.com/item?id=51129807\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T07:49:12+00:00"
+    },
+    {
       "title": "Dollar Stays Firm After Fed Minutes Point to Further Rate Hikes",
       "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
       "summary": "The dollar remained elevated after reaching a 22-month high as the minutes from the Fed’s December meeting cemented expectations for further interest-rate hikes as soon as January.",
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-31T07:46:00+00:00"
+    },
+    {
+      "title": "Local privilege escalation in touchpad driver old Asus laptops",
+      "link": "https://www.cve.org/CVERecord?id=CVE-2026-137719",
+      "summary": "Article URL: https://www.cve.org/CVERecord?id=CVE-2026-137719\nComments URL: https://news.ycombinator.com/item?id=51129750\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T07:40:24+00:00"
     },
     {
       "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
