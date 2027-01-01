@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:32:58.870552+00:00",
+  "generated_at": "2027-01-01T23:47:35.214019+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18350,9 +18350,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://azure.microsoft.com/ja-jp/blog/feed/",
+      "error": "HTTPSConnectionPool(host='azure.microsoft.com', port=443): Read timed out. (read timeout=15)"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "｢3キロ痩せたら服を買う｣は逆効果？　《ごほうび》を用意する人ほど目標が続かない\"意外な理由\"を医師が解説 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/965307?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "新年に掲げた目標が続かないのは｢意志の弱さ｣ではなく､実は心理学的な仕組みが関係しています。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2027-01-01T23:45:00+00:00"
+    },
+    {
+      "title": "【中学受験直前】土壇場でも使える！｢難しい文章が頭に入らない子｣を助ける『ドラえもん』読解法 | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968107?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "東京大学合格者の5人に1人を輩出した市野瀬早織氏が提唱する｢読み方スキル｣。実はこの力こそ､難解な国語問題を突破し､社会でも活躍するカギです。中学受験直前､効果的な復習法と\"物語で整理する読解力…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2027-01-01T23:30:00+00:00"
+    },
     {
       "title": "米イスラエル首脳、イラン情勢協議　英は大使館員退避",
       "link": "https://www.jiji.com/jc/article?k=2027010200100&g=int&m=rss",
