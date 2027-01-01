@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:41:40.459747+00:00",
+  "generated_at": "2027-01-01T00:56:52.809249+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17970,9 +17970,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "こどもNISAスタート 年間60万円",
+      "link": "https://news.yahoo.co.jp/pickup/6608413?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2027-01-01T00:46:09+00:00"
+    },
     {
       "title": "お年玉もキャッシュレスで送金？デジタル時代でも手渡しにこだわる訳",
       "link": "https://www.asahi.com/articles/ASVDS2W44VDSULFA00NM.html?ref=rss",
@@ -17988,6 +18000,22 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2027-01-01T00:41:33.960865+00:00"
+    },
+    {
+      "title": "Unkernel",
+      "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "summary": "https://github.com/pithings/unkernel\n\nComments URL: https://news.ycombinator.com/item?id=51140847\nPoints: 6\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T00:35:26+00:00"
+    },
+    {
+      "title": "The $25B Eigenvector [pdf]",
+      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf\nComments URL: https://news.ycombinator.com/item?id=51140829\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T00:33:49+00:00"
     },
     {
       "title": "36歳の医師が5年間ひきこもり､エリート一家はバラバラになった〜城山真一『月曜のこない部屋』第1話全公開（2） | ライフ | 東洋経済オンライン",
@@ -18092,6 +18120,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2026-12-31T23:45:00+00:00"
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "summary": "Article URL: https://simonwillison.net/2026/Dec/31/grok-5-river-1/\nComments URL: https://news.ycombinator.com/item?id=51140320\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T23:40:31+00:00"
     },
     {
       "title": "郵便料金値上げ方針 はがき120円",
