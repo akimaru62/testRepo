@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:47:09.010009+00:00",
+  "generated_at": "2027-01-01T03:06:20.041644+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18006,6 +18006,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18016,6 +18020,22 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2027-01-01T02:47:03.431404+00:00"
+    },
+    {
+      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "link": "https://pathguided.com/reports/workhorses",
+      "summary": "Article URL: https://pathguided.com/reports/workhorses\nComments URL: https://news.ycombinator.com/item?id=51141956\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T02:27:19+00:00"
+    },
+    {
+      "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+      "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "summary": "Article URL: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider\nComments URL: https://news.ycombinator.com/item?id=51141937\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T02:25:31+00:00"
     },
     {
       "title": "イラン再攻撃「決断はまだ」　仲介役カタール首長と電話会談―トランプ大統領",
