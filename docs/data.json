@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:47:03.133997+00:00",
+  "generated_at": "2027-01-01T21:04:00.181103+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18306,6 +18306,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18348,6 +18352,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2027-01-01T20:15:00+00:00"
+    },
+    {
+      "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/\nComments URL: https://news.ycombinator.com/item?id=51151577\nPoints: 10\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T20:14:16+00:00"
     },
     {
       "title": "Fil-C's Legacy Capability Models",
