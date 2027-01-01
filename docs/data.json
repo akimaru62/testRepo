@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:47:21.477259+00:00",
+  "generated_at": "2027-01-01T06:08:35.602442+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18058,9 +18058,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "大雪や強風影響 鉄道フライト情報",
+      "link": "https://news.yahoo.co.jp/pickup/6608450?source=rss",
+      "summary": "最新の鉄道運行情報、フライト情報。災害による交通機関への影響を確認。",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2027-01-01T05:46:20+00:00"
+    },
     {
       "title": "経済3団体首脳 2027年の展望語る",
       "link": "https://news.yahoo.co.jp/pickup/6608445?source=rss",
@@ -19518,6 +19530,14 @@
       "published": "2026-12-31T14:48:13+00:00"
     },
     {
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "link": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "summary": "Article URL: https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles\nComments URL: https://news.ycombinator.com/item?id=51133319\nPoints: 41\n# Comments: 16",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T14:36:05+00:00"
+    },
+    {
       "title": "Oil Bounces Back as Trump Said Considering Iran Strikes",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
       "summary": "Oil futures recovered much of this week’s losses on reports that President Trump is weighing the possibility of renewing strikes on Iran.",
@@ -19540,6 +19560,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-31T14:16:45+00:00"
+    },
+    {
+      "title": "FreeBSD Is Ready for 2038",
+      "link": "https://vivianvoss.net/blog/freebsd-2038",
+      "summary": "Article URL: https://vivianvoss.net/blog/freebsd-2038\nComments URL: https://news.ycombinator.com/item?id=51132961\nPoints: 24\n# Comments: 14",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T14:10:22+00:00"
     },
     {
       "title": "U.S. Treasury Yields Rise as Oil Climbs",
