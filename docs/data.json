@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:04:23.131446+00:00",
+  "generated_at": "2027-01-01T15:17:35.726938+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18210,9 +18210,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "No Trace Project",
+      "link": "https://www.notrace.how/",
+      "summary": "Article URL: https://www.notrace.how/\nComments URL: https://news.ycombinator.com/item?id=51147474\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T14:58:04+00:00"
+    },
     {
       "title": "雪予報 全国の鉄道やフライト情報",
       "link": "https://news.yahoo.co.jp/pickup/6608501?source=rss",
@@ -18228,6 +18240,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2027-01-01T14:19:19+00:00"
+    },
+    {
+      "title": "Happy Super Prime 2027 New Year to All",
+      "link": "https://t5k.org/curios/page.php?number_id=6053386",
+      "summary": "Article URL: https://t5k.org/curios/page.php?number_id=6053386\nComments URL: https://news.ycombinator.com/item?id=51146651\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T13:37:24+00:00"
     },
     {
       "title": "災害公営住宅、無償の先に課題　４年目以降の家賃負担に不安―空き部屋増懸念も・能登地震被災地",
