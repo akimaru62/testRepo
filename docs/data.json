@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:08:35.602442+00:00",
+  "generated_at": "2027-01-01T06:26:04.749947+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18062,9 +18062,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "全日本実業団駅伝でＧＭＯインターネットグループが２連覇を遂げた",
+      "link": "https://www.jiji.com/jc/article?k=2027010100263&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-01T06:26:00.482661+00:00"
+    },
+    {
+      "title": "ＥＥＺ内の中国公船、最多３５８日　昨年、領海侵入は２１回―沖縄・尖閣沖",
+      "link": "https://www.jiji.com/jc/article?k=2027010100267&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-01T06:26:00.482650+00:00"
+    },
+    {
+      "title": "「カストロ一族は去るだろう」　トランプ氏が見通し―キューバ",
+      "link": "https://www.jiji.com/jc/article?k=2027010100261&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-01T06:26:00.482635+00:00"
+    },
+    {
+      "title": "ＧＭＯが連覇　全日本実業団駅伝",
+      "link": "https://www.jiji.com/jc/article?k=2027010100264&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-01T06:26:00.482600+00:00"
+    },
+    {
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "link": "https://henrygetz.github.io/PhotoBomb3D/",
+      "summary": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself.Try me here: https://henrygetz.github.io/PhotoBomb3D/I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution.I also made this project out of curiosity to see how well AI can do at understanding 3D objects like origami. It took a fair amount of time iterating with Antigravity and Gemini 4 Hydrogen Xhigh, running asynchronously for a combined 30 hours between check-ins. The orchestrator model I used was Gemini 4 Neon High, which also did a very good job giving design feedback and critique.I included the cube map generation prompt in here as well because it actually took a fair amount of iteration to get right. I also added Minecraft block and head integration for fun, along with some folding animations in case you've never made one of these before, so it's really easy. In addition, I added the ability for it to project out from HDRIs and textures of things like planets. It easily supports visualizing texture changes and seeing how they will look on the final folded model, which I found incredibly helpful for my own use case.I'm really happy with how it turned out on both desktop and mobile. I hope it's helpful and interesting to you, and I would love any comments or feedback you guys have!Happy folding!(yes this is a new account post, sorry! I've read a lot of posts and things in the past years, just never had a reason to create an account)\n\nComments URL: https://news.ycombinator.com/item?id=51143447\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T06:00:27+00:00"
+    },
     {
       "title": "大雪や強風影響 鉄道フライト情報",
       "link": "https://news.yahoo.co.jp/pickup/6608450?source=rss",
