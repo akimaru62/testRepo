@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:33:10.939498+00:00",
+  "generated_at": "2027-01-01T04:47:20.288478+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18038,9 +18038,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "The Joy of Kintsugi",
+      "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "summary": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/\nComments URL: https://news.ycombinator.com/item?id=51142878\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T04:28:53+00:00"
+    },
     {
       "title": "皇居で新年祝賀の儀",
       "link": "https://www.jiji.com/jc/article?k=2027010100091&g=soc&m=rss",
@@ -18400,6 +18412,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-31T23:58:38+00:00"
+    },
+    {
+      "title": "We made a singular update to our math repo",
+      "link": "https://twitter.com/danintheory/status/2138766014485864878",
+      "summary": "Article URL: https://twitter.com/danintheory/status/2138766014485864878\nComments URL: https://news.ycombinator.com/item?id=51140416\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T23:49:51+00:00"
     },
     {
       "title": "トランプ氏、カナダ製の車関税を35%に引き上げ　日本企業に影響も",
@@ -19010,6 +19030,14 @@
       "published": "2026-12-31T19:00:34+00:00"
     },
     {
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "link": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "summary": "https://x.com/Tesla/status/2138675713834365309\n\nComments URL: https://news.ycombinator.com/item?id=51137210\nPoints: 31\n# Comments: 13",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T19:00:02+00:00"
+    },
+    {
       "title": "Comex Gold Ends the Year 17.13% Lower at $3584.70",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
       "summary": "Gold settled up 1.8% Thursday, and silver rose 5.4%. For the year, gold ended 17% lower, while silver ended the year 39% lower.",
@@ -19024,6 +19052,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2026-12-31T18:43:00+00:00"
+    },
+    {
+      "title": "Bliss lies on the other side of boredom",
+      "link": "https://www.henrikkarlsson.xyz/p/boredom",
+      "summary": "Article URL: https://www.henrikkarlsson.xyz/p/boredom\nComments URL: https://news.ycombinator.com/item?id=51136895\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T18:36:08+00:00"
     },
     {
       "title": "River-1-Base (2.66T-parameter open-weight model)",
