@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:19:47.150499+00:00",
+  "generated_at": "2027-01-01T04:33:10.939498+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18034,6 +18034,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18134,6 +18138,14 @@
       "published": "2027-01-01T02:21:44.504940+00:00"
     },
     {
+      "title": "Prime Curious 2027",
+      "link": "https://t5k.org/curios/page.php?number_id=6053386",
+      "summary": "Article URL: https://t5k.org/curios/page.php?number_id=6053386\nComments URL: https://news.ycombinator.com/item?id=51141760\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T02:06:55+00:00"
+    },
+    {
       "title": "｢相手に興味がなかった｣｢仕事内容よく知らない｣…980社･33.8万人の行動データから見えた｟ダメ社員｠卒業の習慣 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967858?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "summary": "｢なぜエース社員は周囲から抜きん出た成果を上げられるのか？｣——その疑問を､980社･33.8万人の行動データをもとにリクエスト株式会社の甲畑智康氏が徹底解明します。エース社員に共通する習慣と､仕事…",
@@ -18148,6 +18160,22 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2027-01-01T02:00:00+00:00"
+    },
+    {
+      "title": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit",
+      "link": "https://off-by-some.github.io/VectorRabbit/",
+      "summary": "Article URL: https://off-by-some.github.io/VectorRabbit/\nComments URL: https://news.ycombinator.com/item?id=51141609\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T01:48:44+00:00"
+    },
+    {
+      "title": "Database-Backed Durable Python Workflows",
+      "link": "https://github.com/dbos-inc/dbos-transact-py",
+      "summary": "Article URL: https://github.com/dbos-inc/dbos-transact-py\nComments URL: https://news.ycombinator.com/item?id=51141572\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T01:45:34+00:00"
     },
     {
       "title": "Interesting Research from 1926",
@@ -18174,6 +18202,14 @@
       "published": "2027-01-01T01:24:21+00:00"
     },
     {
+      "title": "The Rest Is Noise",
+      "link": "https://blog.coredump.cx/p/the-rest-is-noise",
+      "summary": "Article URL: https://blog.coredump.cx/p/the-rest-is-noise\nComments URL: https://news.ycombinator.com/item?id=51141353\nPoints: 9\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T01:23:40+00:00"
+    },
+    {
       "title": "Open Game Master – Self Hosted D&D Server with AI DM",
       "link": "https://opengamemaster.com/",
       "summary": "Article URL: https://opengamemaster.com/\nComments URL: https://news.ycombinator.com/item?id=51141341\nPoints: 7\n# Comments: 2",
@@ -18196,6 +18232,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2027-01-01T01:17:58.023886+00:00"
+    },
+    {
+      "title": "Keeping SSH keys off my laptop",
+      "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "summary": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/\nComments URL: https://news.ycombinator.com/item?id=51141224\nPoints: 22\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T01:13:03+00:00"
     },
     {
       "title": "Why China is worried about AI’s encryption threat",
@@ -18377,6 +18421,14 @@
       "title": "What Do People Do All Day?",
       "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
       "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/\nComments URL: https://news.ycombinator.com/item?id=51140369\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T23:45:18+00:00"
+    },
+    {
+      "title": "What do people do all day?",
+      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/\nComments URL: https://news.ycombinator.com/item?id=51140369\nPoints: 278\n# Comments: 226",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-31T23:45:18+00:00"
@@ -18617,6 +18669,14 @@
       "title": "Ask HN: Good Alternatives to Claude?",
       "link": "https://news.ycombinator.com/item?id=51139409",
       "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches.Astra is currently ... OK, but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?\n\nComments URL: https://news.ycombinator.com/item?id=51139409\nPoints: 13\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T22:05:00+00:00"
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "link": "https://news.ycombinator.com/item?id=51139409",
+      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches.Astra is currently ... OK, but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?\n\nComments URL: https://news.ycombinator.com/item?id=51139409\nPoints: 197\n# Comments: 141",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-31T22:05:00+00:00"
