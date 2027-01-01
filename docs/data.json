@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:47:17.018838+00:00",
+  "generated_at": "2027-01-01T17:04:14.129017+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18238,9 +18238,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Chongqing on Cyberpunk 35mm",
+      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/\nComments URL: https://news.ycombinator.com/item?id=51148479\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T16:32:13+00:00"
+    },
     {
       "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
       "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
@@ -18272,6 +18284,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-01T15:43:45+00:00"
+    },
+    {
+      "title": "What If the Bottleneck Is Software Demand, Not Supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/\nComments URL: https://news.ycombinator.com/item?id=51147917\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T15:43:02+00:00"
     },
     {
       "title": "The frustrations of Show HN in the AI age",
