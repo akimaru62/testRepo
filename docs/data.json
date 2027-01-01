@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:33:01.294875+00:00",
+  "generated_at": "2027-01-01T19:47:20.093000+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18286,13 +18286,41 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
     {
+      "title": "｢真冬の鉄道｣､蒸気機関車から新幹線まで半世紀の記憶　吹雪をものともせず走った列車たち | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968424?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "真冬の雪は鉄道にとって悩みの種ですが､ほかの季節にはない美しい風景を見せてくれるのも事実です。蒸気機関車の時代から現代の新幹線まで､雪国出身の鉄道写真家･南正時氏が撮影した貴重な写真の数々は､本文中…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2027-01-01T19:30:00+00:00"
+    },
+    {
+      "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+      "link": "https://news.ycombinator.com/item?id=51150910",
+      "summary": "I run Checkout Page, a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain.On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded checkout, our dashboard and our API to go offline.Trying to figure out what happened, I found an abuse report in our Cloudflare account. A single user created a store that impersonates a health ministry login page.Cloudflare emailed us on December 23, but I missed that email over Christmas. There was no other correspondence since.Once I found the reports on January 1 17:25 UTC, we disabled the account immediately.However I can't find a way to reach anyone who can lift the hold:- Enterprise phone support said Trust & Safety is ran as a completely separate department and couldn't help\n- I've emailed the abuse team and have no reply yet.\n- I can't transfer the domain away, because the hold blocks transfers.\n- I can't redirect anyone, because the domain doesn't resolve.I'm not arguing that they should have ignored phishing, but taking down our entire platform over a single page is unbelievable.If anyone here works at Cloudflare, the abuse reports are 57f6b12bf0b56615 and 9051b0c86db8764b. I'd be grateful if someone could take a look.\n\nComments URL: https://news.ycombinator.com/item?id=51150910\nPoints: 10\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T19:22:16+00:00"
+    },
+    {
       "title": "Travis CI shutting down by July 2027",
       "link": "https://news.ycombinator.com/item?id=51150413",
       "summary": "I've been using Travis CI for a while now. Yesterday I got this notification:Dear Customer,First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform.The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.\n\nComments URL: https://news.ycombinator.com/item?id=51150413\nPoints: 10\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T18:48:35+00:00"
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "link": "https://news.ycombinator.com/item?id=51150413",
+      "summary": "I've been using Travis CI for a while now. Yesterday I got this notification:Dear Customer,First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform.The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.\n\nComments URL: https://news.ycombinator.com/item?id=51150413\nPoints: 76\n# Comments: 16",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-01T18:48:35+00:00"
