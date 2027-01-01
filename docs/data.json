@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:17:51.833034+00:00",
+  "generated_at": "2027-01-01T21:32:50.510310+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18314,6 +18314,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18764,6 +18768,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-01T13:37:24+00:00"
+    },
+    {
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "link": "https://ooopsie.dev/",
+      "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired...AI Disclaimer: site was written with heavy AI assistance (https://xania.org/202701/introducing-ooopsie has more details)\n\nComments URL: https://news.ycombinator.com/item?id=51146566\nPoints: 43\n# Comments: 73",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T13:29:19+00:00"
     },
     {
       "title": "災害公営住宅、無償の先に課題　４年目以降の家賃負担に不安―空き部屋増懸念も・能登地震被災地",
