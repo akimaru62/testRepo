@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:04:52.871207+00:00",
+  "generated_at": "2027-01-01T16:17:44.300409+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18226,6 +18226,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18236,6 +18240,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2027-01-01T16:01:00+00:00"
+    },
+    {
+      "title": "Functor, Applicative, Monad",
+      "link": "https://vitez.me/functor-applicative-monad",
+      "summary": "Article URL: https://vitez.me/functor-applicative-monad\nComments URL: https://news.ycombinator.com/item?id=51148099\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T16:00:09+00:00"
     },
     {
       "title": "Hakeem Jeffries calls for pause of advanced AI models",
