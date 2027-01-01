@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:47:26.504557+00:00",
+  "generated_at": "2027-01-01T12:06:52.444642+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18158,6 +18158,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18184,6 +18188,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2027-01-01T11:00:09+00:00"
+    },
+    {
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "link": "https://github.com/ianchitdas/Cadence",
+      "summary": "Article URL: https://github.com/ianchitdas/Cadence\nComments URL: https://news.ycombinator.com/item?id=51145206\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T10:46:35+00:00"
     },
     {
       "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
@@ -20424,6 +20436,14 @@
       "source": "WSJ マーケット",
       "category": "海外金融",
       "published": "2026-12-31T09:02:00+00:00"
+    },
+    {
+      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+      "link": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+      "summary": "Article URL: https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/\nComments URL: https://news.ycombinator.com/item?id=51130173\nPoints: 59\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T08:51:18+00:00"
     },
     {
       "title": "Claude Sift Beacon Evidence",
