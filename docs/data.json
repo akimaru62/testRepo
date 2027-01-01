@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:18:02.789582+00:00",
+  "generated_at": "2027-01-01T07:32:54.571929+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18082,6 +18082,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18156,6 +18160,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-01T06:00:27+00:00"
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/\nComments URL: https://news.ycombinator.com/item?id=51143406\nPoints: 13\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T05:54:22+00:00"
     },
     {
       "title": "大雪や強風影響 鉄道フライト情報",
