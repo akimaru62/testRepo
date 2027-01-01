@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:47:48.174907+00:00",
+  "generated_at": "2027-01-01T00:13:21.462928+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17962,9 +17962,77 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ＮＹ原油、８０ドル台に急反発　イラン再攻撃検討の報で",
+      "link": "https://www.jiji.com/jc/article?k=2027010100162&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-01T00:13:16.058251+00:00"
+    },
+    {
+      "title": "ＮＹ円、１６３円近辺　原油高で米金利上昇",
+      "link": "https://www.jiji.com/jc/article?k=2027010100182&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-01T00:13:16.058238+00:00"
+    },
+    {
+      "title": "国連大使代行にゼルディン氏　トランプ米政権",
+      "link": "https://www.jiji.com/jc/article?k=2027010100190&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-01T00:13:16.058222+00:00"
+    },
+    {
+      "title": "中国、ＡＩ「人間の制御下に」　対米競争にらみ初の包括法案",
+      "link": "https://www.jiji.com/jc/article?k=2027010100175&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-01T00:13:16.058176+00:00"
+    },
+    {
+      "title": "WSJ Dollar Index Rises 5.50% This Year to 101.20",
+      "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+      "summary": "The WSJ Dollar Index rose 0.3%, up for four consecutive trading days.",
+      "source": "WSJ マーケット",
+      "category": "海外金融",
+      "published": "2027-01-01T00:05:00+00:00"
+    },
+    {
+      "title": "｢おせちは正直1日で飽きる｣ 絶対にテンションが上がる､おせちリニューアルの中身…漫画『女ふたりで暮らすの楽しい』 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968328?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "毎日が、終わらないお泊まり会みたいだ。せっかちなたこさんと、おっとりしたたけちゃん。性格は正反対でも、趣味と家へのこだわりはぴったり合う。ふたりの時間が楽しすぎて、とうとうマイホームまで手に入れた。…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2027-01-01T00:00:00+00:00"
+    },
+    {
+      "title": "｢インスリンの注射を始めていただきます｣ノンフィクション作家が糖尿病になったことを初めて後悔した瞬間 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967291?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "ある日突然､重度の糖尿病を宣告されたノンフィクション作家･山田清機。血糖値の乱高下と向き合いながら､現実と葛藤する日々が始まります。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2027-01-01T00:00:00+00:00"
+    },
+    {
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "link": "https://news.ycombinator.com/item?id=51140488",
+      "summary": "Over the past month, many Anthropic decisions have completely changed how I see the company:- An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" (https://x.com/mgrczyk/status/2136614860826067238). Anthropic's communications head said the first post was not OK (https://x.com/edwinarbus/status/2137292865768436062).- Anthropic ran an undisclosed test in Claude Desktop (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) that collected device and system information from some personal accounts. It almost appears like spyware. After users found it (https://x.com/WildVariable01/status/2137028909870858703), Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary.- Anthropic expanded its safeguards (https://www.anthropic.com/news/claude-opus-5-6). This blocks legitimate work (https://news.ycombinator.com/item?id=50968353), and a preprint (https://arxiv.org/abs/2612.42575) found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5.- Since Opus 5.6, outside users can't use the newest Opus for LLM pretraining research (https://www.anthropic.com/news/expanding-safeguards-ai-research), but Anthropic's internal research models have no such limit.Anthropic's team is intelligent and capable, and they surely expected pushback on at least some of these. They went ahead anyway, which does suggest, at least to me, that these were deliberate tradeoffs.What do you think is driving this? Is it a change in direction?\n\nComments URL: https://news.ycombinator.com/item?id=51140488\nPoints: 8\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T23:58:38+00:00"
+    },
     {
       "title": "トランプ氏、カナダ製の車関税を35%に引き上げ　日本企業に影響も",
       "link": "https://www.asahi.com/articles/ASVD07QX8VD0UHBI00ZM.html?ref=rss",
@@ -17974,12 +18042,28 @@
       "published": "2026-12-31T23:47:38.095306+00:00"
     },
     {
+      "title": "親が銀行口座を｢20個｣も持っていた…本人しか解約できないからこそ､お正月に実家で聞きたい《財産を知る3つの質問》 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968360?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "親の銀行口座を把握していますか？　親が元気なうちに整理しないと､介護や相続時に大きな手間やトラブルとなることも……。司法書士の佐伯知哉さんが､口座整理の具体的ステップや親への話の切り出し方､相続時の…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2026-12-31T23:45:00+00:00"
+    },
+    {
       "title": "郵便料金値上げ方針 はがき120円",
       "link": "https://news.yahoo.co.jp/pickup/6608406?source=rss",
       "summary": "",
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2026-12-31T23:36:33+00:00"
+    },
+    {
+      "title": "Plaud – Cybersecurity Incident",
+      "link": "https://security.plaud.ai/notice",
+      "summary": "Article URL: https://security.plaud.ai/notice\nComments URL: https://news.ycombinator.com/item?id=51140232\nPoints: 12\n# Comments: 5",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T23:32:05+00:00"
     },
     {
       "title": "《出会いの繁忙期》相席ラウンジが1年で最も空く元日､マッチングアプリが主戦場に　恋人探し\"本当の勝負\"は｢1月第2週｣ | ライフ | 東洋経済オンライン",
