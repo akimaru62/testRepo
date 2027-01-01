@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:17:24.678306+00:00",
+  "generated_at": "2027-01-01T13:33:04.835090+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18182,6 +18182,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18192,6 +18196,22 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2027-01-01T13:17:19.771355+00:00"
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "link": "https://news.ycombinator.com/item?id=51146328",
+      "summary": "Last time I posted this, 11\nmonths ago: https://news.ycombinator.com/item?id=46796779\n\nComments URL: https://news.ycombinator.com/item?id=51146328\nPoints: 14\n# Comments: 15",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T13:04:49+00:00"
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/\nComments URL: https://news.ycombinator.com/item?id=51146184\nPoints: 24\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T12:46:10+00:00"
     },
     {
       "title": "How not to release historic source code",
