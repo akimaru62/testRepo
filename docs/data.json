@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:32:35.651394+00:00",
+  "generated_at": "2027-01-01T17:47:06.307651+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18250,6 +18250,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18260,6 +18264,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2027-01-01T17:22:00+00:00"
+    },
+    {
+      "title": "I Built an Image Forensics Tool. Then It Lost a Boat",
+      "link": "https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/",
+      "summary": "Article URL: https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/\nComments URL: https://news.ycombinator.com/item?id=51149053\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T17:17:01+00:00"
     },
     {
       "title": "TRELLIS.3",
@@ -18292,6 +18304,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-01T16:41:43+00:00"
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking\nComments URL: https://news.ycombinator.com/item?id=51148557\nPoints: 9\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T16:38:30+00:00"
     },
     {
       "title": "Chongqing on Cyberpunk 35mm",
@@ -18350,6 +18370,14 @@
       "published": "2027-01-01T15:43:02+00:00"
     },
     {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/\nComments URL: https://news.ycombinator.com/item?id=51147917\nPoints: 51\n# Comments: 36",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T15:43:02+00:00"
+    },
+    {
       "title": "The frustrations of Show HN in the AI age",
       "link": "https://timjansen.id/p/feed/post/21",
       "summary": "Article URL: https://timjansen.id/p/feed/post/21\nComments URL: https://news.ycombinator.com/item?id=51147905\nPoints: 16\n# Comments: 2",
@@ -18385,6 +18413,14 @@
       "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
       "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/\nComments URL: https://news.ycombinator.com/item?id=51147543\nPoints: 20\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T15:04:49+00:00"
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/\nComments URL: https://news.ycombinator.com/item?id=51147543\nPoints: 262\n# Comments: 175",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-01T15:04:49+00:00"
