@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:47:28.688013+00:00",
+  "generated_at": "2027-01-01T19:04:12.633491+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18274,9 +18274,37 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Travis CI shutting down by July 2027",
+      "link": "https://news.ycombinator.com/item?id=51150413",
+      "summary": "I've been using Travis CI for a while now. Yesterday I got this notification:Dear Customer,First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform.The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.\n\nComments URL: https://news.ycombinator.com/item?id=51150413\nPoints: 10\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T18:48:35+00:00"
+    },
+    {
+      "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+      "link": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+      "summary": "Donald Trump has been weighing renewed attacks against the Islamic republic",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-01T18:47:19+00:00"
+    },
+    {
+      "title": "Oopsie: A new project from Matt Godbolt",
+      "link": "https://ooopsie.dev/#program=sum-array",
+      "summary": "Article URL: https://ooopsie.dev/#program=sum-array\nComments URL: https://news.ycombinator.com/item?id=51150192\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T18:32:25+00:00"
+    },
     {
       "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
       "link": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
@@ -18292,6 +18320,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2027-01-01T18:04:00+00:00"
+    },
+    {
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "link": "https://twitter.com/Senerman/status/2138786177440219534",
+      "summary": "Article URL: https://twitter.com/Senerman/status/2138786177440219534\nComments URL: https://news.ycombinator.com/item?id=51149357\nPoints: 28\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T17:37:41+00:00"
     },
     {
       "title": "Iran plans regional meeting as fears rise of new US military strikes",
