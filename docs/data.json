@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:06:20.041644+00:00",
+  "generated_at": "2027-01-01T03:21:28.021524+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18010,9 +18010,53 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "皇居で新年祝賀の儀",
+      "link": "https://www.jiji.com/jc/article?k=2027010100091&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-01T03:21:23.785026+00:00"
+    },
+    {
+      "title": "高市首相、近く能登訪問　「復旧・復興に全力尽くす」",
+      "link": "https://www.jiji.com/jc/article?k=2027010100227&g=pol&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-01T03:21:23.784986+00:00"
+    },
+    {
+      "title": "Bingo 2027",
+      "link": "https://fi-le.net/bingo/",
+      "summary": "Article URL: https://fi-le.net/bingo/\nComments URL: https://news.ycombinator.com/item?id=51142316\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T03:05:17+00:00"
+    },
+    {
+      "title": "｢格付けチェック！｣がより楽しめる盆栽の目利き術 プロは\"鉢\"で価値を見る！時代劇でも間違い多発の《鉢の教養》 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968233?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "正月恒例の｢芸能人格付けチェック！｣でも出題されることのある盆栽。その評価には､樹だけでなく｢鉢｣との絶妙な相性が大きく影響します。歴史ある中国製や国内の名陶の鉢､そして組み合わせによる芸術的価値と…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2027-01-01T03:00:00+00:00"
+    },
+    {
+      "title": "Trump says ‘nothing imminent’ on Iran",
+      "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+      "summary": "Oil prices rose on Thursday on speculation that the US is planning fresh strikes",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-01T02:55:23+00:00"
+    },
     {
       "title": "米で中国車の販売・生産禁止法成立　2042年まで禁止、中国は反発",
       "link": "https://www.asahi.com/articles/ASVD05DRZVD0UHBI00XM.html?ref=rss",
@@ -18020,6 +18064,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2027-01-01T02:47:03.431404+00:00"
+    },
+    {
+      "title": "Tell HN: Today I have some hope about programming",
+      "link": "https://news.ycombinator.com/item?id=51142125",
+      "summary": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision.i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written in a way that makes me retch. the astras and the fables and stuff can like get really impressive things sooort of working, but the writing is vomitous.and i started cleaning up a bit of it myself with my human fingers and it felt really good.\nso i have some hope about it. i think not coding for so long has really numbed me out, and i don't want to feel that way anymore. i guess it was always an option not to.i think next year is going to be a good one.\n\nComments URL: https://news.ycombinator.com/item?id=51142125\nPoints: 13\n# Comments: 4",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T02:45:08+00:00"
     },
     {
       "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
