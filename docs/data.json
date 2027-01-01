@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:17:24.643857+00:00",
+  "generated_at": "2027-01-01T19:33:01.294875+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18282,6 +18282,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18398,6 +18402,14 @@
       "published": "2027-01-01T17:00:54+00:00"
     },
     {
+      "title": "Show HN: mi1gba – run Monkey Island 1 on a gba",
+      "link": "https://github.com/iamjackg/mi1gba",
+      "summary": "As I wrote in the README, I want to be extremely upfront that this project was written entirely by Claude. With Anthropic's 2x token limits, I decided to have some fun and give in to full vibe coding.This is a SCUMM interpreter built specifically to run The Secret of Monkey Island on the Game Boy Advance. The game is fully playable from start to end on real hardware. It was an interesting (and somewhat harrowing) experience to build this over the last couple of days. It went from a random morning prompt to complete very quickly.It supports full voice acting, MIDI or recorded music, English/Italian text, and the hint system from the Special Edition.Claude and I worked on revamping the UX/UI to work on a GBA, so the cross cursor is gone and you instead control Guybrush directly with the D-Pad. The repo contains a script to generate the ROM from different combinations of original game files you might own.In case anybody is interested in a timeline/history of how this came to be, I asked Claude to keep a diary [0] of everything we did, tracking what ideas were mine and what it came up with on its own.This was all done with Opus 5.6.0: https://blog.jackgaino.com/monkey-island-gba-diary-db5158de/\n\nComments URL: https://news.ycombinator.com/item?id=51148773\nPoints: 9\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T16:56:17+00:00"
+    },
+    {
       "title": "Rambling About Solar Flux Cycles",
       "link": "https://doctorsensei.com/rambling-about-solar-flux-cycles.html",
       "summary": "Article URL: https://doctorsensei.com/rambling-about-solar-flux-cycles.html\nComments URL: https://news.ycombinator.com/item?id=51148597\nPoints: 3\n# Comments: 0",
@@ -18484,6 +18496,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-01T15:42:20+00:00"
+    },
+    {
+      "title": "Italian Radio 1983: A Technical Discussion",
+      "link": "https://nihilarity.com/reconstructing-rock-time/",
+      "summary": "Article URL: https://nihilarity.com/reconstructing-rock-time/\nComments URL: https://news.ycombinator.com/item?id=51147904\nPoints: 4\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T15:42:15+00:00"
     },
     {
       "title": "DINO.mp4: A tiny vision model compiled to H.264",
