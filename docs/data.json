@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:04:14.129017+00:00",
+  "generated_at": "2027-01-01T17:17:15.252367+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18242,9 +18242,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+      "link": "https://www.workatastartup.com/jobs/130666",
+      "summary": "Article URL: https://www.workatastartup.com/jobs/130666\nComments URL: https://news.ycombinator.com/item?id=51148842\nPoints: 0\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T17:00:54+00:00"
+    },
     {
       "title": "Chongqing on Cyberpunk 35mm",
       "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
@@ -18252,6 +18264,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-01T16:32:13+00:00"
+    },
+    {
+      "title": "Crusader Kings III and AI Use",
+      "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "summary": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/\nComments URL: https://news.ycombinator.com/item?id=51148392\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T16:24:32+00:00"
     },
     {
       "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
@@ -18300,6 +18320,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-01T15:42:20+00:00"
+    },
+    {
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "link": "https://github.com/dimentary/dino-mp4",
+      "summary": "Article URL: https://github.com/dimentary/dino-mp4\nComments URL: https://news.ycombinator.com/item?id=51147777\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T15:29:57+00:00"
     },
     {
       "title": "We exposed customer account details on December 30",
