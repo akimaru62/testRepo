@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:32:59.186007+00:00",
+  "generated_at": "2027-01-01T14:47:08.554477+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18202,6 +18202,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18212,6 +18216,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2027-01-01T14:31:10+00:00"
+    },
+    {
+      "title": "Trump, Cuba and a recipe for global conflict",
+      "link": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
+      "summary": "Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-01T14:19:19+00:00"
     },
     {
       "title": "災害公営住宅、無償の先に課題　４年目以降の家賃負担に不安―空き部屋増懸念も・能登地震被災地",
@@ -18228,6 +18240,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-01T13:04:49+00:00"
+    },
+    {
+      "title": "My ears are getting worse and disk space is getting more expensive",
+      "link": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+      "summary": "Article URL: https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/\nComments URL: https://news.ycombinator.com/item?id=51146258\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T12:56:14+00:00"
     },
     {
       "title": "localhost has automatic subdomains",
