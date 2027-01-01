@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:34:28.719661+00:00",
+  "generated_at": "2027-01-01T01:47:27.156103+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -17986,9 +17986,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Interesting Research from 1926",
+      "link": "https://bcmullins.github.io/research-from-1926/",
+      "summary": "Article URL: https://bcmullins.github.io/research-from-1926/\nComments URL: https://news.ycombinator.com/item?id=51141396\nPoints: 4\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T01:27:11+00:00"
+    },
     {
       "title": "年賀状の元日配達 3億通下回る",
       "link": "https://news.yahoo.co.jp/pickup/6608418?source=rss",
@@ -18164,6 +18176,14 @@
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2026-12-31T23:47:38.095306+00:00"
+    },
+    {
+      "title": "AI prevents racism by erasing races",
+      "link": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+      "summary": "Article URL: https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races\nComments URL: https://news.ycombinator.com/item?id=51140384\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T23:46:35+00:00"
     },
     {
       "title": "What Do People Do All Day?",
