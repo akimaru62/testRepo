@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:32:42.045967+00:00",
+  "generated_at": "2027-01-01T22:47:23.206186+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18334,9 +18334,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "｢タコパしない？｣で世代がバレる…昭和･平成1桁世代が｢たこ焼き｣を思い浮かべるも令和に流行中の｢もうひとつのタコパ｣ | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968146?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "年末の恒例行事｢タコパ｣といえばたこ焼き——そんな昭和･平成世代の常識を覆す\"令和のタコパ＝タコスパーティー\"が静かなブームに。わが家で開催した新時代のタコパの意外な魅力や､家族や友人との食卓風景を…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2027-01-01T22:45:00+00:00"
+    },
+    {
+      "title": "《2027トレンド予想》｢ちゃん系｣｢汁なし麺の定着｣｢M＆A｣の次に来る波は？　ラーメンライターが大胆予想する\"5つの激変\" | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967875?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "ラーメン業界は2027年､ノスタルジック系の多様化や汁なし麺の進化､駅ナカ進出､麻辣湯の台頭､M&amp;A後のブランド戦略など､味と経営の両面で激動が予想されます。進化を遂げるラーメンの最前線で､どんな新…",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2027-01-01T22:30:00+00:00"
+    },
+    {
+      "title": "Is there anything left in the dream of cold fusion?",
+      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "summary": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/\nComments URL: https://news.ycombinator.com/item?id=51153027\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T22:25:11+00:00"
+    },
+    {
+      "title": "Weirdstuff Warehouse Reopens",
+      "link": "https://weirdstuff.com/",
+      "summary": "Article URL: https://weirdstuff.com/\nComments URL: https://news.ycombinator.com/item?id=51152947\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T22:17:40+00:00"
+    },
     {
       "title": "インドア一家がまさかの白熱バトル！家族で夢中になった｢モルック｣とは？ 漫画『小林一家と今日は｢おでかけ！｣』（2） | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967066?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -18626,6 +18662,14 @@
       "published": "2027-01-01T18:06:48+00:00"
     },
     {
+      "title": "Ask HN: Print magazines worth supporting?",
+      "link": "https://news.ycombinator.com/item?id=51149801",
+      "summary": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting.\n\nComments URL: https://news.ycombinator.com/item?id=51149801\nPoints: 38\n# Comments: 64",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T18:06:48+00:00"
+    },
+    {
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
       "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
       "summary": "“After we married, we both started saving for retirement.”",
@@ -18666,6 +18710,14 @@
       "published": "2027-01-01T17:17:01+00:00"
     },
     {
+      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+      "link": "https://github.com/calebj0seph/yonder",
+      "summary": "I built this as I often work on computer graphics-adjacent projects where my agents frequently need to render things on the GPU and capture them, or run tests that involve the GPU. I have my agents offload these tasks to my dev boxes, where they need to sync the changed code on every command. None of the existing tooling for this quite worked for me (rsync not having built-in file watching or good Windows support, Mutagen not being maintained anymore) so I built Yonder. Hope someone else finds it useful!\n\nComments URL: https://news.ycombinator.com/item?id=51148930\nPoints: 7\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T17:07:50+00:00"
+    },
+    {
       "title": "TRELLIS.3",
       "link": "https://microsoft.github.io/TRELLIS.3/",
       "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/\nComments URL: https://news.ycombinator.com/item?id=51148915\nPoints: 4\n# Comments: 0",
@@ -18688,6 +18740,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-01T17:00:54+00:00"
+    },
+    {
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "link": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace\nComments URL: https://news.ycombinator.com/item?id=51148809\nPoints: 7\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T16:58:18+00:00"
     },
     {
       "title": "Show HN: mi1gba – run Monkey Island 1 on a gba",
@@ -18760,6 +18820,22 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2027-01-01T16:01:00+00:00"
+    },
+    {
+      "title": "Show HN: Big Dill – Pickleball in the browser",
+      "link": "https://playbigdill.com/",
+      "summary": "Hey HN! I'm an avid pickleball fan and wanted a way to play with friends when we were away.I spent the last couple of months building Big Dill, a 3D multiplayer pickleball game that runs entirely in the browser.   I first tried building the multiplayer infrastructure by hand, but switching to Cloudflare Workers/Durable Objects made things so much simpler.My friends and I have been having a blast playing it, so I figured I'd share it here. Would love any feedback!\n\nComments URL: https://news.ycombinator.com/item?id=51148106\nPoints: 9\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T16:00:33+00:00"
+    },
+    {
+      "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+      "link": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+      "summary": "https://unwall.app/www.wsj.com/business/they-got-hooked-on-f...https://archive.is/msGf6\n\nComments URL: https://news.ycombinator.com/item?id=51148101\nPoints: 10\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T16:00:15+00:00"
     },
     {
       "title": "Functor, Applicative, Monad",
