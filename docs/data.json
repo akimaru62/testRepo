@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:35:30.316116+00:00",
+  "generated_at": "2027-01-01T12:47:24.757218+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18170,6 +18170,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18188,6 +18192,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2027-01-01T12:22:07.535253+00:00"
+    },
+    {
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "link": "https://news.ycombinator.com/item?id=51145835",
+      "summary": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting information sends it to the (now inaccessible) email account. The helpful chatbot just says \"By design, it is not possible to change your email account on a personal subscription. Export your data, cancel the subscription and delete this account and then create and import data into a new one\".I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem.See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account> \"It's not possible to change the email address associated with your Claude account at this time.\"\n\nComments URL: https://news.ycombinator.com/item?id=51145835\nPoints: 11\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T12:02:37+00:00"
     },
     {
       "title": "How bad a disaster will it take to slow down AI development?",
@@ -20700,6 +20712,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2026-12-31T06:05:35+00:00"
+    },
+    {
+      "title": "A new generation of futexes",
+      "link": "https://lwn.net/Articles/1102988/",
+      "summary": "Article URL: https://lwn.net/Articles/1102988/\nComments URL: https://news.ycombinator.com/item?id=51129161\nPoints: 65\n# Comments: 7",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2026-12-31T05:56:41+00:00"
     },
     {
       "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
