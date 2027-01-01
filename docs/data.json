@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:33:12.409117+00:00",
+  "generated_at": "2027-01-01T15:47:30.131266+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18218,6 +18218,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18236,6 +18240,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-01T15:09:29+00:00"
+    },
+    {
+      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/\nComments URL: https://news.ycombinator.com/item?id=51147543\nPoints: 20\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T15:04:49+00:00"
     },
     {
       "title": "No Trace Project",
