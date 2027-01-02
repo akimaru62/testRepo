@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T15:47:13.346554+00:00",
+  "generated_at": "2027-01-02T16:04:47.258681+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18630,9 +18630,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Tehran residents brace for prolonged conflict",
+      "link": "https://www.ft.com/content/638e5d26-7092-44db-b300-c3bda5804b88?syn-25a6b1a6=1",
+      "summary": "Renewed US-Israeli strikes on the Iranian capital overnight were the most intense since the first weeks of the war last year",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-02T15:44:17+00:00"
+    },
+    {
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+      "link": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+      "summary": "Article URL: https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks\nComments URL: https://news.ycombinator.com/item?id=51161166\nPoints: 19\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T15:42:35+00:00"
+    },
     {
       "title": "Old Dell Optiplex running 27B model at 15 tps",
       "link": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
