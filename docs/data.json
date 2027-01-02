@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:32:46.641560+00:00",
+  "generated_at": "2027-01-02T16:47:28.968961+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18646,9 +18646,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2027-01-02T16:38:00+00:00"
+    },
     {
       "title": "米大統領は、イランが核兵器を保有しないことが勝利だと述べた",
       "link": "https://www.jiji.com/jc/article?k=2027010200776&g=flash&m=rss",
@@ -18664,6 +18676,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2027-01-02T16:17:13.006094+00:00"
+    },
+    {
+      "title": "How to Turn Off Smart TV Snooping Features",
+      "link": "https://www.consumerreports.org/electronics/privacy/how-to-turn-off-smart-tv-snooping-features-a4840102036/",
+      "summary": "Article URL: https://www.consumerreports.org/electronics/privacy/how-to-turn-off-smart-tv-snooping-features-a4840102036/\nComments URL: https://news.ycombinator.com/item?id=51161290\nPoints: 12\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T15:54:16+00:00"
     },
     {
       "title": "Tehran residents brace for prolonged conflict",
