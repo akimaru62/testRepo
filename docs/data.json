@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:17:05.913559+00:00",
+  "generated_at": "2027-01-02T09:32:32.816358+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18514,9 +18514,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「ポチ袋」に需要 広がる使い道",
+      "link": "https://news.yahoo.co.jp/pickup/6608596?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2027-01-02T09:25:15+00:00"
+    },
     {
       "title": "神村学園など８強　高校サッカー",
       "link": "https://www.jiji.com/jc/article?k=2027010200451&g=spo&m=rss",
@@ -18855,6 +18867,14 @@
     },
     {
       "title": "Congress vs Trump: the battle begins",
+      "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e?syn-25a6b1a6=1",
+      "summary": "From Iran to impeachment: the looming disputes between the Democrats and the president",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-02T03:53:24+00:00"
+    },
+    {
+      "title": "Iran tests the Democrats’ power",
       "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e?syn-25a6b1a6=1",
       "summary": "From Iran to impeachment: the looming disputes between the Democrats and the president",
       "source": "Financial Times",
