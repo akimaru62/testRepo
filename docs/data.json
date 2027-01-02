@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:18:26.486440+00:00",
+  "generated_at": "2027-01-02T04:33:09.221687+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18430,6 +18430,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18464,6 +18468,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2027-01-02T04:18:21.796281+00:00"
+    },
+    {
+      "title": "Trump pins legacy on revival of Iran war",
+      "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+      "summary": "President defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-02T04:08:13+00:00"
     },
     {
       "title": "Congress vs Trump",
