@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:47:07.716171+00:00",
+  "generated_at": "2027-01-02T08:05:32.427948+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18486,9 +18486,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米イスラエル、イランに大規模攻撃　指導者標的、大型爆弾投下―こう着打開へ、混迷再び",
+      "link": "https://www.jiji.com/jc/article?k=2027010200114&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T08:05:28.015202+00:00"
+    },
     {
       "title": "帝京大が決勝進出　全国大学ラグビー",
       "link": "https://www.jiji.com/jc/article?k=2027010200389&g=spo&m=rss",
@@ -18740,6 +18752,14 @@
     {
       "title": "Congress vs Trump",
       "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e",
+      "summary": "From Iran to impeachment: the looming disputes between the Democrats and the president",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-02T03:53:24+00:00"
+    },
+    {
+      "title": "Congress vs Trump: the battle begins",
+      "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e?syn-25a6b1a6=1",
       "summary": "From Iran to impeachment: the looming disputes between the Democrats and the president",
       "source": "Financial Times",
       "category": "海外金融",
