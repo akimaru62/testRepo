@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:47:28.968961+00:00",
+  "generated_at": "2027-01-02T17:03:43.408078+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18650,6 +18650,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18660,6 +18664,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2027-01-02T16:38:00+00:00"
+    },
+    {
+      "title": "AI doesn't seem to have lifted productivity",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "summary": "Article URL: https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity\nComments URL: https://news.ycombinator.com/item?id=51161766\nPoints: 53\n# Comments: 27",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T16:32:42+00:00"
     },
     {
       "title": "米大統領は、イランが核兵器を保有しないことが勝利だと述べた",
@@ -18700,6 +18712,14 @@
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-02T15:42:35+00:00"
+    },
+    {
+      "title": "Over 1,000 flights across the Middle East cancelled",
+      "link": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+      "summary": "Dozens of airlines pull or divert services after a wave of attacks by the US and Israel against Iran",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-02T15:34:32+00:00"
     },
     {
       "title": "Old Dell Optiplex running 27B model at 15 tps",
