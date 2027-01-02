@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:32:51.667407+00:00",
+  "generated_at": "2027-01-02T08:47:40.790816+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18498,6 +18498,14 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18548,6 +18556,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2027-01-02T08:05:28.015202+00:00"
+    },
+    {
+      "title": "High-Throughput Diffuse Electron Projection Lithography (DEPL) [pdf]",
+      "link": "https://assets-eu.researchsquare.com/files/rs-9432451/v1_covered_6c6290f6-e629-43bc-b1df-d4662eb038d8.pdf",
+      "summary": "Article URL: https://assets-eu.researchsquare.com/files/rs-9432451/v1_covered_6c6290f6-e629-43bc-b1df-d4662eb038d8.pdf\nComments URL: https://news.ycombinator.com/item?id=51157337\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T07:24:10+00:00"
     },
     {
       "title": "帝京大が決勝進出　全国大学ラグビー",
