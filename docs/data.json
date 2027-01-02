@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:04:50.449050+00:00",
+  "generated_at": "2027-01-02T01:17:28.597915+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18374,9 +18374,49 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米の中国車禁止法に報復へ　ＷＴＯ違反、「極めて悪質」―中国",
+      "link": "https://www.jiji.com/jc/article?k=2027010200177&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T01:17:18.921606+00:00"
+    },
+    {
+      "title": "早大、３冠なるか　２１チームが往路スタート―箱根駅伝",
+      "link": "https://www.jiji.com/jc/article?k=2027010200140&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T01:17:18.921571+00:00"
+    },
+    {
+      "title": "｢施設に入った母は二度と帰らなかった｣ 残された姉弟が直面した\"苦い記憶\"と､壮絶な《親の死後の片付け》（再配信） | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967687?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "親が施設に入ると､多くの場合はもう自宅へ戻らない——。そうなった後に残された家の片付けには､思い出や家族の複雑な事情が絡み､心の整理も一筋縄ではいきません。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2027-01-02T01:00:00+00:00"
+    },
+    {
+      "title": "廃墟だらけの｢ラピュタの島｣はかつて年間10万人が訪れた《リゾート地》だった…なぜ衰退し､再び人気になったのか（再配信） | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967666?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "かつて軍事要塞だった友ヶ島は､リゾート地として栄えた歴史もあります。多彩な歴史を刻んできたこの無人島が､なぜ人々を惹きつけ続けるのでしょうか。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2027-01-02T01:00:00+00:00"
+    },
     {
       "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
       "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
@@ -18384,6 +18424,14 @@
       "source": "MarketWatch",
       "category": "海外金融",
       "published": "2027-01-02T00:57:00+00:00"
+    },
+    {
+      "title": "OpenAudible Has Been Discontinued",
+      "link": "https://openaudible.org/",
+      "summary": "Article URL: https://openaudible.org/\nComments URL: https://news.ycombinator.com/item?id=51154626\nPoints: 7\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T00:52:42+00:00"
     },
     {
       "title": "米イスラエルがイラン再攻撃　テヘランなどで爆発音―膠着打開狙う",
