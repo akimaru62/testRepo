@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:04:21.403016+00:00",
+  "generated_at": "2027-01-02T14:17:18.645794+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18598,9 +18598,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "「いわれなき侵略」　ロシア、対イラン攻撃停止求める",
+      "link": "https://www.jiji.com/jc/article?k=2027010200687&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T14:17:14.337565+00:00"
+    },
     {
       "title": "婦人科クリニックG破産 嘆きの声",
       "link": "https://news.yahoo.co.jp/pickup/6608627?source=rss",
@@ -18618,12 +18630,28 @@
       "published": "2027-01-02T13:51:36+00:00"
     },
     {
+      "title": "Super Mario Bros Game (Nostalgia)",
+      "link": "https://super-mario.tarun.io/",
+      "summary": "Article URL: https://super-mario.tarun.io/\nComments URL: https://news.ycombinator.com/item?id=51159923\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T13:40:33+00:00"
+    },
+    {
       "title": "CoMaps release 2026.12.27 – Indoor maps",
       "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
       "summary": "Article URL: https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/\nComments URL: https://news.ycombinator.com/item?id=51159838\nPoints: 5\n# Comments: 0",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-02T13:29:44+00:00"
+    },
+    {
+      "title": "Greece becomes first EU country to ban social media for children under 15",
+      "link": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+      "summary": "Article URL: https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15\nComments URL: https://news.ycombinator.com/item?id=51159760\nPoints: 12\n# Comments: 6",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T13:19:07+00:00"
     },
     {
       "title": "順大、キーマンが力走　箱根駅伝",
