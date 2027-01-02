@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:32:38.952166+00:00",
+  "generated_at": "2027-01-02T14:47:20.912874+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18606,9 +18606,25 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: These were the most popular retirement stories of 2026",
+      "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+      "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2027-01-02T14:32:00+00:00"
+    },
     {
       "title": "「いわれなき侵略」　ロシア、対イラン攻撃停止求める",
       "link": "https://www.jiji.com/jc/article?k=2027010200687&g=int&m=rss",
@@ -18632,6 +18648,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2027-01-02T13:51:36+00:00"
+    },
+    {
+      "title": "Iran's ancient 'wind catchers' beat the heat naturally",
+      "link": "https://www.france24.com/en/live-news/20230721-iran-s-ancient-wind-catchers-beat-the-heat-naturally-1",
+      "summary": "Article URL: https://www.france24.com/en/live-news/20230721-iran-s-ancient-wind-catchers-beat-the-heat-naturally-1\nComments URL: https://news.ycombinator.com/item?id=51159936\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T13:41:36+00:00"
     },
     {
       "title": "Super Mario Bros Game (Nostalgia)",
