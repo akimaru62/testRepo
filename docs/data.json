@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:47:12.733307+00:00",
+  "generated_at": "2027-01-02T14:04:21.403016+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18590,9 +18590,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://hnrss.org/frontpage",
+      "error": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7f7636c1f4d0>, 'Connection to hnrss.org timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "婦人科クリニックG破産 嘆きの声",
+      "link": "https://news.yahoo.co.jp/pickup/6608627?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2027-01-02T13:56:47+00:00"
+    },
+    {
+      "title": "What is the ‘Mother of all bombs’?",
+      "link": "https://www.ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f?syn-25a6b1a6=1",
+      "summary": "The GBU-43/B weighs almost 10,000kg and has a payload so powerful it creates a blast wave that stretches for a mile in every direction",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-02T13:51:36+00:00"
+    },
     {
       "title": "CoMaps release 2026.12.27 – Indoor maps",
       "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
