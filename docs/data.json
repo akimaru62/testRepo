@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:47:33.536402+00:00",
+  "generated_at": "2027-01-02T04:05:06.983644+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18422,9 +18422,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Congress vs Trump",
+      "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e",
+      "summary": "From Iran to impeachment: the looming disputes between the Democrats and the president",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-02T03:53:24+00:00"
+    },
     {
       "title": "天皇陛下「安らかで良い年に」　皇居で新年一般参賀―上皇ご夫妻見合わせ",
       "link": "https://www.jiji.com/jc/article?k=2027010200061&g=soc&m=rss",
@@ -18464,6 +18476,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2027-01-02T03:00:00+00:00"
+    },
+    {
+      "title": "Stewart Brand has died",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra..., https://archive.ph/U14RQ\n\nComments URL: https://news.ycombinator.com/item?id=51155532\nPoints: 82\n# Comments: 16",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T02:42:33+00:00"
     },
     {
       "title": "地元に｢すり寄る｣データセンター業界､住民からの反発を受けて外観変更や影響軽減に力点 | 政治・経済・投資 | 東洋経済オンライン",
