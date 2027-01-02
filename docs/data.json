@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T15:32:38.380427+00:00",
+  "generated_at": "2027-01-02T15:47:13.346554+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18626,9 +18626,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "link": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+      "summary": "Article URL: https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/\nComments URL: https://news.ycombinator.com/item?id=51160922\nPoints: 12\n# Comments: 3",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T15:19:13+00:00"
+    },
     {
       "title": "トランプ氏、新議会前に成果急ぐ　中林美恵子・早稲田大教授",
       "link": "https://www.jiji.com/jc/article?k=2027010200403&g=int&m=rss",
