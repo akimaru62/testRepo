@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:04:47.258681+00:00",
+  "generated_at": "2027-01-02T16:17:17.275474+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18634,9 +18634,33 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:jp.reuters.com%20when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米大統領は、イランが核兵器を保有しないことが勝利だと述べた",
+      "link": "https://www.jiji.com/jc/article?k=2027010200776&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T16:17:13.006128+00:00"
+    },
+    {
+      "title": "混戦の復路、カギは６区　青学大、逆転へ切り札―箱根駅伝",
+      "link": "https://www.jiji.com/jc/article?k=2027010200590&g=spo&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T16:17:13.006094+00:00"
+    },
     {
       "title": "Tehran residents brace for prolonged conflict",
       "link": "https://www.ft.com/content/638e5d26-7092-44db-b300-c3bda5804b88?syn-25a6b1a6=1",
@@ -18700,6 +18724,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2027-01-02T15:17:13.111173+00:00"
+    },
+    {
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "summary": "Article URL: https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data\nComments URL: https://news.ycombinator.com/item?id=51160796\nPoints: 14\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T15:07:19+00:00"
     },
     {
       "title": "Trump says renewed US-Israeli assault on Iran ‘dwarfed’ strikes that began war",
