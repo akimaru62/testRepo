@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:47:20.912874+00:00",
+  "generated_at": "2027-01-02T15:04:15.746367+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18614,6 +18614,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18626,12 +18630,36 @@
       "published": "2027-01-02T14:32:00+00:00"
     },
     {
+      "title": "I don't get the 'Weight-Space Programming' hype",
+      "link": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+      "summary": "Article URL: https://char.lt/blog/2027/01/on-weight-space-programming/\nComments URL: https://news.ycombinator.com/item?id=51160450\nPoints: 11\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T14:31:53+00:00"
+    },
+    {
       "title": "「いわれなき侵略」　ロシア、対イラン攻撃停止求める",
       "link": "https://www.jiji.com/jc/article?k=2027010200687&g=int&m=rss",
       "summary": "",
       "source": "時事通信",
       "category": "報道機関",
       "published": "2027-01-02T14:17:14.337565+00:00"
+    },
+    {
+      "title": "The Death of the Screen, for the Better",
+      "link": "https://vedtam.go.ro/blog/the-death-of-the-screen/",
+      "summary": "Article URL: https://vedtam.go.ro/blog/the-death-of-the-screen/\nComments URL: https://news.ycombinator.com/item?id=51160209\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T14:11:25+00:00"
+    },
+    {
+      "title": "CP/M 2.2 on Physical Hardware",
+      "link": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
+      "summary": "Article URL: https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html\nComments URL: https://news.ycombinator.com/item?id=51160202\nPoints: 3\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T14:10:34+00:00"
     },
     {
       "title": "婦人科クリニックG破産 嘆きの声",
