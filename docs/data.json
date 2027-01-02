@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:17:18.645794+00:00",
+  "generated_at": "2027-01-02T14:32:38.952166+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18602,6 +18602,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -20468,6 +20472,14 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2027-01-01T10:17:46.440963+00:00"
+    },
+    {
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51144935",
+      "summary": "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped.That's unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 12 months.So this thread is for people to shout about any lesser-known projects that sunk off /newest without troubling the front page. Show me your hidden gems!\n\nComments URL: https://news.ycombinator.com/item?id=51144935\nPoints: 218\n# Comments: 490",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T10:08:26+00:00"
     },
     {
       "title": "はがき120円、封書140円に　郵便料金、10月に値上げへ",
