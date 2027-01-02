@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:47:23.802919+00:00",
+  "generated_at": "2027-01-02T10:04:27.763574+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18522,9 +18522,29 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "大雪予報 全国の鉄道フライト情報",
+      "link": "https://news.yahoo.co.jp/pickup/6608599?source=rss",
+      "summary": "最新の鉄道運行情報、フライト情報。災害による交通機関への影響を確認。",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2027-01-02T09:58:52+00:00"
+    },
+    {
+      "title": "Attacks severely disrupt Gulf air travel",
+      "link": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+      "summary": "Emirates and other carriers cancel dozens of flights at height of holiday season",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-02T09:54:57+00:00"
+    },
     {
       "title": "JAL 羽田の手荷物システムが復旧",
       "link": "https://news.yahoo.co.jp/pickup/6608598?source=rss",
