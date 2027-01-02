@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:19:48.388393+00:00",
+  "generated_at": "2027-01-02T12:32:50.753634+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18566,6 +18566,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18576,6 +18580,30 @@
       "source": "時事通信",
       "category": "報道機関",
       "published": "2027-01-02T12:19:44.022653+00:00"
+    },
+    {
+      "title": "Trump’s Iran strikes deepen rift with western allies",
+      "link": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
+      "summary": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-02T12:15:03+00:00"
+    },
+    {
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "link": "https://data.pewdiepie.com/",
+      "summary": "Article URL: https://data.pewdiepie.com/\nComments URL: https://news.ycombinator.com/item?id=51159124\nPoints: 17\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T11:58:16+00:00"
+    },
+    {
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "link": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "summary": "Article URL: https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/\nComments URL: https://news.ycombinator.com/item?id=51159069\nPoints: 8\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T11:48:35+00:00"
     },
     {
       "title": "イラン、態度硬化必至　徹底抗戦、ホルムズで緊張も",
