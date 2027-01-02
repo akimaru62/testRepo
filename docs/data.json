@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:47:38.856938+00:00",
+  "generated_at": "2027-01-02T13:04:36.257597+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18574,9 +18574,21 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
+      "link": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
+      "summary": "AI is giving companies reason to hire fewer workers, with Anthropic saying half of all entry-level white-collar jobs could be displaced by 2030.",
+      "source": "MarketWatch",
+      "category": "海外金融",
+      "published": "2027-01-02T13:00:00+00:00"
+    },
     {
       "title": "イラン攻撃 物流混乱の長期化懸念",
       "link": "https://news.yahoo.co.jp/pickup/6608618?source=rss",
@@ -18608,6 +18620,14 @@
       "source": "Financial Times",
       "category": "海外金融",
       "published": "2027-01-02T12:15:03+00:00"
+    },
+    {
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "link": "https://42-decks.vercel.app/",
+      "summary": "Article URL: https://42-decks.vercel.app/\nComments URL: https://news.ycombinator.com/item?id=51159201\nPoints: 3\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T12:08:03+00:00"
     },
     {
       "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
