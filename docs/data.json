@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:37:54.898964+00:00",
+  "generated_at": "2027-01-02T06:47:20.185714+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18466,6 +18466,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18540,6 +18544,14 @@
       "source": "Yahoo!経済トピックス",
       "category": "編集部厳選",
       "published": "2027-01-02T05:54:01+00:00"
+    },
+    {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "summary": "Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1\nComments URL: https://news.ycombinator.com/item?id=51156787\nPoints: 3\n# Comments: 2",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T05:49:21+00:00"
     },
     {
       "title": "Stewart Brand Has Died",
