@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:33:21.582879+00:00",
+  "generated_at": "2027-01-02T05:47:09.055981+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18450,6 +18450,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18478,12 +18482,52 @@
       "published": "2027-01-02T05:04:31.816168+00:00"
     },
     {
+      "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+      "link": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+      "summary": "Project Vault has had limited impact on metals markets despite worry over strategic supplies",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-02T05:00:21+00:00"
+    },
+    {
+      "title": "Penguin Random House owner targets AI earnings boost",
+      "link": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
+      "summary": "Bertelsmann’s outgoing CEO Thomas Rabe expects the technology to deliver huge cost savings",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-02T05:00:20+00:00"
+    },
+    {
+      "title": "Western brands confront new reality in China",
+      "link": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
+      "summary": "Multinationals grapple with rising domestic competition, a sluggish economy and far more discerning customers",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-02T05:00:10+00:00"
+    },
+    {
+      "title": "Brussels set to shake up EU copyright laws for the age of AI",
+      "link": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+      "summary": "The European Commission is planning a review of the bloc’s legislation to ensure publishers, musicians and other rights holders get a fair deal",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-02T05:00:10+00:00"
+    },
+    {
       "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
       "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
       "summary": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf\nComments URL: https://news.ycombinator.com/item?id=51156396\nPoints: 3\n# Comments: 0",
       "source": "Hacker News",
       "category": "テクノロジー",
       "published": "2027-01-02T04:43:15+00:00"
+    },
+    {
+      "title": "How Many Units Should Be in the Metric System? Even NIST Experts Disagree",
+      "link": "https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree",
+      "summary": "Article URL: https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree\nComments URL: https://news.ycombinator.com/item?id=51156393\nPoints: 6\n# Comments: 1",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-02T04:43:06+00:00"
     },
     {
       "title": "イラン、ＵＡＥ攻撃か　ドバイで爆発音",
