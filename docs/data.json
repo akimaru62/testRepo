@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:22:42.152002+00:00",
+  "generated_at": "2027-01-02T06:37:54.898964+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18462,6 +18462,10 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
@@ -18506,12 +18510,28 @@
       "published": "2027-01-02T06:22:38.148489+00:00"
     },
     {
+      "title": "Trump gambles against hardened Iran",
+      "link": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
+      "summary": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader",
+      "source": "Financial Times",
+      "category": "海外金融",
+      "published": "2027-01-02T06:19:12+00:00"
+    },
+    {
       "title": "西武池袋で初売り　物価高で食品福袋1万個「縁起物、財布ひも緩む」",
       "link": "https://www.asahi.com/articles/ASW121H38W12ULFA005M.html?ref=rss",
       "summary": "",
       "source": "朝日新聞 経済",
       "category": "報道機関",
       "published": "2027-01-02T06:06:52.223146+00:00"
+    },
+    {
+      "title": "【決算書の読み方・B/S編】しまむら、JR東、MUFG、任天堂の「貸借対照表」を比較してみると……",
+      "link": "https://www.itmedia.co.jp/business/articles/2701/02/news004.html",
+      "summary": "決算を見れば、企業の業績や経営状態を読み解ける。しかし、その基礎知識を学ぶ時間がない――そんなビジネスパーソンのために、財務三表を解説する。今回は「貸借対照表」（B/S）を解説する。",
+      "source": "ITmedia ビジネス",
+      "category": "経済専門メディア",
+      "published": "2027-01-02T06:00:00+00:00"
     },
     {
       "title": "JAL 羽田の手荷物預けで不具合",
