@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:47:35.214019+00:00",
+  "generated_at": "2027-01-02T00:11:11.286655+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18358,9 +18358,85 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "米大統領はイランを攻撃したと明らかにした",
+      "link": "https://www.jiji.com/jc/article?k=2027010200134&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T00:11:06.344782+00:00"
+    },
+    {
+      "title": "本土への脅威に言及せず　「キューバが無人機開発推進」分析―米情報機関",
+      "link": "https://www.jiji.com/jc/article?k=2027010200119&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T00:11:06.344771+00:00"
+    },
+    {
+      "title": "国連レバノン軍、撤収開始　ヒズボラとイスラエルの緩衝役",
+      "link": "https://www.jiji.com/jc/article?k=2027010200124&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T00:11:06.344755+00:00"
+    },
+    {
+      "title": "米ニュースサイト「アクシオス」は、米国とイスラエルがイランを攻撃したと伝えた",
+      "link": "https://www.jiji.com/jc/article?k=2027010200108&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T00:11:06.344736+00:00"
+    },
+    {
+      "title": "イラン攻撃を発表　米大統領",
+      "link": "https://www.jiji.com/jc/article?k=2027010200114&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T00:11:06.344720+00:00"
+    },
+    {
+      "title": "イラン国営テレビによると、首都テヘランや北東部マシャドで爆発音が聞こえた",
+      "link": "https://www.jiji.com/jc/article?k=2027010200104&g=flash&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T00:11:06.344684+00:00"
+    },
+    {
+      "title": "小栗忠順｢14歳で\"藩主の前でタバコ\"吸う｣､《逆賊の幕臣》主人公の\"破天荒すぎた\"少年時代 | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967228?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "2027年の大河ドラマ｢逆賊の幕臣｣。主人公の小栗忠順の少年時代はどのようなものだったのでしょうか？",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2027-01-02T00:00:00+00:00"
+    },
+    {
+      "title": "｢イラン高官の暗殺を試みた攻撃｣…年明け早々アメリカとイスラエルがイランに対する新たな攻撃を開始 | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968767?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "中東情勢が緊迫する中､米国とイスラエルによるイランへの新たな攻撃が始まったとの報道が波紋を広げています。",
+      "source": "東洋経済オンライン",
+      "category": "経済専門メディア",
+      "published": "2027-01-01T23:57:00+00:00"
+    },
+    {
+      "title": "ペット用おせちに商機 紀文も参入",
+      "link": "https://news.yahoo.co.jp/pickup/6608514?source=rss",
+      "summary": "",
+      "source": "Yahoo!経済トピックス",
+      "category": "編集部厳選",
+      "published": "2027-01-01T23:51:38+00:00"
+    },
     {
       "title": "｢3キロ痩せたら服を買う｣は逆効果？　《ごほうび》を用意する人ほど目標が続かない\"意外な理由\"を医師が解説 | ライフ | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/965307?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -18368,6 +18444,14 @@
       "source": "東洋経済オンライン",
       "category": "経済専門メディア",
       "published": "2027-01-01T23:45:00+00:00"
+    },
+    {
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "summary": "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/\nComments URL: https://news.ycombinator.com/item?id=51153896\nPoints: 6\n# Comments: 0",
+      "source": "Hacker News",
+      "category": "テクノロジー",
+      "published": "2027-01-01T23:40:58+00:00"
     },
     {
       "title": "【中学受験直前】土壇場でも使える！｢難しい文章が頭に入らない子｣を助ける『ドラえもん』読解法 | キャリア・教育 | 東洋経済オンライン",
