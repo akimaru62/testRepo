@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:05:32.427948+00:00",
+  "generated_at": "2027-01-02T08:18:50.183276+00:00",
   "sources": [
     {
       "name": "NHK 経済",
@@ -18490,9 +18490,45 @@
     {
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
       "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    },
+    {
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "error": "403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
     }
   ],
   "items": [
+    {
+      "title": "ＮＨＫ紅白視聴率、４０．５％",
+      "link": "https://www.jiji.com/jc/article?k=2027010200401&g=soc&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T08:18:46.204852+00:00"
+    },
+    {
+      "title": "イラン、湾岸諸国に報復攻撃　ペルシャ湾で石油タンカー接岸禁止",
+      "link": "https://www.jiji.com/jc/article?k=2027010200280&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T08:18:46.204838+00:00"
+    },
+    {
+      "title": "金正恩氏娘、今年も中央　唯一の白スーツで宮殿訪問―北朝鮮",
+      "link": "https://www.jiji.com/jc/article?k=2027010200417&g=int&m=rss",
+      "summary": "",
+      "source": "時事通信",
+      "category": "報道機関",
+      "published": "2027-01-02T08:18:46.204814+00:00"
+    },
+    {
+      "title": "米国で半導体輸出規制強化法が成立　日本にも影響か　中国は報復示唆",
+      "link": "https://www.asahi.com/articles/ASW1225KNW12UHBI00WM.html?ref=rss",
+      "summary": "",
+      "source": "朝日新聞 経済",
+      "category": "報道機関",
+      "published": "2027-01-02T08:18:45.962459+00:00"
+    },
     {
       "title": "米イスラエル、イランに大規模攻撃　指導者標的、大型爆弾投下―こう着打開へ、混迷再び",
       "link": "https://www.jiji.com/jc/article?k=2027010200114&g=int&m=rss",
